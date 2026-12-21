@@ -57,15 +57,31 @@
   "importedFeatures": {
     "enabled": true,
     "steps": [
-      "LOCAL_MODIFICATIONS"
+      "LAKES",
+      "LOCAL_MODIFICATIONS",
+      "UNDERGROUND_DECORATION"
+    ],
+    "disabled": [
+      "minecraft:sulfur",
+      "minecraft:sculk",
+      "minecraft:spring",
+      "minecraft:ore",
+      "minecraft:patch",
+      "minecraft:glowstone",
+      "minecraft:blackstone_blobs",
+      "minecraft:red_mushroom",
+      "minecraft:brown_mushroom"
     ],
     "disabledExact": [
+      "minecraft:lake_lava_underground",
       "minecraft:iceberg_packed",
       "minecraft:iceberg_blue",
       "minecraft:forest_rock",
       "minecraft:large_dripstone",
-      "minecraft:large_icicle",
-      "minecraft:basalt_pillar"
+      "minecraft:basalt_pillar",
+      "minecraft:snow_layers",
+      "minecraft:dripstone_cluster",
+      "minecraft:pointed_dripstone"
     ]
   },
   "importedStructures": {
@@ -704,7 +720,17 @@
           0,
           1
         ],
-        "fluid": "water"
+        "fluid": "water",
+        "deepFluid": "lava",
+        "deepFluidMaxY": -114,
+        "streamChance": 0.38,
+        "inletChance": 0.18
+      },
+      "caveSprings": {
+        "enabled": true,
+        "density": 0.075,
+        "fluid": "lava",
+        "minDepthBelowSurface": 28
       }
     },
     "fluids": [
@@ -1211,7 +1237,7 @@
       "fluidDepth": 3,
       "chimneyHeight": 0,
       "terraceCount": 4,
-      "pillarSpacing": 0,
+      "pillarSpacing": 16,
       "formationFraction": 0.23,
       "solid": "minecraft:moss_block",
       "shapeWarp": 0.95
