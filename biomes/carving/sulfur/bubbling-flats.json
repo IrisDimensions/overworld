@@ -1,0 +1,367 @@
+{
+  "name": "Bubbling Flats",
+  "derivative": "minecraft:sulfur_caves",
+  "vanillaDerivative": "minecraft:sulfur_caves",
+  "customDerivitives": [
+    {
+      "id": "sulfur_bubbling_flats",
+      "category": "none",
+      "temperature": 1.2,
+      "humidity": 0.8,
+      "downfallType": "none",
+      "fogColor": "#b9b45c",
+      "skyColor": "#b9b45c",
+      "waterColor": "#b7d13c",
+      "waterFogColor": "#6b6418",
+      "ambientParticle": {
+        "particle": "minecraft:bubble_pop",
+        "rarity": 60
+      }
+    }
+  ],
+  "caveMinDepthBelowSurface": 14,
+  "caves": [
+    "noise/sulfur/shallow",
+    "shapes/sulfur/bubbling-flats",
+    "shapes/sulfur/hall"
+  ],
+  "wall": {
+    "style": {
+      "expression": "cave/strata"
+    },
+    "zoom": 1,
+    "palette": [
+      {
+        "block": "minecraft:sulfur",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:sulfur",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:cinnabar",
+        "weight": 2
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.175
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sulfur",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:potent_sulfur",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cinnabar",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.225
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sulfur",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 2,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.225
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sulfur",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:cinnabar",
+          "weight": 3
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.02,
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:sulfur"
+        },
+        {
+          "block": "minecraft:cinnabar"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:potent_sulfur",
+          "data": {
+            "potent_sulfur_state": "continuous"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "scaleStack": false,
+      "stackMin": 1,
+      "stackMax": 2,
+      "absoluteMaxStack": 2,
+      "whitelist": [
+        {
+          "block": "minecraft:sulfur"
+        },
+        {
+          "block": "minecraft:cinnabar"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:sulfur_spike",
+          "data": {
+            "vertical_direction": "up"
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.1,
+      "scaleStack": false,
+      "stackMin": 1,
+      "stackMax": 3,
+      "absoluteMaxStack": 3,
+      "whitelist": [
+        {
+          "block": "minecraft:sulfur"
+        },
+        {
+          "block": "minecraft:cinnabar"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:sulfur_spike",
+          "data": {
+            "vertical_direction": "down"
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.04,
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:sulfur"
+        },
+        {
+          "block": "minecraft:cinnabar"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen",
+          "data": {
+            "up": true
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.012,
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:sulfur"
+        },
+        {
+          "block": "minecraft:cinnabar"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:blackstone"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:ochre_froglight",
+          "data": {
+            "axis": "y"
+          }
+        }
+      ],
+      "headroom": {
+        "min": 6
+      }
+    },
+    {
+      "partOf": "WALL",
+      "chance": 0.04,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen"
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/formations/carving/sulfur-short-spires"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "translate": {
+          "y": -1
+        },
+        "headroom": {
+          "min": 10
+        }
+      }
+    ]
+  },
+  "hydrologyPolicy": {
+    "cavePools": {
+      "density": 6,
+      "streamChance": 0,
+      "minArea": 40,
+      "maxArea": 900,
+      "maxDepth": 3,
+      "radius": [
+        9,
+        20
+      ],
+      "freeboard": [
+        0,
+        0
+      ],
+      "cut": 2,
+      "bed": {
+        "style": {
+          "style": "SIMPLEX",
+          "zoom": 0.2
+        },
+        "zoom": 1,
+        "palette": [
+          {
+            "block": "minecraft:potent_sulfur",
+            "weight": 12
+          },
+          {
+            "block": "minecraft:sulfur",
+            "weight": 6
+          },
+          {
+            "block": "minecraft:cinnabar",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:ochre_froglight",
+            "weight": 4,
+            "data": {
+              "axis": "y"
+            }
+          }
+        ]
+      },
+      "rim": {
+        "style": {
+          "style": "SIMPLEX",
+          "zoom": 0.2
+        },
+        "zoom": 1,
+        "palette": [
+          {
+            "block": "minecraft:sulfur",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cinnabar",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:polished_sulfur"
+          },
+          {
+            "block": "minecraft:ochre_froglight",
+            "weight": 2,
+            "data": {
+              "axis": "y"
+            }
+          }
+        ]
+      },
+      "rimWidth": 3
+    },
+    "fluid": "water"
+  }
+}
