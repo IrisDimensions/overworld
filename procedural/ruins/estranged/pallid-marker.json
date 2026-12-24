@@ -1,102 +1,119 @@
 {
-  "variants": 8,
+  "variants": 16,
   "seed": 9421,
   "materials": [
     {
-      "role": "masonry",
+      "role": "wall",
       "block": "minecraft:calcite",
-      "palette": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
-          {
-            "block": "minecraft:calcite",
-            "weight": 5
-          },
-          {
-            "block": "minecraft:polished_diorite",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:bone_block",
-            "weight": 1
-          }
-        ]
-      },
       "rules": [
         {
-          "block": "minecraft:mossy_stone_bricks",
-          "chance": 0.35,
-          "face": "ANY",
+          "block": "minecraft:pale_moss_block",
           "pattern": "PATCHES",
           "scale": 2,
-          "palette": {
-            "style": {
-              "style": "STATIC"
-            },
-            "palette": [
-              {
-                "block": "minecraft:tuff",
-                "weight": 2
-              },
-              {
-                "block": "minecraft:pale_moss_block",
-                "weight": 1
-              }
-            ]
+          "chance": 0.35,
+          "height": {
+            "to": 0.3
           }
+        },
+        {
+          "block": "minecraft:diorite",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.3
         }
       ]
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_diorite"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:smooth_quartz",
+      "rules": [
+        {
+          "block": "minecraft:quartz_bricks",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.2
+        }
+      ]
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:tuff",
+      "rules": [
+        {
+          "block": "minecraft:polished_tuff",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:tuff"
     }
   ],
   "parts": [
     {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          2,
-          5
-        ],
-        "radius": 1,
-        "section": "SQUARE",
-        "taper": [
-          [
-            0,
-            1.4
-          ],
-          [
-            0.21,
-            0.98
-          ],
-          [
-            0.86,
-            0.98
-          ],
-          [
-            1,
-            1.53
-          ]
-        ]
-      }
-    },
-    {
-      "cluster": {
-        "count": 6,
-        "radius": 2.4,
-        "layout": "GOLDEN",
-        "tilt": 0,
-        "part": {
-          "role": "masonry",
-          "blob": {
-            "radius": 1,
-            "height": 1,
-            "depth": 0.5,
-            "roughness": 0.23
-          }
+      "choose": [
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/buildings/pale-graves"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/buildings/pale-tomb"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/buildings/pale-needle"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/buildings/pale-arch"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/buildings/pale-ring"
         }
-      }
+      ]
     }
   ],
-  "sink": 0.24
+  "wear": {
+    "decay": [0.05, 0.3],
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.45,
+    "overgrowth": [
+      {
+        "at": "ABOVE",
+        "chance": 0.8,
+        "block": "minecraft:pale_moss_carpet",
+        "on": [
+          "wall",
+          "foundation",
+          "floor",
+          "trim"
+        ],
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "BELOW",
+        "chance": 0.6,
+        "block": "minecraft:pale_hanging_moss",
+        "on": [
+          "wall",
+          "roof",
+          "trim"
+        ],
+        "pattern": "PATCHES",
+        "scale": 2
+      }
+    ]
+  }
 }

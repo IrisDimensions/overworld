@@ -1,89 +1,56 @@
 {
   "variants": 12,
   "seed": 5055101,
-  "materials": [
+  "joined": true,
+  "params": [
     {
-      "role": "stone",
-      "block": "minecraft:packed_ice",
-      "palette": {
-        "style": {
-          "style": "CELLULAR",
-          "zoom": 0.55
-        },
-        "zoom": 2.5,
-        "palette": [
-          {
-            "block": "minecraft:packed_ice",
-            "weight": 5
-          },
-          {
-            "block": "minecraft:ice",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:blue_ice",
-            "weight": 2
-          }
-        ]
-      },
-      "rules": [
-        {
-          "block": "minecraft:blue_ice",
-          "chance": 0.75,
-          "face": "UP"
-        }
+      "name": "tall",
+      "value": [7, 11]
+    },
+    {
+      "name": "thick",
+      "value": [0.95, 1.15]
+    },
+    {
+      "name": "way",
+      "value": [0, 360]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/frozen/cave-ice/stone"
+  ],
+  "themes": [
+    {
+      "name": "packed",
+      "weight": 3,
+      "materials": [
+        "snippet/procedural-material/frozen/cave-ice/stone"
+      ]
+    },
+    {
+      "name": "blue",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/cave-ice-blue/stone"
       ]
     }
   ],
   "parts": [
     {
-      "role": "stone",
-      "blob": {
-        "radius": [
-          1.0,
-          1.5
-        ],
-        "height": 3,
-        "depth": 1,
-        "roughness": 0.2
-      }
-    },
-    {
-      "cluster": {
-        "count": 3,
-        "radius": 0.78,
-        "layout": "GOLDEN",
-        "tilt": [
-          0,
-          17
-        ],
-        "part": {
-          "role": "stone",
-          "stem": {
-            "length": [
-              5,
-              10
-            ],
-            "radius": 0.57,
-            "section": "HEX",
-            "taper": [
-              [
-                0,
-                1.45
-              ],
-              [
-                0.68,
-                0.83
-              ],
-              [
-                1,
-                0.15
-              ]
-            ],
-            "roughness": 0.1
-          }
+      "choose": [
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/tabular"
+        },
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/fin"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/tilted"
         }
-      }
+      ]
     }
   ]
 }

@@ -1,76 +1,1001 @@
 {
   "variants": 24,
-  "seed": 708102,
+  "seed": 3109,
   "materials": [
     {
-      "role": "stalk",
-      "block": "minecraft:mushroom_stem"
+      "role": "fan",
+      "block": "minecraft:terracotta",
+      "forms": {
+        "stairs": "minecraft:granite_stairs",
+        "slab": "minecraft:granite_slab"
+      }
     },
     {
-      "role": "cap",
-      "block": "minecraft:brown_mushroom_block",
-      "rules": [
-        {
-          "block": "minecraft:shroomlight",
-          "chance": 0.13,
-          "face": "DOWN"
-        }
-      ]
+      "role": "rim",
+      "block": "minecraft:smooth_sandstone"
+    },
+    {
+      "role": "under",
+      "block": "minecraft:smooth_sandstone"
+    },
+    {
+      "role": "glow",
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "role": "rock",
+      "block": "minecraft:smooth_basalt",
+      "forms": {
+        "stairs": "minecraft:cobbled_deepslate_stairs",
+        "slab": "minecraft:cobbled_deepslate_slab",
+        "wall": "minecraft:cobbled_deepslate_wall"
+      }
     }
   ],
   "parts": [
     {
-      "role": "stalk",
-      "stem": {
-        "length": [
-          1,
-          2
-        ],
-        "radius": 0.5,
-        "lean": [
-          2,
-          11
-        ],
-        "wave": 0.33,
-        "taper": [
-          [
-            0,
-            1.38
-          ],
-          [
-            0.5,
-            0.8
-          ],
-          [
-            1,
-            1
-          ]
-        ]
-      },
-      "children": [
+      "choose": [
         {
-          "role": "cap",
-          "blob": {
-            "radius": [
-              1,
-              2
-            ],
-            "height": 1.15,
-            "depth": 0,
-            "roughness": 0.12,
-            "profile": [
-              [
-                0,
-                0.28
-              ],
-              [
-                0.72,
-                1
-              ],
-              [
-                1,
-                1
-              ]
+          "part": {
+            "children": [
+              {
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -1, "up": 1, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"up": 1, "out": 1, "role": "glow"},
+                        {"right": 1, "up": 1, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"right": -3, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 2, "out": 1},
+                        {"right": -1, "up": 2, "out": 1},
+                        {"up": 2, "out": 1},
+                        {"right": 1, "up": 2, "out": 1},
+                        {"right": 2, "up": 2, "out": 1},
+                        {"right": 3, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 2, "out": 2},
+                        {"up": 2, "out": 2},
+                        {"right": 1, "up": 2, "out": 2},
+                        {"right": 2, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 2, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 2, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 2, "out": 3, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"up": 1, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"right": -1, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 2, "out": 1},
+                        {"right": 1, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -2, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 2, "out": 1},
+                        {"up": 2, "out": 1},
+                        {"right": 1, "up": 2, "out": 1},
+                        {"right": 2, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "chance": 0.8,
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -1, "up": 3, "role": "under", "form": "STAIRS", "upper": true, "turn": 90},
+                        {"right": -1, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 4},
+                        {"right": -1, "up": 4, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 4, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 4, "out": 1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -1, "up": 3, "out": -1, "role": "under", "form": "STAIRS", "upper": true, "turn": 90},
+                        {"right": -1, "up": 3, "role": "glow"},
+                        {"right": -1, "up": 3, "out": 1, "role": "under", "form": "STAIRS", "upper": true, "turn": 90},
+                        {"right": -1, "up": 4, "out": -3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 4, "out": -2},
+                        {"right": -1, "up": 4, "out": -1},
+                        {"right": -1, "up": 4},
+                        {"right": -1, "up": 4, "out": 1},
+                        {"right": -1, "up": 4, "out": 2},
+                        {"right": -1, "up": 4, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 4, "out": -2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 4, "out": -1},
+                        {"right": -2, "up": 4},
+                        {"right": -2, "up": 4, "out": 1},
+                        {"right": -2, "up": 4, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 4, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 4, "out": 1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -1, "up": 4, "role": "under", "form": "STAIRS", "upper": true, "turn": 90}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "chance": 0.8,
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": 1, "up": 4, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 4, "out": 1},
+                        {"right": 1, "up": 4},
+                        {"right": 1, "up": 4, "out": -1},
+                        {"right": 1, "up": 4, "out": -2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 4, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 4, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": 1, "up": 3, "role": "under", "form": "STAIRS", "upper": true, "turn": 270},
+                        {"right": 1, "up": 4, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 4},
+                        {"right": 1, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 4, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 4, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": 1, "up": 4, "role": "under", "form": "STAIRS", "upper": true, "turn": 270}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "rock",
+                "blocks": [
+                  {"right": -1, "out": -1, "role": "rock"},
+                  {"out": -1, "role": "rock"},
+                  {"right": 1, "out": -1, "role": "rock"},
+                  {"right": -1, "role": "rock"},
+                  {"role": "rock"},
+                  {"right": 1, "role": "rock"},
+                  {"right": -1, "out": 1, "role": "rock"},
+                  {"out": 1, "role": "rock"},
+                  {"right": 1, "out": 1, "role": "rock"},
+                  {"up": 1, "out": -1, "role": "rock"},
+                  {"right": -1, "up": 1, "role": "rock"},
+                  {"up": 1, "role": "rock"},
+                  {"right": 1, "up": 1, "role": "rock"},
+                  {"up": 1, "out": 1, "role": "rock"},
+                  {"right": -1, "up": 2, "out": -1, "role": "rock"},
+                  {"up": 2, "out": -1, "role": "rock"},
+                  {"right": -1, "up": 2, "role": "rock"},
+                  {"up": 2, "role": "rock"},
+                  {"right": -1, "up": 3, "out": -1, "role": "rock"},
+                  {"up": 3, "out": -1, "role": "rock"},
+                  {"right": -1, "up": 3, "role": "rock"},
+                  {"up": 3, "role": "rock"},
+                  {"up": 4, "out": -1, "role": "rock"},
+                  {"up": 4, "role": "rock"},
+                  {"up": 5, "role": "rock"},
+                  {"up": 6, "role": "rock", "form": "WALL"}
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -2, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 2, "out": 1},
+                        {"up": 2, "out": 1},
+                        {"right": 1, "up": 2, "out": 1},
+                        {"right": 2, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"up": 1, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"right": -1, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 2, "out": 1},
+                        {"right": 1, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"up": 2, "out": 1, "role": "under", "form": "STAIRS", "upper": true}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "chance": 0.8,
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"up": 3, "out": -1, "role": "under", "form": "STAIRS", "upper": true, "turn": 180},
+                        {"right": 1, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 4, "out": -1},
+                        {"right": -1, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 4, "out": -2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 4, "out": -2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 4, "out": -2, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": 1, "up": 3, "out": -1, "role": "under", "form": "STAIRS", "upper": true, "turn": 180},
+                        {"up": 3, "out": -1, "role": "glow"},
+                        {"right": -1, "up": 3, "out": -1, "role": "under", "form": "STAIRS", "upper": true, "turn": 180},
+                        {"right": 3, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 4, "out": -1},
+                        {"right": 1, "up": 4, "out": -1},
+                        {"up": 4, "out": -1},
+                        {"right": -1, "up": 4, "out": -1},
+                        {"right": -2, "up": 4, "out": -1},
+                        {"right": -3, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 4, "out": -2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 4, "out": -2},
+                        {"up": 4, "out": -2},
+                        {"right": -1, "up": 4, "out": -2},
+                        {"right": -2, "up": 4, "out": -2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 4, "out": -3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 4, "out": -3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 4, "out": -3, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"up": 4, "out": -1, "role": "under", "form": "STAIRS", "upper": true, "turn": 180}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "chance": 0.8,
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -1, "up": 4, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"up": 4, "out": 1, "role": "glow"},
+                        {"right": 1, "up": 4, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"right": -3, "up": 5, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 5, "out": 1},
+                        {"right": -1, "up": 5, "out": 1},
+                        {"up": 5, "out": 1},
+                        {"right": 1, "up": 5, "out": 1},
+                        {"right": 2, "up": 5, "out": 1},
+                        {"right": 3, "up": 5, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 5, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 5, "out": 2},
+                        {"up": 5, "out": 2},
+                        {"right": 1, "up": 5, "out": 2},
+                        {"right": 2, "up": 5, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 5, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 5, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 5, "out": 3, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"up": 4, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"right": -1, "up": 5, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 5, "out": 1},
+                        {"right": 1, "up": 5, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 5, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 5, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 5, "out": 2, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -2, "up": 5, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 5, "out": 1},
+                        {"up": 5, "out": 1},
+                        {"right": 1, "up": 5, "out": 1},
+                        {"right": 2, "up": 5, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 5, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 5, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 5, "out": 2, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "chance": 0.8,
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -1, "up": 6, "role": "under", "form": "STAIRS", "upper": true, "turn": 90}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -1, "up": 6, "out": -2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 6, "out": -1},
+                        {"right": -1, "up": 6},
+                        {"right": -1, "up": 6, "out": 1},
+                        {"right": -1, "up": 6, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 6, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 6, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 6, "out": 1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "rock",
+                "blocks": [
+                  {"right": -1, "out": -1, "role": "rock"},
+                  {"out": -1, "role": "rock"},
+                  {"right": -1, "role": "rock"},
+                  {"role": "rock"},
+                  {"right": 1, "role": "rock"},
+                  {"out": 1, "role": "rock"},
+                  {"right": 1, "out": 1, "role": "rock"},
+                  {"up": 1, "out": -1, "role": "rock"},
+                  {"right": -1, "up": 1, "role": "rock"},
+                  {"up": 1, "role": "rock"},
+                  {"right": 1, "up": 1, "role": "rock"},
+                  {"up": 2, "out": -1, "role": "rock"},
+                  {"up": 2, "role": "rock"},
+                  {"right": 1, "up": 2, "role": "rock"},
+                  {"up": 3, "role": "rock"},
+                  {"up": 4, "role": "rock"},
+                  {"up": 5, "role": "rock"},
+                  {"up": 6, "role": "rock"},
+                  {"up": 7, "role": "rock", "form": "WALL"}
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -1, "up": 2, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"up": 2, "out": 1, "role": "glow"},
+                        {"right": 1, "up": 2, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"right": -3, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 3, "out": 1},
+                        {"right": -1, "up": 3, "out": 1},
+                        {"up": 3, "out": 1},
+                        {"right": 1, "up": 3, "out": 1},
+                        {"right": 2, "up": 3, "out": 1},
+                        {"right": 3, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 3, "out": 2},
+                        {"up": 3, "out": 2},
+                        {"right": 1, "up": 3, "out": 2},
+                        {"right": 2, "up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 3, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 3, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 3, "out": 3, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"up": 2, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"right": -1, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 3, "out": 1},
+                        {"right": 1, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -2, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 3, "out": 1},
+                        {"up": 3, "out": 1},
+                        {"right": 1, "up": 3, "out": 1},
+                        {"right": 2, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "chance": 0.8,
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -2, "up": 1, "out": -2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 1, "out": -1},
+                        {"right": -2, "up": 1},
+                        {"right": -2, "up": 1, "out": 1},
+                        {"right": -2, "up": 1, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 1, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 1, "out": 1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -2, "role": "under", "form": "STAIRS", "upper": true, "turn": 90},
+                        {"right": -2, "up": 1, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 1},
+                        {"right": -2, "up": 1, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 1, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 1, "out": 1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -2, "up": 1, "role": "under", "form": "STAIRS", "upper": true, "turn": 90}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "chance": 0.8,
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": 1, "up": 2, "role": "under", "form": "STAIRS", "upper": true, "turn": 270}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": 1, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 2, "out": 1},
+                        {"right": 1, "up": 2},
+                        {"right": 1, "up": 2, "out": -1},
+                        {"right": 1, "up": 2, "out": -2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 2, "out": -1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "rock",
+                "blocks": [
+                  {"out": -1, "role": "rock"},
+                  {"right": 1, "out": -1, "role": "rock"},
+                  {"right": -1, "role": "rock"},
+                  {"role": "rock"},
+                  {"right": 1, "role": "rock"},
+                  {"right": -1, "out": 1, "role": "rock"},
+                  {"out": 1, "role": "rock"},
+                  {"up": 1, "out": -1, "role": "rock"},
+                  {"right": -1, "up": 1, "role": "rock"},
+                  {"up": 1, "role": "rock"},
+                  {"right": 1, "up": 1, "role": "rock"},
+                  {"up": 2, "role": "rock"},
+                  {"up": 3, "role": "rock"},
+                  {"up": 4, "role": "rock", "form": "WALL"}
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -1, "up": 2, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"up": 2, "out": 1, "role": "glow"},
+                        {"right": 1, "up": 2, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"right": -3, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 3, "out": 1},
+                        {"right": -1, "up": 3, "out": 1},
+                        {"up": 3, "out": 1},
+                        {"right": 1, "up": 3, "out": 1},
+                        {"right": 2, "up": 3, "out": 1},
+                        {"right": 3, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 3, "out": 2},
+                        {"up": 3, "out": 2},
+                        {"right": 1, "up": 3, "out": 2},
+                        {"right": 2, "up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 3, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 3, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 3, "out": 3, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"up": 2, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"right": -1, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 3, "out": 1},
+                        {"right": 1, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -2, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 3, "out": 1},
+                        {"up": 3, "out": 1},
+                        {"right": 1, "up": 3, "out": 1},
+                        {"right": 2, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "chance": 0.8,
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": 1, "up": 1, "role": "under", "form": "STAIRS", "upper": true, "turn": 270},
+                        {"right": 1, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 2},
+                        {"right": 1, "up": 2, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 2, "out": -1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": 1, "up": 1, "out": 1, "role": "under", "form": "STAIRS", "upper": true, "turn": 270},
+                        {"right": 1, "up": 1, "role": "glow"},
+                        {"right": 1, "up": 1, "out": -1, "role": "under", "form": "STAIRS", "upper": true, "turn": 270},
+                        {"right": 1, "up": 2, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 2, "out": 2},
+                        {"right": 1, "up": 2, "out": 1},
+                        {"right": 1, "up": 2},
+                        {"right": 1, "up": 2, "out": -1},
+                        {"right": 1, "up": 2, "out": -2},
+                        {"right": 1, "up": 2, "out": -3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 2, "out": 1},
+                        {"right": 2, "up": 2},
+                        {"right": 2, "up": 2, "out": -1},
+                        {"right": 2, "up": 2, "out": -2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 3, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 3, "up": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 3, "up": 2, "out": -1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": 1, "up": 2, "role": "under", "form": "STAIRS", "upper": true, "turn": 270}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "chance": 0.8,
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -2, "up": 4, "out": -2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 4, "out": -1},
+                        {"right": -2, "up": 4},
+                        {"right": -2, "up": 4, "out": 1},
+                        {"right": -2, "up": 4, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 4, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 4, "out": 1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -2, "up": 3, "role": "under", "form": "STAIRS", "upper": true, "turn": 90},
+                        {"right": -2, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 4},
+                        {"right": -2, "up": 4, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 4, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -3, "up": 4, "out": 1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -2, "up": 4, "role": "under", "form": "STAIRS", "upper": true, "turn": 90}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "chance": 0.8,
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": 1, "up": 4, "role": "under", "form": "STAIRS", "upper": true, "turn": 270}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": 1, "up": 4, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 4, "out": 1},
+                        {"right": 1, "up": 4},
+                        {"right": 1, "up": 4, "out": -1},
+                        {"right": 1, "up": 4, "out": -2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 4, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 4, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 2, "up": 4, "out": -1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "rock",
+                "blocks": [
+                  {"right": -1, "out": -1, "role": "rock"},
+                  {"out": -1, "role": "rock"},
+                  {"right": 1, "out": -1, "role": "rock"},
+                  {"right": -1, "role": "rock"},
+                  {"role": "rock"},
+                  {"right": 1, "role": "rock"},
+                  {"right": -1, "out": 1, "role": "rock"},
+                  {"out": 1, "role": "rock"},
+                  {"right": 1, "out": 1, "role": "rock"},
+                  {"up": 1, "out": -1, "role": "rock"},
+                  {"right": 1, "up": 1, "out": -1, "role": "rock"},
+                  {"up": 1, "role": "rock"},
+                  {"right": 1, "up": 1, "role": "rock"},
+                  {"up": 1, "out": 1, "role": "rock"},
+                  {"up": 2, "out": -1, "role": "rock"},
+                  {"right": 1, "up": 2, "out": -1, "role": "rock"},
+                  {"up": 2, "role": "rock"},
+                  {"right": 1, "up": 2, "role": "rock"},
+                  {"right": 1, "up": 3, "out": -1, "role": "rock"},
+                  {"up": 3, "role": "rock"},
+                  {"right": 1, "up": 3, "role": "rock"},
+                  {"up": 4, "role": "rock"},
+                  {"right": 1, "up": 4, "role": "rock"},
+                  {"right": 1, "up": 5, "role": "rock"},
+                  {"right": 1, "up": 6, "role": "rock", "form": "WALL"}
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"out": 2, "role": "under", "form": "STAIRS", "upper": true},
+                        {"right": -1, "up": 1, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 1, "out": 2},
+                        {"right": 1, "up": 1, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 1, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 1, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 1, "out": 3, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -1, "out": 2, "role": "under", "form": "STAIRS", "upper": true},
+                        {"out": 2, "role": "glow"},
+                        {"right": 1, "out": 2, "role": "under", "form": "STAIRS", "upper": true},
+                        {"right": -3, "up": 1, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 1, "out": 2},
+                        {"right": -1, "up": 1, "out": 2},
+                        {"up": 1, "out": 2},
+                        {"right": 1, "up": 1, "out": 2},
+                        {"right": 2, "up": 1, "out": 2},
+                        {"right": 3, "up": 1, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 1, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 1, "out": 3},
+                        {"up": 1, "out": 3},
+                        {"right": 1, "up": 1, "out": 3},
+                        {"right": 2, "up": 1, "out": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 1, "out": 4, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 1, "out": 4, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 1, "out": 4, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"up": 1, "out": 2, "role": "under", "form": "STAIRS", "upper": true}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "chance": 0.8,
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -1, "up": 3, "out": -2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 3, "out": -1},
+                        {"right": -1, "up": 3},
+                        {"right": -1, "up": 3, "out": 1},
+                        {"right": -1, "up": 3, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 3, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -1, "up": 2, "role": "under", "form": "STAIRS", "upper": true, "turn": 90},
+                        {"right": -1, "up": 3, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 3},
+                        {"right": -1, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 3, "out": -1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 3, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -2, "up": 3, "out": 1, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -1, "up": 3, "role": "under", "form": "STAIRS", "upper": true, "turn": 90}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "chance": 0.8,
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"right": -2, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 2, "out": 1},
+                        {"up": 2, "out": 1},
+                        {"right": 1, "up": 2, "out": 1},
+                        {"right": 2, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "weight": 2,
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"up": 1, "out": 1, "role": "under", "form": "STAIRS", "upper": true},
+                        {"right": -1, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 2, "out": 1},
+                        {"right": 1, "up": 2, "out": 1, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": -1, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true},
+                        {"right": 1, "up": 2, "out": 2, "role": "rim", "form": "SLAB", "upper": true}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "fan",
+                      "blocks": [
+                        {"up": 2, "out": 1, "role": "under", "form": "STAIRS", "upper": true}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "rock",
+                "blocks": [
+                  {"right": -1, "out": -1, "role": "rock"},
+                  {"out": -1, "role": "rock"},
+                  {"right": 1, "out": -1, "role": "rock"},
+                  {"right": -1, "role": "rock"},
+                  {"role": "rock"},
+                  {"right": 1, "role": "rock"},
+                  {"out": 1, "role": "rock"},
+                  {"right": -1, "up": 1, "out": -1, "role": "rock"},
+                  {"up": 1, "out": -1, "role": "rock"},
+                  {"right": -1, "up": 1, "role": "rock"},
+                  {"up": 1, "role": "rock"},
+                  {"right": 1, "up": 1, "role": "rock"},
+                  {"up": 2, "out": -1, "role": "rock"},
+                  {"up": 2, "role": "rock"},
+                  {"up": 3, "role": "rock"},
+                  {"up": 4, "role": "rock", "form": "WALL"}
+                ]
+              }
             ]
           }
         }

@@ -1,0 +1,370 @@
+{
+  "variants": 6,
+  "seed": 139,
+  "params": [
+    {
+      "name": "width",
+      "whole": true,
+      "value": [
+        9,
+        15
+      ]
+    },
+    {
+      "name": "depth",
+      "whole": true,
+      "value": [
+        9,
+        13
+      ]
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "fence",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:spruce_log"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "role": "gable",
+      "takes": "boards",
+      "block": "minecraft:spruce_planks"
+    }
+  ],
+  "parts": [
+    {
+      "role": "fence",
+      "box": {
+        "width": {
+          "param": "width"
+        },
+        "depth": {
+          "param": "depth"
+        },
+        "height": 1,
+        "walls": 1,
+        "floor": false,
+        "form": "FENCE"
+      }
+    },
+    {
+      "role": "fence",
+      "blocks": [
+        {
+          "role": "fence",
+          "form": "FENCE_GATE"
+        }
+      ],
+      "offset": {
+        "z": {
+          "param": "depth",
+          "times": 0.5,
+          "plus": -1
+        }
+      }
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "children": [
+              {
+                "role": "fence",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:hay_block",
+                      "marker": "buildings/livestock",
+                      "when": {
+                        "decay": {
+                          "to": 0.2
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  }
+                ],
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 2
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 2
+                  }
+                }
+              },
+              {
+                "role": "fence",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:hay_block",
+                      "marker": "buildings/livestock",
+                      "when": {
+                        "decay": {
+                          "to": 0.2
+                        }
+                      }
+                    }
+                  }
+                ],
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -3
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 3
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 3,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5
+                  }
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 3,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 4
+                  }
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 3,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -1
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5
+                  }
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 3,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -1
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 4
+                  }
+                }
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "y": 3,
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 2
+                  }
+                },
+                "roof": {
+                  "width": {
+                    "param": "width"
+                  },
+                  "depth": 4,
+                  "shape": "SHED",
+                  "pitch": 0.5,
+                  "overhang": 1
+                }
+              },
+              {
+                "role": "fence",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:hay_block",
+                      "marker": "buildings/livestock",
+                      "when": {
+                        "decay": {
+                          "to": 0.2
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:hay_block"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:hay_block"
+                    }
+                  },
+                  {
+                    "right": 2,
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  }
+                ],
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 2
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 1
+                  }
+                }
+              },
+              {
+                "role": "fence",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:hay_block",
+                      "marker": "buildings/livestock",
+                      "when": {
+                        "decay": {
+                          "to": 0.2
+                        }
+                      }
+                    }
+                  }
+                ],
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -3
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 1
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": {
+          "param": "depth",
+          "times": 0.5,
+          "plus": 1
+        }
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "fence",
+          "frame"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "fence",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

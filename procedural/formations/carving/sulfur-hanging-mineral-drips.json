@@ -1,49 +1,428 @@
 {
-  "variants": 20,
-  "seed": 2610409,
+  "variants": 24,
+  "seed": 7213,
   "materials": [
     {
-      "role": "stone",
-      "block": "minecraft:sulfur"
+      "role": "sulfur",
+      "block": "minecraft:sulfur",
+      "forms": {
+        "stairs": "minecraft:sulfur_stairs",
+        "slab": "minecraft:sulfur_slab"
+      }
     }
   ],
   "parts": [
     {
-      "role": "stone",
-      "stem": {
-        "length": [
-          3,
-          6
-        ],
-        "radius": [
-          0.5,
-          1.0
-        ],
-        "lean": [
-          0,
-          7
-        ],
-        "taper": [
-          [
-            0,
-            1.26
-          ],
-          [
-            0.34,
-            0.8
-          ],
-          [
-            0.81,
-            0.48
-          ],
-          [
-            1,
-            0.14
-          ]
-        ],
-        "section": "HEX",
-        "roughness": 0.14
-      }
+      "choose": [
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -1},
+              {"right": -1},
+              {"up": 0},
+              {"right": -1, "out": 1},
+              {"out": 1, "form": "SLAB"},
+              {"right": -1, "out": 2, "form": "SLAB"},
+              {"up": 1, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"up": 2, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 4, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"up": 0},
+              {"right": 1},
+              {"right": 2, "form": "SLAB"},
+              {"right": -2, "out": 1, "form": "SLAB"},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1},
+              {"out": 2, "form": "SLAB"},
+              {"right": 1, "out": 2, "form": "SLAB"},
+              {"right": 2, "out": 2, "form": "SLAB"},
+              {"up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": -1, "up": 1, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": 1, "up": 1, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": 2, "up": 1, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": 2, "up": 2, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": 2, "up": 3, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"up": 4, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"up": 0},
+              {"right": 1},
+              {"right": 2, "form": "SLAB"},
+              {"out": 1},
+              {"right": 1, "out": 1, "form": "SLAB"},
+              {"out": 2, "form": "SLAB"},
+              {"up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": 1, "up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"up": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"right": 1, "up": 4, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": 1, "up": 5, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -1},
+              {"right": 1, "out": -1},
+              {"right": 2, "out": -1, "form": "SLAB"},
+              {"right": -1, "form": "SLAB"},
+              {"up": 0},
+              {"right": 1},
+              {"right": 2},
+              {"out": 1, "form": "SLAB"},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1},
+              {"up": 1, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": 2, "up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": 1, "up": 1, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 2, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"right": 2, "up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 4, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -1},
+              {"right": 1, "out": -1, "form": "SLAB"},
+              {"up": 0},
+              {"right": 1},
+              {"right": 2},
+              {"out": 1, "form": "SLAB"},
+              {"right": 1, "out": 1},
+              {"right": 1, "out": 2, "form": "SLAB"},
+              {"up": 1, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": 1, "up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": 2, "up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 2, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": 2, "up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": 1, "up": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"up": 4, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -2, "out": -1, "form": "SLAB"},
+              {"right": -1, "out": -1},
+              {"out": -1, "form": "SLAB"},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1, "form": "SLAB"},
+              {"right": -1, "out": 1},
+              {"out": 1, "form": "SLAB"},
+              {"right": -1, "up": 1, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": -1, "up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 1, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 3, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 3, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 4, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -1, "form": "SLAB"},
+              {"out": -1},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1, "form": "SLAB"},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"right": -1, "up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 1, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"up": 1, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": 1, "up": 1, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 2, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 3, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 4, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -1},
+              {"right": 1, "out": -1, "form": "SLAB"},
+              {"right": -1, "form": "SLAB"},
+              {"up": 0},
+              {"right": 1},
+              {"right": 2, "form": "SLAB"},
+              {"out": 1, "form": "SLAB"},
+              {"up": 1, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": 1, "up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"up": 2, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 3, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"right": 1, "up": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"up": 4, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 5, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"right": 1, "out": -1, "form": "SLAB"},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": -2, "out": 1, "form": "SLAB"},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"up": 1, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": 1, "up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 1, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 2, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 4, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -1},
+              {"right": -2, "form": "SLAB"},
+              {"right": -1, "form": "SLAB"},
+              {"up": 0},
+              {"right": -3, "out": 1, "form": "SLAB"},
+              {"right": -2, "out": 1},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": -2, "out": 2, "form": "SLAB"},
+              {"up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 1, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"up": 1, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"up": 2, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 3, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 3, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 4, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -1, "form": "SLAB"},
+              {"right": -1},
+              {"up": 0},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": -1, "up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"up": 1, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"up": 2, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 3, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"up": 4, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -2, "form": "SLAB"},
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": -1, "out": 1, "form": "SLAB"},
+              {"right": 1, "out": 1},
+              {"right": -1, "up": 1, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": 1, "up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "out": -1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=middle,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"up": 4, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -2, "out": -2},
+              {"right": -1, "out": -2},
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"up": 0},
+              {"right": -2, "up": 1, "out": -2, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": -2, "up": 2, "out": -2, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -2, "up": 3, "out": -2, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": 1, "out": -2},
+              {"out": -1},
+              {"right": 1, "out": -1},
+              {"up": 0},
+              {"right": 1, "up": 1, "out": -2, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "out": -2, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -3},
+              {"right": -2},
+              {"right": -1},
+              {"up": 0},
+              {"right": -3, "up": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"up": 0},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1},
+              {"right": 3, "out": 1},
+              {"right": 3, "up": 1, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=base,vertical_direction=up]"}},
+              {"right": 3, "up": 2, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": 3, "up": 3, "out": 1, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -3},
+              {"right": -1, "out": -2},
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"up": 0},
+              {"right": -1, "up": 1, "out": -3},
+              {"right": -1, "up": 2, "out": -3, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 3, "out": -3, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"up": 0},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": -1, "out": 2},
+              {"right": -1, "out": 3},
+              {"right": -1, "up": 1, "out": 3},
+              {"right": -1, "up": 2, "out": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 3, "out": 3, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -2, "out": -2},
+              {"right": -1, "out": -2},
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"up": 0},
+              {"right": -2, "up": 1, "out": -2, "fixture": {"block": "minecraft:sulfur_spike[thickness=frustum,vertical_direction=up]"}},
+              {"right": -2, "up": 2, "out": -2, "fixture": {"block": "minecraft:sulfur_spike[thickness=tip,vertical_direction=up]"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {}
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,284 @@
+{
+  "variants": 8,
+  "seed": 71,
+  "params": [
+    {
+      "name": "width",
+      "whole": true,
+      "value": [
+        13,
+        19
+      ]
+    },
+    {
+      "name": "depth",
+      "whole": true,
+      "value": [
+        13,
+        19
+      ]
+    },
+    {
+      "name": "flat",
+      "whole": true,
+      "value": 0
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "upper",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "gable",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "inner",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "trim",
+      "takes": "masonry_trim",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "role": "roof",
+      "takes": "tiles",
+      "block": "minecraft:deepslate_tiles"
+    },
+    {
+      "role": "chimney",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    }
+  ],
+  "parts": [
+    {
+      "building": {
+        "width": {
+          "param": "width"
+        },
+        "depth": {
+          "param": "depth"
+        },
+        "footprints": [
+          "RECTANGLE",
+          "OCTAGON",
+          "T",
+          "COURTYARD"
+        ],
+        "storeys": [
+          2,
+          3
+        ],
+        "storeyHeight": [
+          5,
+          6
+        ],
+        "raised": [
+          1,
+          2
+        ],
+        "frames": [
+          "PILASTERS",
+          "COURSES",
+          "QUOINS"
+        ],
+        "bay": [
+          3,
+          4
+        ],
+        "turret": 0.4,
+        "roomSize": [
+          40,
+          70
+        ],
+        "windows": [
+          {
+            "width": 2,
+            "height": 4,
+            "arched": true
+          },
+          {
+            "width": 1,
+            "height": 4,
+            "surrounds": true
+          }
+        ],
+        "doors": [
+          {
+            "width": 2,
+            "arched": true
+          },
+          {
+            "width": 2,
+            "porch": "CANOPY"
+          }
+        ],
+        "roofs": [
+          {
+            "shape": "DOME",
+            "pitch": [
+              0.8,
+              1.1
+            ],
+            "overhang": 0
+          },
+          {
+            "shape": "HIP",
+            "pitch": 1,
+            "when": {
+              "param": "flat",
+              "max": 0
+            }
+          },
+          {
+            "shape": "CONE",
+            "pitch": 1.2
+          },
+          {
+            "shape": "FLAT",
+            "parapet": 1,
+            "when": {
+              "param": "flat",
+              "min": 1
+            }
+          }
+        ],
+        "wingRoofs": [
+          {
+            "shape": "DOME",
+            "overhang": 0
+          },
+          {
+            "shape": "CONE",
+            "pitch": 2
+          },
+          {
+            "shape": "FLAT",
+            "parapet": 1,
+            "when": {
+              "param": "flat",
+              "min": 1
+            }
+          }
+        ],
+        "rooms": [
+          "snippet/procedural-room/library-hall",
+          "snippet/procedural-room/librarian-room",
+          "snippet/procedural-room/book-stacks",
+          "snippet/procedural-room/reading-room",
+          "snippet/procedural-room/study",
+          "snippet/procedural-room/hallway"
+        ]
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.01,
+        "block": "minecraft:bone_block",
+        "on": [
+          "floor"
+        ],
+        "max": 2,
+        "marker": "buildings/undead",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.003,
+        "block": "minecraft:spawner",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "spawner": "minecraft:zombie",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "BELOW",
+        "chance": 0.05,
+        "block": "minecraft:cobweb",
+        "on": [
+          "floor",
+          "roof",
+          "frame"
+        ],
+        "max": 6
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.01,
+        "block": "minecraft:chest",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "loot": [
+          "buildings/ruin"
+        ],
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      }
+    ]
+  }
+}

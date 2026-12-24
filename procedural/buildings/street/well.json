@@ -1,0 +1,488 @@
+{
+  "variants": 4,
+  "seed": 137,
+  "params": [
+    {
+      "name": "form",
+      "whole": true,
+      "value": [
+        0,
+        3
+      ]
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "trim",
+      "takes": "masonry_trim",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "role": "water",
+      "block": "minecraft:water"
+    },
+    {
+      "role": "tiles",
+      "block": "minecraft:deepslate_tiles"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wall",
+      "box": {
+        "width": 5,
+        "depth": 5,
+        "height": 6,
+        "round": false,
+        "walls": 1,
+        "floor": false
+      },
+      "offset": {
+        "y": -5
+      },
+      "when": {
+        "param": "form",
+        "max": 1
+      }
+    },
+    {
+      "role": "water",
+      "box": {
+        "width": 3,
+        "depth": 3,
+        "height": 4,
+        "round": false
+      },
+      "offset": {
+        "y": -5
+      },
+      "when": {
+        "param": "form",
+        "max": 1
+      }
+    },
+    {
+      "role": "wall",
+      "box": {
+        "width": 5,
+        "depth": 5,
+        "height": 6,
+        "round": true,
+        "walls": 1,
+        "floor": false
+      },
+      "offset": {
+        "y": -5
+      },
+      "when": {
+        "param": "form",
+        "min": 2
+      }
+    },
+    {
+      "role": "water",
+      "box": {
+        "width": 3,
+        "depth": 3,
+        "height": 4,
+        "round": true
+      },
+      "offset": {
+        "y": -5
+      },
+      "when": {
+        "param": "form",
+        "min": 2
+      }
+    },
+    {
+      "when": {
+        "param": "form",
+        "max": 0
+      },
+      "children": [
+        {
+          "role": "frame",
+          "stem": {
+            "length": 3,
+            "radius": 0.5,
+            "section": "SQUARE"
+          },
+          "offset": {
+            "x": -2,
+            "z": -2,
+            "y": 1
+          }
+        },
+        {
+          "role": "frame",
+          "stem": {
+            "length": 3,
+            "radius": 0.5,
+            "section": "SQUARE"
+          },
+          "offset": {
+            "x": -2,
+            "z": 2,
+            "y": 1
+          }
+        },
+        {
+          "role": "frame",
+          "stem": {
+            "length": 3,
+            "radius": 0.5,
+            "section": "SQUARE"
+          },
+          "offset": {
+            "x": 2,
+            "z": -2,
+            "y": 1
+          }
+        },
+        {
+          "role": "frame",
+          "stem": {
+            "length": 3,
+            "radius": 0.5,
+            "section": "SQUARE"
+          },
+          "offset": {
+            "x": 2,
+            "z": 2,
+            "y": 1
+          }
+        },
+        {
+          "offset": {
+            "y": 4
+          },
+          "role": "roof",
+          "roof": {
+            "width": 5,
+            "depth": 5,
+            "shape": "HIP",
+            "overhang": 1
+          }
+        },
+        {
+          "role": "fence",
+          "blocks": [
+            {
+              "up": 5,
+              "form": "FENCE"
+            },
+            {
+              "up": 4,
+              "form": "FENCE"
+            },
+            {
+              "up": 3,
+              "form": "FENCE"
+            },
+            {
+              "up": 2,
+              "form": "FENCE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "form",
+        "min": 1,
+        "max": 1
+      },
+      "children": [
+        {
+          "role": "fence",
+          "blocks": [
+            {
+              "right": -2,
+              "up": 1,
+              "form": "FENCE"
+            },
+            {
+              "right": -2,
+              "up": 2,
+              "form": "FENCE"
+            },
+            {
+              "right": 2,
+              "up": 1,
+              "form": "FENCE"
+            },
+            {
+              "right": 2,
+              "up": 2,
+              "form": "FENCE"
+            },
+            {
+              "right": -2,
+              "up": 3,
+              "role": "frame"
+            },
+            {
+              "right": 2,
+              "up": 3,
+              "role": "frame"
+            },
+            {
+              "right": -1,
+              "up": 3,
+              "fixture": {
+                "block": "minecraft:oak_log[axis=x]"
+              }
+            },
+            {
+              "up": 3,
+              "fixture": {
+                "block": "minecraft:oak_log[axis=x]"
+              }
+            },
+            {
+              "right": 1,
+              "up": 3,
+              "fixture": {
+                "block": "minecraft:oak_log[axis=x]"
+              }
+            },
+            {
+              "up": 2,
+              "form": "FENCE"
+            }
+          ]
+        },
+        {
+          "offset": {
+            "y": 4
+          },
+          "role": "roof",
+          "roof": {
+            "width": 5,
+            "depth": 3,
+            "shape": "GABLE",
+            "ridge": "SIDEWAYS",
+            "overhang": 1
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "form",
+        "min": 2,
+        "max": 2
+      },
+      "children": [
+        {
+          "role": "trim",
+          "blocks": [
+            {
+              "form": "WALL"
+            },
+            {
+              "up": 1,
+              "form": "WALL"
+            },
+            {
+              "up": 2,
+              "form": "WALL"
+            }
+          ],
+          "offset": {
+            "x": -2,
+            "z": 0,
+            "y": 1
+          }
+        },
+        {
+          "role": "trim",
+          "blocks": [
+            {
+              "form": "WALL"
+            },
+            {
+              "up": 1,
+              "form": "WALL"
+            },
+            {
+              "up": 2,
+              "form": "WALL"
+            }
+          ],
+          "offset": {
+            "x": 2,
+            "z": 0,
+            "y": 1
+          }
+        },
+        {
+          "role": "trim",
+          "blocks": [
+            {
+              "form": "WALL"
+            },
+            {
+              "up": 1,
+              "form": "WALL"
+            },
+            {
+              "up": 2,
+              "form": "WALL"
+            }
+          ],
+          "offset": {
+            "x": 0,
+            "z": -2,
+            "y": 1
+          }
+        },
+        {
+          "role": "trim",
+          "blocks": [
+            {
+              "form": "WALL"
+            },
+            {
+              "up": 1,
+              "form": "WALL"
+            },
+            {
+              "up": 2,
+              "form": "WALL"
+            }
+          ],
+          "offset": {
+            "x": 0,
+            "z": 2,
+            "y": 1
+          }
+        },
+        {
+          "offset": {
+            "y": 4
+          },
+          "role": "tiles",
+          "roof": {
+            "width": 5,
+            "depth": 5,
+            "round": true,
+            "shape": "CONE",
+            "pitch": 1,
+            "overhang": 0
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "form",
+        "min": 3
+      },
+      "children": [
+        {
+          "role": "fence",
+          "blocks": [
+            {
+              "right": -2,
+              "up": 1,
+              "form": "FENCE"
+            },
+            {
+              "right": -2,
+              "up": 2,
+              "form": "FENCE"
+            },
+            {
+              "right": -2,
+              "up": 3,
+              "form": "FENCE"
+            },
+            {
+              "right": -2,
+              "up": 4,
+              "form": "FENCE"
+            },
+            {
+              "right": -1,
+              "up": 4,
+              "form": "FENCE"
+            },
+            {
+              "up": 4,
+              "form": "FENCE"
+            },
+            {
+              "up": 3,
+              "form": "FENCE"
+            },
+            {
+              "right": 3,
+              "form": "FENCE"
+            },
+            {
+              "right": 3,
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:lantern"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 4
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "wall",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

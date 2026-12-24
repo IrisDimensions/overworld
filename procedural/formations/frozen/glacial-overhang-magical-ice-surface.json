@@ -1,128 +1,69 @@
 {
   "variants": 16,
-  "seed": 5055004,
-  "materials": [
+  "seed": 5057004,
+  "joined": true,
+  "params": [
     {
-      "role": "stone",
-      "block": "minecraft:packed_ice",
-      "palette": {
-        "style": {
-          "style": "CELLULAR",
-          "zoom": 0.55
-        },
-        "zoom": 2.5,
-        "palette": [
-          {
-            "block": "minecraft:packed_ice",
-            "weight": 5
-          },
-          {
-            "block": "minecraft:ice",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:blue_ice",
-            "weight": 2
-          }
-        ]
-      },
-      "rules": [
-        {
-          "block": "minecraft:blue_ice",
-          "chance": 0.75,
-          "face": "UP"
-        }
+      "name": "tall",
+      "value": [11, 15.5]
+    },
+    {
+      "name": "thick",
+      "value": [2.4, 3.3]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/frozen/ice/stone",
+    "snippet/procedural-material/frozen/ice/lip",
+    "snippet/procedural-material/frozen/ice/drip"
+  ],
+  "themes": [
+    {
+      "name": "glacier",
+      "weight": 3,
+      "materials": [
+        "snippet/procedural-material/frozen/ice/stone",
+        "snippet/procedural-material/frozen/ice/lip",
+        "snippet/procedural-material/frozen/ice/drip"
+      ]
+    },
+    {
+      "name": "blue",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/ice-blue/stone",
+        "snippet/procedural-material/frozen/ice-blue/lip",
+        "snippet/procedural-material/frozen/ice/drip"
+      ]
+    },
+    {
+      "name": "snowbound",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/ice-snowbound/stone",
+        "snippet/procedural-material/frozen/ice-snowbound/lip",
+        "snippet/procedural-material/frozen/ice/drip"
       ]
     }
   ],
   "parts": [
     {
-      "role": "stone",
-      "stem": {
-        "length": [
-          13,
-          22
-        ],
-        "radius": [
-          2.5,
-          3.5
-        ],
-        "bend": [
-          65,
-          92
-        ],
-        "bendCurve": [
-          [
-            0,
-            0
-          ],
-          [
-            0.36,
-            0.08
-          ],
-          [
-            0.74,
-            0.89
-          ],
-          [
-            1,
-            1
-          ]
-        ],
-        "taper": [
-          [
-            0,
-            1.45
-          ],
-          [
-            0.8,
-            0.85
-          ],
-          [
-            1,
-            0.36
-          ]
-        ],
-        "roughness": 0.19
-      },
-      "children": [
+      "choose": [
         {
-          "branches": {
-            "count": 4,
-            "along": {
-              "from": 0.63,
-              "to": 1
-            },
-            "pitch": [
-              -89,
-              -74
-            ],
-            "azimuth": "GOLDEN",
-            "azimuthOffset": [
-              0,
-              360
-            ],
-            "part": {
-              "role": "stone",
-              "stem": {
-                "length": [
-                  2,
-                  5
-                ],
-                "radius": 0.65,
-                "taper": [
-                  [
-                    0,
-                    1.35
-                  ],
-                  [
-                    1,
-                    0.4
-                  ]
-                ]
-              }
-            }
-          }
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/wave"
+        },
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/ledge"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/tiers"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/table"
         }
       ]
     }

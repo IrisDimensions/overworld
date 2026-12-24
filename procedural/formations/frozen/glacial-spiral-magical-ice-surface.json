@@ -1,82 +1,67 @@
 {
   "variants": 16,
-  "seed": 5055003,
-  "materials": [
+  "seed": 5057003,
+  "joined": true,
+  "params": [
     {
-      "role": "stone",
-      "block": "minecraft:packed_ice",
-      "palette": {
-        "style": {
-          "style": "CELLULAR",
-          "zoom": 0.55
-        },
-        "zoom": 2.5,
-        "palette": [
-          {
-            "block": "minecraft:packed_ice",
-            "weight": 5
-          },
-          {
-            "block": "minecraft:ice",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:blue_ice",
-            "weight": 2
-          }
-        ]
-      },
-      "rules": [
-        {
-          "block": "minecraft:blue_ice",
-          "chance": 0.75,
-          "face": "UP"
-        }
+      "name": "tall",
+      "value": [13, 20.5]
+    },
+    {
+      "name": "thick",
+      "value": [1.1, 1.4]
+    },
+    {
+      "name": "turns",
+      "value": [1.6, 2.3]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/frozen/ice/stone"
+  ],
+  "themes": [
+    {
+      "name": "glacier",
+      "weight": 3,
+      "materials": [
+        "snippet/procedural-material/frozen/ice/stone"
+      ]
+    },
+    {
+      "name": "blue",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/ice-blue/stone"
+      ]
+    },
+    {
+      "name": "snowbound",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/ice-snowbound/stone"
       ]
     }
   ],
   "parts": [
     {
-      "role": "stone",
-      "stem": {
-        "length": [
-          12,
-          21
-        ],
-        "radius": 0.76
-      }
-    },
-    {
-      "role": "stone",
-      "stem": {
-        "length": [
-          12,
-          21
-        ],
-        "radius": 1.92,
-        "helixRadius": [
-          [
-            0,
-            0
-          ],
-          [
-            0.23,
-            1.6
-          ],
-          [
-            0.8,
-            1.45
-          ],
-          [
-            1,
-            0
-          ]
-        ],
-        "helixTurns": [
-          1.15,
-          1.72
-        ]
-      }
+      "choose": [
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/corkscrew"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/tusk"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/braid"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/crosier"
+        }
+      ]
     }
   ]
 }

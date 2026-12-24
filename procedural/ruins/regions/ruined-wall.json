@@ -1,162 +1,279 @@
 {
-  "variants": 5,
+  "variants": 18,
   "seed": 9102,
   "materials": [
     {
-      "role": "masonry",
-      "block": "minecraft:cobblestone",
-      "palette": {
-        "style": {
-          "style": "STATIC"
+      "role": "wall",
+      "block": "minecraft:stone_bricks",
+      "rules": [
+        {
+          "block": "minecraft:mossy_stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": [
+            [0, 0.7],
+            [0.3, 0.45],
+            [0.6, 0]
+          ]
         },
-        "palette": [
-          {
-            "block": "minecraft:cobblestone",
-            "weight": 4
-          },
-          {
-            "block": "minecraft:stone_bricks",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:mossy_cobblestone",
-            "weight": 2
-          }
-        ]
-      },
+        {
+          "block": "minecraft:cracked_stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.22
+        },
+        {
+          "block": "minecraft:cobblestone",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.28
+        }
+      ]
+    },
+    {
+      "role": "apse",
+      "block": "minecraft:stone_bricks",
+      "rules": [
+        {
+          "block": "minecraft:mossy_stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": [
+            [0, 0.7],
+            [0.3, 0.45],
+            [0.6, 0]
+          ]
+        },
+        {
+          "block": "minecraft:cracked_stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.22
+        },
+        {
+          "block": "minecraft:cobblestone",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.28
+        }
+      ]
+    },
+    {
+      "role": "upper",
+      "block": "minecraft:cobblestone",
+      "rules": [
+        {
+          "block": "minecraft:stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.35
+        }
+      ]
+    },
+    {
+      "role": "gable",
+      "block": "minecraft:cobblestone",
+      "rules": [
+        {
+          "block": "minecraft:stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:cobblestone",
       "rules": [
         {
           "block": "minecraft:mossy_cobblestone",
-          "chance": 0.5,
-          "face": "ANY",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.55
+        }
+      ]
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:stone_bricks",
+      "rules": [
+        {
+          "block": "minecraft:cracked_stone_bricks",
           "pattern": "PATCHES",
           "scale": 2,
-          "palette": {
-            "style": {
-              "style": "STATIC"
-            },
-            "palette": [
-              {
-                "block": "minecraft:mossy_cobblestone"
-              },
-              {
-                "block": "minecraft:mossy_stone_bricks"
-              }
-            ]
+          "chance": 0.25
+        }
+      ]
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:spruce_log"
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:spruce_planks",
+      "rules": [
+        {
+          "block": "minecraft:coarse_dirt",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.45,
+          "height": {
+            "from": 0,
+            "to": 0.1
           }
         }
       ]
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "role": "chimney",
+      "block": "minecraft:cobblestone",
+      "rules": [
+        {
+          "block": "minecraft:stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.25
+        }
+      ]
+    },
+    {
+      "role": "water",
+      "block": "minecraft:water"
     }
   ],
   "parts": [
     {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          4,
-          6
+      "choose": [
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/buildings/ruin-wall"
+        },
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/buildings/ruin-corner"
+        },
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/buildings/ruin-house"
+        },
+        {
+          "part": "snippet/procedural-part/buildings/ruin-well"
+        },
+        {
+          "part": "snippet/procedural-part/buildings/ruin-chapel"
+        },
+        {
+          "part": "snippet/procedural-part/buildings/ruin-watchtower"
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": [0.4, 0.62],
+    "keep": [
+      "foundation",
+      "water",
+      "apse"
+    ],
+    "rubble": 0.45,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.55,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "apse",
+          "upper",
+          "gable",
+          "trim"
         ],
-        "radius": 0.5
+        "pattern": "PATCHES",
+        "scale": 3
       },
-      "offset": {
-        "x": -3
-      }
-    },
-    {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          2,
-          5
+      {
+        "at": "ABOVE",
+        "chance": 0.6,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "floor",
+          "foundation",
+          "wall",
+          "apse"
         ],
-        "radius": 0.5
+        "pattern": "PATCHES",
+        "scale": 3
       },
-      "offset": {
-        "x": -2
-      }
-    },
-    {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          2,
-          5
+      {
+        "at": "ABOVE",
+        "chance": 0.05,
+        "block": "minecraft:cobweb",
+        "on": [
+          "floor"
         ],
-        "radius": 0.5
+        "max": 3
       },
-      "offset": {
-        "x": -1
-      }
-    },
-    {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          2,
-          5
+      {
+        "at": "ABOVE",
+        "chance": 0.03,
+        "block": "minecraft:bone_block",
+        "on": [
+          "floor"
         ],
-        "radius": 0.5
+        "max": 2,
+        "marker": "buildings/undead",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
       },
-      "offset": {
-        "x": 0
-      }
-    },
-    {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          2,
-          5
+      {
+        "at": "ABOVE",
+        "chance": 0.004,
+        "block": "minecraft:spawner",
+        "on": [
+          "floor"
         ],
-        "radius": 0.5
+        "max": 1,
+        "spawner": "minecraft:zombie",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
       },
-      "offset": {
-        "x": 1
-      }
-    },
-    {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          2,
-          5
+      {
+        "at": "ABOVE",
+        "chance": 0.006,
+        "block": "minecraft:chest",
+        "on": [
+          "floor"
         ],
-        "radius": 0.5
-      },
-      "offset": {
-        "x": 2
-      }
-    },
-    {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          4,
-          6
+        "max": 1,
+        "loot": [
+          "buildings/ruin"
         ],
-        "radius": 0.5
-      },
-      "offset": {
-        "x": 3
-      }
-    },
-    {
-      "cluster": {
-        "count": 6,
-        "radius": 2.4,
-        "layout": "GOLDEN",
-        "tilt": 0,
-        "part": {
-          "role": "masonry",
-          "blob": {
-            "radius": 1,
-            "height": 1,
-            "depth": 0.5,
-            "roughness": 0.23
+        "when": {
+          "decay": {
+            "from": 0.35
           }
         }
       }
-    }
-  ],
-  "sink": 0.25
+    ]
+  }
 }

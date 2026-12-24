@@ -1,0 +1,854 @@
+{
+  "variants": 8,
+  "seed": 151,
+  "params": [
+    {
+      "name": "width",
+      "whole": true,
+      "value": [
+        11,
+        15
+      ]
+    },
+    {
+      "name": "depth",
+      "whole": true,
+      "value": [
+        11,
+        15
+      ]
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "block": "minecraft:calcite"
+    },
+    {
+      "role": "axle",
+      "block": "minecraft:stripped_spruce_log[axis=z]"
+    }
+  ],
+  "parts": [
+    {
+      "building": {
+        "width": {
+          "param": "width"
+        },
+        "depth": {
+          "param": "depth"
+        },
+        "footprints": [
+          "ROUND",
+          "OCTAGON",
+          "OCTAGON"
+        ],
+        "storeys": [
+          3,
+          4
+        ],
+        "storeyHeight": [
+          4,
+          5
+        ],
+        "taper": [
+          0.5,
+          1
+        ],
+        "frames": [
+          "COURSES",
+          "NONE",
+          "CORNERS"
+        ],
+        "bay": [
+          3,
+          4
+        ],
+        "roomSize": 200,
+        "windows": [
+          {
+            "width": 1,
+            "height": 2,
+            "chance": 0.6
+          }
+        ],
+        "doors": [
+          {
+            "porch": "NONE"
+          },
+          {
+            "porch": "NONE",
+            "arched": true
+          }
+        ],
+        "roofs": [
+          {
+            "shape": "CONE",
+            "pitch": [
+              1,
+              1.5
+            ],
+            "overhang": 1
+          },
+          {
+            "shape": "DOME",
+            "overhang": 0
+          }
+        ],
+        "rooms": [
+          "snippet/procedural-room/mill-room",
+          "snippet/procedural-room/millstones",
+          "snippet/procedural-room/store",
+          "snippet/procedural-room/bedroom"
+        ]
+      },
+      "children": [
+        {
+          "role": "axle",
+          "box": {
+            "width": 1,
+            "depth": 5,
+            "height": 1
+          },
+          "at": 0.72,
+          "offset": {
+            "z": {
+              "param": "depth",
+              "times": 0.5,
+              "plus": -2
+            }
+          },
+          "when": {
+            "decay": {
+              "to": 0.6
+            }
+          }
+        },
+        {
+          "role": "fence",
+          "blocks": [
+            {
+              "up": 1,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": 1,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": -1,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": 2,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": 2,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": -2,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": 3,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": 3,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": -3,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": 4,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": 4,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": -4,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": 5,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": 5,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": -5,
+              "role": "fence",
+              "form": "FENCE"
+            }
+          ],
+          "at": 0.72,
+          "offset": {
+            "z": {
+              "param": "depth",
+              "times": 0.5
+            }
+          },
+          "when": {
+            "param": "width",
+            "max": 12,
+            "decay": {
+              "to": 0.6
+            }
+          }
+        },
+        {
+          "role": "fence",
+          "blocks": [
+            {
+              "right": 1,
+              "up": 2,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 2,
+              "up": -1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -1,
+              "up": -2,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 1,
+              "up": 3,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 3,
+              "up": -1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -1,
+              "up": -3,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 1,
+              "up": 4,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 4,
+              "up": -1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -1,
+              "up": -4,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 1,
+              "up": 5,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 5,
+              "up": -1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -1,
+              "up": -5,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            }
+          ],
+          "at": 0.72,
+          "offset": {
+            "z": {
+              "param": "depth",
+              "times": 0.5
+            }
+          },
+          "when": {
+            "param": "width",
+            "max": 12,
+            "decay": {
+              "to": 0.45
+            }
+          }
+        },
+        {
+          "role": "fence",
+          "blocks": [
+            {
+              "right": -1,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": -2,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": -3,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": -4,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": -5,
+              "role": "fence",
+              "form": "FENCE"
+            }
+          ],
+          "at": 0.72,
+          "offset": {
+            "z": {
+              "param": "depth",
+              "times": 0.5
+            }
+          },
+          "when": {
+            "param": "width",
+            "max": 12,
+            "decay": {
+              "to": 0.3
+            }
+          }
+        },
+        {
+          "role": "fence",
+          "blocks": [
+            {
+              "right": -2,
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -3,
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -4,
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -5,
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            }
+          ],
+          "at": 0.72,
+          "offset": {
+            "z": {
+              "param": "depth",
+              "times": 0.5
+            }
+          },
+          "when": {
+            "param": "width",
+            "max": 12,
+            "decay": {
+              "to": 0.3
+            }
+          }
+        },
+        {
+          "role": "fence",
+          "blocks": [
+            {
+              "up": 1,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": 1,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": -1,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": 2,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": 2,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": -2,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": 3,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": 3,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": -3,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": 4,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": 4,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": -4,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": 5,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": 5,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": -5,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": 6,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": 6,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "up": -6,
+              "role": "fence",
+              "form": "FENCE"
+            }
+          ],
+          "at": 0.72,
+          "offset": {
+            "z": {
+              "param": "depth",
+              "times": 0.5
+            }
+          },
+          "when": {
+            "param": "width",
+            "min": 13,
+            "decay": {
+              "to": 0.6
+            }
+          }
+        },
+        {
+          "role": "fence",
+          "blocks": [
+            {
+              "right": 1,
+              "up": 2,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 2,
+              "up": -1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -1,
+              "up": -2,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 1,
+              "up": 3,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 3,
+              "up": -1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -1,
+              "up": -3,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 1,
+              "up": 4,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 4,
+              "up": -1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -1,
+              "up": -4,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 1,
+              "up": 5,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 5,
+              "up": -1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -1,
+              "up": -5,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 1,
+              "up": 6,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": 6,
+              "up": -1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -1,
+              "up": -6,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            }
+          ],
+          "at": 0.72,
+          "offset": {
+            "z": {
+              "param": "depth",
+              "times": 0.5
+            }
+          },
+          "when": {
+            "param": "width",
+            "min": 13,
+            "decay": {
+              "to": 0.45
+            }
+          }
+        },
+        {
+          "role": "fence",
+          "blocks": [
+            {
+              "right": -1,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": -2,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": -3,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": -4,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": -5,
+              "role": "fence",
+              "form": "FENCE"
+            },
+            {
+              "right": -6,
+              "role": "fence",
+              "form": "FENCE"
+            }
+          ],
+          "at": 0.72,
+          "offset": {
+            "z": {
+              "param": "depth",
+              "times": 0.5
+            }
+          },
+          "when": {
+            "param": "width",
+            "min": 13,
+            "decay": {
+              "to": 0.3
+            }
+          }
+        },
+        {
+          "role": "fence",
+          "blocks": [
+            {
+              "right": -2,
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -3,
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -4,
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -5,
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            },
+            {
+              "right": -6,
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:white_wool"
+              }
+            }
+          ],
+          "at": 0.72,
+          "offset": {
+            "z": {
+              "param": "depth",
+              "times": 0.5
+            }
+          },
+          "when": {
+            "param": "width",
+            "min": 13,
+            "decay": {
+              "to": 0.3
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation",
+      "axle",
+      "fence"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.02,
+        "block": "minecraft:bone_block",
+        "on": [
+          "floor"
+        ],
+        "max": 2,
+        "marker": "buildings/undead",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.006,
+        "block": "minecraft:spawner",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "spawner": "minecraft:zombie",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "BELOW",
+        "chance": 0.05,
+        "block": "minecraft:cobweb",
+        "on": [
+          "floor",
+          "roof",
+          "frame"
+        ],
+        "max": 6
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.02,
+        "block": "minecraft:chest",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "loot": [
+          "buildings/ruin"
+        ],
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      }
+    ]
+  }
+}

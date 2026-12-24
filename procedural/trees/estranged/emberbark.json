@@ -1,202 +1,232 @@
 {
   "variants": 8,
   "seed": 7301,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.9, 1.12]
+    },
+    {
+      "name": "leaf",
+      "value": [0.95, 1.15]
+    },
+    {
+      "name": "girth",
+      "value": [1, 1.4]
+    }
+  ],
   "materials": [
     {
       "role": "heartwood",
-      "block": "minecraft:oak_wood",
-      "palette": {
-        "style": {
-          "style": "STATIC"
-        },
-        "zoom": 1.5,
-        "palette": [
-          {
-            "block": "minecraft:oak_wood",
-            "weight": 5
-          },
-          {
-            "block": "minecraft:dark_oak_wood",
-            "weight": 3
-          },
-          {
-            "block": "minecraft:spruce_wood",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:mangrove_wood",
-            "weight": 2
-          }
-        ]
-      }
+      "block": "minecraft:mangrove_wood"
     },
     {
       "role": "crown",
-      "block": "minecraft:oak_leaves",
-      "palette": {
-        "style": {
-          "style": "CELLULAR",
-          "zoom": 0.3
-        },
-        "zoom": 3.5,
-        "palette": [
-          {
-            "block": "minecraft:oak_leaves",
-            "weight": 6
-          },
-          {
-            "block": "minecraft:jungle_leaves",
-            "weight": 3
-          },
-          {
-            "block": "minecraft:flowering_azalea_leaves",
-            "weight": 2
-          }
-        ]
-      }
+      "block": "minecraft:dark_oak_leaves"
+    }
+  ],
+  "themes": [
+    {
+      "name": "dark",
+      "weight": 3,
+      "materials": [
+        {
+          "role": "crown",
+          "block": "minecraft:dark_oak_leaves"
+        }
+      ]
+    },
+    {
+      "name": "olive",
+      "weight": 2,
+      "materials": [
+        {
+          "role": "crown",
+          "block": "minecraft:azalea_leaves"
+        }
+      ]
     }
   ],
   "parts": [
     {
-      "role": "heartwood",
-      "stem": {
-        "length": [
-          9,
-          15
-        ],
-        "radius": 0.5,
-        "taper": [
-          [
-            0,
-            1.05
-          ],
-          [
-            0.16,
-            1
-          ],
-          [
-            0.65,
-            0.78
-          ],
-          [
-            1,
-            0.38
-          ]
-        ],
-        "lean": [
-          2.4,
-          6
-        ],
-        "section": "SQUARE",
-        "sway": 0.3
-      },
-      "children": [
+      "choose": [
         {
-          "branches": {
-            "count": [
-              5,
-              8
-            ],
-            "along": {
-              "from": 0.45,
-              "to": 0.96
-            },
-            "pitch": [
-              19,
-              52
-            ],
-            "azimuth": "GOLDEN",
-            "azimuthOffset": [
-              0,
-              360
-            ],
-            "part": {
-              "role": "heartwood",
-              "stem": {
-                "length": [
-                  2.5,
-                  5.5
-                ],
-                "radius": 0.5,
-                "bend": [
-                  -9,
-                  17
-                ]
+          "weight": 3,
+          "part": {
+            "role": "heartwood",
+            "colony": {
+              "crown": "DOME",
+              "radius": {
+                "param": "size",
+                "times": [5.2, 6.4]
               },
-              "children": [
-                {
-                  "role": "crown",
-                  "blob": {
-                    "radius": [
-                      1.85,
-                      2.6
-                    ],
-                    "height": [
-                      1.45,
-                      2.45
-                    ],
-                    "depth": [
-                      1.45,
-                      2.45
-                    ],
-                    "roughness": 0.14,
-                    "stretchX": 1,
-                    "stretchZ": 1
-                  },
-                  "mode": "FILL"
-                }
-              ]
-            }
+              "height": {
+                "param": "size",
+                "times": [5, 6]
+              },
+              "trunk": {
+                "param": "size",
+                "times": [3.5, 5]
+              },
+              "trunkRadius": {
+                "param": "girth"
+              },
+              "hollow": 0.3,
+              "gnarl": 0.4,
+              "spacing": 2.8,
+              "points": [60, 75],
+              "taper": 2.6,
+              "part": "snippet/trees/clump"
+            },
+            "children": [
+              "snippet/trees/roots"
+            ]
           }
         },
         {
-          "role": "crown",
-          "blob": {
-            "radius": [
-              1.85,
-              2.6
-            ],
-            "height": [
-              1.45,
-              2.45
-            ],
-            "depth": [
-              1.45,
-              2.45
-            ],
-            "roughness": 0.14,
-            "stretchX": 1,
-            "stretchZ": 1
-          },
-          "mode": "FILL"
+          "weight": 2,
+          "part": {
+            "role": "heartwood",
+            "colony": {
+              "crown": "ROUND",
+              "radius": {
+                "param": "size",
+                "times": [4.6, 5.6]
+              },
+              "height": {
+                "param": "size",
+                "times": [5, 6]
+              },
+              "trunk": {
+                "param": "size",
+                "times": [5, 6.5]
+              },
+              "trunkRadius": {
+                "param": "girth"
+              },
+              "sweep": [2.5, 4],
+              "hollow": 0.3,
+              "gnarl": 0.35,
+              "spacing": 2.8,
+              "points": [50, 62],
+              "taper": 2.5,
+              "part": "snippet/trees/clump"
+            },
+            "children": [
+              "snippet/trees/roots",
+              "snippet/trees/dead-limbs"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "heartwood",
+            "stem": {
+              "length": [1.6, 2.6],
+              "radius": {
+                "param": "girth",
+                "times": 1.2
+              },
+              "taper": [
+                [0, 1.25],
+                [1, 1]
+              ],
+              "lean": 0
+            },
+            "children": [
+              "snippet/trees/roots",
+              {
+                "cluster": {
+                  "count": [2, 3],
+                  "layout": "RING",
+                  "radius": {
+                    "param": "girth",
+                    "times": 0.6
+                  },
+                  "tilt": [10, 20],
+                  "part": {
+                    "role": "heartwood",
+                    "colony": {
+                      "crown": "ROUND",
+                      "radius": {
+                        "param": "size",
+                        "times": [3.6, 4.4]
+                      },
+                      "height": {
+                        "param": "size",
+                        "times": [4.5, 5.5]
+                      },
+                      "trunk": {
+                        "param": "size",
+                        "times": [4, 5.5]
+                      },
+                      "trunkRadius": {
+                        "param": "girth",
+                        "times": 0.72
+                      },
+                      "hollow": 0.25,
+                      "gnarl": 0.35,
+                      "spacing": 2.6,
+                      "points": [34, 42],
+                      "taper": 2.4,
+                      "part": "snippet/trees/clump"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "role": "heartwood",
+            "colony": {
+              "crown": "TIERS",
+              "radius": {
+                "param": "size",
+                "times": [5, 6]
+              },
+              "height": {
+                "param": "size",
+                "times": [8, 9.5]
+              },
+              "trunk": {
+                "param": "size",
+                "times": [3.5, 4.5]
+              },
+              "trunkRadius": {
+                "param": "girth"
+              },
+              "gnarl": 0.35,
+              "spacing": 2.6,
+              "points": [70, 85],
+              "taper": 2.6,
+              "part": "snippet/trees/pad"
+            },
+            "children": [
+              "snippet/trees/roots"
+            ]
+          }
         }
       ]
     }
   ],
   "rootRole": "heartwood",
   "canopyRole": "crown",
-  "rootExtension": 3,
+  "rootExtension": 4,
   "leafDecay": true,
+  "joined": true,
   "decorations": [
-    {
-      "on": [
-        "heartwood"
-      ],
-      "at": "SIDE",
-      "block": "minecraft:vine",
-      "chance": 0.09
-    },
     {
       "on": [
         "crown"
       ],
-      "at": "BELOW",
-      "length": [
-        1,
-        3
-      ],
-      "chance": 0.065,
-      "block": "minecraft:vine"
+      "at": "SIDE",
+      "block": "minecraft:vine",
+      "chance": 0.05,
+      "length": [1, 3]
     }
   ]
 }

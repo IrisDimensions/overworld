@@ -1,108 +1,71 @@
 {
   "variants": 24,
-  "seed": 5055021,
-  "materials": [
+  "seed": 5057021,
+  "joined": true,
+  "params": [
     {
-      "role": "stone",
-      "block": "minecraft:packed_ice",
-      "palette": {
-        "style": {
-          "style": "CELLULAR",
-          "zoom": 0.55
-        },
-        "zoom": 2.5,
-        "palette": [
-          {
-            "block": "minecraft:packed_ice",
-            "weight": 5
-          },
-          {
-            "block": "minecraft:ice",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:blue_ice",
-            "weight": 2
-          }
-        ]
-      },
-      "rules": [
-        {
-          "block": "minecraft:blue_ice",
-          "chance": 0.75,
-          "face": "UP"
-        }
+      "name": "tall",
+      "value": [14.5, 22]
+    },
+    {
+      "name": "thick",
+      "value": [2.4, 3.2]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/frozen/ice/stone",
+    "snippet/procedural-material/frozen/ice/shard"
+  ],
+  "themes": [
+    {
+      "name": "glacier",
+      "weight": 3,
+      "materials": [
+        "snippet/procedural-material/frozen/ice/stone",
+        "snippet/procedural-material/frozen/ice/shard"
+      ]
+    },
+    {
+      "name": "blue",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/ice-blue/stone",
+        "snippet/procedural-material/frozen/ice/shard"
+      ]
+    },
+    {
+      "name": "snowbound",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/ice-snowbound/stone",
+        "snippet/procedural-material/frozen/ice-snowbound/shard"
       ]
     }
   ],
   "parts": [
     {
-      "role": "stone",
-      "stem": {
-        "length": [
-          12,
-          22
-        ],
-        "radius": [
-          2.5,
-          3.5
-        ],
-        "lean": [
-          0,
-          18
-        ],
-        "taper": [
-          [
-            0,
-            1.26
-          ],
-          [
-            0.34,
-            0.8
-          ],
-          [
-            0.81,
-            0.48
-          ],
-          [
-            1,
-            0.14
-          ]
-        ],
-        "section": "HEX",
-        "roughness": 0.14
-      }
-    },
-    {
-      "cluster": {
-        "count": 4,
-        "radius": 2.275,
-        "layout": "GOLDEN",
-        "tilt": [
-          5,
-          26
-        ],
-        "part": {
-          "role": "stone",
-          "stem": {
-            "length": [
-              2,
-              7.199999999999999
-            ],
-            "radius": 0.78,
-            "taper": [
-              [
-                0,
-                1.42
-              ],
-              [
-                1,
-                0.22
-              ]
-            ]
-          }
+      "choose": [
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/kinked"
+        },
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/talon"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/crossed"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/broken"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/pipes"
         }
-      }
+      ]
     }
   ]
 }

@@ -1,0 +1,414 @@
+{
+  "variants": 8,
+  "seed": 7114,
+  "materials": [
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:cracked_stone_bricks",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:chiseled_stone_bricks"
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_brick_wall"
+          },
+          {
+            "block": "minecraft:cobblestone_wall"
+          }
+        ]
+      }
+    },
+    {
+      "role": "slab",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_brick_slab"
+          },
+          {
+            "block": "minecraft:andesite_slab"
+          }
+        ]
+      }
+    },
+    {
+      "role": "light",
+      "block": "minecraft:lantern"
+    }
+  ],
+  "params": [
+    {
+      "name": "height",
+      "whole": true,
+      "value": [
+        4,
+        7
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "rubble": 0.4
+  },
+  "parts": [
+    {
+      "role": "trim",
+      "box": {
+        "width": 5,
+        "height": 1,
+        "depth": 5
+      }
+    },
+    {
+      "role": "stone",
+      "box": {
+        "width": 3,
+        "height": 1,
+        "depth": 3
+      },
+      "offset": {
+        "y": 1
+      }
+    },
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "role": "stone",
+            "blob": {
+              "radius": 1.4,
+              "height": {
+                "param": "height"
+              },
+              "depth": 0,
+              "section": "DIAMOND",
+              "profile": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0.7,
+                  0.9
+                ],
+                [
+                  1,
+                  0.2
+                ]
+              ],
+              "jitter": 0
+            },
+            "offset": {
+              "y": 2
+            }
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "role": "pillar",
+                "stem": {
+                  "length": {
+                    "param": "height",
+                    "times": 0.8
+                  },
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "y": 2
+                }
+              },
+              {
+                "role": "wall",
+                "stem": {
+                  "length": 1,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": -1,
+                  "y": {
+                    "param": "height",
+                    "times": 0.8
+                  }
+                }
+              },
+              {
+                "role": "wall",
+                "stem": {
+                  "length": 1,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": 1,
+                  "y": {
+                    "param": "height",
+                    "times": 0.8
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "role": "stone",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                },
+                "offset": {
+                  "y": 2
+                }
+              },
+              {
+                "role": "trim",
+                "box": {
+                  "width": 3,
+                  "height": 1,
+                  "depth": 3
+                },
+                "offset": {
+                  "y": 4
+                }
+              },
+              {
+                "role": "light",
+                "stem": {
+                  "length": 1,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "y": 5
+                }
+              },
+              {
+                "role": "wall",
+                "stem": {
+                  "length": 2,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": -1,
+                  "y": 2,
+                  "z": -1
+                }
+              },
+              {
+                "role": "wall",
+                "stem": {
+                  "length": 2,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": -1,
+                  "y": 2,
+                  "z": 1
+                }
+              },
+              {
+                "role": "wall",
+                "stem": {
+                  "length": 2,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": 1,
+                  "y": 2,
+                  "z": -1
+                }
+              },
+              {
+                "role": "wall",
+                "stem": {
+                  "length": 2,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": 1,
+                  "y": 2,
+                  "z": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -2,
+        "y": 1,
+        "z": -2
+      },
+      "choose": [
+        {
+          "weight": 4,
+          "part": {
+            "role": "light",
+            "stem": {
+              "length": 1,
+              "section": "SQUARE"
+            }
+          }
+        },
+        {
+          "part": {
+            "role": "wall",
+            "stem": {
+              "length": 1,
+              "section": "SQUARE"
+            }
+          }
+        },
+        {
+          "weight": 2,
+          "part": {}
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "choose": [
+        {
+          "weight": 4,
+          "part": {
+            "role": "light",
+            "stem": {
+              "length": 1,
+              "section": "SQUARE"
+            }
+          }
+        },
+        {
+          "part": {
+            "role": "wall",
+            "stem": {
+              "length": 1,
+              "section": "SQUARE"
+            }
+          }
+        },
+        {
+          "weight": 2,
+          "part": {}
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 2,
+        "y": 1,
+        "z": -2
+      },
+      "choose": [
+        {
+          "weight": 4,
+          "part": {
+            "role": "light",
+            "stem": {
+              "length": 1,
+              "section": "SQUARE"
+            }
+          }
+        },
+        {
+          "part": {
+            "role": "wall",
+            "stem": {
+              "length": 1,
+              "section": "SQUARE"
+            }
+          }
+        },
+        {
+          "weight": 2,
+          "part": {}
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "choose": [
+        {
+          "weight": 4,
+          "part": {
+            "role": "light",
+            "stem": {
+              "length": 1,
+              "section": "SQUARE"
+            }
+          }
+        },
+        {
+          "part": {
+            "role": "wall",
+            "stem": {
+              "length": 1,
+              "section": "SQUARE"
+            }
+          }
+        },
+        {
+          "weight": 2,
+          "part": {}
+        }
+      ]
+    }
+  ]
+}

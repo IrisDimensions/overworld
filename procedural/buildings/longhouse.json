@@ -1,0 +1,249 @@
+{
+  "variants": 8,
+  "seed": 21,
+  "params": [
+    {
+      "name": "width",
+      "whole": true,
+      "value": [
+        17,
+        25
+      ]
+    },
+    {
+      "name": "depth",
+      "whole": true,
+      "value": [
+        9,
+        13
+      ]
+    },
+    {
+      "name": "trade",
+      "whole": true,
+      "value": [
+        1,
+        8
+      ]
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:calcite",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:diorite"
+          },
+          {
+            "block": "minecraft:smooth_quartz"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "building": {
+        "width": {
+          "param": "width"
+        },
+        "depth": {
+          "param": "depth"
+        },
+        "footprints": [
+          "RECTANGLE",
+          "RECTANGLE",
+          "RECTANGLE",
+          "L"
+        ],
+        "storeys": 1,
+        "storeyHeight": [
+          4,
+          5
+        ],
+        "raised": [
+          0,
+          1
+        ],
+        "frames": [
+          "TIMBER",
+          "BUTTRESSES",
+          "CORNERS"
+        ],
+        "bay": [
+          3,
+          4
+        ],
+        "openRoof": true,
+        "leanTo": 0.4,
+        "beamEnds": true,
+        "windows": [
+          {
+            "width": 1,
+            "height": 2,
+            "sills": false,
+            "chance": 0.7
+          },
+          {
+            "width": 2,
+            "height": 1,
+            "chance": 0.8
+          }
+        ],
+        "doors": [
+          {
+            "porch": "PORCH"
+          },
+          {
+            "porch": "CANOPY"
+          },
+          {
+            "width": 2,
+            "porch": "CANOPY"
+          }
+        ],
+        "roofs": [
+          {
+            "shape": "GABLE",
+            "pitch": [
+              1.5,
+              2
+            ],
+            "ridge": "SIDEWAYS",
+            "overhang": 1
+          },
+          {
+            "shape": "HIP",
+            "pitch": 1.5
+          },
+          {
+            "shape": "GAMBREL",
+            "ridge": "SIDEWAYS"
+          },
+          {
+            "shape": "GABLE",
+            "pitch": 1.5,
+            "ridge": "SIDEWAYS",
+            "flare": 2
+          }
+        ],
+        "roomSize": [
+          30,
+          45
+        ],
+        "rooms": [
+          "snippet/procedural-room/long-hall",
+          "snippet/procedural-room/bedroom",
+          "snippet/procedural-room/store",
+          "snippet/procedural-room/byre"
+        ]
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.02,
+        "block": "minecraft:bone_block",
+        "on": [
+          "floor"
+        ],
+        "max": 2,
+        "marker": "buildings/undead",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.006,
+        "block": "minecraft:spawner",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "spawner": "minecraft:zombie",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "BELOW",
+        "chance": 0.05,
+        "block": "minecraft:cobweb",
+        "on": [
+          "floor",
+          "roof",
+          "frame"
+        ],
+        "max": 6
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.02,
+        "block": "minecraft:chest",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "loot": [
+          "buildings/ruin"
+        ],
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      }
+    ]
+  }
+}

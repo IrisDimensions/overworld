@@ -1,0 +1,576 @@
+{
+  "variants": 24,
+  "seed": 7122,
+  "materials": [
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:cracked_stone_bricks",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "slab",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_brick_slab"
+          },
+          {
+            "block": "minecraft:andesite_slab"
+          }
+        ]
+      }
+    },
+    {
+      "role": "stairs",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_brick_stairs[facing=north,half=bottom]"
+          },
+          {
+            "block": "minecraft:cobblestone_stairs[facing=north,half=bottom]"
+          }
+        ]
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_brick_wall"
+          },
+          {
+            "block": "minecraft:cobblestone_wall"
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "role": "earth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:rooted_dirt"
+          },
+          {
+            "block": "minecraft:podzol"
+          }
+        ]
+      }
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:chiseled_stone_bricks"
+    }
+  ],
+  "params": [
+    {
+      "name": "reach",
+      "whole": true,
+      "value": [
+        1,
+        2
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "earth"
+    ],
+    "rubble": 0.15
+  },
+  "parts": [
+    {
+      "children": [
+        {
+          "role": "earth",
+          "blocks": [
+            {
+              "up": -1,
+              "out": 1
+            }
+          ]
+        },
+        {
+          "role": "earth",
+          "when": {
+            "param": "reach",
+            "min": 2
+          },
+          "blocks": [
+            {
+              "up": -1,
+              "out": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "weight": 4,
+          "part": {
+            "children": [
+              {
+                "role": "stone",
+                "blocks": [
+                  {}
+                ]
+              },
+              {
+                "chance": 0.75,
+                "offset": {
+                  "y": 1
+                },
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "slab",
+                      "blocks": [
+                        {}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "wall",
+                      "blocks": [
+                        {}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "trim",
+                      "blocks": [
+                        {}
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "role": "stairs",
+            "blocks": [
+              {}
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "role": "stone",
+                "blocks": [
+                  {}
+                ]
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "y": 1
+                },
+                "stem": {
+                  "length": [
+                    1,
+                    2
+                  ],
+                  "section": "SQUARE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "role": "stone",
+                "blocks": [
+                  {},
+                  {
+                    "right": 1
+                  }
+                ]
+              },
+              {
+                "chance": 0.6,
+                "offset": {
+                  "y": 1
+                },
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "slab",
+                      "blocks": [
+                        {}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "wall",
+                      "blocks": [
+                        {}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "trim",
+                      "blocks": [
+                        {}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "chance": 0.6,
+                "offset": {
+                  "x": 1,
+                  "y": 1
+                },
+                "choose": [
+                  {
+                    "weight": 3,
+                    "part": {
+                      "role": "slab",
+                      "blocks": [
+                        {}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "wall",
+                      "blocks": [
+                        {}
+                      ]
+                    }
+                  },
+                  {
+                    "part": {
+                      "role": "trim",
+                      "blocks": [
+                        {}
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "children": [
+                  {
+                    "role": "earth",
+                    "blocks": [
+                      {
+                        "right": 1,
+                        "up": -1,
+                        "out": 1
+                      }
+                    ]
+                  },
+                  {
+                    "role": "earth",
+                    "when": {
+                      "param": "reach",
+                      "min": 2
+                    },
+                    "blocks": [
+                      {
+                        "right": 1,
+                        "up": -1,
+                        "out": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "trim",
+            "stem": {
+              "length": [
+                2,
+                3
+              ],
+              "section": "SQUARE"
+            }
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "pillar",
+            "stem": {
+              "length": [
+                1,
+                2
+              ],
+              "section": "SQUARE"
+            }
+          }
+        },
+        {
+          "part": {
+            "role": "slab",
+            "blocks": [
+              {}
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "wall",
+            "stem": {
+              "length": [
+                1,
+                2
+              ],
+              "section": "SQUARE"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "earth",
+      "chance": 0.25,
+      "blocks": [
+        {
+          "right": 1,
+          "up": -1,
+          "out": 1
+        }
+      ]
+    },
+    {
+      "role": "earth",
+      "chance": 0.25,
+      "blocks": [
+        {
+          "right": 1,
+          "up": -1,
+          "out": 2
+        }
+      ]
+    },
+    {
+      "children": [
+        {
+          "role": "slab",
+          "chance": 0.8,
+          "blocks": [
+            {
+              "out": 1
+            }
+          ]
+        },
+        {
+          "role": "slab",
+          "when": {
+            "param": "reach",
+            "min": 2
+          },
+          "blocks": [
+            {
+              "out": 2
+            }
+          ]
+        }
+      ],
+      "chance": 0.3
+    },
+    {
+      "chance": 0.45,
+      "offset": {
+        "x": 1
+      },
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "role": "slab",
+            "blocks": [
+              {}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "wall",
+            "blocks": [
+              {}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "stone",
+            "blocks": [
+              {
+                "fixture": {
+                  "block": "minecraft:candle[candles=2,lit=false]"
+                }
+              }
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "stone",
+            "blocks": [
+              {
+                "fixture": {
+                  "block": "minecraft:potted_poppy"
+                }
+              }
+            ],
+            "mode": "FILL"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.35,
+      "offset": {
+        "z": {
+          "param": "reach"
+        }
+      },
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "role": "slab",
+            "blocks": [
+              {}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "wall",
+            "blocks": [
+              {}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "stone",
+            "blocks": [
+              {
+                "fixture": {
+                  "block": "minecraft:candle[candles=1,lit=false]"
+                }
+              }
+            ],
+            "mode": "FILL"
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "at": "ABOVE",
+      "on": [
+        "earth"
+      ],
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:poppy"
+          },
+          {
+            "block": "minecraft:azure_bluet"
+          },
+          {
+            "block": "minecraft:white_tulip"
+          },
+          {
+            "block": "minecraft:oxeye_daisy"
+          },
+          {
+            "block": "minecraft:short_grass",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:moss_carpet",
+            "weight": 2
+          }
+        ]
+      },
+      "chance": 0.35,
+      "max": 2
+    }
+  ]
+}

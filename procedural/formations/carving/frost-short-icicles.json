@@ -1,66 +1,468 @@
 {
   "variants": 24,
-  "seed": 6084101,
+  "seed": 7177,
   "materials": [
     {
-      "role": "stone",
-      "block": "minecraft:packed_ice",
-      "palette": {
-        "style": {
-          "style": "PERLIN_IRIS",
-          "zoom": 1
-        },
-        "zoom": 3.2,
-        "palette": [
-          {
-            "block": "minecraft:packed_ice",
-            "weight": 9
-          },
-          {
-            "block": "minecraft:blue_ice",
-            "weight": 1
-          }
-        ]
+      "role": "ice",
+      "block": "minecraft:packed_ice"
+    },
+    {
+      "role": "snow",
+      "block": "minecraft:snow_block",
+      "forms": {
+        "stairs": "minecraft:snow_brick_stairs",
+        "slab": "minecraft:snow_brick_slab"
       }
+    },
+    {
+      "role": "point",
+      "block": "minecraft:packed_ice"
     }
   ],
   "parts": [
     {
-      "role": "stone",
-      "stem": {
-        "length": [
-          3,
-          5
-        ],
-        "radius": [
-          0.5,
-          1.0
-        ],
-        "lean": [
-          0,
-          9
-        ],
-        "taper": [
-          [
-            0,
-            1.26
-          ],
-          [
-            0.34,
-            0.8
-          ],
-          [
-            0.81,
-            0.48
-          ],
-          [
-            1,
-            0.14
-          ]
-        ],
-        "section": "HEX",
-        "roughness": 0.14
-      }
+      "choose": [
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"right": -2, "out": -1, "role": "snow", "form": "STAIRS", "turn": 180},
+              {"right": 2, "out": -1, "role": "snow", "form": "STAIRS", "turn": 180},
+              {"right": -2},
+              {"right": -1, "role": "snow", "form": "SLAB"},
+              {"up": 0},
+              {"right": 1, "role": "snow", "form": "SLAB"},
+              {"right": 2},
+              {"right": -2, "out": 1, "role": "snow", "form": "SLAB"},
+              {"right": -1, "out": 1},
+              {"out": 1, "role": "snow", "form": "SLAB"},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1, "role": "snow"},
+              {"right": -1, "out": 2, "role": "snow", "form": "STAIRS"},
+              {"right": -2, "up": 1},
+              {"up": 1},
+              {"right": 2, "up": 1},
+              {"right": -1, "up": 1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"right": 1, "up": 1, "out": 1},
+              {"right": -2, "up": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 2, "role": "point"},
+              {"right": 2, "up": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"right": 1, "out": -1, "role": "snow", "form": "STAIRS", "turn": 180},
+              {"right": -1},
+              {"role": "snow", "form": "SLAB"},
+              {"right": 1},
+              {"right": 2, "role": "snow"},
+              {"right": -1, "out": 1, "role": "snow", "form": "SLAB"},
+              {"out": 1},
+              {"right": 1, "out": 1, "role": "snow"},
+              {"right": 2, "out": 1},
+              {"right": 2, "out": 2, "role": "snow", "form": "STAIRS"},
+              {"right": -1, "up": 1},
+              {"right": 1, "up": 1},
+              {"up": 1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"right": 2, "up": 1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "role": "point"},
+              {"right": 1, "up": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 2, "out": 1, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}},
+              {"right": 2, "up": 2, "out": 1, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"out": -2, "role": "snow"},
+              {"right": 1, "out": -2},
+              {"out": -1},
+              {"right": 1, "out": -1, "role": "snow", "form": "SLAB"},
+              {"right": -1, "role": "snow", "form": "STAIRS", "turn": 90},
+              {"role": "snow", "form": "SLAB"},
+              {"right": 1},
+              {"out": 1},
+              {"right": 1, "out": 1, "role": "snow", "form": "SLAB"},
+              {"right": 2, "out": 1, "role": "snow", "form": "STAIRS", "turn": 270},
+              {"out": 2, "role": "snow", "form": "SLAB"},
+              {"right": 1, "out": 2},
+              {"out": 3},
+              {"right": 1, "out": 3, "role": "snow"},
+              {"right": 1, "up": 1, "out": -2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 1, "out": -1},
+              {"right": 1, "up": 1},
+              {"up": 1, "out": 1},
+              {"right": 1, "up": 1, "out": 2},
+              {"up": 1, "out": 3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"up": 2, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 2, "out": 1, "role": "point"},
+              {"right": 1, "up": 2, "out": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 2, "out": 3, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"right": -1, "out": -1, "role": "snow", "form": "STAIRS", "turn": 90},
+              {"out": -1, "role": "snow", "form": "SLAB"},
+              {"right": 1, "out": -1},
+              {"up": 0},
+              {"right": 1, "role": "snow", "form": "SLAB"},
+              {"right": 2, "role": "snow", "form": "STAIRS", "turn": 270},
+              {"out": 1, "role": "snow", "form": "SLAB"},
+              {"right": 1, "out": 1},
+              {"right": 1, "up": 1, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 1},
+              {"right": 1, "up": 1, "out": 1},
+              {"up": 2, "role": "point"},
+              {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"right": -2, "out": -1, "role": "snow", "form": "STAIRS", "turn": 180},
+              {"right": 2, "out": -1, "role": "snow", "form": "STAIRS", "turn": 180},
+              {"right": -2},
+              {"right": -1, "role": "snow"},
+              {"up": 0},
+              {"right": 1, "role": "snow", "form": "SLAB"},
+              {"right": 2},
+              {"right": -2, "out": 1, "role": "snow"},
+              {"right": -1, "out": 1},
+              {"out": 1, "role": "snow", "form": "SLAB"},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1, "role": "snow", "form": "SLAB"},
+              {"right": -1, "out": 2, "role": "snow", "form": "STAIRS"},
+              {"right": -2, "up": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 1},
+              {"right": 2, "up": 1},
+              {"right": -1, "up": 1, "out": 1},
+              {"right": 1, "up": 1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"up": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": 2, "up": 2, "role": "point"},
+              {"right": -1, "up": 2, "out": 1, "role": "point"},
+              {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}},
+              {"right": 2, "up": 3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 3, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"right": 1, "out": -1, "role": "snow", "form": "STAIRS", "turn": 180},
+              {"right": -1, "role": "snow", "form": "SLAB"},
+              {"up": 0},
+              {"right": 1, "role": "snow"},
+              {"right": 2},
+              {"right": -1, "out": 1},
+              {"out": 1, "role": "snow"},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1, "role": "snow", "form": "SLAB"},
+              {"right": 2, "out": 2, "role": "snow", "form": "STAIRS"},
+              {"up": 1},
+              {"right": 2, "up": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"right": -1, "up": 1, "out": 1},
+              {"right": 1, "up": 1, "out": 1},
+              {"up": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": 2, "up": 2, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}},
+              {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "out": 1, "role": "point"},
+              {"right": 1, "up": 3, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"out": -2},
+              {"right": 1, "out": -2, "role": "snow", "form": "SLAB"},
+              {"out": -1, "role": "snow", "form": "SLAB"},
+              {"right": 1, "out": -1},
+              {"right": -1, "role": "snow", "form": "STAIRS", "turn": 90},
+              {"up": 0},
+              {"right": 1, "role": "snow", "form": "SLAB"},
+              {"out": 1, "role": "snow", "form": "SLAB"},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1, "role": "snow", "form": "STAIRS", "turn": 270},
+              {"out": 2},
+              {"right": 1, "out": 2, "role": "snow"},
+              {"up": 1, "out": -2},
+              {"right": 1, "up": 1, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"up": 1},
+              {"right": 1, "up": 1, "out": 1},
+              {"up": 1, "out": 2},
+              {"up": 2, "out": -2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "out": -1, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}},
+              {"up": 2, "role": "point"},
+              {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 2, "out": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"right": -1, "out": -1, "role": "snow", "form": "STAIRS", "turn": 90},
+              {"out": -1},
+              {"right": 1, "out": -1, "role": "snow", "form": "SLAB"},
+              {"role": "snow", "form": "SLAB"},
+              {"right": 1},
+              {"right": 2, "role": "snow", "form": "STAIRS", "turn": 270},
+              {"out": 1},
+              {"right": 1, "out": 1, "role": "snow"},
+              {"out": 2, "role": "snow"},
+              {"right": 1, "out": 2},
+              {"up": 1, "out": -1},
+              {"right": 1, "up": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"up": 1, "out": 1},
+              {"right": 1, "up": 1, "out": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"up": 2, "out": -1, "role": "point"},
+              {"right": 1, "up": 2, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}},
+              {"up": 2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "out": 2, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"right": -2, "out": -1, "role": "snow", "form": "STAIRS", "turn": 180},
+              {"right": 2, "out": -1, "role": "snow", "form": "STAIRS", "turn": 180},
+              {"right": -2, "role": "snow"},
+              {"right": -1},
+              {"role": "snow", "form": "SLAB"},
+              {"right": 1},
+              {"right": 2, "role": "snow", "form": "SLAB"},
+              {"right": 3},
+              {"right": -2, "out": 1},
+              {"right": -1, "out": 1, "role": "snow", "form": "SLAB"},
+              {"out": 1},
+              {"right": 1, "out": 1, "role": "snow", "form": "SLAB"},
+              {"right": 2, "out": 1},
+              {"right": 3, "out": 1, "role": "snow"},
+              {"right": -1, "out": 2, "role": "snow", "form": "STAIRS"},
+              {"right": 3, "out": 2, "role": "snow", "form": "STAIRS"},
+              {"right": -1, "up": 1},
+              {"right": 1, "up": 1},
+              {"right": 3, "up": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"right": -2, "up": 1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 1, "out": 1},
+              {"right": 2, "up": 1, "out": 1},
+              {"right": -1, "up": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "role": "point"},
+              {"right": 3, "up": 2, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}},
+              {"up": 2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": 2, "up": 2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"right": 1, "out": -1, "role": "snow", "form": "STAIRS", "turn": 180},
+              {"right": -1, "role": "snow", "form": "SLAB"},
+              {"up": 0},
+              {"right": 1, "role": "snow", "form": "SLAB"},
+              {"right": -1, "out": 1},
+              {"out": 1, "role": "snow", "form": "SLAB"},
+              {"right": 1, "out": 1},
+              {"up": 1},
+              {"right": -1, "up": 1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 1, "out": 1},
+              {"up": 2, "role": "point"},
+              {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"out": -2},
+              {"right": 1, "out": -2, "role": "snow"},
+              {"out": -1, "role": "snow"},
+              {"right": 1, "out": -1},
+              {"right": -1, "role": "snow", "form": "STAIRS", "turn": 90},
+              {"up": 0},
+              {"right": 1, "role": "snow", "form": "SLAB"},
+              {"out": 1, "role": "snow", "form": "SLAB"},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1, "role": "snow", "form": "STAIRS", "turn": 270},
+              {"out": 2},
+              {"right": 1, "out": 2, "role": "snow", "form": "SLAB"},
+              {"up": 1, "out": -2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 1, "out": -1},
+              {"up": 1},
+              {"right": 1, "up": 1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"up": 1, "out": 2},
+              {"right": 1, "up": 2, "out": -1, "role": "point"},
+              {"up": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}},
+              {"up": 2, "out": 2, "role": "point"},
+              {"right": 1, "up": 3, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 3, "out": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"right": -1, "out": -1, "role": "snow", "form": "STAIRS", "turn": 90},
+              {"out": -1, "role": "snow", "form": "SLAB"},
+              {"right": 1, "out": -1},
+              {"up": 0},
+              {"right": 1, "role": "snow"},
+              {"right": 2, "role": "snow", "form": "STAIRS", "turn": 270},
+              {"out": 1, "role": "snow"},
+              {"right": 1, "out": 1},
+              {"out": 2},
+              {"right": 1, "out": 2, "role": "snow", "form": "SLAB"},
+              {"right": 1, "up": 1, "out": -1},
+              {"up": 1},
+              {"right": 1, "up": 1, "out": 1},
+              {"up": 1, "out": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"up": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 2, "out": 1, "role": "point"},
+              {"up": 2, "out": 2, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}},
+              {"right": 1, "up": 3, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"role": "snow"},
+              {"right": -1, "out": 1, "role": "snow"},
+              {"out": 1, "role": "snow"},
+              {"right": -2, "out": 2, "role": "snow"},
+              {"right": -1, "out": 2, "role": "snow"},
+              {"right": -2, "out": 3},
+              {"right": -2, "out": 4, "role": "snow", "form": "SLAB"},
+              {"right": -2, "up": 1, "out": 3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"right": -2, "up": 2, "out": 3, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"role": "snow"},
+              {"right": -3, "out": 1},
+              {"right": -2, "out": 1, "role": "snow", "form": "SLAB"},
+              {"right": -1, "out": 1, "role": "snow"},
+              {"out": 1, "role": "snow"},
+              {"right": -3, "out": 2, "role": "snow", "form": "SLAB"},
+              {"right": -3, "up": 1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"role": "snow"},
+              {"out": 1, "role": "snow"},
+              {"right": 1, "out": 1, "role": "snow"},
+              {"right": 1, "out": 2, "role": "snow"},
+              {"right": 2, "out": 2, "role": "snow", "form": "SLAB"},
+              {"right": 1, "out": 3, "role": "snow", "form": "SLAB"},
+              {"right": 2, "out": 3},
+              {"right": 2, "out": 4, "role": "snow", "form": "SLAB"},
+              {"right": 2, "up": 1, "out": 3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=up]"}},
+              {"right": 2, "up": 2, "out": 3, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=up]"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"right": -1, "out": -4, "role": "snow", "form": "SLAB"},
+              {"right": -1, "out": -3},
+              {"right": -1, "out": -2, "role": "snow"},
+              {"right": -1, "out": -1, "role": "snow"},
+              {"out": -1, "role": "snow"},
+              {"role": "snow"},
+              {"right": -1, "up": 1, "out": -3},
+              {"right": -1, "up": 2, "out": -3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"right": -2, "out": -3, "role": "snow", "form": "SLAB"},
+              {"right": -2, "out": -2},
+              {"right": -1, "out": -2, "role": "snow"},
+              {"right": -1, "out": -1, "role": "snow"},
+              {"out": -1, "role": "snow"},
+              {"role": "snow"},
+              {"right": -2, "up": 1, "out": -2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "ice",
+            "blocks": [
+              {"right": -2, "out": -4, "role": "snow", "form": "SLAB"},
+              {"right": -3, "out": -3, "role": "snow", "form": "SLAB"},
+              {"right": -2, "out": -3},
+              {"right": -2, "out": -2, "role": "snow"},
+              {"right": -1, "out": -2, "role": "snow"},
+              {"right": -1, "out": -1, "role": "snow"},
+              {"out": -1, "role": "snow"},
+              {"role": "snow"},
+              {"right": -2, "up": 1, "out": -3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=up]"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {}
+        }
+      ]
     }
   ]
 }

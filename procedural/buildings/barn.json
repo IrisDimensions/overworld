@@ -1,0 +1,233 @@
+{
+  "variants": 8,
+  "seed": 42,
+  "params": [
+    {
+      "name": "width",
+      "whole": true,
+      "value": [
+        13,
+        21
+      ]
+    },
+    {
+      "name": "depth",
+      "whole": true,
+      "value": [
+        13,
+        21
+      ]
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "boards",
+      "block": "minecraft:mangrove_planks"
+    },
+    {
+      "role": "upper",
+      "takes": "boards",
+      "block": "minecraft:mangrove_planks"
+    },
+    {
+      "role": "gable",
+      "takes": "boards",
+      "block": "minecraft:mangrove_planks"
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:rooted_dirt"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "building": {
+        "width": {
+          "param": "width"
+        },
+        "depth": {
+          "param": "depth"
+        },
+        "footprints": [
+          "RECTANGLE",
+          "RECTANGLE",
+          "L",
+          "T"
+        ],
+        "storeys": 1,
+        "storeyHeight": [
+          5,
+          7
+        ],
+        "leanTo": 0.7,
+        "frames": [
+          "CORNERS",
+          "TIMBER",
+          "BUTTRESSES"
+        ],
+        "openRoof": true,
+        "roomSize": 400,
+        "windows": [
+          {
+            "width": 2,
+            "height": 2,
+            "sills": false,
+            "chance": 0.7
+          },
+          {
+            "width": 1,
+            "height": 3,
+            "sills": false,
+            "chance": 0.4
+          }
+        ],
+        "doors": [
+          {
+            "width": 3,
+            "light": false
+          },
+          {
+            "width": 2,
+            "light": false
+          }
+        ],
+        "roofs": [
+          {
+            "shape": "GAMBREL",
+            "ridge": "FRONT_TO_BACK"
+          },
+          {
+            "shape": "GABLE",
+            "pitch": [
+              0.5,
+              1
+            ],
+            "ridge": "SIDEWAYS"
+          },
+          {
+            "shape": "GABLE",
+            "pitch": 1.5,
+            "ridge": "FRONT_TO_BACK"
+          }
+        ],
+        "rooms": [
+          "snippet/procedural-room/animal-stalls",
+          "snippet/procedural-room/tack-room",
+          "snippet/procedural-room/store"
+        ]
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.02,
+        "block": "minecraft:bone_block",
+        "on": [
+          "floor"
+        ],
+        "max": 2,
+        "marker": "buildings/undead",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.006,
+        "block": "minecraft:spawner",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "spawner": "minecraft:zombie",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "BELOW",
+        "chance": 0.05,
+        "block": "minecraft:cobweb",
+        "on": [
+          "floor",
+          "roof",
+          "frame"
+        ],
+        "max": 6
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.02,
+        "block": "minecraft:chest",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "loot": [
+          "buildings/ruin"
+        ],
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      }
+    ]
+  }
+}

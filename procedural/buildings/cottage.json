@@ -1,0 +1,300 @@
+{
+  "variants": 12,
+  "seed": 11,
+  "params": [
+    {
+      "name": "width",
+      "whole": true,
+      "value": [
+        9,
+        14
+      ]
+    },
+    {
+      "name": "depth",
+      "whole": true,
+      "value": [
+        9,
+        14
+      ]
+    },
+    {
+      "name": "trade",
+      "whole": true,
+      "value": [
+        1,
+        8
+      ]
+    },
+    {
+      "name": "flat",
+      "whole": true,
+      "value": 0
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:calcite",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:diorite"
+          },
+          {
+            "block": "minecraft:smooth_quartz"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "building": {
+        "width": {
+          "param": "width"
+        },
+        "depth": {
+          "param": "depth"
+        },
+        "footprints": [
+          "RECTANGLE",
+          "RECTANGLE",
+          "L",
+          "T",
+          "U"
+        ],
+        "storeys": [
+          1,
+          2
+        ],
+        "raised": [
+          0,
+          1
+        ],
+        "jetty": [
+          0,
+          1
+        ],
+        "frames": [
+          "TIMBER"
+        ],
+        "bay": 3,
+        "dormers": 0.5,
+        "leanTo": 0.5,
+        "turret": 0.1,
+        "windows": [
+          {
+            "width": 1,
+            "height": 2,
+            "shutters": 0.6,
+            "boxes": 0.4
+          },
+          {
+            "width": 2,
+            "height": 2,
+            "shutters": 0.4,
+            "boxes": 0.5
+          }
+        ],
+        "doors": [
+          {
+            "porch": "CANOPY"
+          },
+          {
+            "porch": "PORCH"
+          },
+          {
+            "porch": "NONE"
+          }
+        ],
+        "roofs": [
+          {
+            "shape": "GABLE",
+            "pitch": 1,
+            "ridge": "SIDEWAYS",
+            "when": {
+              "param": "flat",
+              "max": 0
+            }
+          },
+          {
+            "shape": "GABLE",
+            "pitch": [
+              1.5,
+              2
+            ],
+            "ridge": "FRONT_TO_BACK",
+            "when": {
+              "param": "flat",
+              "max": 0
+            }
+          },
+          {
+            "shape": "GAMBREL",
+            "when": {
+              "param": "flat",
+              "max": 0
+            }
+          },
+          {
+            "shape": "HIP",
+            "when": {
+              "param": "flat",
+              "max": 0
+            }
+          },
+          {
+            "shape": "FLAT",
+            "parapet": 1,
+            "when": {
+              "param": "flat",
+              "min": 1
+            }
+          }
+        ],
+        "wingRoofs": [
+          {
+            "shape": "GABLE",
+            "pitch": 1,
+            "ridge": "LONG",
+            "when": {
+              "param": "flat",
+              "max": 0
+            }
+          },
+          {
+            "shape": "GABLE",
+            "pitch": 1.5,
+            "ridge": "LONG",
+            "when": {
+              "param": "flat",
+              "max": 0
+            }
+          },
+          {
+            "shape": "FLAT",
+            "parapet": 1,
+            "when": {
+              "param": "flat",
+              "min": 1
+            }
+          }
+        ],
+        "rooms": [
+          "snippet/procedural-room/cot-room",
+          "snippet/procedural-room/workshop",
+          "snippet/procedural-room/bedroom",
+          "snippet/procedural-room/bedroom-blue",
+          "snippet/procedural-room/kitchen",
+          "snippet/procedural-room/store",
+          "snippet/procedural-room/hallway"
+        ]
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.02,
+        "block": "minecraft:bone_block",
+        "on": [
+          "floor"
+        ],
+        "max": 2,
+        "marker": "buildings/undead",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.006,
+        "block": "minecraft:spawner",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "spawner": "minecraft:zombie",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "BELOW",
+        "chance": 0.05,
+        "block": "minecraft:cobweb",
+        "on": [
+          "floor",
+          "roof",
+          "frame"
+        ],
+        "max": 6
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.02,
+        "block": "minecraft:chest",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "loot": [
+          "buildings/ruin"
+        ],
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      }
+    ]
+  }
+}

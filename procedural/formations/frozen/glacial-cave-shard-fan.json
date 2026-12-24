@@ -1,77 +1,59 @@
 {
   "variants": 16,
   "seed": 5055122,
-  "materials": [
+  "joined": true,
+  "params": [
     {
-      "role": "stone",
-      "block": "minecraft:packed_ice",
-      "palette": {
-        "style": {
-          "style": "CELLULAR",
-          "zoom": 0.55
-        },
-        "zoom": 2.5,
-        "palette": [
-          {
-            "block": "minecraft:packed_ice",
-            "weight": 5
-          },
-          {
-            "block": "minecraft:ice",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:blue_ice",
-            "weight": 2
-          }
-        ]
-      },
-      "rules": [
-        {
-          "block": "minecraft:blue_ice",
-          "chance": 0.75,
-          "face": "UP"
-        }
+      "name": "tall",
+      "value": [8.5, 16.5]
+    },
+    {
+      "name": "thick",
+      "value": [1.2, 1.4]
+    },
+    {
+      "name": "way",
+      "value": [0, 360]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/frozen/cave-ice/stone",
+    "snippet/procedural-material/frozen/cave-ice/shard"
+  ],
+  "themes": [
+    {
+      "name": "packed",
+      "weight": 3,
+      "materials": [
+        "snippet/procedural-material/frozen/cave-ice/stone",
+        "snippet/procedural-material/frozen/cave-ice/shard"
+      ]
+    },
+    {
+      "name": "blue",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/cave-ice-blue/stone",
+        "snippet/procedural-material/frozen/cave-ice/shard"
       ]
     }
   ],
   "parts": [
     {
-      "cluster": {
-        "count": 3,
-        "radius": 2,
-        "layout": "LINE",
-        "tilt": [
-          3,
-          16
-        ],
-        "part": {
-          "role": "stone",
-          "stem": {
-            "length": [
-              8,
-              17
-            ],
-            "radius": 0.7,
-            "section": "DIAMOND",
-            "taper": [
-              [
-                0,
-                1.33
-              ],
-              [
-                0.74,
-                0.78
-              ],
-              [
-                1,
-                0.32
-              ]
-            ],
-            "roughness": 0.12
-          }
+      "choose": [
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/fan"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/crown"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/half-fan"
         }
-      }
+      ]
     }
   ]
 }

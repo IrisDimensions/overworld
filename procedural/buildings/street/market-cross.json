@@ -1,0 +1,444 @@
+{
+  "variants": 9,
+  "seed": 136,
+  "params": [
+    {
+      "name": "width",
+      "whole": true,
+      "value": [
+        5,
+        9
+      ]
+    },
+    {
+      "name": "depth",
+      "whole": true,
+      "value": [
+        5,
+        9
+      ]
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "trim",
+      "takes": "masonry_trim",
+      "block": "minecraft:polished_andesite"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "role": "wall",
+            "box": {
+              "width": {
+                "param": "width"
+              },
+              "depth": {
+                "param": "depth"
+              },
+              "height": 1,
+              "round": true
+            },
+            "children": [
+              {
+                "role": "wall",
+                "box": {
+                  "width": {
+                    "param": "width",
+                    "times": 1,
+                    "plus": -2
+                  },
+                  "depth": {
+                    "param": "depth",
+                    "times": 1,
+                    "plus": -2
+                  },
+                  "height": 1,
+                  "round": true
+                },
+                "children": [
+                  {
+                    "role": "wall",
+                    "box": {
+                      "width": 3,
+                      "depth": 3,
+                      "height": 1
+                    },
+                    "children": [
+                      {
+                        "role": "trim",
+                        "stem": {
+                          "length": [
+                            4,
+                            6
+                          ],
+                          "radius": 0.5,
+                          "section": "SQUARE"
+                        },
+                        "children": [
+                          {
+                            "role": "trim",
+                            "blocks": [
+                              {},
+                              {
+                                "right": -1,
+                                "form": "WALL"
+                              },
+                              {
+                                "right": 1,
+                                "form": "WALL"
+                              },
+                              {
+                                "up": 1,
+                                "form": "WALL"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "wall",
+            "box": {
+              "width": {
+                "param": "width"
+              },
+              "depth": {
+                "param": "depth"
+              },
+              "height": 1
+            },
+            "children": [
+              {
+                "role": "wall",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1
+                },
+                "children": [
+                  {
+                    "role": "trim",
+                    "blocks": [
+                      {},
+                      {
+                        "up": 1,
+                        "role": "wall",
+                        "form": "WALL"
+                      },
+                      {
+                        "up": 2,
+                        "role": "wall",
+                        "form": "WALL"
+                      },
+                      {
+                        "up": 3,
+                        "role": "wall",
+                        "form": "WALL"
+                      },
+                      {
+                        "up": 4
+                      },
+                      {
+                        "right": 1,
+                        "up": 3,
+                        "fixture": {
+                          "block": "minecraft:lantern[hanging=true]"
+                        }
+                      },
+                      {
+                        "right": -1,
+                        "up": 3,
+                        "fixture": {
+                          "block": "minecraft:lantern[hanging=true]"
+                        }
+                      },
+                      {
+                        "up": 3,
+                        "out": 1,
+                        "fixture": {
+                          "block": "minecraft:lantern[hanging=true]"
+                        }
+                      },
+                      {
+                        "up": 3,
+                        "out": -1,
+                        "fixture": {
+                          "block": "minecraft:lantern[hanging=true]"
+                        }
+                      },
+                      {
+                        "right": 1,
+                        "up": 4,
+                        "form": "SLAB"
+                      },
+                      {
+                        "right": -1,
+                        "up": 4,
+                        "form": "SLAB"
+                      },
+                      {
+                        "up": 4,
+                        "out": 1,
+                        "form": "SLAB"
+                      },
+                      {
+                        "up": 4,
+                        "out": -1,
+                        "form": "SLAB"
+                      },
+                      {
+                        "up": 5,
+                        "form": "WALL"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "wall",
+            "box": {
+              "width": {
+                "param": "width"
+              },
+              "depth": {
+                "param": "depth"
+              },
+              "height": 1
+            },
+            "children": [
+              {
+                "role": "trim",
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 1
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 1
+                  }
+                }
+              },
+              {
+                "role": "trim",
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 1
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -2
+                  }
+                }
+              },
+              {
+                "role": "trim",
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -2
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 1
+                  }
+                }
+              },
+              {
+                "role": "trim",
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -2
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -2
+                  }
+                }
+              },
+              {
+                "role": "trim",
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "children": [
+                  {
+                    "role": "roof",
+                    "roof": {
+                      "width": {
+                        "param": "width",
+                        "times": 1,
+                        "plus": -2
+                      },
+                      "depth": {
+                        "param": "depth",
+                        "times": 1,
+                        "plus": -2
+                      },
+                      "shape": "HIP",
+                      "pitch": 1,
+                      "overhang": 1
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "trim",
+                "blocks": [
+                  {
+                    "form": "STAIRS",
+                    "turn": 270
+                  }
+                ],
+                "offset": {
+                  "x": 1,
+                  "z": 0
+                }
+              },
+              {
+                "role": "trim",
+                "blocks": [
+                  {
+                    "form": "STAIRS",
+                    "turn": 90
+                  }
+                ],
+                "offset": {
+                  "x": -1,
+                  "z": 0
+                }
+              },
+              {
+                "role": "trim",
+                "blocks": [
+                  {
+                    "form": "STAIRS"
+                  }
+                ],
+                "offset": {
+                  "x": 0,
+                  "z": 1
+                }
+              },
+              {
+                "role": "trim",
+                "blocks": [
+                  {
+                    "form": "STAIRS",
+                    "turn": 180
+                  }
+                ],
+                "offset": {
+                  "x": 0,
+                  "z": -1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": {
+          "param": "depth",
+          "times": 0.5,
+          "plus": 1
+        }
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "wall",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

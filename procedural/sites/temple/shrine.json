@@ -1,0 +1,542 @@
+{
+  "variants": 5,
+  "seed": 7123,
+  "materials": [
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:cracked_stone_bricks",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:chiseled_stone_bricks"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:deepslate_tiles"
+    },
+    {
+      "role": "slab",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_brick_slab"
+          },
+          {
+            "block": "minecraft:andesite_slab"
+          }
+        ]
+      }
+    },
+    {
+      "role": "altar",
+      "block": "minecraft:gilded_blackstone"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:lantern"
+    }
+  ],
+  "params": [
+    {
+      "name": "height",
+      "whole": true,
+      "value": [
+        5,
+        7
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "altar"
+    ],
+    "rubble": 0.4
+  },
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "role": "stone",
+                    "box": {
+                      "width": 15,
+                      "height": 1,
+                      "depth": 15
+                    }
+                  },
+                  {
+                    "role": "stone",
+                    "box": {
+                      "width": 13,
+                      "height": 1,
+                      "depth": 13
+                    },
+                    "offset": {
+                      "y": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "box": {
+                      "width": 11,
+                      "height": 1,
+                      "depth": 11
+                    },
+                    "offset": {
+                      "y": 2
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "pillar",
+                "stem": {
+                  "length": {
+                    "param": "height"
+                  },
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": -4,
+                  "y": 3,
+                  "z": -4
+                }
+              },
+              {
+                "role": "pillar",
+                "stem": {
+                  "length": {
+                    "param": "height"
+                  },
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": -4,
+                  "y": 3,
+                  "z": 0
+                }
+              },
+              {
+                "role": "pillar",
+                "stem": {
+                  "length": {
+                    "param": "height"
+                  },
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": -4,
+                  "y": 3,
+                  "z": 4
+                }
+              },
+              {
+                "role": "pillar",
+                "stem": {
+                  "length": {
+                    "param": "height"
+                  },
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": 0,
+                  "y": 3,
+                  "z": -4
+                }
+              },
+              {
+                "role": "pillar",
+                "stem": {
+                  "length": {
+                    "param": "height"
+                  },
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": 0,
+                  "y": 3,
+                  "z": 4
+                }
+              },
+              {
+                "role": "pillar",
+                "stem": {
+                  "length": {
+                    "param": "height"
+                  },
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": 4,
+                  "y": 3,
+                  "z": -4
+                }
+              },
+              {
+                "role": "pillar",
+                "stem": {
+                  "length": {
+                    "param": "height"
+                  },
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": 4,
+                  "y": 3,
+                  "z": 0
+                }
+              },
+              {
+                "role": "pillar",
+                "stem": {
+                  "length": {
+                    "param": "height"
+                  },
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": 4,
+                  "y": 3,
+                  "z": 4
+                }
+              },
+              {
+                "role": "stone",
+                "box": {
+                  "width": 11,
+                  "height": 1,
+                  "depth": 11
+                },
+                "offset": {
+                  "y": {
+                    "param": "height",
+                    "times": 1,
+                    "plus": 3
+                  }
+                },
+                "children": [
+                  {
+                    "role": "roof",
+                    "roof": {
+                      "shape": "HIP",
+                      "pitch": 0.5,
+                      "overhang": 1
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "altar",
+                "stem": {
+                  "length": 1,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "y": 3
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "role": "stone",
+                "box": {
+                  "width": 15,
+                  "height": 1,
+                  "depth": 15,
+                  "round": true
+                }
+              },
+              {
+                "role": "stone",
+                "box": {
+                  "width": 13,
+                  "height": 1,
+                  "depth": 13,
+                  "round": true
+                },
+                "offset": {
+                  "y": 1
+                }
+              },
+              {
+                "role": "trim",
+                "box": {
+                  "width": 11,
+                  "height": 1,
+                  "depth": 11,
+                  "round": true
+                },
+                "offset": {
+                  "y": 2
+                }
+              },
+              {
+                "offset": {
+                  "y": 3
+                },
+                "cluster": {
+                  "count": 8,
+                  "radius": 4.3,
+                  "layout": "RING",
+                  "tilt": 0,
+                  "part": {
+                    "role": "pillar",
+                    "stem": {
+                      "length": {
+                        "param": "height"
+                      },
+                      "radius": 0.5,
+                      "section": "SQUARE",
+                      "pitch": 90
+                    }
+                  }
+                }
+              },
+              {
+                "role": "stone",
+                "box": {
+                  "width": 11,
+                  "height": 1,
+                  "depth": 11,
+                  "round": true
+                },
+                "offset": {
+                  "y": {
+                    "param": "height",
+                    "times": 1,
+                    "plus": 3
+                  }
+                },
+                "children": [
+                  {
+                    "role": "roof",
+                    "roof": {
+                      "shape": "DOME",
+                      "round": true,
+                      "overhang": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "altar",
+                "stem": {
+                  "length": 1,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "y": 3
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "role": "stone",
+                    "box": {
+                      "width": 15,
+                      "height": 1,
+                      "depth": 15
+                    }
+                  },
+                  {
+                    "role": "stone",
+                    "box": {
+                      "width": 13,
+                      "height": 1,
+                      "depth": 13
+                    },
+                    "offset": {
+                      "y": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "box": {
+                      "width": 11,
+                      "height": 1,
+                      "depth": 11
+                    },
+                    "offset": {
+                      "y": 2
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "stone",
+                "offset": {
+                  "y": 3
+                },
+                "box": {
+                  "width": 11,
+                  "height": {
+                    "param": "height"
+                  },
+                  "depth": 11,
+                  "walls": 1,
+                  "floor": false
+                }
+              },
+              {
+                "mode": "CARVE",
+                "offset": {
+                  "y": 3,
+                  "z": 4
+                },
+                "role": "stone",
+                "box": {
+                  "width": 3,
+                  "height": 4,
+                  "depth": 5
+                }
+              },
+              {
+                "role": "stone",
+                "box": {
+                  "width": 7,
+                  "height": 1,
+                  "depth": 7
+                },
+                "offset": {
+                  "y": 3
+                }
+              },
+              {
+                "role": "stone",
+                "box": {
+                  "width": 11,
+                  "height": 1,
+                  "depth": 11
+                },
+                "offset": {
+                  "y": {
+                    "param": "height",
+                    "times": 1,
+                    "plus": 3
+                  }
+                },
+                "children": [
+                  {
+                    "role": "roof",
+                    "roof": {
+                      "shape": "GABLE",
+                      "ridge": "FRONT_TO_BACK",
+                      "pitch": 0.5,
+                      "overhang": 1
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "altar",
+                "stem": {
+                  "length": 1,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "y": 4,
+                  "z": -2
+                }
+              },
+              {
+                "role": "light",
+                "stem": {
+                  "length": 1,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": -2,
+                  "y": 4,
+                  "z": -3
+                }
+              },
+              {
+                "role": "light",
+                "stem": {
+                  "length": 1,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": 2,
+                  "y": 4,
+                  "z": -3
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "at": "TOP",
+      "on": [
+        "altar"
+      ],
+      "block": "minecraft:chest[facing=south]",
+      "loot": [
+        "sites/temple",
+        "global-treasure"
+      ],
+      "chance": 1,
+      "max": 1
+    }
+  ]
+}

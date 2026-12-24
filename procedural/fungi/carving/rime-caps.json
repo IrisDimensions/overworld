@@ -1,83 +1,751 @@
 {
   "variants": 24,
-  "seed": 714923,
+  "seed": 7229,
   "materials": [
     {
       "role": "stalk",
-      "block": "minecraft:snow_block"
+      "block": "minecraft:packed_ice"
     },
     {
       "role": "cap",
-      "block": "minecraft:blue_ice",
-      "rules": [
-        {
-          "block": "minecraft:packed_ice",
-          "chance": 0.64,
-          "face": "UP",
-          "pattern": "PATCHES",
-          "scale": 1.35
-        },
-        {
-          "block": "minecraft:brittle_ice",
-          "chance": 0.23,
-          "face": "DOWN"
-        }
-      ]
+      "block": "minecraft:blue_ice"
+    },
+    {
+      "role": "top",
+      "block": "minecraft:snow_block"
     }
   ],
   "parts": [
     {
-      "role": "stalk",
-      "stem": {
-        "length": [
-          2,
-          3
-        ],
-        "radius": 0.5,
-        "lean": [
-          0,
-          9
-        ],
-        "wave": 0.18,
-        "taper": [
-          [
-            0,
-            1.38
-          ],
-          [
-            0.5,
-            0.8
-          ],
-          [
-            1,
-            1
-          ]
-        ]
-      },
-      "children": [
+      "choose": [
         {
-          "role": "cap",
-          "blob": {
-            "radius": [
-              1.35,
-              2.1
-            ],
-            "height": 1.5,
-            "depth": 0.12,
-            "roughness": 0.12,
-            "profile": [
-              [
-                0,
-                1
-              ],
-              [
-                0.38,
-                0.96
-              ],
-              [
-                1,
-                0.22
-              ]
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "role": "stalk",
+                "stem": {
+                  "length": [4, 6],
+                  "radius": 0.5,
+                  "lean": 0
+                },
+                "children": [
+                  {
+                    "choose": [
+                      {
+                        "part": {
+                          "role": "cap",
+                          "blocks": [
+                            {"right": -1, "out": -2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                            {"right": 1, "out": -2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                            {"right": -2, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                            {"right": 2, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                            {"role": "stalk"},
+                            {"right": -2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                            {"right": 2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                            {"right": -1, "out": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                            {"right": 1, "out": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                            {"right": -1, "up": 1, "out": -2},
+                            {"up": 1, "out": -2},
+                            {"right": 1, "up": 1, "out": -2},
+                            {"right": -2, "up": 1, "out": -1},
+                            {"right": -1, "up": 1, "out": -1},
+                            {"up": 1, "out": -1},
+                            {"right": 1, "up": 1, "out": -1},
+                            {"right": 2, "up": 1, "out": -1},
+                            {"right": -2, "up": 1},
+                            {"right": -1, "up": 1},
+                            {"up": 1},
+                            {"right": 1, "up": 1},
+                            {"right": 2, "up": 1},
+                            {"right": -2, "up": 1, "out": 1},
+                            {"right": -1, "up": 1, "out": 1},
+                            {"up": 1, "out": 1},
+                            {"right": 1, "up": 1, "out": 1},
+                            {"right": 2, "up": 1, "out": 1},
+                            {"right": -1, "up": 1, "out": 2},
+                            {"up": 1, "out": 2},
+                            {"right": 1, "up": 1, "out": 2},
+                            {"right": -1, "up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"right": 1, "up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"right": -2, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"right": -1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                            {"up": 2, "out": -1, "role": "top"},
+                            {"right": 1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                            {"right": 2, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"right": -2, "up": 2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"right": -1, "up": 2, "role": "top"},
+                            {"up": 2, "role": "top"},
+                            {"right": 1, "up": 2, "role": "top"},
+                            {"right": 2, "up": 2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"right": -2, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                            {"up": 2, "out": 1, "role": "top"},
+                            {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                            {"right": 2, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"right": -1, "up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"right": 1, "up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"up": 3, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"right": -1, "up": 3, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"up": 3, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                            {"right": 1, "up": 3, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"up": 3, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}}
+                          ]
+                        }
+                      },
+                      {
+                        "part": {
+                          "role": "cap",
+                          "blocks": [
+                            {"right": -1, "up": -1, "out": -2, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=down]"}},
+                            {"right": -2, "up": -1, "out": 1, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=down]"}},
+                            {"right": 1, "up": -1, "out": 2, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=down]"}},
+                            {"right": -1, "out": -2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=down]"}},
+                            {"right": 1, "out": -2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                            {"right": -2, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                            {"right": 2, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                            {"role": "stalk"},
+                            {"right": -2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=down]"}},
+                            {"right": 2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                            {"right": -1, "out": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                            {"right": 1, "out": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=down]"}},
+                            {"right": -1, "up": 1, "out": -2},
+                            {"up": 1, "out": -2},
+                            {"right": 1, "up": 1, "out": -2},
+                            {"right": -2, "up": 1, "out": -1},
+                            {"right": -1, "up": 1, "out": -1},
+                            {"up": 1, "out": -1},
+                            {"right": 1, "up": 1, "out": -1},
+                            {"right": 2, "up": 1, "out": -1},
+                            {"right": -2, "up": 1},
+                            {"right": -1, "up": 1},
+                            {"up": 1},
+                            {"right": 1, "up": 1},
+                            {"right": 2, "up": 1},
+                            {"right": -2, "up": 1, "out": 1},
+                            {"right": -1, "up": 1, "out": 1},
+                            {"up": 1, "out": 1},
+                            {"right": 1, "up": 1, "out": 1},
+                            {"right": 2, "up": 1, "out": 1},
+                            {"right": -1, "up": 1, "out": 2},
+                            {"up": 1, "out": 2},
+                            {"right": 1, "up": 1, "out": 2},
+                            {"right": -1, "up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"right": 1, "up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"right": -2, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"right": -1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                            {"up": 2, "out": -1, "role": "top"},
+                            {"right": 1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                            {"right": 2, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"right": -2, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"right": -1, "up": 2, "role": "top"},
+                            {"up": 2, "role": "top"},
+                            {"right": 1, "up": 2, "role": "top"},
+                            {"right": 2, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"right": -2, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                            {"up": 2, "out": 1, "role": "top"},
+                            {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                            {"right": 2, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"right": -1, "up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"right": 1, "up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"up": 3, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"right": -1, "up": 3, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"up": 3, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                            {"right": 1, "up": 3, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                            {"up": 3, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}}
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "cluster": {
+                  "layout": "RING",
+                  "count": [1, 2],
+                  "radius": 3,
+                  "part": {
+                    "role": "stalk",
+                    "stem": {
+                      "length": [2, 3],
+                      "radius": 0.5,
+                      "lean": 0
+                    },
+                    "children": [
+                      {
+                        "choose": [
+                          {
+                            "part": {
+                              "role": "cap",
+                              "blocks": [
+                                {"right": -1, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": 1, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"role": "stalk"},
+                                {"right": -1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": 1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": -1, "up": 1, "out": -1},
+                                {"up": 1, "out": -1},
+                                {"right": 1, "up": 1, "out": -1},
+                                {"right": -1, "up": 1},
+                                {"up": 1},
+                                {"right": 1, "up": 1},
+                                {"right": -1, "up": 1, "out": 1},
+                                {"up": 1, "out": 1},
+                                {"right": 1, "up": 1, "out": 1},
+                                {"right": -1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": 1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"right": -1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 2, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"right": 1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}}
+                              ]
+                            }
+                          },
+                          {
+                            "part": {
+                              "role": "cap",
+                              "blocks": [
+                                {"out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"role": "stalk"},
+                                {"out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"up": 1, "out": -1},
+                                {"right": -1, "up": 1},
+                                {"up": 1},
+                                {"right": 1, "up": 1},
+                                {"up": 1, "out": 1},
+                                {"up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 2, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"right": 1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}}
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "role": "stalk",
+                "stem": {
+                  "length": [5, 7],
+                  "radius": 0.5,
+                  "lean": 0
+                },
+                "children": [
+                  {
+                    "role": "cap",
+                    "blocks": [
+                      {"right": -1, "out": -3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                      {"right": 1, "out": -3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                      {"right": -3, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                      {"right": 3, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                      {"right": -3, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                      {"right": 3, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                      {"right": -1, "out": 3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                      {"right": 1, "out": 3, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                      {"right": -1, "up": 1, "out": -3},
+                      {"up": 1, "out": -3},
+                      {"right": 1, "up": 1, "out": -3},
+                      {"right": -2, "up": 1, "out": -2},
+                      {"right": -1, "up": 1, "out": -2},
+                      {"up": 1, "out": -2},
+                      {"right": 1, "up": 1, "out": -2},
+                      {"right": 2, "up": 1, "out": -2},
+                      {"right": -3, "up": 1, "out": -1},
+                      {"right": -2, "up": 1, "out": -1},
+                      {"right": -1, "up": 1, "out": -1},
+                      {"up": 1, "out": -1},
+                      {"right": 1, "up": 1, "out": -1},
+                      {"right": 2, "up": 1, "out": -1},
+                      {"right": 3, "up": 1, "out": -1},
+                      {"right": -3, "up": 1},
+                      {"right": -2, "up": 1},
+                      {"right": -1, "up": 1},
+                      {"up": 1},
+                      {"right": 1, "up": 1},
+                      {"right": 2, "up": 1},
+                      {"right": 3, "up": 1},
+                      {"right": -3, "up": 1, "out": 1},
+                      {"right": -2, "up": 1, "out": 1},
+                      {"right": -1, "up": 1, "out": 1},
+                      {"up": 1, "out": 1},
+                      {"right": 1, "up": 1, "out": 1},
+                      {"right": 2, "up": 1, "out": 1},
+                      {"right": 3, "up": 1, "out": 1},
+                      {"right": -2, "up": 1, "out": 2},
+                      {"right": -1, "up": 1, "out": 2},
+                      {"up": 1, "out": 2},
+                      {"right": 1, "up": 1, "out": 2},
+                      {"right": 2, "up": 1, "out": 2},
+                      {"right": -1, "up": 1, "out": 3},
+                      {"up": 1, "out": 3},
+                      {"right": 1, "up": 1, "out": 3},
+                      {"right": -1, "up": 2, "out": -3, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"up": 2, "out": -3, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": 1, "up": 2, "out": -3, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"right": -2, "up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": -1, "up": 2, "out": -2, "role": "top"},
+                      {"up": 2, "out": -2, "role": "top"},
+                      {"right": 1, "up": 2, "out": -2, "role": "top"},
+                      {"right": 2, "up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": -3, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"right": -2, "up": 2, "out": -1, "role": "top"},
+                      {"right": -1, "up": 2, "out": -1, "role": "top"},
+                      {"up": 2, "out": -1, "role": "top"},
+                      {"right": 1, "up": 2, "out": -1, "role": "top"},
+                      {"right": 2, "up": 2, "out": -1, "role": "top"},
+                      {"right": 3, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"right": -3, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": -2, "up": 2, "role": "top"},
+                      {"right": -1, "up": 2, "role": "top"},
+                      {"up": 2, "role": "top"},
+                      {"right": 1, "up": 2, "role": "top"},
+                      {"right": 2, "up": 2, "role": "top"},
+                      {"right": 3, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": -3, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"right": -2, "up": 2, "out": 1, "role": "top"},
+                      {"right": -1, "up": 2, "out": 1, "role": "top"},
+                      {"up": 2, "out": 1, "role": "top"},
+                      {"right": 1, "up": 2, "out": 1, "role": "top"},
+                      {"right": 2, "up": 2, "out": 1, "role": "top"},
+                      {"right": 3, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"right": -2, "up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": -1, "up": 2, "out": 2, "role": "top"},
+                      {"up": 2, "out": 2, "role": "top"},
+                      {"right": 1, "up": 2, "out": 2, "role": "top"},
+                      {"right": 2, "up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": -1, "up": 2, "out": 3, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"up": 2, "out": 3, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": 1, "up": 2, "out": 3, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"right": -1, "up": 3, "out": -2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"up": 3, "out": -2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": 1, "up": 3, "out": -2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"right": -2, "up": 3, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"right": -1, "up": 3, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"up": 3, "out": -1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                      {"right": 1, "up": 3, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": 2, "up": 3, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"right": -2, "up": 3, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": -1, "up": 3, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                      {"up": 3, "role": "top"},
+                      {"right": 1, "up": 3, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                      {"right": 2, "up": 3, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": -2, "up": 3, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"right": -1, "up": 3, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"up": 3, "out": 1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                      {"right": 1, "up": 3, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": 2, "up": 3, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"right": -1, "up": 3, "out": 2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"up": 3, "out": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": 1, "up": 3, "out": 2, "fixture": {"block": "minecraft:snow[layers=2]"}}
+                    ]
+                  }
+                ]
+              },
+              {
+                "cluster": {
+                  "layout": "RING",
+                  "count": [1, 2],
+                  "radius": 3,
+                  "part": {
+                    "role": "stalk",
+                    "stem": {
+                      "length": [2, 3],
+                      "radius": 0.5,
+                      "lean": 0
+                    },
+                    "children": [
+                      {
+                        "choose": [
+                          {
+                            "part": {
+                              "role": "cap",
+                              "blocks": [
+                                {"right": -1, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": 1, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"role": "stalk"},
+                                {"right": -1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": 1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": -1, "up": 1, "out": -1},
+                                {"up": 1, "out": -1},
+                                {"right": 1, "up": 1, "out": -1},
+                                {"right": -1, "up": 1},
+                                {"up": 1},
+                                {"right": 1, "up": 1},
+                                {"right": -1, "up": 1, "out": 1},
+                                {"up": 1, "out": 1},
+                                {"right": 1, "up": 1, "out": 1},
+                                {"right": -1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": 1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"right": -1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 2, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"right": 1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}}
+                              ]
+                            }
+                          },
+                          {
+                            "part": {
+                              "role": "cap",
+                              "blocks": [
+                                {"out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"role": "stalk"},
+                                {"out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"up": 1, "out": -1},
+                                {"right": -1, "up": 1},
+                                {"up": 1},
+                                {"right": 1, "up": 1},
+                                {"up": 1, "out": 1},
+                                {"up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 2, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"right": 1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}}
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "role": "stalk",
+                "stem": {
+                  "length": [4, 5],
+                  "radius": 0.5,
+                  "lean": 0
+                },
+                "children": [
+                  {
+                    "role": "cap",
+                    "blocks": [
+                      {"right": -1, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                      {"right": 1, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                      {"role": "stalk"},
+                      {"right": -1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                      {"right": 1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                      {"right": -1, "up": 1, "out": -1},
+                      {"up": 1, "out": -1},
+                      {"right": 1, "up": 1, "out": -1},
+                      {"right": -1, "up": 1},
+                      {"up": 1},
+                      {"right": 1, "up": 1},
+                      {"right": -1, "up": 1, "out": 1},
+                      {"up": 1, "out": 1},
+                      {"right": 1, "up": 1, "out": 1},
+                      {"right": -1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": 1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"right": -1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"up": 2, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                      {"right": 1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                      {"up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                      {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}}
+                    ]
+                  }
+                ]
+              },
+              {
+                "cluster": {
+                  "layout": "RING",
+                  "count": [2, 3],
+                  "radius": 3,
+                  "part": {
+                    "role": "stalk",
+                    "stem": {
+                      "length": [2, 3],
+                      "radius": 0.5,
+                      "lean": 0
+                    },
+                    "children": [
+                      {
+                        "choose": [
+                          {
+                            "part": {
+                              "role": "cap",
+                              "blocks": [
+                                {"right": -1, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": 1, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"role": "stalk"},
+                                {"right": -1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": 1, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": -1, "up": 1, "out": -1},
+                                {"up": 1, "out": -1},
+                                {"right": 1, "up": 1, "out": -1},
+                                {"right": -1, "up": 1},
+                                {"up": 1},
+                                {"right": 1, "up": 1},
+                                {"right": -1, "up": 1, "out": 1},
+                                {"up": 1, "out": 1},
+                                {"right": 1, "up": 1, "out": 1},
+                                {"right": -1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": 1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"right": -1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 2, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"right": 1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}}
+                              ]
+                            }
+                          },
+                          {
+                            "part": {
+                              "role": "cap",
+                              "blocks": [
+                                {"out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"role": "stalk"},
+                                {"out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"up": 1, "out": -1},
+                                {"right": -1, "up": 1},
+                                {"up": 1},
+                                {"right": 1, "up": 1},
+                                {"up": 1, "out": 1},
+                                {"up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 2, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"right": 1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}}
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "role": "stalk",
+                "stem": {
+                  "length": 2,
+                  "radius": 0.5,
+                  "lean": 0
+                },
+                "children": [
+                  {
+                    "role": "stalk",
+                    "offset": {
+                      "x": 1
+                    },
+                    "stem": {
+                      "length": [2, 3],
+                      "radius": 0.5,
+                      "lean": 0
+                    },
+                    "children": [
+                      {
+                        "choose": [
+                          {
+                            "part": {
+                              "role": "cap",
+                              "blocks": [
+                                {"right": -1, "out": -2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": 1, "out": -2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": -2, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": 2, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"role": "stalk"},
+                                {"right": -2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": 2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": -1, "out": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": 1, "out": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": -1, "up": 1, "out": -2},
+                                {"up": 1, "out": -2},
+                                {"right": 1, "up": 1, "out": -2},
+                                {"right": -2, "up": 1, "out": -1},
+                                {"right": -1, "up": 1, "out": -1},
+                                {"up": 1, "out": -1},
+                                {"right": 1, "up": 1, "out": -1},
+                                {"right": 2, "up": 1, "out": -1},
+                                {"right": -2, "up": 1},
+                                {"right": -1, "up": 1},
+                                {"up": 1},
+                                {"right": 1, "up": 1},
+                                {"right": 2, "up": 1},
+                                {"right": -2, "up": 1, "out": 1},
+                                {"right": -1, "up": 1, "out": 1},
+                                {"up": 1, "out": 1},
+                                {"right": 1, "up": 1, "out": 1},
+                                {"right": 2, "up": 1, "out": 1},
+                                {"right": -1, "up": 1, "out": 2},
+                                {"up": 1, "out": 2},
+                                {"right": 1, "up": 1, "out": 2},
+                                {"right": -1, "up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": 1, "up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"right": -2, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"up": 2, "out": -1, "role": "top"},
+                                {"right": 1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"right": 2, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -2, "up": 2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"right": -1, "up": 2, "role": "top"},
+                                {"up": 2, "role": "top"},
+                                {"right": 1, "up": 2, "role": "top"},
+                                {"right": 2, "up": 2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"right": -2, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"up": 2, "out": 1, "role": "top"},
+                                {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"right": 2, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -1, "up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": 1, "up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"up": 3, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -1, "up": 3, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 3, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"right": 1, "up": 3, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 3, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}}
+                              ]
+                            }
+                          },
+                          {
+                            "part": {
+                              "role": "cap",
+                              "blocks": [
+                                {"right": -1, "up": -1, "out": -2, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=down]"}},
+                                {"right": -2, "up": -1, "out": 1, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=down]"}},
+                                {"right": 1, "up": -1, "out": 2, "fixture": {"block": "minecraft:icicle[thickness=tip,vertical_direction=down]"}},
+                                {"right": -1, "out": -2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=down]"}},
+                                {"right": 1, "out": -2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": -2, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": 2, "out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"role": "stalk"},
+                                {"right": -2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=down]"}},
+                                {"right": 2, "out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": -1, "out": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                                {"right": 1, "out": 2, "fixture": {"block": "minecraft:icicle[attached=true,thickness=frustum,vertical_direction=down]"}},
+                                {"right": -1, "up": 1, "out": -2},
+                                {"up": 1, "out": -2},
+                                {"right": 1, "up": 1, "out": -2},
+                                {"right": -2, "up": 1, "out": -1},
+                                {"right": -1, "up": 1, "out": -1},
+                                {"up": 1, "out": -1},
+                                {"right": 1, "up": 1, "out": -1},
+                                {"right": 2, "up": 1, "out": -1},
+                                {"right": -2, "up": 1},
+                                {"right": -1, "up": 1},
+                                {"up": 1},
+                                {"right": 1, "up": 1},
+                                {"right": 2, "up": 1},
+                                {"right": -2, "up": 1, "out": 1},
+                                {"right": -1, "up": 1, "out": 1},
+                                {"up": 1, "out": 1},
+                                {"right": 1, "up": 1, "out": 1},
+                                {"right": 2, "up": 1, "out": 1},
+                                {"right": -1, "up": 1, "out": 2},
+                                {"up": 1, "out": 2},
+                                {"right": 1, "up": 1, "out": 2},
+                                {"right": -1, "up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"right": 1, "up": 2, "out": -2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -2, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"right": -1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"up": 2, "out": -1, "role": "top"},
+                                {"right": 1, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"right": 2, "up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"right": -2, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -1, "up": 2, "role": "top"},
+                                {"up": 2, "role": "top"},
+                                {"right": 1, "up": 2, "role": "top"},
+                                {"right": 2, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": -2, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"up": 2, "out": 1, "role": "top"},
+                                {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                                {"right": 2, "up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"right": -1, "up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"right": 1, "up": 2, "out": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"up": 3, "out": -1, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"right": -1, "up": 3, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"up": 3, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                                {"right": 1, "up": 3, "fixture": {"block": "minecraft:snow[layers=2]"}},
+                                {"up": 3, "out": 1, "fixture": {"block": "minecraft:snow[layers=2]"}}
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "cluster": {
+                  "layout": "RING",
+                  "count": [0, 2],
+                  "radius": 3,
+                  "part": {
+                    "role": "stalk",
+                    "stem": {
+                      "length": 2,
+                      "radius": 0.5,
+                      "lean": 0
+                    },
+                    "children": [
+                      {
+                        "role": "cap",
+                        "blocks": [
+                          {"out": -1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                          {"role": "stalk"},
+                          {"out": 1, "fixture": {"block": "minecraft:icicle[attached=true,thickness=tip,vertical_direction=down]"}},
+                          {"up": 1, "out": -1},
+                          {"right": -1, "up": 1},
+                          {"up": 1},
+                          {"right": 1, "up": 1},
+                          {"up": 1, "out": 1},
+                          {"up": 2, "out": -1, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                          {"right": -1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                          {"up": 2, "fixture": {"block": "minecraft:snow[layers=6]"}},
+                          {"right": 1, "up": 2, "fixture": {"block": "minecraft:snow[layers=4]"}},
+                          {"up": 2, "out": 1, "fixture": {"block": "minecraft:snow[layers=4]"}}
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
             ]
           }
         }

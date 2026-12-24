@@ -1,0 +1,224 @@
+{
+  "variants": 8,
+  "seed": 9119,
+  "materials": [
+    {
+      "role": "wall",
+      "block": "minecraft:stone_bricks",
+      "rules": [
+        {
+          "block": "minecraft:mossy_stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": [
+            [0, 0.7],
+            [0.3, 0.45],
+            [0.6, 0]
+          ]
+        },
+        {
+          "block": "minecraft:cracked_stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.22
+        },
+        {
+          "block": "minecraft:cobblestone",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.28
+        }
+      ]
+    },
+    {
+      "role": "upper",
+      "block": "minecraft:cobblestone",
+      "rules": [
+        {
+          "block": "minecraft:stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.35
+        }
+      ]
+    },
+    {
+      "role": "gable",
+      "block": "minecraft:cobblestone",
+      "rules": [
+        {
+          "block": "minecraft:stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:cobblestone",
+      "rules": [
+        {
+          "block": "minecraft:mossy_cobblestone",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.55
+        }
+      ]
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:stone_bricks",
+      "rules": [
+        {
+          "block": "minecraft:cracked_stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.25
+        }
+      ]
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:spruce_log"
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:spruce_planks",
+      "rules": [
+        {
+          "block": "minecraft:coarse_dirt",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.45,
+          "height": {
+            "from": 0,
+            "to": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "role": "chimney",
+      "block": "minecraft:cobblestone",
+      "rules": [
+        {
+          "block": "minecraft:stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.25
+        }
+      ]
+    },
+    {
+      "role": "water",
+      "block": "minecraft:water"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/buildings/ruin-colonnade"
+  ],
+  "wear": {
+    "decay": [0.1, 0.35],
+    "keep": [
+      "foundation",
+      "water"
+    ],
+    "rubble": 0.45,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.55,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim"
+        ],
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.6,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.05,
+        "block": "minecraft:cobweb",
+        "on": [
+          "floor"
+        ],
+        "max": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.03,
+        "block": "minecraft:bone_block",
+        "on": [
+          "floor"
+        ],
+        "max": 2,
+        "marker": "buildings/undead",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.004,
+        "block": "minecraft:spawner",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "spawner": "minecraft:zombie",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.006,
+        "block": "minecraft:chest",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "loot": [
+          "buildings/ruin"
+        ],
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      }
+    ]
+  }
+}

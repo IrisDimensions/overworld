@@ -1,0 +1,840 @@
+{
+  "variants": 16,
+  "seed": 7114,
+  "materials": [
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:cracked_stone_bricks",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "slab",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_brick_slab"
+          },
+          {
+            "block": "minecraft:andesite_slab"
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:chiseled_stone_bricks"
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_brick_wall"
+          },
+          {
+            "block": "minecraft:cobblestone_wall"
+          }
+        ]
+      }
+    }
+  ],
+  "params": [
+    {
+      "name": "long",
+      "whole": true,
+      "value": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "wide",
+      "whole": true,
+      "value": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "plinth",
+      "whole": true,
+      "value": [
+        0,
+        1
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "rubble": 0.3
+  },
+  "parts": [
+    {
+      "when": {
+        "param": "wide",
+        "min": 1,
+        "max": 1
+      },
+      "children": [
+        {
+          "role": "trim",
+          "when": {
+            "param": "plinth",
+            "min": 1
+          },
+          "offset": {
+            "y": -1
+          },
+          "box": {
+            "width": 3,
+            "height": 1,
+            "depth": {
+              "param": "long",
+              "times": -1,
+              "plus": 6
+            }
+          }
+        },
+        {
+          "choose": [
+            {
+              "weight": 5,
+              "part": {
+                "role": "stone",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": {
+                    "param": "long"
+                  }
+                }
+              }
+            },
+            {
+              "part": {
+                "role": "trim",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": {
+                    "param": "long"
+                  }
+                }
+              }
+            },
+            {
+              "part": {
+                "children": [
+                  {
+                    "role": "wall",
+                    "blocks": [
+                      {
+                        "out": -1
+                      }
+                    ]
+                  },
+                  {
+                    "offset": {
+                      "z": {
+                        "param": "long",
+                        "times": 1,
+                        "plus": -2
+                      }
+                    },
+                    "children": [
+                      {
+                        "role": "wall",
+                        "blocks": [
+                          {}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "choose": [
+            {
+              "weight": 4,
+              "part": {
+                "role": "slab",
+                "offset": {
+                  "y": 1
+                },
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": {
+                    "param": "long"
+                  }
+                }
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "slab",
+                "offset": {
+                  "y": 1
+                },
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": {
+                    "param": "long"
+                  }
+                },
+                "density": 0.6
+              }
+            },
+            {
+              "part": {
+                "role": "trim",
+                "offset": {
+                  "y": 1
+                },
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": {
+                    "param": "long"
+                  }
+                }
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "children": [
+                  {
+                    "role": "slab",
+                    "offset": {
+                      "y": 1
+                    },
+                    "box": {
+                      "width": 1,
+                      "height": 1,
+                      "depth": {
+                        "param": "long"
+                      }
+                    }
+                  },
+                  {
+                    "role": "slab",
+                    "mode": "CARVE",
+                    "blocks": [
+                      {
+                        "up": 1,
+                        "out": -1
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "part": {}
+            }
+          ]
+        },
+        {
+          "chance": 0.4,
+          "choose": [
+            {
+              "weight": 2,
+              "part": {
+                "role": "pillar",
+                "offset": {
+                  "y": 1,
+                  "z": -1
+                },
+                "stem": {
+                  "length": 1,
+                  "section": "SQUARE"
+                }
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "pillar",
+                "when": {
+                  "param": "plinth",
+                  "max": 0
+                },
+                "offset": {
+                  "y": 1,
+                  "z": -1
+                },
+                "stem": {
+                  "length": 2,
+                  "section": "SQUARE"
+                }
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "stone",
+                "offset": {
+                  "y": 1,
+                  "z": -1
+                },
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chance": 0.35,
+          "offset": {
+            "x": -1,
+            "z": -1
+          },
+          "choose": [
+            {
+              "weight": 2,
+              "part": {
+                "role": "stone",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:candle[candles=2,lit=false]"
+                    }
+                  }
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "stone",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:potted_azure_bluet"
+                    }
+                  }
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "slab",
+                "blocks": [
+                  {}
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "part": {
+                "role": "wall",
+                "blocks": [
+                  {}
+                ],
+                "mode": "FILL"
+              }
+            }
+          ]
+        },
+        {
+          "chance": 0.35,
+          "offset": {
+            "x": 1
+          },
+          "choose": [
+            {
+              "weight": 2,
+              "part": {
+                "role": "stone",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:candle[candles=2,lit=false]"
+                    }
+                  }
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "stone",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:potted_azure_bluet"
+                    }
+                  }
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "slab",
+                "blocks": [
+                  {}
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "part": {
+                "role": "wall",
+                "blocks": [
+                  {}
+                ],
+                "mode": "FILL"
+              }
+            }
+          ]
+        },
+        {
+          "chance": 0.35,
+          "offset": {
+            "x": -1
+          },
+          "choose": [
+            {
+              "weight": 2,
+              "part": {
+                "role": "stone",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:candle[candles=2,lit=false]"
+                    }
+                  }
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "stone",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:potted_azure_bluet"
+                    }
+                  }
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "slab",
+                "blocks": [
+                  {}
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "part": {
+                "role": "wall",
+                "blocks": [
+                  {}
+                ],
+                "mode": "FILL"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "wide",
+        "min": 2,
+        "max": 2
+      },
+      "children": [
+        {
+          "role": "trim",
+          "when": {
+            "param": "plinth",
+            "min": 1
+          },
+          "offset": {
+            "y": -1
+          },
+          "box": {
+            "width": 2,
+            "height": 1,
+            "depth": {
+              "param": "long",
+              "times": -1,
+              "plus": 6
+            }
+          }
+        },
+        {
+          "choose": [
+            {
+              "weight": 5,
+              "part": {
+                "role": "stone",
+                "box": {
+                  "width": 2,
+                  "height": 1,
+                  "depth": {
+                    "param": "long"
+                  }
+                }
+              }
+            },
+            {
+              "part": {
+                "role": "trim",
+                "box": {
+                  "width": 2,
+                  "height": 1,
+                  "depth": {
+                    "param": "long"
+                  }
+                }
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "children": [
+                  {
+                    "role": "wall",
+                    "blocks": [
+                      {
+                        "right": -1,
+                        "out": -1
+                      },
+                      {
+                        "out": -1
+                      }
+                    ]
+                  },
+                  {
+                    "offset": {
+                      "z": {
+                        "param": "long",
+                        "times": 1,
+                        "plus": -2
+                      }
+                    },
+                    "children": [
+                      {
+                        "role": "wall",
+                        "blocks": [
+                          {
+                            "right": -1
+                          },
+                          {}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "choose": [
+            {
+              "weight": 4,
+              "part": {
+                "role": "slab",
+                "offset": {
+                  "y": 1
+                },
+                "box": {
+                  "width": 2,
+                  "height": 1,
+                  "depth": {
+                    "param": "long"
+                  }
+                }
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "slab",
+                "offset": {
+                  "y": 1
+                },
+                "box": {
+                  "width": 2,
+                  "height": 1,
+                  "depth": {
+                    "param": "long"
+                  }
+                },
+                "density": 0.6
+              }
+            },
+            {
+              "part": {
+                "role": "trim",
+                "offset": {
+                  "y": 1
+                },
+                "box": {
+                  "width": 2,
+                  "height": 1,
+                  "depth": {
+                    "param": "long"
+                  }
+                }
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "children": [
+                  {
+                    "role": "slab",
+                    "offset": {
+                      "y": 1
+                    },
+                    "box": {
+                      "width": 2,
+                      "height": 1,
+                      "depth": {
+                        "param": "long"
+                      }
+                    }
+                  },
+                  {
+                    "role": "slab",
+                    "mode": "CARVE",
+                    "blocks": [
+                      {
+                        "right": -1,
+                        "up": 1,
+                        "out": -1
+                      },
+                      {
+                        "up": 1,
+                        "out": -1
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "part": {}
+            }
+          ]
+        },
+        {
+          "chance": 0.4,
+          "choose": [
+            {
+              "weight": 2,
+              "part": {
+                "role": "pillar",
+                "offset": {
+                  "y": 1,
+                  "z": -1
+                },
+                "stem": {
+                  "length": 1,
+                  "section": "SQUARE"
+                }
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "pillar",
+                "when": {
+                  "param": "plinth",
+                  "max": 0
+                },
+                "offset": {
+                  "y": 1,
+                  "z": -1
+                },
+                "stem": {
+                  "length": 2,
+                  "section": "SQUARE"
+                }
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "stone",
+                "offset": {
+                  "y": 1,
+                  "z": -1
+                },
+                "box": {
+                  "width": 2,
+                  "height": 1,
+                  "depth": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chance": 0.35,
+          "offset": {
+            "x": -1,
+            "z": -2
+          },
+          "choose": [
+            {
+              "weight": 2,
+              "part": {
+                "role": "stone",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:candle[candles=2,lit=false]"
+                    }
+                  }
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "stone",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:potted_azure_bluet"
+                    }
+                  }
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "slab",
+                "blocks": [
+                  {}
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "part": {
+                "role": "wall",
+                "blocks": [
+                  {}
+                ],
+                "mode": "FILL"
+              }
+            }
+          ]
+        },
+        {
+          "chance": 0.35,
+          "offset": {
+            "z": -2
+          },
+          "choose": [
+            {
+              "weight": 2,
+              "part": {
+                "role": "stone",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:candle[candles=2,lit=false]"
+                    }
+                  }
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "stone",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:potted_azure_bluet"
+                    }
+                  }
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "slab",
+                "blocks": [
+                  {}
+                ],
+                "mode": "FILL"
+              }
+            },
+            {
+              "part": {
+                "role": "wall",
+                "blocks": [
+                  {}
+                ],
+                "mode": "FILL"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

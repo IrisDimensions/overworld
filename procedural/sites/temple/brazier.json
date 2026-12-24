@@ -1,0 +1,377 @@
+{
+  "variants": 10,
+  "seed": 7141,
+  "materials": [
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:cracked_stone_bricks",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "role": "slab",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_brick_slab"
+          },
+          {
+            "block": "minecraft:andesite_slab"
+          }
+        ]
+      }
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:chiseled_stone_bricks"
+    },
+    {
+      "role": "fire",
+      "block": "minecraft:campfire[lit=true]"
+    }
+  ],
+  "params": [
+    {
+      "name": "tall",
+      "whole": true,
+      "value": [
+        0,
+        1
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "rubble": 0.3
+  },
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "role": "stone",
+            "box": {
+              "width": 3,
+              "height": 1,
+              "depth": 3
+            }
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "role": "slab",
+                "box": {
+                  "width": 3,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "role": "trim",
+                "blocks": [
+                  {}
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "role": "trim",
+                "stem": {
+                  "length": 1,
+                  "section": "SQUARE"
+                }
+              },
+              {
+                "role": "slab",
+                "chance": 0.8,
+                "blocks": [
+                  {
+                    "right": 1
+                  }
+                ]
+              },
+              {
+                "role": "slab",
+                "chance": 0.8,
+                "blocks": [
+                  {
+                    "right": -1
+                  }
+                ]
+              },
+              {
+                "role": "slab",
+                "chance": 0.8,
+                "blocks": [
+                  {
+                    "out": 1
+                  }
+                ]
+              },
+              {
+                "role": "slab",
+                "chance": 0.8,
+                "blocks": [
+                  {
+                    "out": -1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "trim",
+            "stem": {
+              "length": 1,
+              "section": "SQUARE"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "tall",
+        "min": 1
+      },
+      "children": [
+        {
+          "role": "pillar",
+          "offset": {
+            "y": 1
+          },
+          "stem": {
+            "length": 1,
+            "section": "SQUARE"
+          }
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "part": {}
+        },
+        {
+          "weight": 2,
+          "part": {
+            "when": {
+              "param": "tall",
+              "min": 1
+            },
+            "offset": {
+              "y": 1
+            },
+            "children": [
+              {
+                "role": "slab",
+                "chance": 0.75,
+                "blocks": [
+                  {
+                    "right": 1
+                  }
+                ]
+              },
+              {
+                "role": "slab",
+                "chance": 0.75,
+                "blocks": [
+                  {
+                    "right": -1
+                  }
+                ]
+              },
+              {
+                "role": "slab",
+                "chance": 0.75,
+                "blocks": [
+                  {
+                    "out": 1
+                  }
+                ]
+              },
+              {
+                "role": "slab",
+                "chance": 0.75,
+                "blocks": [
+                  {
+                    "out": -1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "role": "trim",
+                "chance": 0.5,
+                "mode": "FILL",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": -1
+                  }
+                ]
+              },
+              {
+                "role": "trim",
+                "chance": 0.5,
+                "mode": "FILL",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": 1
+                  }
+                ]
+              },
+              {
+                "role": "trim",
+                "chance": 0.5,
+                "mode": "FILL",
+                "blocks": [
+                  {
+                    "right": 1,
+                    "out": -1
+                  }
+                ]
+              },
+              {
+                "role": "trim",
+                "chance": 0.5,
+                "mode": "FILL",
+                "blocks": [
+                  {
+                    "right": 1,
+                    "out": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "role": "pillar",
+                "chance": 0.6,
+                "offset": {
+                  "x": -1,
+                  "z": -1
+                },
+                "stem": {
+                  "length": [
+                    1,
+                    2
+                  ],
+                  "section": "SQUARE"
+                }
+              },
+              {
+                "role": "pillar",
+                "chance": 0.6,
+                "offset": {
+                  "x": -1,
+                  "z": 1
+                },
+                "stem": {
+                  "length": [
+                    1,
+                    2
+                  ],
+                  "section": "SQUARE"
+                }
+              },
+              {
+                "role": "pillar",
+                "chance": 0.6,
+                "offset": {
+                  "x": 1,
+                  "z": -1
+                },
+                "stem": {
+                  "length": [
+                    1,
+                    2
+                  ],
+                  "section": "SQUARE"
+                }
+              },
+              {
+                "role": "pillar",
+                "chance": 0.6,
+                "offset": {
+                  "x": 1,
+                  "z": 1
+                },
+                "stem": {
+                  "length": [
+                    1,
+                    2
+                  ],
+                  "section": "SQUARE"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "y": {
+          "param": "tall",
+          "times": 1,
+          "plus": 1
+        }
+      },
+      "children": [
+        {
+          "role": "fire",
+          "blocks": [
+            {}
+          ]
+        }
+      ]
+    }
+  ]
+}

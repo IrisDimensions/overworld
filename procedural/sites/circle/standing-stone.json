@@ -1,0 +1,273 @@
+{
+  "variants": 16,
+  "seed": 7101,
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:tuff",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:mossy_cobblestone",
+          "chance": [
+            [
+              0,
+              0.5
+            ],
+            [
+              0.5,
+              0.1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "ANY"
+        }
+      ]
+    }
+  ],
+  "params": [
+    {
+      "name": "height",
+      "value": [
+        6,
+        10
+      ]
+    },
+    {
+      "name": "girth",
+      "value": [
+        1.6,
+        2.3
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "rubble": 0.25
+  },
+  "sink": 0.15,
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 5,
+          "part": {
+            "role": "rock",
+            "blob": {
+              "radius": {
+                "param": "girth"
+              },
+              "height": {
+                "param": "height"
+              },
+              "depth": 1,
+              "section": "SQUARE",
+              "profile": [
+                [
+                  0,
+                  1.05
+                ],
+                [
+                  0.6,
+                  0.95
+                ],
+                [
+                  0.85,
+                  0.8
+                ],
+                [
+                  1,
+                  0.45
+                ]
+              ],
+              "jitter": 0.08,
+              "stretchZ": 0.75
+            }
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "role": "rock",
+            "blob": {
+              "radius": {
+                "param": "girth"
+              },
+              "height": {
+                "param": "height"
+              },
+              "depth": 1,
+              "section": "SQUARE",
+              "profile": [
+                [
+                  0,
+                  0.9
+                ],
+                [
+                  0.5,
+                  1.1
+                ],
+                [
+                  0.8,
+                  1
+                ],
+                [
+                  1,
+                  0.7
+                ]
+              ],
+              "jitter": 0.08,
+              "stretchZ": 0.7
+            }
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "role": "rock",
+            "stem": {
+              "length": {
+                "param": "height"
+              },
+              "radius": {
+                "param": "girth",
+                "times": 0.9
+              },
+              "section": "SQUARE",
+              "lean": [
+                6,
+                14
+              ],
+              "taper": [
+                [
+                  0,
+                  1.1
+                ],
+                [
+                  0.7,
+                  0.9
+                ],
+                [
+                  1,
+                  0.5
+                ]
+              ],
+              "jitter": 0.08
+            }
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "role": "rock",
+                "blob": {
+                  "radius": {
+                    "param": "girth",
+                    "times": 1.15
+                  },
+                  "height": {
+                    "param": "height"
+                  },
+                  "depth": 1,
+                  "section": "SQUARE",
+                  "profile": [
+                    [
+                      0,
+                      1.05
+                    ],
+                    [
+                      0.6,
+                      0.95
+                    ],
+                    [
+                      0.85,
+                      0.8
+                    ],
+                    [
+                      1,
+                      0.45
+                    ]
+                  ],
+                  "jitter": 0.08,
+                  "stretchZ": 0.7
+                }
+              },
+              {
+                "role": "rock",
+                "mode": "CARVE",
+                "offset": {
+                  "y": {
+                    "param": "height",
+                    "times": 0.6
+                  }
+                },
+                "blob": {
+                  "radius": 0.7,
+                  "height": 1.2,
+                  "depth": 0.6
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "role": "rock",
+            "blob": {
+              "radius": {
+                "param": "girth",
+                "times": 1.1
+              },
+              "height": [
+                2.6,
+                3.8
+              ],
+              "depth": 1,
+              "section": "SQUARE",
+              "profile": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0.7,
+                  0.9
+                ],
+                [
+                  1,
+                  0.5
+                ]
+              ],
+              "jitter": 0.18
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

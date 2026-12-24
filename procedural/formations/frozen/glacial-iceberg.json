@@ -1,89 +1,67 @@
 {
   "variants": 24,
   "seed": 5055001,
-  "materials": [
+  "joined": true,
+  "params": [
     {
-      "role": "stone",
-      "block": "minecraft:packed_ice",
-      "palette": {
-        "style": {
-          "style": "CELLULAR",
-          "zoom": 0.55
-        },
-        "zoom": 2.5,
-        "palette": [
-          {
-            "block": "minecraft:packed_ice",
-            "weight": 5
-          },
-          {
-            "block": "minecraft:ice",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:blue_ice",
-            "weight": 2
-          }
-        ]
-      },
-      "rules": [
-        {
-          "block": "minecraft:blue_ice",
-          "chance": 0.75,
-          "face": "UP"
-        }
+      "name": "tall",
+      "value": [15, 22]
+    },
+    {
+      "name": "thick",
+      "value": [1.4, 1.6]
+    },
+    {
+      "name": "way",
+      "value": [0, 360]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/frozen/ice/stone"
+  ],
+  "themes": [
+    {
+      "name": "glacier",
+      "weight": 3,
+      "materials": [
+        "snippet/procedural-material/frozen/ice/stone"
+      ]
+    },
+    {
+      "name": "blue",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/ice-blue/stone"
+      ]
+    },
+    {
+      "name": "snowbound",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/ice-snowbound/stone"
       ]
     }
   ],
   "parts": [
     {
-      "role": "stone",
-      "blob": {
-        "radius": [
-          2.5,
-          4.0
-        ],
-        "height": 6.6000000000000005,
-        "depth": 1,
-        "roughness": 0.2
-      }
-    },
-    {
-      "cluster": {
-        "count": 4,
-        "radius": 1.9500000000000002,
-        "layout": "GOLDEN",
-        "tilt": [
-          0,
-          17
-        ],
-        "part": {
-          "role": "stone",
-          "stem": {
-            "length": [
-              12,
-              22
-            ],
-            "radius": 1.4249999999999998,
-            "section": "HEX",
-            "taper": [
-              [
-                0,
-                1.45
-              ],
-              [
-                0.68,
-                0.83
-              ],
-              [
-                1,
-                0.15
-              ]
-            ],
-            "roughness": 0.1
-          }
+      "choose": [
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/tabular"
+        },
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/fin"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/drydock"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/tilted"
         }
-      }
+      ]
     }
   ]
 }

@@ -1,114 +1,64 @@
 {
   "variants": 16,
-  "seed": 263100,
+  "seed": 265100,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.9, 1.12]
+    },
+    {
+      "name": "leaf",
+      "value": [0.95, 1.07]
+    }
+  ],
   "materials": [
     {
       "role": "heartwood",
-      "block": "minecraft:poplar_log"
+      "block": "minecraft:poplar_wood"
     },
     {
       "role": "crown",
       "block": "minecraft:orange_poplar_leaves"
     }
   ],
-  "parts": [
+  "themes": [
     {
-      "role": "heartwood",
-      "stem": {
-        "length": [
-          6,
-          9
-        ],
-        "radius": 0.5,
-        "taper": [
-          [
-            0,
-            1.05
-          ],
-          [
-            0.16,
-            1
-          ],
-          [
-            0.65,
-            0.78
-          ],
-          [
-            1,
-            0.38
-          ]
-        ],
-        "lean": [
-          1.2,
-          3
-        ],
-        "section": "SQUARE",
-        "sway": 0.18
-      },
-      "children": [
-        {
-          "branches": {
-            "count": 6,
-            "along": {
-              "from": 0.32,
-              "to": 0.96
-            },
-            "pitch": [
-              51,
-              74
-            ],
-            "azimuth": "GOLDEN",
-            "azimuthOffset": [
-              0,
-              360
-            ],
-            "part": {
-              "role": "heartwood",
-              "stem": {
-                "length": [
-                  2,
-                  3.8
-                ],
-                "radius": 0.5
-              },
-              "children": [
-                {
-                  "role": "crown",
-                  "blob": {
-                    "radius": 1.2,
-                    "height": [
-                      1.5,
-                      2.4
-                    ],
-                    "depth": [
-                      1.5,
-                      2.4
-                    ],
-                    "roughness": 0.14,
-                    "stretchX": 1.1,
-                    "stretchZ": 0.9
-                  },
-                  "mode": "FILL"
-                }
-              ]
-            }
-          }
-        },
+      "name": "usual",
+      "weight": 3,
+      "materials": [
         {
           "role": "crown",
-          "blob": {
-            "radius": 1.2,
-            "height": 2.4,
-            "depth": 2.4,
-            "roughness": 0.14
-          },
-          "mode": "FILL"
+          "block": "minecraft:orange_poplar_leaves"
+        }
+      ]
+    },
+    {
+      "name": "turning",
+      "weight": 1,
+      "materials": [
+        {
+          "role": "crown",
+          "block": "minecraft:yellow_poplar_leaves"
         }
       ]
     }
   ],
+  "parts": [
+    "snippet/trees/poplar/young"
+  ],
   "rootRole": "heartwood",
   "canopyRole": "crown",
   "rootExtension": 3,
-  "leafDecay": true
+  "leafDecay": true,
+  "joined": true,
+  "decorations": [
+    {
+      "on": [
+        "heartwood"
+      ],
+      "at": "SIDE",
+      "block": "minecraft:shelf_mushroom[age=1,facing=north]",
+      "chance": 0.035
+    }
+  ]
 }
