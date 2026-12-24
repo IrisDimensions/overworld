@@ -1,0 +1,246 @@
+{
+  "variants": 8,
+  "seed": 7002,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.9, 1.12]
+    },
+    {
+      "name": "leaf",
+      "value": [0.95, 1.12]
+    },
+    {
+      "name": "girth",
+      "value": [1.3, 1.7]
+    }
+  ],
+  "materials": [
+    {
+      "role": "heartwood",
+      "block": "minecraft:acacia_wood"
+    },
+    {
+      "role": "crown",
+      "block": "minecraft:acacia_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "role": "heartwood",
+            "stem": {
+              "length": {
+                "param": "size",
+                "times": [10, 13]
+              },
+              "radius": {
+                "param": "girth"
+              },
+              "taper": [
+                [0, 1.35],
+                [0.2, 1.05],
+                [0.5, 1.1],
+                [1, 0.6]
+              ],
+              "lean": [0, 7],
+              "sway": 0.4
+            },
+            "children": [
+              "snippet/trees/tree-roots",
+              {
+                "role": "heartwood",
+                "colony": {
+                  "crown": "UMBRELLA",
+                  "radius": {
+                    "param": "size",
+                    "times": [5, 6]
+                  },
+                  "height": {
+                    "param": "size",
+                    "times": [4, 5.5]
+                  },
+                  "trunk": [1, 2],
+                  "trunkRadius": {
+                    "param": "girth",
+                    "times": 0.7
+                  },
+                  "points": [16, 22],
+                  "spacing": 3,
+                  "taper": 2.4,
+                  "gnarl": 0.3,
+                  "part": "snippet/trees/leaf-pad"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "heartwood",
+            "stem": {
+              "length": {
+                "param": "size",
+                "times": [4, 6]
+              },
+              "radius": {
+                "param": "girth",
+                "times": 1.15
+              },
+              "taper": [
+                [0, 1.3],
+                [1, 1]
+              ]
+            },
+            "children": [
+              "snippet/trees/tree-roots",
+              {
+                "cluster": {
+                  "count": 2,
+                  "layout": "RING",
+                  "radius": {
+                    "param": "girth",
+                    "times": 0.5
+                  },
+                  "tilt": [8, 15],
+                  "part": {
+                    "role": "heartwood",
+                    "stem": {
+                      "length": {
+                        "param": "size",
+                        "times": [6, 9]
+                      },
+                      "radius": {
+                        "param": "girth",
+                        "times": 0.75
+                      },
+                      "taper": [
+                        [0, 1.1],
+                        [1, 0.7]
+                      ]
+                    },
+                    "children": [
+                      {
+                        "role": "heartwood",
+                        "colony": {
+                          "crown": "UMBRELLA",
+                          "radius": {
+                            "param": "size",
+                            "times": [3.8, 4.6]
+                          },
+                          "height": {
+                            "param": "size",
+                            "times": [3.5, 4.5]
+                          },
+                          "trunk": [1, 2],
+                          "trunkRadius": {
+                            "param": "girth",
+                            "times": 0.7
+                          },
+                          "points": [10, 14],
+                          "spacing": 3,
+                          "taper": 2.4,
+                          "gnarl": 0.3,
+                          "part": "snippet/trees/leaf-pad"
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "role": "heartwood",
+            "stem": {
+              "length": {
+                "param": "size",
+                "times": [11, 14]
+              },
+              "radius": {
+                "param": "girth",
+                "times": 0.95
+              },
+              "taper": [
+                [0, 1.4],
+                [0.25, 1.05],
+                [1, 0.65]
+              ],
+              "lean": [2, 8],
+              "leanCurve": [
+                [0, 0],
+                [0.5, 0.65],
+                [1, 1]
+              ]
+            },
+            "children": [
+              "snippet/trees/tree-roots",
+              {
+                "role": "heartwood",
+                "colony": {
+                  "crown": "UMBRELLA",
+                  "radius": {
+                    "param": "size",
+                    "times": [4, 5]
+                  },
+                  "height": {
+                    "param": "size",
+                    "times": [3, 4]
+                  },
+                  "trunk": [1, 2],
+                  "trunkRadius": {
+                    "param": "girth",
+                    "times": 0.7
+                  },
+                  "points": [12, 16],
+                  "spacing": 3,
+                  "taper": 2.4,
+                  "gnarl": 0.3,
+                  "part": "snippet/trees/leaf-pad"
+                }
+              },
+              {
+                "branches": {
+                  "count": [2, 3],
+                  "along": {
+                    "from": 0.55,
+                    "to": 0.85
+                  },
+                  "pitch": [15, 35],
+                  "azimuth": "GOLDEN",
+                  "azimuthOffset": [0, 360],
+                  "part": {
+                    "role": "heartwood",
+                    "stem": {
+                      "length": {
+                        "param": "size",
+                        "times": [3.5, 5]
+                      },
+                      "radius": 0.7,
+                      "bend": [-30, -12]
+                    },
+                    "children": [
+                      "snippet/trees/leaf-pad"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "heartwood",
+  "canopyRole": "crown",
+  "rootExtension": 4,
+  "leafDecay": true,
+  "joined": true
+}

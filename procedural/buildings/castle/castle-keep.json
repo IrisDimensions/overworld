@@ -1,0 +1,1780 @@
+{
+  "variants": 10,
+  "seed": 91,
+  "params": [
+    {
+      "name": "width",
+      "whole": true,
+      "value": [
+        23,
+        33
+      ]
+    },
+    {
+      "name": "depth",
+      "whole": true,
+      "value": [
+        23,
+        33
+      ]
+    },
+    {
+      "name": "storeys",
+      "whole": true,
+      "value": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "storey",
+      "whole": true,
+      "value": [
+        5,
+        6
+      ]
+    },
+    {
+      "name": "turrets",
+      "whole": true,
+      "value": {
+        "param": "storeys",
+        "times": 6,
+        "plus": 7
+      }
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "upper",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "gable",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "inner",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "trim",
+      "takes": "masonry-trim",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "role": "roof",
+      "takes": "tiles",
+      "block": "minecraft:deepslate_tiles"
+    },
+    {
+      "role": "chimney",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "role": "wall",
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 3
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 3
+                  }
+                },
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": {
+                    "param": "turrets"
+                  }
+                },
+                "children": [
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": -1
+                    },
+                    "box": {
+                      "width": 7,
+                      "depth": 7,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -1
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -2
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -3
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "roof": {
+                      "shape": "FLAT",
+                      "battlements": true,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 3
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -4
+                  }
+                },
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": {
+                    "param": "turrets"
+                  }
+                },
+                "children": [
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": -1
+                    },
+                    "box": {
+                      "width": 7,
+                      "depth": 7,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -1
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -2
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -3
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "roof": {
+                      "shape": "FLAT",
+                      "battlements": true,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -4
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 3
+                  }
+                },
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": {
+                    "param": "turrets"
+                  }
+                },
+                "children": [
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": -1
+                    },
+                    "box": {
+                      "width": 7,
+                      "depth": 7,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -1
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -2
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -3
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "roof": {
+                      "shape": "FLAT",
+                      "battlements": true,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -4
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -4
+                  }
+                },
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": {
+                    "param": "turrets"
+                  }
+                },
+                "children": [
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": -1
+                    },
+                    "box": {
+                      "width": 7,
+                      "depth": 7,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -1
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -2
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -3
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "roof": {
+                      "shape": "FLAT",
+                      "battlements": true,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "building": {
+                  "raised": [
+                    1,
+                    2
+                  ],
+                  "bay": [
+                    3,
+                    5
+                  ],
+                  "basement": 0.9,
+                  "balcony": 0.4,
+                  "roomSize": [
+                    45,
+                    60
+                  ],
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "surrounds": true,
+                      "sills": false,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 2,
+                      "height": 3,
+                      "arched": true,
+                      "chance": 0.85
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "width": 3,
+                      "arched": true
+                    },
+                    {
+                      "width": 2,
+                      "arched": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/great-hall",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lords-chamber",
+                    "snippet/procedural-room/bunkroom",
+                    "snippet/procedural-room/bedroom",
+                    "snippet/procedural-room/kitchen",
+                    "snippet/procedural-room/book-stacks",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/dungeon",
+                    "snippet/procedural-room/hallway"
+                  ],
+                  "width": {
+                    "param": "width",
+                    "times": 1,
+                    "plus": -6
+                  },
+                  "depth": {
+                    "param": "depth",
+                    "times": 1,
+                    "plus": -6
+                  },
+                  "footprints": [
+                    "RECTANGLE",
+                    "COURTYARD"
+                  ],
+                  "storeys": {
+                    "param": "storeys"
+                  },
+                  "wingStoreys": {
+                    "param": "storeys"
+                  },
+                  "storeyHeight": {
+                    "param": "storey"
+                  },
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "role": "wall",
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 3
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 3
+                  }
+                },
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": {
+                    "param": "turrets"
+                  }
+                },
+                "children": [
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": -1
+                    },
+                    "box": {
+                      "width": 7,
+                      "depth": 7,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -1
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -2
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -3
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2,
+                      "overhang": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 3
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -4
+                  }
+                },
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": {
+                    "param": "turrets"
+                  }
+                },
+                "children": [
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": -1
+                    },
+                    "box": {
+                      "width": 7,
+                      "depth": 7,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -1
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -2
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -3
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2,
+                      "overhang": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -4
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 3
+                  }
+                },
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": {
+                    "param": "turrets"
+                  }
+                },
+                "children": [
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": -1
+                    },
+                    "box": {
+                      "width": 7,
+                      "depth": 7,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -1
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -2
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -3
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2,
+                      "overhang": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -4
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -4
+                  }
+                },
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": {
+                    "param": "turrets"
+                  }
+                },
+                "children": [
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": -1
+                    },
+                    "box": {
+                      "width": 7,
+                      "depth": 7,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -1
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -2
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -3
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2,
+                      "overhang": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "building": {
+                  "raised": [
+                    1,
+                    2
+                  ],
+                  "bay": [
+                    3,
+                    5
+                  ],
+                  "basement": 0.9,
+                  "balcony": 0.4,
+                  "roomSize": [
+                    45,
+                    60
+                  ],
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "surrounds": true,
+                      "sills": false,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 2,
+                      "height": 3,
+                      "arched": true,
+                      "chance": 0.85
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "width": 3,
+                      "arched": true
+                    },
+                    {
+                      "width": 2,
+                      "arched": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/great-hall",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lords-chamber",
+                    "snippet/procedural-room/bunkroom",
+                    "snippet/procedural-room/bedroom",
+                    "snippet/procedural-room/kitchen",
+                    "snippet/procedural-room/book-stacks",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/dungeon",
+                    "snippet/procedural-room/hallway"
+                  ],
+                  "width": {
+                    "param": "width",
+                    "times": 1,
+                    "plus": -6
+                  },
+                  "depth": {
+                    "param": "depth",
+                    "times": 1,
+                    "plus": -6
+                  },
+                  "footprints": [
+                    "U",
+                    "RECTANGLE"
+                  ],
+                  "storeys": {
+                    "param": "storeys"
+                  },
+                  "wingStoreys": {
+                    "param": "storeys"
+                  },
+                  "storeyHeight": {
+                    "param": "storey"
+                  },
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "role": "wall",
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 3
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 3
+                  }
+                },
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": {
+                    "param": "turrets"
+                  }
+                },
+                "children": [
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": -1
+                    },
+                    "box": {
+                      "width": 7,
+                      "depth": 7,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -1
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -2
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -3
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2.5,
+                      "overhang": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 3
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -4
+                  }
+                },
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": {
+                    "param": "turrets"
+                  }
+                },
+                "children": [
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": -1
+                    },
+                    "box": {
+                      "width": 7,
+                      "depth": 7,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -1
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -2
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -3
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2.5,
+                      "overhang": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -4
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 3
+                  }
+                },
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": {
+                    "param": "turrets"
+                  }
+                },
+                "children": [
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": -1
+                    },
+                    "box": {
+                      "width": 7,
+                      "depth": 7,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -1
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -2
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -3
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2.5,
+                      "overhang": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -4
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -4
+                  }
+                },
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": {
+                    "param": "turrets"
+                  }
+                },
+                "children": [
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": -1
+                    },
+                    "box": {
+                      "width": 7,
+                      "depth": 7,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -1
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -2
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "role": "trim",
+                    "offset": {
+                      "y": {
+                        "param": "storey",
+                        "times": -3
+                      }
+                    },
+                    "box": {
+                      "width": 5,
+                      "depth": 5,
+                      "round": true,
+                      "height": 1
+                    }
+                  },
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2.5,
+                      "overhang": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "building": {
+                  "raised": [
+                    1,
+                    2
+                  ],
+                  "bay": [
+                    3,
+                    5
+                  ],
+                  "basement": 0.9,
+                  "balcony": 0.4,
+                  "roomSize": [
+                    45,
+                    60
+                  ],
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "surrounds": true,
+                      "sills": false,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 2,
+                      "height": 3,
+                      "arched": true,
+                      "chance": 0.85
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "width": 3,
+                      "arched": true
+                    },
+                    {
+                      "width": 2,
+                      "arched": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/great-hall",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lords-chamber",
+                    "snippet/procedural-room/bunkroom",
+                    "snippet/procedural-room/bedroom",
+                    "snippet/procedural-room/kitchen",
+                    "snippet/procedural-room/book-stacks",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/dungeon",
+                    "snippet/procedural-room/hallway"
+                  ],
+                  "width": {
+                    "param": "width",
+                    "times": 1,
+                    "plus": -6
+                  },
+                  "depth": {
+                    "param": "depth",
+                    "times": 1,
+                    "plus": -6
+                  },
+                  "footprints": [
+                    "RECTANGLE"
+                  ],
+                  "storeys": {
+                    "param": "storeys"
+                  },
+                  "wingStoreys": {
+                    "param": "storeys"
+                  },
+                  "storeyHeight": {
+                    "param": "storey"
+                  },
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "HIP",
+                      "pitch": 1
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "building": {
+              "raised": [
+                1,
+                2
+              ],
+              "bay": [
+                3,
+                5
+              ],
+              "basement": 0.9,
+              "balcony": 0.4,
+              "roomSize": [
+                45,
+                60
+              ],
+              "windows": [
+                {
+                  "width": 1,
+                  "height": 3,
+                  "surrounds": true,
+                  "sills": false,
+                  "chance": 0.8
+                },
+                {
+                  "width": 2,
+                  "height": 3,
+                  "arched": true,
+                  "chance": 0.85
+                },
+                {
+                  "width": 1,
+                  "height": 2,
+                  "chance": 0.8
+                }
+              ],
+              "doors": [
+                {
+                  "width": 3,
+                  "arched": true
+                },
+                {
+                  "width": 2,
+                  "arched": true
+                }
+              ],
+              "rooms": [
+                "snippet/procedural-room/great-hall",
+                "snippet/procedural-room/guardroom",
+                "snippet/procedural-room/armory",
+                "snippet/procedural-room/lords-chamber",
+                "snippet/procedural-room/bunkroom",
+                "snippet/procedural-room/bedroom",
+                "snippet/procedural-room/kitchen",
+                "snippet/procedural-room/book-stacks",
+                "snippet/procedural-room/storeroom",
+                "snippet/procedural-room/dungeon",
+                "snippet/procedural-room/hallway"
+              ],
+              "width": {
+                "param": "width"
+              },
+              "depth": {
+                "param": "depth"
+              },
+              "footprints": [
+                "T",
+                "U"
+              ],
+              "storeys": {
+                "param": "storeys"
+              },
+              "wingStoreys": {
+                "param": "storeys",
+                "times": 1,
+                "plus": 2
+              },
+              "storeyHeight": {
+                "param": "storey"
+              },
+              "frames": [
+                "BUTTRESSES",
+                "COURSES",
+                "QUOINS"
+              ],
+              "roofs": [
+                {
+                  "shape": "FLAT",
+                  "battlements": true
+                },
+                {
+                  "shape": "HIP",
+                  "pitch": 1
+                }
+              ],
+              "wingRoofs": [
+                {
+                  "shape": "CONE",
+                  "pitch": [
+                    1.5,
+                    2
+                  ]
+                },
+                {
+                  "shape": "FLAT",
+                  "battlements": true
+                },
+                {
+                  "shape": "HIP",
+                  "pitch": 1.5
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "building": {
+              "raised": [
+                1,
+                2
+              ],
+              "bay": [
+                3,
+                5
+              ],
+              "basement": 0.9,
+              "balcony": 0.4,
+              "roomSize": [
+                45,
+                60
+              ],
+              "windows": [
+                {
+                  "width": 1,
+                  "height": 3,
+                  "surrounds": true,
+                  "sills": false,
+                  "chance": 0.8
+                },
+                {
+                  "width": 2,
+                  "height": 3,
+                  "arched": true,
+                  "chance": 0.85
+                },
+                {
+                  "width": 1,
+                  "height": 2,
+                  "chance": 0.8
+                }
+              ],
+              "doors": [
+                {
+                  "width": 3,
+                  "arched": true
+                },
+                {
+                  "width": 2,
+                  "arched": true
+                }
+              ],
+              "rooms": [
+                "snippet/procedural-room/great-hall",
+                "snippet/procedural-room/guardroom",
+                "snippet/procedural-room/armory",
+                "snippet/procedural-room/lords-chamber",
+                "snippet/procedural-room/bunkroom",
+                "snippet/procedural-room/bedroom",
+                "snippet/procedural-room/kitchen",
+                "snippet/procedural-room/book-stacks",
+                "snippet/procedural-room/storeroom",
+                "snippet/procedural-room/dungeon",
+                "snippet/procedural-room/hallway"
+              ],
+              "width": {
+                "param": "width"
+              },
+              "depth": {
+                "param": "depth"
+              },
+              "footprints": [
+                "OCTAGON"
+              ],
+              "storeys": {
+                "param": "storeys"
+              },
+              "storeyHeight": {
+                "param": "storey"
+              },
+              "turret": 1,
+              "frames": [
+                "COURSES",
+                "BUTTRESSES"
+              ],
+              "roofs": [
+                {
+                  "shape": "FLAT",
+                  "battlements": true
+                }
+              ],
+              "wingRoofs": [
+                {
+                  "shape": "CONE",
+                  "pitch": 2
+                },
+                {
+                  "shape": "FLAT",
+                  "battlements": true
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.0033333333333333335,
+        "block": "minecraft:bone_block",
+        "on": [
+          "floor"
+        ],
+        "max": 2,
+        "marker": "buildings/undead",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.001,
+        "block": "minecraft:spawner",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "spawner": "minecraft:zombie",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "BELOW",
+        "chance": 0.05,
+        "block": "minecraft:cobweb",
+        "on": [
+          "floor",
+          "roof",
+          "frame"
+        ],
+        "max": 6
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.0033333333333333335,
+        "block": "minecraft:chest",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "loot": [
+          "buildings/ruin"
+        ],
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      }
+    ]
+  }
+}
