@@ -1,0 +1,327 @@
+{
+  "variants": 12,
+  "seed": 6137,
+  "themes": [
+    "snippet/procedural-theme/crooked/mildew",
+    "snippet/procedural-theme/crooked/soot",
+    "snippet/procedural-theme/crooked/gloom",
+    "snippet/procedural-theme/crooked/striped",
+    "snippet/procedural-theme/crooked/rot"
+  ],
+  "materials": [
+    {
+      "role": "stone",
+      "takes": "masonry",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:tuff_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:polished_tuff",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:cobbled_deepslate"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:tuff_brick_stairs",
+        "slab": "minecraft:tuff_brick_slab",
+        "wall": "minecraft:tuff_brick_wall"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:poplar_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "role": "coffin",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "role": "earth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:podzol",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:rooted_dirt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "bars",
+      "block": "minecraft:iron_bars"
+    }
+  ],
+  "parts": [
+    {
+      "role": "earth",
+      "offset": {
+        "y": -1
+      },
+      "blocks": [
+        {
+          "out": 1,
+          "role": "earth"
+        },
+        {
+          "out": 2,
+          "role": "earth"
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "role": "stone",
+            "blocks": [
+              {
+                "role": "stone"
+              },
+              {
+                "up": 1,
+                "role": "stone",
+                "form": "STAIRS",
+                "turn": 180
+              },
+              {
+                "up": 2,
+                "role": "stone",
+                "form": "SLAB"
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "stone",
+            "blocks": [
+              {
+                "role": "stone",
+                "form": "STAIRS",
+                "turn": 90
+              },
+              {
+                "up": 1,
+                "role": "stone"
+              },
+              {
+                "up": 2,
+                "role": "stone",
+                "form": "SLAB"
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "stone",
+            "blocks": [
+              {
+                "role": "stone",
+                "form": "WALL"
+              },
+              {
+                "up": 1,
+                "role": "stone",
+                "form": "WALL"
+              },
+              {
+                "up": 2,
+                "role": "stone",
+                "form": "WALL"
+              },
+              {
+                "right": 1,
+                "up": 2,
+                "role": "stone",
+                "form": "WALL"
+              },
+              {
+                "right": -1,
+                "up": 2,
+                "role": "stone",
+                "form": "WALL"
+              },
+              {
+                "up": 3,
+                "role": "stone",
+                "form": "WALL"
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "stone",
+            "blocks": [
+              {
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:skeleton_skull[rotation=1]"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "role": "stone",
+            "blocks": [
+              {
+                "role": "stone"
+              },
+              {
+                "right": 1,
+                "role": "stone"
+              },
+              {
+                "up": 1,
+                "role": "stone"
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "role": "stone"
+              },
+              {
+                "up": 2,
+                "role": "stone",
+                "form": "SLAB"
+              },
+              {
+                "right": 1,
+                "up": 2,
+                "role": "stone",
+                "form": "STAIRS",
+                "turn": 90
+              },
+              {
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:white_candle[candles=3,lit=true]"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "role": "stone",
+            "blocks": [
+              {
+                "right": -1,
+                "role": "stone"
+              },
+              {
+                "role": "stone"
+              },
+              {
+                "up": 1,
+                "role": "stone"
+              },
+              {
+                "up": 2,
+                "role": "stone",
+                "form": "STAIRS",
+                "turn": 270
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "role": "stone",
+                "form": "SLAB"
+              }
+            ]
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "role": "stone",
+            "blocks": [
+              {
+                "role": "stone",
+                "form": "WALL"
+              },
+              {
+                "out": 1,
+                "role": "coffin",
+                "form": "SLAB"
+              },
+              {
+                "out": 2,
+                "role": "coffin",
+                "form": "SLAB"
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:skeleton_skull[rotation=0]"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

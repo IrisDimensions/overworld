@@ -1,0 +1,155 @@
+{
+  "variants": 3,
+  "seed": 8301,
+  "materials": [
+    {
+      "role": "iron",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "role": "stew",
+      "block": "minecraft:brown_mushroom_block"
+    },
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:cobblestone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:mossy_cobblestone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "role": "bark",
+      "block": "minecraft:spruce_wood"
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "iron",
+      "stew",
+      "foundation",
+      "fence",
+      "bark"
+    ],
+    "rubble": 0
+  },
+  "parts": [
+    {
+      "role": "iron",
+      "offset": {
+        "y": 1
+      },
+      "box": {
+        "width": 3,
+        "height": 1,
+        "depth": 3
+      }
+    },
+    {
+      "children": [
+        {
+          "role": "iron",
+          "offset": {
+            "y": 2
+          },
+          "box": {
+            "width": 5,
+            "height": 1,
+            "depth": 5,
+            "walls": 1,
+            "floor": false,
+            "round": true
+          }
+        },
+        {
+          "role": "iron",
+          "offset": {
+            "y": 3
+          },
+          "box": {
+            "width": 5,
+            "height": 1,
+            "depth": 5,
+            "walls": 1,
+            "floor": false,
+            "round": true
+          }
+        }
+      ]
+    },
+    {
+      "role": "stew",
+      "offset": {
+        "y": 2
+      },
+      "box": {
+        "width": 3,
+        "height": 1,
+        "depth": 3
+      }
+    },
+    {
+      "role": "foundation",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:campfire[lit=true]"
+          }
+        },
+        {
+          "right": -1,
+          "out": -1,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -1,
+          "out": 1,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 1,
+          "out": -1,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "fixture": {
+            "block": "minecraft:skeleton_skull[rotation=3]"
+          }
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:red_mushroom"
+          }
+        }
+      ]
+    }
+  ]
+}

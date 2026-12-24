@@ -1,0 +1,99 @@
+{
+  "name": "tomb",
+  "levels": [
+    "GROUND",
+    "BASEMENT"
+  ],
+  "least": 1,
+  "weight": 4,
+  "smallest": 6,
+  "furniture": [
+    {
+      "at": "MIDDLE",
+      "blocks": [
+        {
+          "role": "trim"
+        },
+        {
+          "out": 1,
+          "role": "trim"
+        },
+        {
+          "up": 1,
+          "role": "trim",
+          "form": "SLAB"
+        },
+        {
+          "up": 1,
+          "out": 1,
+          "role": "trim",
+          "form": "SLAB"
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "count": [
+        2,
+        4
+      ],
+      "blocks": [
+        {
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:white_candle[candles=3,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:bone_block",
+            "marker": "crooked/cellar",
+            "when": {
+              "decay": {
+                "to": 0.3
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "chance": 1,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "crooked/grave"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "count": [
+        2,
+        4
+      ],
+      "blocks": [
+        {
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:cobweb"
+          }
+        }
+      ]
+    }
+  ]
+}

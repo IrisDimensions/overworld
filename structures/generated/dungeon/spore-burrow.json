@@ -1,0 +1,255 @@
+{
+  "maxSizeChunks": 6,
+  "layout": {
+    "themes": [
+      "snippet/procedural-theme/toadstool/mycelium-dungeon",
+      "snippet/procedural-theme/toadstool/glowcap-dungeon"
+    ],
+    "decay": [
+      0,
+      0.3
+    ],
+    "dungeon": {
+      "count": [
+        12,
+        15
+      ],
+      "levels": 2,
+      "branches": 0.45,
+      "loops": 0.6,
+      "spacing": [
+        6,
+        10
+      ],
+      "depth": [
+        15,
+        18
+      ],
+      "entrance": {
+        "way": "STAIRS",
+        "top": [
+          {
+            "place": [
+              "procedural/deep/spore-burrow/hollow-toadstool"
+            ]
+          }
+        ]
+      },
+      "corridors": [
+        {
+          "style": "BURROW",
+          "width": [
+            3,
+            4
+          ],
+          "height": [
+            4,
+            5
+          ],
+          "supports": 0,
+          "wander": 0.7
+        }
+      ],
+      "chambers": [
+        {
+          "shape": "CAVERN",
+          "width": [
+            11,
+            15
+          ],
+          "length": [
+            11,
+            15
+          ],
+          "height": [
+            5,
+            7
+          ],
+          "weight": 3,
+          "furniture": [
+            "snippet/procedural-furniture/deep/toadstool-stools",
+            "snippet/procedural-furniture/deep/shelf-fungus",
+            "snippet/procedural-furniture/deep/glow-roots",
+            "snippet/procedural-furniture/deep/mushroom-patch"
+          ]
+        },
+        {
+          "shape": "CAVERN",
+          "width": [
+            9,
+            11
+          ],
+          "length": [
+            9,
+            11
+          ],
+          "height": [
+            4,
+            5
+          ],
+          "weight": 3,
+          "furniture": [
+            "snippet/procedural-furniture/deep/moss-nest",
+            "snippet/procedural-furniture/deep/mushroom-patch",
+            "snippet/procedural-furniture/deep/spore-blossoms",
+            {
+              "at": "WALL",
+              "chance": 0.5,
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:chest",
+                    "loot": [
+                      "deep/spore-burrow"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape": "CAVERN",
+          "width": [
+            15,
+            21
+          ],
+          "length": [
+            15,
+            21
+          ],
+          "height": [
+            6,
+            9
+          ],
+          "weight": 2,
+          "max": 2,
+          "furniture": [
+            "snippet/procedural-furniture/deep/mushroom-patch",
+            "snippet/procedural-furniture/deep/shelf-fungus",
+            "snippet/procedural-furniture/deep/spore-blossoms",
+            "snippet/procedural-furniture/deep/glow-roots"
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "place": [
+            "procedural/deep/spore-burrow/glow-grove"
+          ],
+          "weight": 4,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "place": [
+            "procedural/deep/spore-burrow/spore-pool"
+          ],
+          "weight": 3,
+          "min": 1,
+          "max": 1,
+          "zone": [
+            0.2,
+            0.9
+          ]
+        },
+        {
+          "place": [
+            "procedural/deep/spore-burrow/mushroom-cellar"
+          ],
+          "weight": 2,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "end": [
+        {
+          "place": [
+            "procedural/deep/spore-burrow/king-hall"
+          ]
+        }
+      ],
+      "contents": [
+        {
+          "area": "ROOMS",
+          "zone": [
+            0.4,
+            1
+          ],
+          "furniture": [
+            {
+              "at": "CORNER",
+              "chance": 0.35,
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:spawner",
+                    "spawner": "minecraft:bogged"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "area": "CORRIDORS",
+          "furniture": [
+            {
+              "at": "FLOOR",
+              "chance": 0.5,
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:red_mushroom"
+                  }
+                }
+              ]
+            },
+            {
+              "at": "FLOOR",
+              "chance": 0.5,
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:brown_mushroom"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "overgrowth": [
+        {
+          "block": "minecraft:hanging_roots",
+          "at": "BELOW",
+          "chance": 0.4,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:glow_lichen",
+          "at": "SIDE",
+          "chance": 0.25,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:red_mushroom",
+          "at": "ABOVE",
+          "chance": 0.04,
+          "on": [
+            "floor"
+          ]
+        },
+        {
+          "block": "minecraft:brown_mushroom",
+          "at": "ABOVE",
+          "chance": 0.04,
+          "on": [
+            "floor"
+          ]
+        }
+      ],
+      "lights": 0.5
+    }
+  }
+}

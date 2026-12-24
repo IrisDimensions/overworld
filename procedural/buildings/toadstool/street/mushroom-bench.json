@@ -1,0 +1,249 @@
+{
+  "variants": 4,
+  "seed": 5102,
+  "themes": [
+    "snippet/procedural-theme/toadstool/red-toadstool",
+    "snippet/procedural-theme/toadstool/brown-toadstool"
+  ],
+  "materials": [
+    {
+      "role": "roof",
+      "block": "minecraft:red_mushroom_block",
+      "forms": {
+        "stairs": "minecraft:red_wool_stairs",
+        "slab": "minecraft:red_wool_slab"
+      }
+    },
+    {
+      "role": "wall",
+      "block": "minecraft:mushroom_stem",
+      "forms": {
+        "stairs": "minecraft:calcite_stairs",
+        "slab": "minecraft:calcite_slab",
+        "wall": "minecraft:calcite_wall"
+      }
+    },
+    {
+      "role": "table-cap",
+      "block": "minecraft:brown_mushroom_block",
+      "forms": {
+        "stairs": "minecraft:mud_brick_stairs",
+        "slab": "minecraft:mud_brick_slab"
+      }
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:red_mushroom_block",
+      "forms": {
+        "stairs": "minecraft:red_wool_stairs",
+        "slab": "minecraft:red_wool_slab"
+      },
+      "rules": [
+        {
+          "block": "minecraft:smooth_quartz",
+          "face": "ANY",
+          "chance": 0.11,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:mangrove_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "role": "glow",
+      "block": "minecraft:ochre_froglight"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "children": [
+              {
+                "role": "table-cap",
+                "blob": {
+                  "radius": 1.5,
+                  "height": 0
+                }
+              },
+              {
+                "role": "wall",
+                "blocks": [
+                  {},
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:potted_red_mushroom"
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "cap",
+                "blocks": [
+                  {
+                    "right": 3
+                  },
+                  {
+                    "right": -3
+                  },
+                  {
+                    "out": -3
+                  },
+                  {
+                    "right": 1,
+                    "out": 3
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS"
+                  },
+                  {
+                    "form": "STAIRS"
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS"
+                  },
+                  {
+                    "right": -2,
+                    "role": "wall"
+                  },
+                  {
+                    "right": 2,
+                    "role": "wall"
+                  },
+                  {
+                    "right": -2,
+                    "up": 1,
+                    "role": "cap"
+                  },
+                  {
+                    "right": 2,
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:potted_brown_mushroom"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "wall",
+                "blocks": [
+                  {
+                    "right": -1
+                  },
+                  {},
+                  {
+                    "right": 1
+                  }
+                ]
+              },
+              {
+                "role": "furniture",
+                "offset": {
+                  "z": 2
+                },
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS",
+                    "turn": 180
+                  },
+                  {
+                    "form": "STAIRS",
+                    "turn": 180
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "turn": 180
+                  }
+                ]
+              },
+              {
+                "role": "furniture",
+                "offset": {
+                  "z": -2
+                },
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS"
+                  },
+                  {
+                    "form": "STAIRS"
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS"
+                  }
+                ]
+              },
+              {
+                "role": "wall",
+                "blocks": [
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:candle[candles=3,lit=true]"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:potted_red_mushroom"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 4
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3
+  }
+}

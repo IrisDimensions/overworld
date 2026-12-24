@@ -1,0 +1,242 @@
+{
+  "variants": 4,
+  "seed": 7102,
+  "themes": [
+    "snippet/procedural-theme/pagoda/red-pagoda",
+    "snippet/procedural-theme/pagoda/slate-pagoda",
+    "snippet/procedural-theme/pagoda/cherry-pagoda"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "block": "minecraft:calcite"
+    },
+    {
+      "role": "stone",
+      "takes": "masonry-trim",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "role": "lacquer",
+      "block": "minecraft:red_concrete"
+    },
+    {
+      "role": "lamp",
+      "block": "minecraft:lantern[hanging=true]"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "role": "lacquer",
+            "blocks": [
+              {
+                "role": "stone"
+              },
+              {
+                "up": 1,
+                "role": "lacquer",
+                "form": "WALL"
+              },
+              {
+                "up": 2,
+                "role": "lacquer",
+                "form": "WALL"
+              },
+              {
+                "up": 3,
+                "role": "lacquer",
+                "form": "WALL"
+              },
+              {
+                "up": 4,
+                "role": "lacquer"
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "role": "lacquer"
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "role": "lacquer"
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "role": "lamp"
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "role": "lamp"
+              },
+              {
+                "up": 5,
+                "role": "roof"
+              },
+              {
+                "right": -1,
+                "up": 5,
+                "role": "roof",
+                "form": "STAIRS",
+                "turn": 90
+              },
+              {
+                "right": 1,
+                "up": 5,
+                "role": "roof",
+                "form": "STAIRS",
+                "turn": 270
+              },
+              {
+                "right": -2,
+                "up": 5,
+                "role": "trim",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 2,
+                "up": 5,
+                "role": "trim",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "up": 6,
+                "role": "trim",
+                "form": "WALL"
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "lacquer",
+            "blocks": [
+              {
+                "role": "stone"
+              },
+              {
+                "up": 1,
+                "role": "lacquer",
+                "form": "WALL"
+              },
+              {
+                "up": 2,
+                "role": "lacquer",
+                "form": "WALL"
+              },
+              {
+                "up": 3,
+                "role": "lacquer",
+                "form": "WALL"
+              },
+              {
+                "up": 4,
+                "role": "lacquer",
+                "form": "WALL"
+              },
+              {
+                "up": 5,
+                "role": "lacquer"
+              },
+              {
+                "right": 1,
+                "up": 5,
+                "role": "lacquer",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 2,
+                "up": 5,
+                "role": "lacquer",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 3,
+                "up": 6,
+                "role": "trim",
+                "form": "SLAB"
+              },
+              {
+                "right": 3,
+                "up": 5,
+                "role": "trim",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 2,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:iron_chain[axis=y]"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "role": "lamp"
+              },
+              {
+                "up": 6,
+                "role": "trim",
+                "form": "WALL"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 1
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

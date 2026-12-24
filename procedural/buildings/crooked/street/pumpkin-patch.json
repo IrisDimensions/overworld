@@ -1,0 +1,162 @@
+{
+  "variants": 8,
+  "seed": 6136,
+  "themes": [
+    "snippet/procedural-theme/crooked/mildew",
+    "snippet/procedural-theme/crooked/soot",
+    "snippet/procedural-theme/crooked/gloom",
+    "snippet/procedural-theme/crooked/striped",
+    "snippet/procedural-theme/crooked/rot"
+  ],
+  "materials": [
+    {
+      "role": "gourd",
+      "block": "minecraft:pumpkin"
+    },
+    {
+      "role": "lit_gourd",
+      "block": "minecraft:jack_o_lantern[facing=south]"
+    },
+    {
+      "role": "earth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:podzol",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:rooted_dirt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:lantern"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:gray_wool"
+    }
+  ],
+  "parts": [
+    {
+      "role": "earth",
+      "offset": {
+        "y": -1
+      },
+      "density": 0.8,
+      "pattern": "PATCHES",
+      "blob": {
+        "radius": [
+          3,
+          4
+        ],
+        "height": 0,
+        "depth": 0
+      }
+    },
+    {
+      "role": "gourd",
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          5,
+          9
+        ],
+        "radius": [
+          3,
+          4
+        ],
+        "part": {
+          "box": {
+            "width": 1,
+            "height": 1,
+            "depth": 1
+          }
+        }
+      }
+    },
+    {
+      "role": "gourd",
+      "chance": 0.6,
+      "offset": {
+        "x": [
+          -2,
+          2
+        ],
+        "z": [
+          -2,
+          2
+        ]
+      },
+      "blob": {
+        "radius": 1.4,
+        "height": 1.2,
+        "depth": 0,
+        "section": "ROUND"
+      },
+      "children": [
+        {
+          "role": "fence",
+          "box": {
+            "width": 1,
+            "height": 1,
+            "depth": 1,
+            "form": "FENCE"
+          }
+        }
+      ]
+    },
+    {
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          2,
+          4
+        ],
+        "radius": 3,
+        "part": {
+          "mode": "FILL",
+          "blocks": [
+            {
+              "fixture": {
+                "block": "minecraft:jack_o_lantern[facing=south]"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:short_grass",
+      "on": [
+        "earth"
+      ],
+      "at": "ABOVE",
+      "chance": 0.12
+    },
+    {
+      "block": "minecraft:dead_bush",
+      "on": [
+        "earth"
+      ],
+      "at": "ABOVE",
+      "chance": 0.08
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "variants": 4,
+  "seed": 403,
+  "params": [
+    {
+      "name": "steep",
+      "whole": true,
+      "value": [
+        2,
+        3
+      ]
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/storybook/honey",
+    "snippet/procedural-theme/storybook/moss",
+    "snippet/procedural-theme/storybook/blossom"
+  ],
+  "materials": [
+    {
+      "role": "foundation",
+      "block": "minecraft:mossy_cobblestone"
+    },
+    {
+      "role": "water",
+      "block": "minecraft:water"
+    },
+    {
+      "role": "beam",
+      "block": "minecraft:stripped_spruce_log"
+    }
+  ],
+  "parts": [
+    {
+      "role": "foundation",
+      "offset": {
+        "y": -5
+      },
+      "box": {
+        "width": 7,
+        "depth": 7,
+        "height": 6,
+        "round": true,
+        "walls": 1,
+        "floor": false
+      }
+    },
+    {
+      "role": "water",
+      "offset": {
+        "y": -5
+      },
+      "box": {
+        "width": 5,
+        "depth": 5,
+        "height": 5,
+        "round": true
+      }
+    },
+    {
+      "role": "trim",
+      "offset": {
+        "x": -3,
+        "y": 1
+      },
+      "stem": {
+        "length": 4,
+        "radius": 0.5,
+        "lean": 0
+      }
+    },
+    {
+      "role": "trim",
+      "offset": {
+        "x": 3,
+        "y": 1
+      },
+      "stem": {
+        "length": 4,
+        "radius": 0.5,
+        "lean": 0
+      }
+    },
+    {
+      "role": "beam",
+      "blocks": [
+        {
+          "right": -2,
+          "up": 4,
+          "fixture": {
+            "block": "minecraft:stripped_spruce_log[axis=x]"
+          }
+        },
+        {
+          "right": -1,
+          "up": 4,
+          "fixture": {
+            "block": "minecraft:stripped_spruce_log[axis=x]"
+          }
+        },
+        {
+          "up": 4,
+          "fixture": {
+            "block": "minecraft:stripped_spruce_log[axis=x]"
+          }
+        },
+        {
+          "right": 1,
+          "up": 4,
+          "fixture": {
+            "block": "minecraft:stripped_spruce_log[axis=x]"
+          }
+        },
+        {
+          "right": 2,
+          "up": 4,
+          "fixture": {
+            "block": "minecraft:stripped_spruce_log[axis=x]"
+          }
+        }
+      ]
+    },
+    {
+      "role": "fence",
+      "blocks": [
+        {
+          "up": 3,
+          "fixture": {
+            "block": "minecraft:iron_chain"
+          }
+        },
+        {
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:lantern[hanging=true]"
+          }
+        }
+      ]
+    },
+    {
+      "role": "roof",
+      "offset": {
+        "y": 5
+      },
+      "roof": {
+        "width": 7,
+        "depth": 5,
+        "shape": "GABLE",
+        "ridge": "SIDEWAYS",
+        "pitch": {
+          "param": "steep"
+        },
+        "overhang": 1
+      }
+    },
+    {
+      "role": "fence",
+      "blocks": [
+        {
+          "right": 4,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:potted_red_tulip"
+          }
+        },
+        {
+          "right": -4,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:potted_allium"
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 5
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation",
+      "fence",
+      "frame"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "foundation",
+          "frame",
+          "trim"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "wall",
+          "foundation",
+          "frame",
+          "trim"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

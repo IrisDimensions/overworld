@@ -1,0 +1,94 @@
+{
+  "variants": 1,
+  "seed": 738,
+  "themes": [
+    "snippet/procedural-theme/domed/turquoise-domes",
+    "snippet/procedural-theme/domed/ruby-domes",
+    "snippet/procedural-theme/domed/ivory-domes"
+  ],
+  "materials": [
+    {
+      "role": "fence",
+      "block": "minecraft:jungle_planks"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:cyan_wool"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:cyan_carpet"
+    },
+    {
+      "role": "cushion",
+      "block": "minecraft:light_blue_wool"
+    }
+  ],
+  "parts": [
+    {
+      "blocks": [
+        {
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "up": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:hay_block",
+            "marker": "domed/camel",
+            "when": {
+              "decay": {
+                "to": 0.2
+              }
+            }
+          }
+        },
+        {
+          "right": 2,
+          "role": "cloth"
+        },
+        {
+          "right": 2,
+          "up": 1,
+          "role": "rug"
+        },
+        {
+          "right": 3,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": -1,
+          "role": "cushion",
+          "form": "SLAB"
+        },
+        {
+          "right": 2,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "buildings/stable"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 3
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "rubble": 0.2
+  }
+}

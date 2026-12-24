@@ -1,0 +1,123 @@
+{
+  "variants": 1,
+  "seed": 732,
+  "themes": [
+    "snippet/procedural-theme/domed/turquoise-domes",
+    "snippet/procedural-theme/domed/ruby-domes",
+    "snippet/procedural-theme/domed/ivory-domes"
+  ],
+  "materials": [
+    {
+      "role": "trim",
+      "block": "minecraft:prismarine_bricks"
+    },
+    {
+      "role": "gold",
+      "block": "minecraft:gold_block"
+    },
+    {
+      "role": "spike",
+      "block": "minecraft:yellow_concrete"
+    },
+    {
+      "role": "fluid",
+      "block": "minecraft:water"
+    },
+    {
+      "role": "basin",
+      "block": "minecraft:prismarine_bricks"
+    },
+    {
+      "role": "tip",
+      "block": "minecraft:cyan_concrete"
+    }
+  ],
+  "parts": [
+    {
+      "children": [
+        {
+          "role": "basin",
+          "box": {
+            "width": 9,
+            "height": 1,
+            "depth": 9,
+            "round": true,
+            "walls": 1,
+            "floor": false
+          }
+        },
+        {
+          "role": "fluid",
+          "box": {
+            "width": 7,
+            "height": 1,
+            "depth": 7,
+            "round": true
+          }
+        }
+      ]
+    },
+    {
+      "role": "basin",
+      "box": {
+        "width": 3,
+        "height": 3,
+        "depth": 3,
+        "round": true
+      },
+      "children": [
+        {
+          "role": "basin",
+          "box": {
+            "width": 5,
+            "height": 1,
+            "depth": 5,
+            "round": true
+          },
+          "children": [
+            {
+              "role": "trim",
+              "box": {
+                "width": 5,
+                "height": 1,
+                "depth": 5,
+                "round": true,
+                "walls": 1,
+                "floor": false
+              }
+            },
+            {
+              "role": "fluid",
+              "box": {
+                "width": 3,
+                "height": 1,
+                "depth": 3
+              }
+            },
+            {
+              "role": "trim",
+              "stem": {
+                "length": 3,
+                "radius": 0.5,
+                "lean": 0
+              },
+              "children": [
+                "snippet/procedural-part/domed/cap-3-1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 6
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "rubble": 0.2
+  }
+}

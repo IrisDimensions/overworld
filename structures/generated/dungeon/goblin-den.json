@@ -1,0 +1,283 @@
+{
+  "maxSizeChunks": 5,
+  "layout": {
+    "themes": [
+      "snippet/procedural-theme/storybook/root-dungeon",
+      "snippet/procedural-theme/storybook/scrap-dungeon"
+    ],
+    "decay": [
+      0.1,
+      0.5
+    ],
+    "dungeon": {
+      "count": [
+        20,
+        25
+      ],
+      "levels": 2,
+      "branches": 0.5,
+      "loops": 0.55,
+      "spacing": [
+        4,
+        6
+      ],
+      "depth": [
+        11,
+        14
+      ],
+      "cover": 3,
+      "entrance": {
+        "way": "SHAFT",
+        "top": [
+          {
+            "place": [
+              "procedural/deep/goblin-den/hollow-stump"
+            ]
+          },
+          {
+            "place": [
+              "procedural/deep/goblin-den/troll-toll"
+            ]
+          }
+        ]
+      },
+      "corridors": [
+        {
+          "weight": 3,
+          "style": "BURROW",
+          "width": [
+            2,
+            3
+          ],
+          "height": 3,
+          "supports": 0,
+          "wander": 1
+        },
+        {
+          "weight": 1,
+          "style": "TUNNEL",
+          "width": 2,
+          "height": 3,
+          "supports": 4,
+          "wander": 0.4
+        }
+      ],
+      "chambers": [
+        {
+          "shape": "CAVERN",
+          "width": [
+            7,
+            9
+          ],
+          "length": [
+            7,
+            11
+          ],
+          "height": [
+            3,
+            4
+          ],
+          "weight": 4,
+          "furniture": [
+            "snippet/procedural-furniture/deep/goblin-beds",
+            "snippet/procedural-furniture/deep/bone-heap"
+          ]
+        },
+        {
+          "shape": "RECTANGLE",
+          "width": [
+            5,
+            7
+          ],
+          "length": [
+            5,
+            7
+          ],
+          "height": 3,
+          "weight": 3,
+          "furniture": [
+            "snippet/procedural-furniture/deep/goblin-crates",
+            "snippet/procedural-furniture/deep/goblin-trophies"
+          ]
+        },
+        {
+          "shape": "CAVERN",
+          "width": 9,
+          "length": 9,
+          "height": 4,
+          "min": 1,
+          "max": 1,
+          "zone": [
+            0.2,
+            1
+          ],
+          "secret": 1,
+          "furniture": [
+            {
+              "at": "MIDDLE",
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:chest",
+                    "loot": [
+                      "deep/goblin-den-hoard"
+                    ]
+                  }
+                }
+              ]
+            },
+            "snippet/procedural-furniture/deep/hidden-stash",
+            "snippet/procedural-furniture/deep/bone-heap"
+          ]
+        },
+        {
+          "shape": "CAVERN",
+          "width": [
+            9,
+            13
+          ],
+          "length": [
+            9,
+            13
+          ],
+          "height": [
+            4,
+            6
+          ],
+          "weight": 2,
+          "max": 4,
+          "furniture": [
+            "snippet/procedural-furniture/deep/small-pot",
+            "snippet/procedural-furniture/deep/goblin-beds",
+            "snippet/procedural-furniture/deep/goblin-trophies"
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "place": [
+            "procedural/deep/goblin-den/goblin-kitchen"
+          ],
+          "weight": 3,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "place": [
+            "procedural/deep/goblin-den/goblin-store"
+          ],
+          "weight": 3,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "place": [
+            "procedural/deep/goblin-den/goblin-cages"
+          ],
+          "weight": 2,
+          "min": 1,
+          "max": 1,
+          "zone": [
+            0.3,
+            1
+          ]
+        },
+        {
+          "place": [
+            "procedural/deep/goblin-den/arrow-passage"
+          ],
+          "weight": 3,
+          "min": 1,
+          "max": 2,
+          "zone": [
+            0.2,
+            1
+          ]
+        },
+        {
+          "place": [
+            "procedural/deep/goblin-den/troll-bridge"
+          ],
+          "weight": 6,
+          "min": 1,
+          "max": 1,
+          "zone": [
+            0.5,
+            1
+          ]
+        }
+      ],
+      "end": [
+        {
+          "place": [
+            "procedural/deep/goblin-den/chief-hall"
+          ]
+        }
+      ],
+      "contents": [
+        {
+          "area": "ROOMS",
+          "zone": [
+            0.2,
+            1
+          ],
+          "furniture": [
+            {
+              "at": "CORNER",
+              "chance": 0.15,
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:spawner",
+                    "spawner": "minecraft:zombie"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "area": "CORRIDORS",
+          "furniture": [
+            {
+              "at": "WALL",
+              "chance": 0.15,
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:skeleton_skull[rotation=8]"
+                  }
+                }
+              ]
+            },
+            {
+              "at": "WALL",
+              "chance": 0.4,
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:candle[candles=2,lit=true]"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "overgrowth": [
+        {
+          "block": "minecraft:hanging_roots",
+          "at": "BELOW",
+          "chance": 0.3,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:cobweb",
+          "at": "SIDE",
+          "chance": 0.03
+        }
+      ],
+      "lights": 0.5
+    }
+  }
+}

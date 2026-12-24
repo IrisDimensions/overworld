@@ -1,0 +1,164 @@
+{
+  "variants": 8,
+  "seed": 7106,
+  "themes": [
+    "snippet/procedural-theme/pagoda/red-pagoda",
+    "snippet/procedural-theme/pagoda/slate-pagoda",
+    "snippet/procedural-theme/pagoda/cherry-pagoda"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "block": "minecraft:calcite"
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:podzol",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:moss_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "cane",
+      "block": "minecraft:bamboo[age=1,leaves=none,stage=1]",
+      "rules": [
+        {
+          "block": "minecraft:bamboo[age=1,leaves=large,stage=1]",
+          "along": {
+            "from": 0.72,
+            "to": 1
+          }
+        },
+        {
+          "block": "minecraft:bamboo[age=1,leaves=small,stage=1]",
+          "along": {
+            "from": 0.5,
+            "to": 0.72
+          }
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "soil",
+      "blob": {
+        "radius": [
+          2.4,
+          3.6
+        ],
+        "height": 0,
+        "depth": 0,
+        "roughness": 0.4
+      },
+      "offset": {
+        "y": -1
+      }
+    },
+    {
+      "role": "cane",
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          9,
+          16
+        ],
+        "radius": 2,
+        "part": {
+          "stem": {
+            "length": [
+              6,
+              13
+            ],
+            "radius": 0.5,
+            "lean": 0
+          }
+        }
+      }
+    },
+    {
+      "role": "soil",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:moss_block",
+            "marker": "pagoda/panda",
+            "when": {
+              "decay": {
+                "to": 0.2
+              }
+            }
+          }
+        }
+      ],
+      "offset": {
+        "x": 2,
+        "y": -1
+      },
+      "chance": 0.6
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 4
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:fern",
+      "on": [
+        "soil"
+      ],
+      "at": "ABOVE",
+      "chance": 0.4
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}
