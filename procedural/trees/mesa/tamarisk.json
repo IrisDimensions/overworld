@@ -1,0 +1,94 @@
+{
+  "variants": 14,
+  "seed": 2233,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:acacia_wood"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:cherry_leaves",
+      "rules": [
+        {
+          "block": "minecraft:acacia_leaves",
+          "chance": 0.45,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [3, 5],
+        "radius": 1.3,
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [4.4, 7.4]
+            },
+            "lean": [8, 34],
+            "bend": [20, 60]
+          },
+          "children": [
+            {
+              "branches": {
+                "count": [7, 9],
+                "along": {
+                  "from": 0.3,
+                  "to": 1
+                },
+                "azimuth": "GOLDEN",
+                "azimuthOffset": [0, 360],
+                "pitch": [20, 70],
+                "part": {
+                  "role": "leaves",
+                  "mode": "FILL",
+                  "stem": {
+                    "length": [1.8, 3.2],
+                    "bend": [20, 70]
+                  }
+                }
+              }
+            },
+            {
+              "role": "leaves",
+              "mode": "FILL",
+              "blob": {
+                "radius": 0.9,
+                "height": 1,
+                "depth": 0.5
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 4,
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:dead_bush",
+      "on": [
+        "wood"
+      ],
+      "at": "GROUND",
+      "chance": 0.03,
+      "radius": 3
+    }
+  ]
+}

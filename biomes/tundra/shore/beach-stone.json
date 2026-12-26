@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:beach",
   "vanillaDerivative": "minecraft:beach",
+  "customDerivitives": [
+    {
+      "id": "tundra_shore_beach_stone",
+      "temperature": 0.3,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#9AB4D0",
+      "fogColor": "#BDCFDD",
+      "waterColor": "#608798",
+      "waterFogColor": "#27414D",
+      "grassColor": "#849B71",
+      "foliageColor": "#66845C"
+    }
+  ],
   "generators": [
     {
       "min": -5,
@@ -53,6 +67,60 @@
       {
         "weight": 2,
         "block": "minecraft:air"
+      }
+    ]
+  },
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/cold-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-longship",
+        "generated/shipwreck/stranded-whaler",
+        "generated/shipwreck/stranded-cog"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/coast/beach-stones"
+        ],
+        "chance": 0.25
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/tide-pool"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/sea-stack"
+        ],
+        "chance": 0.015
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/sea-arch"
+        ],
+        "chance": 0.005
       }
     ]
   }

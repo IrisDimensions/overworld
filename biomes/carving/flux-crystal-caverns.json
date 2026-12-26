@@ -2,6 +2,20 @@
   "name": "Flux Crystal Caverns",
   "derivative": "minecraft:dripstone_caves",
   "vanillaDerivative": "minecraft:dripstone_caves",
+  "customDerivitives": [
+    {
+      "id": "carving_flux_crystal_caverns",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#7789AE",
+      "fogColor": "#43597B",
+      "waterColor": "#6892C5",
+      "waterFogColor": "#1B3554",
+      "grassColor": "#6D9E8D",
+      "foliageColor": "#54897D"
+    }
+  ],
   "caveMinDepthBelowSurface": 12,
   "caves": [
     "noise/biomes/carving/flux-crystal-caverns",
@@ -71,49 +85,6 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "chance": 0.18,
-      "density": 2,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/amethyst-cluster1",
-        "clutter/amethyst-cluster2",
-        "clutter/amethyst-cluster3",
-        "clutter/amethyst-cluster4",
-        "clutter/amethyst-cluster5"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 1
-      }
-    },
-    {
-      "chance": 0.08,
-      "density": 1,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/stoneboulder1",
-        "clutter/stoneboulder2",
-        "clutter/stoneboulder3",
-        "clutter/rock1",
-        "clutter/rock2",
-        "clutter/rock3"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 0.6
-      }
-    }
-  ],
   "proceduralObjects": {
     "recipes": [
       {
@@ -151,6 +122,93 @@
             "max": 360,
             "interval": 45
           }
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/geode"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -3
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/amethyst-shards"
+        ],
+        "chance": 0.25,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/chalk-rubble"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
         }
       }
     ]

@@ -1,0 +1,167 @@
+{
+  "variants": 10,
+  "seed": 6819,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:pale_oak_wood",
+      "rules": [
+        {
+          "block": "minecraft:dark_oak_wood",
+          "chance": 0.22,
+          "pattern": "PATCHES",
+          "scale": 3
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:oak_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [6, 9]
+        },
+        "radius": 0.8,
+        "taper": [
+          [0, 1.4],
+          [1, 0.9]
+        ],
+        "lean": [14, 28],
+        "facing": 0
+      },
+      "children": [
+        {
+          "at": 0.08,
+          "cluster": {
+            "layout": "RING",
+            "count": [4, 5],
+            "radius": 1.1,
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [2, 4],
+                "pitch": 4,
+                "droop": 0.28,
+                "taper": [
+                  [0, 1.25],
+                  [1, 0.6]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [1, 2],
+            "along": {
+              "from": 0.45,
+              "to": 0.8
+            },
+            "azimuth": "RANDOM",
+            "azimuthOffset": [0, 360],
+            "pitch": [10, 40],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [2, 3.6],
+                "bend": [-60, -20]
+              }
+            }
+          }
+        },
+        {
+          "role": "wood",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [5, 7.5]
+            },
+            "radius": 0.55,
+            "pitch": [52, 68],
+            "azimuth": [150, 210],
+            "taper": [
+              [0, 1.1],
+              [1, 0.9]
+            ]
+          },
+          "children": [
+            {
+              "branches": {
+                "count": [4, 5],
+                "along": {
+                  "from": 0.3,
+                  "to": 1
+                },
+                "azimuth": "GOLDEN",
+                "azimuthOffset": [0, 360],
+                "pitch": [4, 40],
+                "part": {
+                  "role": "wood",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [4.4, 7.5]
+                    },
+                    "bend": [-80, -30],
+                    "bendCurve": [
+                      [0, 0],
+                      [0.4, 0.7],
+                      [1, 1]
+                    ]
+                  },
+                  "children": [
+                    {
+                      "branches": {
+                        "count": [1, 2],
+                        "along": {
+                          "from": 0.4,
+                          "to": 0.8
+                        },
+                        "azimuth": "ALTERNATE",
+                        "azimuthOffset": [60, 120],
+                        "pitch": [10, 45],
+                        "part": {
+                          "role": "wood",
+                          "stem": {
+                            "length": [1.8, 3.2],
+                            "bend": [-50, 20]
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "rootExtension": 5,
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:pale_hanging_moss",
+      "on": [
+        "wood"
+      ],
+      "at": "BELOW",
+      "chance": 0.1,
+      "length": [1, 4]
+    }
+  ]
+}

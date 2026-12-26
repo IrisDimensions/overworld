@@ -5,8 +5,8 @@
       "snippet/procedural-theme/sites/sandstone-dungeon"
     ],
     "decay": [
-      0.1,
-      0.4
+      0,
+      0.15
     ],
     "dungeon": {
       "count": [
@@ -14,7 +14,7 @@
         20
       ],
       "levels": 3,
-      "branches": 0.4,
+      "branches": 0.45,
       "loops": 0.3,
       "spacing": [
         7,
@@ -25,36 +25,62 @@
         18
       ],
       "entrance": {
-        "way": "STAIRS"
+        "way": "STAIRS",
+        "top": [
+          {
+            "place": [
+              "procedural/deep/desert-dungeon/pylon-gate"
+            ],
+            "sink": 1
+          }
+        ]
       },
       "corridors": [
         {
+          "style": "VAULT",
+          "weight": 4,
           "width": 3,
           "height": 4,
-          "supports": 5,
-          "doors": 0.5
+          "supports": 5
+        },
+        {
+          "style": "VAULT",
+          "weight": 2,
+          "width": 2,
+          "height": 3,
+          "supports": 0
+        },
+        {
+          "style": "CHASM",
+          "weight": 1,
+          "width": 3,
+          "height": 5,
+          "supports": 5
         }
       ],
       "chambers": [
         {
           "weight": 3,
           "width": [
-            5,
-            7
+            7,
+            9
           ],
           "length": [
-            5,
-            7
+            7,
+            9
           ],
           "height": 4,
+          "max": 3,
           "furniture": [
-            "snippet/procedural-furniture/sites/straw",
-            "snippet/procedural-furniture/sites/chains",
-            "snippet/procedural-furniture/sites/torches"
+            "snippet/procedural-furniture/sites/wrapped-body",
+            "snippet/procedural-furniture/sites/jars",
+            "snippet/procedural-furniture/sites/painted-coffin",
+            "snippet/procedural-furniture/sites/torches",
+            "snippet/procedural-furniture/sites/candles"
           ]
         },
         {
-          "weight": 2,
+          "weight": 3,
           "width": [
             7,
             9
@@ -64,148 +90,137 @@
             9
           ],
           "height": 4,
+          "max": 3,
           "furniture": [
-            "snippet/procedural-furniture/sites/crates",
-            {
-              "at": "WALL",
-              "chance": 0.5,
-              "blocks": [
-                {
-                  "fixture": {
-                    "block": "minecraft:chest",
-                    "loot": [
-                      "sites/dungeon"
-                    ]
-                  }
-                }
-              ]
-            },
-            "snippet/procedural-furniture/sites/torches"
+            "snippet/procedural-furniture/sites/jars",
+            "snippet/procedural-furniture/sites/sand-drift",
+            "snippet/procedural-furniture/sites/palm-chest",
+            "snippet/procedural-furniture/sites/torches",
+            "snippet/procedural-furniture/sites/crates"
           ]
         },
         {
           "weight": 2,
           "width": [
             9,
-            13
+            11
           ],
           "length": [
             9,
-            13
+            11
           ],
-          "height": [
-            5,
-            6
-          ],
-          "max": 2,
+          "height": 5,
+          "min": 1,
+          "max": 1,
           "furniture": [
-            "snippet/procedural-furniture/sites/old-shelves",
-            {
-              "at": "MIDDLE",
-              "blocks": [
-                {
-                  "fixture": {
-                    "block": "minecraft:lectern"
-                  }
-                }
-              ]
-            },
-            "snippet/procedural-furniture/sites/torches"
+            "snippet/procedural-furniture/sites/scroll-shelves",
+            "snippet/procedural-furniture/sites/writing-desk",
+            "snippet/procedural-furniture/sites/jars",
+            "snippet/procedural-furniture/sites/torches",
+            "snippet/procedural-furniture/sites/lotus-tub",
+            "snippet/procedural-furniture/sites/hanging-lamps"
           ]
         },
         {
           "shape": "HALL",
+          "weight": 2,
           "width": [
             11,
             13
           ],
           "length": [
-            13,
-            17
+            15,
+            19
           ],
-          "height": 6,
-          "max": 2,
+          "height": 7,
+          "min": 1,
+          "max": 1,
           "furniture": [
-            "snippet/procedural-furniture/sites/long-table",
-            "snippet/procedural-furniture/sites/torches"
+            "snippet/procedural-furniture/sites/offering-table",
+            "snippet/procedural-furniture/sites/painted-coffin",
+            "snippet/procedural-furniture/sites/gold-idol",
+            "snippet/procedural-furniture/sites/jars",
+            "snippet/procedural-furniture/sites/torches",
+            "snippet/procedural-furniture/sites/candles"
           ]
         },
         {
-          "shape": "ROUND",
-          "width": [
-            11,
-            13
-          ],
-          "length": [
-            11,
-            13
-          ],
-          "height": 6,
-          "max": 2,
+          "shape": "OCTAGON",
+          "weight": 2,
+          "width": 13,
+          "length": 13,
+          "height": 7,
+          "ceiling": "DOME",
+          "max": 1,
+          "basin": {
+            "depth": 2,
+            "edge": 3,
+            "fluid": "minecraft:water",
+            "islands": 0.2
+          },
           "furniture": [
-            {
-              "at": "MIDDLE",
-              "blocks": [
-                {
-                  "fixture": {
-                    "block": "minecraft:water_cauldron[level=3]"
-                  }
-                }
-              ]
-            },
-            "snippet/procedural-furniture/sites/torches"
+            "snippet/procedural-furniture/sites/lotus-tub",
+            "snippet/procedural-furniture/sites/stone-bench",
+            "snippet/procedural-furniture/sites/jars",
+            "snippet/procedural-furniture/sites/torches",
+            "snippet/procedural-furniture/sites/candles"
           ]
         },
         {
           "shape": "CROSS",
+          "weight": 2,
           "width": 13,
           "length": 13,
           "height": 6,
+          "max": 1,
+          "furniture": [
+            "snippet/procedural-furniture/sites/priest-seat",
+            "snippet/procedural-furniture/sites/gold-idol",
+            "snippet/procedural-furniture/sites/jars",
+            "snippet/procedural-furniture/sites/torches",
+            "snippet/procedural-furniture/sites/candles",
+            "snippet/procedural-furniture/sites/offering-table"
+          ]
+        },
+        {
+          "weight": 2,
+          "width": [
+            7,
+            11
+          ],
+          "length": [
+            7,
+            11
+          ],
+          "height": 4,
+          "rough": true,
           "max": 2,
           "furniture": [
-            "snippet/procedural-furniture/sites/torches",
-            "snippet/procedural-furniture/sites/stone-bench"
+            "snippet/procedural-furniture/sites/robbers-dig",
+            "snippet/procedural-furniture/sites/sand-drift",
+            "snippet/procedural-furniture/sites/fallen-one",
+            "snippet/procedural-furniture/sites/webs",
+            "snippet/procedural-furniture/sites/fallen-stones",
+            "snippet/procedural-furniture/sites/pots"
+          ]
+        },
+        {
+          "weight": 2,
+          "width": 7,
+          "length": 7,
+          "height": 4,
+          "secret": 1,
+          "min": 1,
+          "max": 1,
+          "furniture": [
+            "snippet/procedural-furniture/sites/buried-hoard",
+            "snippet/procedural-furniture/sites/painted-coffin",
+            "snippet/procedural-furniture/sites/jars",
+            "snippet/procedural-furniture/sites/candles"
           ]
         }
       ],
-      "endChamber": {
-        "shape": "HALL",
-        "width": 15,
-        "length": 21,
-        "height": 8,
-        "furniture": [
-          "snippet/procedural-furniture/sites/torches"
-        ]
-      },
       "contents": [
-        {
-          "area": "ROOMS",
-          "furniture": [
-            {
-              "at": "WALL",
-              "count": [
-                [
-                  0,
-                  0
-                ],
-                [
-                  1,
-                  2.4
-                ]
-              ],
-              "blocks": [
-                {
-                  "fixture": {
-                    "block": "minecraft:chest",
-                    "loot": [
-                      "sites/dungeon"
-                    ]
-                  }
-                }
-              ]
-            }
-          ]
-        },
         {
           "area": "ROOMS",
           "zone": [
@@ -215,12 +230,12 @@
           "furniture": [
             {
               "at": "CORNER",
-              "chance": 0.5,
+              "chance": 0.3,
               "blocks": [
                 {
                   "fixture": {
                     "block": "minecraft:spawner",
-                    "spawner": "minecraft:zombie"
+                    "spawner": "minecraft:husk"
                   }
                 }
               ]
@@ -228,42 +243,37 @@
           ]
         },
         {
-          "area": "END",
+          "area": "CORRIDORS",
           "furniture": [
             {
-              "at": "FAR_WALL",
+              "at": "HIGH_ON_WALL",
+              "chance": 0.5,
               "blocks": [
                 {
                   "fixture": {
-                    "block": "minecraft:chest",
-                    "loot": [
-                      "sites/dungeon-hoard"
-                    ]
+                    "block": "minecraft:wall_torch[facing=south]"
                   }
                 }
               ]
             },
             {
               "at": "WALL",
-              "count": 2,
+              "chance": 0.25,
               "blocks": [
                 {
                   "fixture": {
-                    "block": "minecraft:chest",
-                    "loot": [
-                      "sites/dungeon-hoard"
-                    ]
+                    "block": "minecraft:decorated_pot"
                   }
                 }
               ]
             },
             {
-              "at": "MIDDLE",
+              "at": "CORNER",
+              "chance": 0.3,
               "blocks": [
                 {
                   "fixture": {
-                    "block": "minecraft:spawner",
-                    "spawner": "minecraft:skeleton"
+                    "block": "minecraft:sand"
                   }
                 }
               ]
@@ -278,7 +288,81 @@
           "chance": 0.03
         }
       ],
-      "lights": 0.7
+      "lights": 0.55,
+      "rooms": [
+        {
+          "place": [
+            "procedural/deep/desert-dungeon/sand-hall"
+          ],
+          "weight": 4,
+          "min": 1,
+          "max": 1,
+          "zone": [
+            0,
+            0.6
+          ]
+        },
+        {
+          "place": [
+            "procedural/deep/desert-dungeon/embalming-room"
+          ],
+          "weight": 4,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "place": [
+            "procedural/deep/desert-dungeon/sun-barque"
+          ],
+          "weight": 3,
+          "min": 1,
+          "max": 1,
+          "zone": [
+            0.4,
+            1
+          ]
+        },
+        {
+          "place": [
+            "procedural/deep/desert-dungeon/scarab-court"
+          ],
+          "weight": 3,
+          "max": 1,
+          "zone": [
+            0.3,
+            1
+          ]
+        },
+        {
+          "place": [
+            "procedural/deep/desert-dungeon/jackal-hall"
+          ],
+          "weight": 3,
+          "max": 1,
+          "zone": [
+            0.4,
+            1
+          ]
+        },
+        {
+          "place": [
+            "procedural/deep/desert-dungeon/granary"
+          ],
+          "weight": 3,
+          "max": 1,
+          "zone": [
+            0,
+            0.7
+          ]
+        }
+      ],
+      "end": [
+        {
+          "place": [
+            "procedural/deep/desert-dungeon/pharaoh-chamber"
+          ]
+        }
+      ]
     }
   }
 }

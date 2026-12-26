@@ -4,6 +4,75 @@
   "rarity": 1,
   "derivative": "minecraft:jungle",
   "vanillaDerivative": "minecraft:beach",
+  "customDerivitives": [
+    {
+      "id": "tropical_beach_bamboo",
+      "temperature": 0.95,
+      "humidity": 0.9,
+      "downfallType": "rain",
+      "skyColor": "#89C9DB",
+      "fogColor": "#C1E1DB",
+      "waterColor": "#61C2B1",
+      "waterFogColor": "#3E7B71",
+      "grassColor": "#84AE57",
+      "foliageColor": "#659A4A",
+      "spawns": [
+        {
+          "type": "minecraft:sheep",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 12,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:pig",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 10,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:chicken",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 10,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:cow",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 8,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:parrot",
+          "minCount": 1,
+          "maxCount": 2,
+          "weight": 40,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:panda",
+          "minCount": 1,
+          "maxCount": 2,
+          "weight": 1,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:ocelot",
+          "minCount": 1,
+          "maxCount": 3,
+          "weight": 2,
+          "group": "CREATURE"
+        }
+      ],
+      "tags": [
+        "minecraft:spawns_warm_variant_farm_animals",
+        "minecraft:spawns_warm_variant_frogs"
+      ]
+    }
+  ],
   "generators": [
     {
       "min": -5,
@@ -40,133 +109,69 @@
   ],
   "decorators": [
     {
-      "chance": 0.03,
+      "chance": 0.09,
+      "stackMin": 1,
+      "stackMax": 8,
       "palette": [
         {
-          "data": {
-            "face": "floor",
-            "powered": false,
-            "facing": "east"
-          },
-          "block": "minecraft:jungle_button"
+          "block": "minecraft:bamboo[age=1,leaves=none,stage=0]"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:bamboo[age=1,leaves=large,stage=1]",
+          "weight": 2
         },
         {
-          "block": "minecraft:air"
-        },
+          "block": "minecraft:bamboo[age=1,leaves=small,stage=1]"
+        }
+      ],
+      "topThreshold": 0.7
+    },
+    {
+      "chance": 0.05,
+      "palette": [
         {
-          "data": {
-            "face": "floor",
-            "powered": false,
-            "facing": "south"
-          },
-          "block": "minecraft:jungle_button"
+          "block": "minecraft:bamboo_sapling"
         }
       ]
     },
     {
-      "stackMin": 1,
-      "stackMax": 7,
-      "chance": 0.09,
+      "chance": 0.25,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "data": {
-            "stage": 0,
-            "age": 0,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:leaf_litter[segment_amount=1,facing=north]"
         },
         {
-          "data": {
-            "stage": 1,
-            "age": 0,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:leaf_litter[segment_amount=2,facing=east]"
         },
         {
-          "data": {
-            "stage": 0,
-            "age": 1,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:leaf_litter[segment_amount=3,facing=south]"
         },
         {
-          "data": {
-            "stage": 1,
-            "age": 1,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:leaf_litter[segment_amount=4,facing=west]"
         },
         {
-          "data": {
-            "stage": 0,
-            "age": 0,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 0,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 1,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 1,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 0,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 0,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 1,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 1,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:air",
+          "weight": 4
         }
       ]
     },
-    "snippet/decorator/plants/sugar-cane-shore-c0-18"
+    {
+      "chance": 0.18,
+      "partOf": "SHORE_LINE",
+      "stackMin": 1,
+      "stackMax": 4,
+      "palette": [
+        {
+          "block": "minecraft:sugar_cane"
+        }
+      ]
+    }
   ],
   "effects": [
     {
@@ -179,5 +184,84 @@
       "interval": 550,
       "particleCount": 0
     }
-  ]
+  ],
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/warm-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-junk",
+        "generated/shipwreck/stranded-galleon",
+        "generated/shipwreck/stranded-cog"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/coast/sea-stack"
+        ],
+        "chance": 0.012,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/beach-stones"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/shell-bar"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

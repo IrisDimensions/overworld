@@ -11,17 +11,74 @@
       "generator": "spikes"
     }
   ],
-  "wall": "snippet/biome-palette/ice/blue-packed-1-1-flat2-6",
+  "wall": "snippet/biome-palette/wall/andesite-stone-cobble",
   "layers": [
-    "snippet/biome-palette/ice/blue-packed-1-1-flat2-6"
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "slopeCondition": {
+        "maximumSlope": 2.2
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ]
+    },
+    "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
   "customDerivitives": [
     {
-      "id": "stony_peaks",
-      "grassColor": "#9ABE4B",
-      "foliageColor": "#82AC1E",
-      "waterColor": "#3F76E4",
-      "downfallType": "none"
+      "id": "vanilla_stony_peaks",
+      "temperature": 1.0,
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "skyColor": "#98B9D1",
+      "fogColor": "#C1D5DD",
+      "waterColor": "#518295",
+      "waterFogColor": "#153744",
+      "grassColor": "#9EAB7E",
+      "foliageColor": "#859764"
     }
   ],
   "terrain3D": {
@@ -46,89 +103,6 @@
   },
   "structures": [
     {
-      "placementId": "generated-sites",
-      "structures": [
-        "generated/stone-circle/frozen-stone-circle",
-        "generated/graveyard/northern-graveyard",
-        "generated/temple/mountain-temple",
-        "generated/camp/plains-camp"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 26,
-      "separation": 11,
-      "salt": 7301
-    },
-    {
-      "placementId": "generated-hamlets",
-      "structures": [
-        "generated/hamlet/frozen-hamlet"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 56,
-      "separation": 24,
-      "salt": 7302
-    },
-    {
-      "placementId": "generated-towns",
-      "structures": [
-        "generated/ruined-town/ruined-frozen-town"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 96,
-      "separation": 42,
-      "salt": 7303
-    },
-    {
-      "placementId": "generated-ruined-towns",
-      "structures": [
-        "generated/ruined-town/ruined-frozen-town"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 90,
-      "separation": 40,
-      "salt": 7304
-    },
-    {
-      "placementId": "generated-forts",
-      "structures": [
-        "generated/ruined-fort/ruined-northern-fort"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 66,
-      "separation": 28,
-      "salt": 7305
-    },
-    {
-      "placementId": "generated-walled-towns",
-      "structures": [
-        "generated/ruined-walled-town/ruined-northern-walled-town"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 68,
-      "separation": 30,
-      "salt": 7308
-    },
-    {
-      "placementId": "generated-castles",
-      "structures": [
-        "generated/castle/frozen-castle"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 78,
-      "separation": 34,
-      "salt": 7309
-    },
-    {
-      "placementId": "generated-ruins",
-      "structures": [
-        "generated/menhir/frozen-menhir"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 18,
-      "separation": 7,
-      "salt": 7311
-    },
-    {
       "placementId": "generated-mines",
       "structures": [
         "generated/mine/plains-mine"
@@ -138,5 +112,28 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/highland/slate-fins"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/chalk/outcrop"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.3,
+        "mode": "PAINT"
+      }
+    ]
+  }
 }

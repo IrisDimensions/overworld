@@ -4,6 +4,43 @@
   "rarity": 1,
   "derivative": "minecraft:windswept_savanna",
   "vanillaDerivative": "minecraft:badlands",
+  "customDerivitives": [
+    {
+      "id": "mesa_yellow",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#D4C2A4",
+      "fogColor": "#EBDEB5",
+      "waterColor": "#9C8657",
+      "waterFogColor": "#514326",
+      "grassColor": "#BAAC63",
+      "foliageColor": "#A8944D",
+      "spawns": [
+        {
+          "type": "minecraft:horse",
+          "minCount": 2,
+          "maxCount": 6,
+          "weight": 1,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:donkey",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 1,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:zombie_horse",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 5,
+          "group": "MONSTER"
+        }
+      ]
+    }
+  ],
   "children": [
     "mesa/dark"
   ],
@@ -104,17 +141,96 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/mesa/yellow-balanced-rock"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/yellow-fin"
+        ],
+        "chance": 0.02,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/yellow-hoodoos"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/pebbles/stone-c0-009",
     {
-      "chance": 0.01,
+      "chance": 0.4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:tall_dry_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 7
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
       "palette": [
         {
           "block": "minecraft:dead_bush"
         }
       ]
     },
-    "snippet/decorator/grass/dry-grass"
+    {
+      "chance": 0.009,
+      "palette": [
+        {
+          "block": "minecraft:stone_button[face=floor]"
+        }
+      ]
+    }
   ],
   "lockLayers": true,
   "terrain3D": "snippet/terrain-3d/rugged/amp38-perlin-crack392"

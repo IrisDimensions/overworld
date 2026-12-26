@@ -2,17 +2,42 @@
   "name": "Rough Plains",
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "temperate_roughplains",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#92B2CF",
+      "fogColor": "#BCD0D9",
+      "waterColor": "#558292",
+      "waterFogColor": "#233E48",
+      "grassColor": "#9AA664",
+      "foliageColor": "#7D8F50"
+    }
+  ],
   "layers": [
     {
-      "palette": [
-        {
-          "block": "minecraft:grass_block"
-        }
-      ],
       "maxHeight": 1,
       "slopeCondition": {
         "maximumSlope": 4
-      }
+      },
+      "minHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
+      "palette": [
+        {
+          "block": "minecraft:coarse_dirt",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 9
+        }
+      ]
     },
     {
       "minHeight": 2,
@@ -47,224 +72,101 @@
     "snippet/deposit/ore/diamond-roughplains",
     "snippet/deposit/ore/lapis-roughplains"
   ],
-  "objects": [
-    {
-      "place": [
-        "trees/oak/antioch1",
-        "trees/oak/antioch2",
-        "trees/oak/antioch4",
-        "trees/oak/antioch5",
-        "trees/oak/antioch6",
-        "trees/oak/antioch7",
-        "trees/oak/antioch8",
-        "trees/oak/antioch9",
-        "trees/oak/antioch10",
-        "trees/oak/antioch11",
-        "trees/oak/antioch12",
-        "trees/oak/antioch13",
-        "trees/oak/troofed1",
-        "trees/oak/troofed2",
-        "trees/oak/troofed3",
-        "trees/oak/troofed4",
-        "trees/oak/troofed5",
-        "trees/oak/troofed6",
-        "trees/oak/troofed7",
-        "trees/oak/troofed8",
-        "trees/oak/troofed9",
-        "trees/oak/troofed10"
-      ],
-      "carvingSupport": "SURFACE_ONLY",
-      "chance": 0.5,
-      "mode": "CENTER_STILT",
-      "stiltSettings": {
-        "yMax": 4,
-        "yRand": 1
-      },
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:oak_leaves",
-              "data": {}
-            }
-          ],
-          "chance": 0.005,
-          "replace": {
-            "style": {
-              "style": "SIMPLEX",
-              "zoom": 0.4175
-            },
-            "palette": [
-              {
-                "block": "minecraft:bee_nest"
-              }
-            ]
-          }
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/wind-shorn-hawthorn"
+        ],
+        "chance": 0.8,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": false
         }
-      ]
-    },
-    {
-      "place": [
-        "trees/mixed/tredwood1",
-        "trees/mixed/tredwood2",
-        "trees/mixed/tredwood3",
-        "trees/mixed/tredwood4",
-        "trees/mixed/tredwood5",
-        "trees/mixed/tredwood6",
-        "trees/mixed/tredwood7",
-        "trees/mixed/tredwood8",
-        "trees/mixed/tredwood9",
-        "trees/mixed/tredwood10"
-      ],
-      "slopeCondition": {
-        "maximumSlope": 2
       },
-      "carvingSupport": "SURFACE_ONLY",
-      "chance": 0.0025,
-      "mode": "MIN_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+      {
+        "place": [
+          "procedural/undergrowth/mountain/gorse"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/bare-rock"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/tor"
+        ],
+        "chance": 0.008
+      },
+      {
+        "place": [
+          "procedural/remains/cairn"
+        ],
+        "chance": 0.003
       }
-    }
-  ],
+    ]
+  },
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-simplex-z0-2",
     {
-      "chance": 0.01,
+      "chance": 0.55,
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:short_grass",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.75,
+      "chance": 0.134,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55,
+        "exponent": 2
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:bush",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
         }
       ]
     },
     {
-      "stackMin": 1,
-      "stackMax": 7,
-      "chance": 0.025,
-      "forcePlace": false,
+      "chance": 0.2,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      },
       "palette": [
         {
-          "data": {
-            "stage": 0,
-            "age": 0,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:allium",
+          "weight": 2
         },
         {
-          "data": {
-            "stage": 1,
-            "age": 0,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:azure_bluet"
         },
         {
-          "data": {
-            "stage": 0,
-            "age": 1,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 1,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 0,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 0,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 1,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 1,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 0,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 0,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 1,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 1,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:air",
+          "weight": 6
         }
       ]
-    },
-    "snippet/decorator/shrubs/bush"
+    }
   ],
   "floatingChildBiomes": [
     {

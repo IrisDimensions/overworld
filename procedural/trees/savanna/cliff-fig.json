@@ -1,0 +1,194 @@
+{
+  "variants": 10,
+  "seed": 54555,
+  "params": [
+    {
+      "name": "leaf",
+      "value": [
+        0.95,
+        1.12
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "heartwood",
+      "block": "minecraft:acacia_wood",
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.25,
+          "pattern": "PATCHES",
+          "scale": 3,
+          "height": {
+            "from": 0,
+            "to": 0.5
+          },
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "roots",
+      "block": "minecraft:acacia_wood",
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.22,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "crown",
+      "block": "minecraft:jungle_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "heartwood",
+      "stem": {
+        "length": [
+          3,
+          4
+        ],
+        "radius": 1.35,
+        "taper": [
+          [
+            0,
+            1.35
+          ],
+          [
+            1,
+            0.9
+          ]
+        ],
+        "lean": [
+          8,
+          26
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [
+              8,
+              11
+            ],
+            "along": {
+              "from": 0.02,
+              "to": 0.3
+            },
+            "pitch": [
+              -24,
+              -4
+            ],
+            "azimuth": "EVEN",
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "roots",
+              "mode": "FILL",
+              "stem": {
+                "length": [
+                  7,
+                  13
+                ],
+                "radius": 0.5,
+                "droop": [
+                  0.35,
+                  0.75
+                ],
+                "sway": 0.9,
+                "taper": [
+                  [
+                    0,
+                    1.2
+                  ],
+                  [
+                    1,
+                    0.9
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "role": "heartwood",
+          "colony": {
+            "crown": "DOME",
+            "radius": [
+              5.5,
+              7.5
+            ],
+            "height": [
+              3.5,
+              5
+            ],
+            "trunk": [
+              1.5,
+              2.5
+            ],
+            "trunkRadius": 0.9,
+            "points": [
+              44,
+              56
+            ],
+            "taper": 2.8,
+            "spacing": 2.4,
+            "gnarl": 0.4,
+            "hollow": 0.2,
+            "sweep": [
+              2,
+              4.5
+            ],
+            "part": {
+              "role": "crown",
+              "mode": "FILL",
+              "blob": {
+                "radius": {
+                  "param": "leaf",
+                  "times": [
+                    1.9,
+                    2.5
+                  ]
+                },
+                "height": {
+                  "param": "leaf",
+                  "times": [
+                    1,
+                    1.4
+                  ]
+                },
+                "depth": {
+                  "param": "leaf",
+                  "times": 0.3
+                },
+                "roughness": 0.25
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "heartwood",
+  "canopyRole": "crown",
+  "rootExtension": 4,
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:hanging_roots",
+      "on": [
+        "crown"
+      ],
+      "at": "BELOW",
+      "chance": 0.05
+    }
+  ]
+}

@@ -6,9 +6,16 @@
   "vanillaDerivative": "minecraft:cherry_grove",
   "customDerivitives": [
     {
-      "id": "estranged_bloomspire",
-      "foliageColor": "#E79AD0",
-      "grassColor": "#88C04A"
+      "id": "estranged_bloomspire_orchard",
+      "temperature": 0.6,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#D7B8D8",
+      "fogColor": "#F2D5E1",
+      "waterColor": "#B494BE",
+      "waterFogColor": "#5B4662",
+      "grassColor": "#90B667",
+      "foliageColor": "#E79AD0"
     }
   ],
   "generators": [
@@ -75,12 +82,157 @@
             "interval": 90
           }
         }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/cloud-azalea"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/boulder-nest"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/blossom-rest"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.45,
+      "chance": 0.42,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7
+      },
+      "palette": [
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 1,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 1,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 1,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 1,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "west"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.2,
       "palette": [
         {
           "block": "minecraft:short_grass"
@@ -88,7 +240,11 @@
       ]
     },
     {
-      "chance": 0.08,
+      "chance": 0.06,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
       "palette": [
         {
           "block": "minecraft:pink_tulip"
@@ -97,12 +253,17 @@
           "block": "minecraft:allium"
         },
         {
-          "block": "minecraft:peony"
+          "block": "minecraft:peony",
+          "data": {
+            "half": "lower"
+          }
         }
-      ]
-    },
-    "snippet/decorator/plants/leaf-litter",
-    "snippet/decorator/shrubs/bush"
+      ],
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      }
+    }
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp18-iris-half-crack416"
 }

@@ -1,0 +1,210 @@
+{
+  "variants": 10,
+  "seed": 6841,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:oak_planks",
+      "rules": [
+        {
+          "block": "minecraft:spruce_planks",
+          "chance": 0.2,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:sand",
+          "height": {
+            "from": 0,
+            "to": 0.2
+          },
+          "chance": 0.1
+        }
+      ]
+    },
+    {
+      "role": "goods",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:white_wool",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:melon",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "sail",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:white_wool",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:light_gray_wool",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "drift",
+      "block": "minecraft:sand"
+    },
+    {
+      "role": "mast",
+      "block": "minecraft:stripped_spruce_log"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/remains/beached-boat"
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "children": [
+                  {
+                    "drawing": "snippet/procedural-drawing/remains/strewn-cargo"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "turn": 90,
+                "drawing": "snippet/procedural-drawing/remains/stove-in-boat"
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "z": 5
+                },
+                "children": [
+                  {
+                    "drawing": "snippet/procedural-drawing/remains/strewn-cargo"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/remains/strewn-cargo"
+              },
+              {
+                "role": "mast",
+                "offset": {
+                  "x": -3,
+                  "z": -3
+                },
+                "stem": {
+                  "length": [
+                    6,
+                    9
+                  ],
+                  "pitch": [
+                    8,
+                    20
+                  ],
+                  "azimuth": 70
+                }
+              },
+              {
+                "role": "sail",
+                "offset": {
+                  "x": 2,
+                  "z": -3
+                },
+                "box": {
+                  "width": 4,
+                  "height": 1,
+                  "depth": 2
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [
+          2,
+          3
+        ],
+        "radius": [
+          4.5,
+          6
+        ],
+        "facing": 240,
+        "part": {
+          "role": "drift",
+          "blob": {
+            "radius": [
+              1.1,
+              1.9
+            ],
+            "height": 0.6,
+            "depth": 0
+          },
+          "mode": "FILL"
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:short_dry_grass",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:dead_tube_coral_fan[waterlogged=false]",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:stone_button[face=floor]",
+            "weight": 2
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.05
+    }
+  ]
+}

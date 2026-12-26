@@ -3,6 +3,20 @@
   "color": "#5C4DEA",
   "derivative": "minecraft:deep_ocean",
   "vanillaDerivative": "minecraft:deep_ocean",
+  "customDerivitives": [
+    {
+      "id": "ocean_dark_depth_ocean",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#849DC1",
+      "fogColor": "#A9BAC8",
+      "waterColor": "#253961",
+      "waterFogColor": "#07122C",
+      "grassColor": "#7B9E6A",
+      "foliageColor": "#5C8453"
+    }
+  ],
   "generators": [
     {
       "generator": "underwater",
@@ -24,24 +38,263 @@
   ],
   "decorators": [
     {
-      "chance": 0.09,
+      "chance": 0.01,
+      "stackMin": 1,
+      "stackMax": 4,
       "palette": [
         {
-          "block": "minecraft:kelp_plant"
+          "block": "minecraft:basalt"
         }
       ],
-      "stackMin": 2,
-      "stackMax": 12,
-      "partOf": "SEA_FLOOR"
+      "topPalette": [
+        {
+          "block": "minecraft:magma_block"
+        }
+      ],
+      "topThreshold": 0.8
     },
     {
-      "chance": 0.2,
+      "chance": 0.03,
       "palette": [
         {
-          "block": "minecraft:seagrass"
+          "block": "minecraft:dead_tube_coral[waterlogged=true]"
+        },
+        {
+          "block": "minecraft:dead_brain_coral_fan[waterlogged=true]"
+        },
+        {
+          "block": "minecraft:dead_horn_coral[waterlogged=true]"
         }
       ]
     },
-    "snippet/decorator/sea/tall-seagrass-c0-2"
-  ]
+    {
+      "chance": 0.25,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:sea_pickle[pickles=1,waterlogged=true]"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 14
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "procedural/shipwrecks/sunken-cog",
+        "procedural/shipwrecks/sunken-galleon",
+        "procedural/shipwrecks/sunken-whaler"
+      ],
+      "chance": 0.0018,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/cold-town"
+      ],
+      "chance": 0.0009,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/cold-hamlet"
+      ],
+      "chance": 0.0017,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-palace/palace"
+      ],
+      "chance": 0.0012,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        },
+        {
+          "find": [
+            {
+              "block": "minecraft:light"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/seabed/black-smoker"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/seabed/seabed-stones"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/sunken-circle"
+        ],
+        "chance": 0.002,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

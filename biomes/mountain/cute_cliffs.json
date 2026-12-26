@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:windswept_hills",
   "vanillaDerivative": "minecraft:windswept_hills",
+  "customDerivitives": [
+    {
+      "id": "mountain_cute_cliffs",
+      "temperature": 0.2,
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "skyColor": "#ADB9E2",
+      "fogColor": "#D9D3ED",
+      "waterColor": "#6A9EB5",
+      "waterFogColor": "#2C4D5C",
+      "grassColor": "#8DAE6F",
+      "foliageColor": "#699457"
+    }
+  ],
   "children": [
     "mountain/cute_cliffs+"
   ],
@@ -22,20 +36,65 @@
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-trioctave-z0-3",
     {
-      "chance": 0.01,
+      "chance": 0.42,
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:short_grass"
         }
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.36,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:pink_tulip",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "chance": 0.26,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "palette": [
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
         }
       ]
     }
@@ -72,5 +131,27 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/highland/bare-rock"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/balanced-rock"
+        ],
+        "chance": 0.015
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.25
+      }
+    ]
+  }
 }

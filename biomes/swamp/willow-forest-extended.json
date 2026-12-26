@@ -4,6 +4,40 @@
   "rarity": 1,
   "derivative": "minecraft:swamp",
   "vanillaDerivative": "minecraft:dark_forest",
+  "customDerivitives": [
+    {
+      "id": "swamp_willow_forest_extended",
+      "temperature": 0.8,
+      "humidity": 0.9,
+      "downfallType": "rain",
+      "skyColor": "#90AFBA",
+      "fogColor": "#9FC4BF",
+      "waterColor": "#496A59",
+      "waterFogColor": "#1D3629",
+      "grassColor": "#6C8757",
+      "foliageColor": "#707F47",
+      "spawns": [
+        {
+          "type": "minecraft:frog",
+          "minCount": 2,
+          "maxCount": 5,
+          "weight": 10,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:bogged",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 30,
+          "group": "MONSTER"
+        }
+      ],
+      "tags": [
+        "minecraft:allows_surface_slime_spawns",
+        "minecraft:water_on_map_outlines"
+      ]
+    }
+  ],
   "generators": [
     {
       "min": 9,
@@ -17,42 +51,65 @@
     "snippet/biome-palette/soil/dirt-coarse-2-4",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/darkoak-generic-c0-7-dark-oak",
-    "snippet/object-placer/trees/darkoak-willowgeneric-paint-c0-2-dark-oak",
-    "snippet/object-placer/clutter/boulder-c0-135",
-    "snippet/object-placer/clutter/oakclutt-c0-17-dark-oak",
-    "snippet/object-placer/clutter/stump-paint-c0-08-dark-oak",
-    {
-      "chance": 0.00005,
-      "rotation": {
-        "enabled": false
-      },
-      "place": [
-        "clutter/genericgrave1"
-      ],
-      "translate": {
-        "x": 0,
-        "y": 1,
-        "z": 0
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.01,
+      "chance": 0.35,
       "palette": [
         {
-          "block": "minecraft:dead_bush"
+          "block": "minecraft:short_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:fern"
         }
       ]
     },
-    "snippet/decorator/mushrooms/crimson-fungus-mix-c0-0002",
     {
-      "chance": 0.45,
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:large_fern",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "chance": 0.1,
+      "palette": [
+        {
+          "block": "minecraft:leaf_litter[segment_amount=1,facing=north]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=2,facing=east]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=3,facing=south]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=4,facing=west]"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:lily_of_the_valley"
         }
       ]
     }
@@ -87,5 +144,98 @@
       "particleCount": 0
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp18-nowhere-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp18-nowhere-crack416",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/curtain-willow"
+        ],
+        "chance": 0.35,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/young-curtain-willow"
+        ],
+        "chance": 0.5,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/sunken-willow"
+        ],
+        "chance": 0.12,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/sallow"
+        ],
+        "chance": 0.15,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/root-gripped-boulder"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/rotten-stump"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/old-grave"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

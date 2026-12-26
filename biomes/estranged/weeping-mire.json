@@ -6,9 +6,16 @@
   "vanillaDerivative": "minecraft:swamp",
   "customDerivitives": [
     {
-      "id": "estranged_weeping",
-      "foliageColor": "#6A7039",
-      "grassColor": "#6A7039"
+      "id": "estranged_weeping_mire",
+      "temperature": 0.8,
+      "humidity": 0.9,
+      "downfallType": "rain",
+      "skyColor": "#9CA4B8",
+      "fogColor": "#B7B9A5",
+      "waterColor": "#5C5D40",
+      "waterFogColor": "#2A2B17",
+      "grassColor": "#6A7039",
+      "foliageColor": "#6F7F4C"
     }
   ],
   "generators": [
@@ -73,35 +80,167 @@
             "interval": 90
           }
         }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/sallow"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/root-gripped-boulder"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/rotten-stump"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/old-grave"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.3,
+      "chance": 0.2,
       "palette": [
         {
-          "block": "minecraft:short_grass",
-          "weight": 3
+          "block": "minecraft:short_grass"
         },
         {
-          "block": "minecraft:fern",
-          "weight": 1
+          "block": "minecraft:fern"
         }
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.07,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:closed_eyeblossom"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
+        }
+      ]
+    },
+    {
+      "chance": 0.04,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.08,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:large_fern",
+          "data": {
+            "half": "lower"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
       "palette": [
         {
           "block": "minecraft:brown_mushroom"
         }
       ]
     },
-    "snippet/decorator/plants/leaf-litter",
-    "snippet/decorator/shrubs/bush"
+    {
+      "chance": 0.1,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:lily_pad"
+        }
+      ],
+      "partOf": "SEA_SURFACE"
+    }
   ],
   "terrain3D": {
     "enabled": false
-  }
+  },
+  "structures": [
+    {
+      "placementId": "generated-bog-huts",
+      "structures": [
+        "generated/bog-hut/bog-hut"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 36,
+      "separation": 15,
+      "salt": 7322,
+      "allowWater": true
+    }
+  ]
 }

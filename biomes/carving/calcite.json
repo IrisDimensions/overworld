@@ -2,6 +2,20 @@
   "name": "Calcite Cavern",
   "derivative": "minecraft:dripstone_caves",
   "vanillaDerivative": "minecraft:dripstone_caves",
+  "customDerivitives": [
+    {
+      "id": "carving_calcite",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#9BA7AA",
+      "fogColor": "#677477",
+      "waterColor": "#87B0B5",
+      "waterFogColor": "#294446",
+      "grassColor": "#8EA789",
+      "foliageColor": "#779277"
+    }
+  ],
   "wall": {
     "palette": [
       {
@@ -23,6 +37,149 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/cavern/chalk-rubble"
+        ],
+        "chance": 0.4,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/chalk-slab"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/chalk-spikes"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/chalk-spikes"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "mode": "CEILING_HANG",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/amethyst-shards"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      }
+    ]
+  },
   "decorators": [
     {
       "chance": 0.001,
@@ -53,29 +210,6 @@
         }
       ]
     }
-  ],
-  "objects": [
-    "snippet/object-placer/clutter/amethyst-cluster-carve-c0-21-d4",
-    "snippet/object-placer/clutter/amethyst-cluster-carve-c0-165-d4",
-    {
-      "chance": 0.0972,
-      "density": 4,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/amethyst-cluster3",
-        "clutter/amethyst-cluster4",
-        "clutter/amethyst-cluster5"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 1
-      }
-    },
-    "snippet/object-placer/clutter/rock-boulder-carve-c0-0972-d4-size0-75"
   ],
   "caves": [
     "noise/shared/crystal/geode-caverns",

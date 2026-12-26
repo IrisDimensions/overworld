@@ -41,41 +41,186 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/bincluster-paint-c0-0025",
-    "snippet/object-placer/clutter/camp-paint-c0-00375",
-    "snippet/object-placer/trees/acacia-denmyre-c0-5-d2-birch",
-    "snippet/object-placer/clutter/oakdenclutt-c0-3-d2-birch-leaves"
-  ],
   "decorators": [
-    "snippet/decorator/flowers/tulip-cornflower-c0-01",
     {
-      "chance": 0.35,
+      "chance": 0.154,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.65,
+        "exponent": 2
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 10
         }
       ]
     },
-    "snippet/decorator/pebbles/stone-c0-003",
     {
-      "chance": 0.027,
+      "chance": 0.4,
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:short_grass",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:fern"
         }
       ]
     },
-    "snippet/decorator/flowers/wildflowers",
+    {
+      "chance": 0.08,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:lilac"
+        },
+        {
+          "block": "minecraft:rose_bush"
+        },
+        {
+          "block": "minecraft:peony"
+        },
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    "snippet/decorator/plants/leaf-litter-veins-c0-25",
     "snippet/decorator/shrubs/bush"
   ],
   "customDerivitives": [
     {
-      "id": "old_growth_birch_forest",
+      "id": "vanilla_old_growth_birch_forest",
+      "temperature": 0.6,
+      "humidity": 0.6,
+      "downfallType": "rain",
+      "skyColor": "#95BAEA",
+      "fogColor": "#BDD8EC",
+      "waterColor": "#5B9DCA",
+      "waterFogColor": "#144461",
       "grassColor": "#88BB67",
-      "foliageColor": "#6BA941",
-      "waterColor": "#44AFF5",
-      "downfallType": "none"
+      "foliageColor": "#6BA941"
     }
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
@@ -87,13 +232,83 @@
         "generated/henge/plains-henge",
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
-        "generated/camp/plains-camp",
-        "generated/cottage/gingerbread-house"
+        "generated/camp/plains-camp"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/old-growth-birch"
+        ],
+        "chance": 0.55,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/broken-old-birch"
+        ],
+        "chance": 0.25,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/birch-stool"
+        ],
+        "chance": 0.25
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/outcrop"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/ground/forest-floor"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/woodland-lean-to"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

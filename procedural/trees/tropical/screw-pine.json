@@ -1,0 +1,163 @@
+{
+  "variants": 10,
+  "seed": 7538,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:stripped_jungle_wood"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:jungle_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "offset": {
+        "y": 3.6
+      },
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [4, 6]
+        },
+        "lean": [0, 10]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [6, 8],
+            "along": {
+              "from": 0,
+              "to": 0.2
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [-62, -50],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [6, 7],
+                "bend": [8, 20]
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [3, 4],
+            "along": {
+              "from": 0.6,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [18, 36],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [3.6, 5]
+                },
+                "bend": [-50, -20]
+              },
+              "children": [
+                {
+                  "branches": {
+                    "count": [8, 10],
+                    "along": {
+                      "from": 0.9,
+                      "to": 1
+                    },
+                    "azimuth": "GOLDEN",
+                    "azimuthOffset": [0, 360],
+                    "pitch": [-5, 70],
+                    "part": {
+                      "role": "leaves",
+                      "mode": "FILL",
+                      "stem": {
+                        "length": [3.2, 4.4],
+                        "bend": [55, 120]
+                      }
+                    }
+                  }
+                },
+                {
+                  "role": "leaves",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": 1.1,
+                    "height": 0.8,
+                    "depth": 0.3
+                  }
+                },
+                {
+                  "branches": {
+                    "count": [0, 1],
+                    "along": {
+                      "from": 0.4,
+                      "to": 0.6
+                    },
+                    "azimuth": "ALTERNATE",
+                    "azimuthOffset": [0, 360],
+                    "pitch": 20,
+                    "part": {
+                      "role": "wood",
+                      "stem": {
+                        "length": [2.4, 3.4],
+                        "bend": -30
+                      },
+                      "children": [
+                        {
+                          "branches": {
+                            "count": [8, 10],
+                            "along": {
+                              "from": 0.9,
+                              "to": 1
+                            },
+                            "azimuth": "GOLDEN",
+                            "azimuthOffset": [0, 360],
+                            "pitch": [-5, 70],
+                            "part": {
+                              "role": "leaves",
+                              "mode": "FILL",
+                              "stem": {
+                                "length": [3.2, 4.4],
+                                "bend": [55, 120]
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "role": "leaves",
+                          "mode": "FILL",
+                          "blob": {
+                            "radius": 1.1,
+                            "height": 0.8,
+                            "depth": 0.3
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 5,
+  "joined": true
+}

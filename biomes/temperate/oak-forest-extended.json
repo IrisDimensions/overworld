@@ -6,9 +6,16 @@
   "vanillaDerivative": "minecraft:forest",
   "customDerivitives": [
     {
-      "id": "oak_forest",
-      "foliageColor": "#64B233",
-      "grassColor": "#77A620"
+      "id": "temperate_oak_forest_extended",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#96BADF",
+      "fogColor": "#C0D7E3",
+      "waterColor": "#4F8FA2",
+      "waterFogColor": "#1E4651",
+      "grassColor": "#92AA51",
+      "foliageColor": "#789A41"
     }
   ],
   "generators": [
@@ -25,7 +32,7 @@
   ],
   "wall": "snippet/biome-palette/wall/stone-andesite-cobble-mossy",
   "layers": [
-    "snippet/biome-palette/grass/coarse-gravel-flecks",
+    "snippet/biome-palette/grass/podzol-patches",
     {
       "minHeight": 2,
       "maxHeight": 2,
@@ -48,63 +55,94 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/trees/oak-hoak-shoak-generic-sbush-c0-9-d2",
-    "snippet/object-placer/clutter/boulder-c0-01",
-    "snippet/object-placer/trees/mixed-smoakog-paint-c0-001",
-    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/forest-oak"
+        ],
+        "chance": 0.62,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/old-oak"
+        ],
+        "chance": 0.35,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/stag-headed-oak"
+        ],
+        "chance": 0.2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/outcrop"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/split-boulder"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/windthrown-oak"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/menhir"
+        ],
+        "chance": 0.002
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-trioctave-z0-35",
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.5,
-      "palette": [
-        {
-          "block": "minecraft:short_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:fern"
-        }
-      ]
-    },
-    {
-      "chance": 0.04,
-      "palette": [
-        {
-          "block": "minecraft:red_mushroom"
-        }
-      ]
-    },
-    {
-      "chance": 0.1,
-      "palette": [
-        {
-          "block": "minecraft:large_fern"
-        }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:cobblestone_slab"
-        }
-      ]
-    },
-    "snippet/decorator/plants/leaf-litter",
+    "snippet/decorator/grass/short-grass-mix-scatter-c0-45",
+    "snippet/decorator/plants/leaf-litter-cells-c0-4",
+    "snippet/decorator/flowers/poppy-mix-patches-c0-086",
+    "snippet/decorator/mushrooms/red-mushroom-scatter-c0-006",
     "snippet/decorator/shrubs/bush"
   ],
   "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448"

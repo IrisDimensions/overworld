@@ -10,12 +10,16 @@
   ],
   "customDerivitives": [
     {
-      "grassColor": "#4E83CF",
-      "foliageColor": "#2F99DC",
-      "id": "tunmagforest",
-      "waterColor": "#5C3BEF",
-      "waterFogColor": "#7A768F",
-      "fogColor": "#686090"
+      "id": "tundra_magic_forest",
+      "temperature": 0.3,
+      "humidity": 0.6,
+      "downfallType": "rain",
+      "skyColor": "#8D9CD1",
+      "fogColor": "#AEB0D9",
+      "waterColor": "#616AB4",
+      "waterFogColor": "#2B2F61",
+      "grassColor": "#5693BD",
+      "foliageColor": "#47A0CB"
     }
   ],
   "children": [
@@ -44,19 +48,55 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/gravelsplotch-paint-c0-35",
-    "snippet/object-placer/trees/mixed-dotree-c0-8",
-    "snippet/object-placer/clutter/obelisk-c0-01-sunk4"
-  ],
   "decorators": [
-    "snippet/decorator/flowers/tulip-orchid-poppy-c0-01",
-    "snippet/decorator/shrubs/sweet-berry-c0-001",
     {
       "chance": 0.2,
       "palette": [
         {
           "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.014,
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.32,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:blue_orchid"
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "chance": 0.07,
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:allium"
         }
       ]
     }
@@ -81,5 +121,89 @@
     "slopeFade": 0.6,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/spiral-tree"
+        ],
+        "chance": 0.6,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/young-spiral-tree"
+        ],
+        "chance": 0.4,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/moongate-tree"
+        ],
+        "chance": 0.2,
+        "separation": 34,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/crystals/surface/amethyst-cluster"
+        ],
+        "chance": 0.08,
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/fungi/surface/fairy-ring"
+        ],
+        "chance": 0.025,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-patch"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/menhir"
+        ],
+        "chance": 0.006
+      }
+    ]
   }
 }

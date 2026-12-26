@@ -1,0 +1,111 @@
+{
+  "variants": 10,
+  "seed": 6101,
+  "joined": true,
+  "sink": 0.06,
+  "params": [
+    {
+      "name": "horn",
+      "value": [
+        6,
+        11
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:dead_tube_coral_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:dead_horn_coral_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:smooth_sandstone",
+          "face": "UP",
+          "height": {
+            "from": 0,
+            "to": 0.4
+          },
+          "chance": 0.25,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:tuff",
+          "chance": 0.2,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "tooth",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "role": "dark",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "horn",
+      "block": "minecraft:stripped_dark_oak_wood",
+      "rules": [
+        {
+          "block": "minecraft:stripped_oak_wood",
+          "along": {
+            "from": 0.6,
+            "to": 1
+          }
+        }
+      ]
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/remains/horned-skull"
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:dead_bush",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:short_dry_grass",
+            "weight": 2
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.08
+    },
+    {
+      "block": "minecraft:dead_bush",
+      "on": [
+        "bone"
+      ],
+      "at": "ABOVE",
+      "chance": 0.03,
+      "max": 2
+    }
+  ]
+}

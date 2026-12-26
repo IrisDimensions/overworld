@@ -1,0 +1,141 @@
+{
+  "variants": 8,
+  "seed": 6127,
+  "joined": true,
+  "params": [
+    {
+      "name": "long",
+      "value": [10, 15]
+    },
+    {
+      "name": "thick",
+      "value": [0.95, 1.4]
+    },
+    {
+      "name": "plate",
+      "value": [2.4, 3.4]
+    }
+  ],
+  "materials": [
+    {
+      "role": "log",
+      "block": "minecraft:poplar_log",
+      "rules": [
+        {
+          "block": "minecraft:dark_oak_log",
+          "chance": 0.25,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.12,
+          "face": "UP",
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:rooted_dirt",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:mangrove_roots",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "root",
+      "block": "minecraft:poplar_wood"
+    },
+    {
+      "role": "leaves",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:orange_poplar_leaves",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:red_poplar_leaves",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:yellow_poplar_leaves",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/windthrown-tree"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:hanging_roots",
+      "on": [
+        "soil",
+        "root"
+      ],
+      "at": "BELOW",
+      "chance": 0.3
+    },
+    {
+      "block": "minecraft:moss_carpet",
+      "on": [
+        "log"
+      ],
+      "at": "ABOVE",
+      "chance": 0.2,
+      "pattern": "PATCHES"
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:leaf_litter[segment_amount=4]",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:fern",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:bush",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.16
+    },
+    {
+      "block": "minecraft:shelf_mushroom[age=1]",
+      "on": [
+        "log"
+      ],
+      "at": "SIDE",
+      "chance": 0.06
+    }
+  ]
+}

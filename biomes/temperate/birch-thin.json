@@ -4,6 +4,20 @@
   "rarity": 4,
   "derivative": "minecraft:birch_forest",
   "vanillaDerivative": "minecraft:birch_forest",
+  "customDerivitives": [
+    {
+      "id": "temperate_birch_thin",
+      "temperature": 0.6,
+      "humidity": 0.6,
+      "downfallType": "rain",
+      "skyColor": "#99C5DA",
+      "fogColor": "#CBE1E5",
+      "waterColor": "#659FAF",
+      "waterFogColor": "#2A4E58",
+      "grassColor": "#B7BE72",
+      "foliageColor": "#ABAD60"
+    }
+  ],
   "generators": [
     {
       "min": 7,
@@ -21,17 +35,7 @@
   },
   "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
-    {
-      "palette": [
-        {
-          "block": "minecraft:grass_block",
-          "weight": 30
-        },
-        {
-          "block": "minecraft:coarse_dirt"
-        }
-      ]
-    },
+    "snippet/biome-palette/grass/coarse-dirt-patches-b",
     {
       "palette": [
         {
@@ -42,64 +46,207 @@
     "snippet/biome-palette/soil/dirt-coarse-1-3",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/bincluster-paint-c0-0025",
-    "snippet/object-placer/clutter/camp-paint-c0-00375",
-    "snippet/object-placer/trees/birch-antioch-c0-9-d1",
-    {
-      "chance": 0.08,
-      "density": 1,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/whip-birch"
+        ],
+        "chance": 0.75,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       },
-      "place": [
-        "trees/birch/antioch3b",
-        "trees/birch/antioch4b",
-        "trees/birch/antioch5b",
-        "trees/birch/antioch6b"
-      ]
-    },
-    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
-  ],
+      {
+        "place": [
+          "procedural/trees/temperate/bent-whip-birch"
+        ],
+        "chance": 0.5,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/bare-rock"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-patch"
+        ],
+        "chance": 0.1,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/broken-cart"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  },
   "decorators": [
     {
-      "chance": 0.03,
+      "chance": 0.4,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.62
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "north"
+          }
         },
         {
-          "block": "minecraft:allium"
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "south"
+          }
         },
         {
-          "block": "minecraft:poppy"
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "east"
+          }
         },
         {
-          "block": "minecraft:dandelion"
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "west"
+          }
         },
         {
-          "block": "minecraft:azure_bluet"
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "north"
+          }
         },
         {
-          "block": "minecraft:pink_tulip"
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "south"
+          }
         },
         {
-          "block": "minecraft:lily_of_the_valley"
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 10
         }
       ]
     },
     {
-      "chance": 0.4,
+      "chance": 0.35,
       "palette": [
         {
           "block": "minecraft:short_grass",
-          "weight": 10
+          "weight": 8
+        },
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 2
         },
         {
           "block": "minecraft:fern"
@@ -107,15 +254,13 @@
       ]
     },
     {
-      "chance": 0.017,
+      "chance": 0.008,
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:brown_mushroom"
         }
       ]
-    },
-    "snippet/decorator/flowers/wildflowers",
-    "snippet/decorator/shrubs/bush"
+    }
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416"
 }

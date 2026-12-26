@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "mountain_mplain_extended",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#93BED9",
+      "fogColor": "#C1D9E4",
+      "waterColor": "#4E8B96",
+      "waterFogColor": "#1C444A",
+      "grassColor": "#A7AA62",
+      "foliageColor": "#839248"
+    }
+  ],
   "generators": [
     {
       "generator": "upland",
@@ -51,85 +65,126 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/trees/oak-truegeneric-c0-07",
-    {
-      "place": [
-        "trees/oak/lponderosa1",
-        "trees/oak/lponderosa2",
-        "trees/oak/lponderosa3",
-        "trees/oak/lponderosa4",
-        "trees/oak/lponderosa5",
-        "trees/oak/lponderosa6",
-        "trees/oak/lponderosa7",
-        "trees/oak/lponderosa8",
-        "trees/oak/lponderosa9",
-        "trees/oak/lponderosa10",
-        "trees/oak/lponderosa11",
-        "trees/oak/lponderosa13",
-        "trees/oak/lponderosa14",
-        "trees/oak/lponderosa15"
-      ],
-      "mode": "CENTER_HEIGHT",
-      "chance": 0.28,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      }
-    },
-    {
-      "place": [
-        "clutter/arbusto1",
-        "clutter/arbusto2",
-        "clutter/arbusto3",
-        "clutter/arbusto4",
-        "clutter/arbusto5"
-      ],
-      "chance": 0.17,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      }
-    }
-  ],
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-trioctave-z0-3",
     {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.025,
-      "palette": [
-        {
-          "block": "minecraft:oak_leaves"
-        }
-      ]
-    },
-    {
-      "chance": 0.5,
+      "chance": 0.24,
       "palette": [
         {
           "block": "minecraft:short_grass"
         }
       ]
     },
-    "snippet/decorator/plants/leaf-litter",
+    {
+      "chance": 0.17,
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.06,
+      "palette": [
+        {
+          "block": "minecraft:tall_dry_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.32,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:orange_tulip"
+        },
+        {
+          "block": "minecraft:red_tulip"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 6
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:spruce_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:spruce_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
     "snippet/decorator/shrubs/bush"
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448"
+  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mountain/ponderosa-pine"
+        ],
+        "chance": 0.28,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mountain/young-ponderosa-pine"
+        ],
+        "chance": 0.12,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/gorse"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/bare-rock"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/dolmen"
+        ],
+        "chance": 0.002
+      }
+    ]
+  }
 }

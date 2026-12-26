@@ -10,25 +10,28 @@
   ],
   "customDerivitives": [
     {
+      "id": "terralost_alpine_grove_1",
       "temperature": -0.2,
       "humidity": 0.8,
       "downfallType": "snow",
-      "id": "terralost_alpine_grove1",
-      "skyColor": "#A5B0BD",
-      "waterColor": "#3938C9",
-      "waterFogColor": "#50533",
-      "fogColor": "#D7D8E1"
+      "skyColor": "#ADBCCE",
+      "fogColor": "#D7D8E1",
+      "waterColor": "#6B93BB",
+      "waterFogColor": "#324B64",
+      "grassColor": "#A5C7BA",
+      "foliageColor": "#6A997D"
     },
     {
+      "id": "terralost_alpine_grove_2",
       "temperature": -0.2,
       "humidity": 0.8,
       "downfallType": "snow",
-      "id": "terralost_alpine_grove2",
-      "skyColor": "#A5B0BD",
-      "waterColor": "#3938C9",
-      "waterFogColor": "#50533",
-      "foliageColor": "#ffffff",
-      "fogColor": "#D7D8E1"
+      "skyColor": "#B0C0CF",
+      "fogColor": "#D6DBE4",
+      "waterColor": "#6C97BC",
+      "waterFogColor": "#324D64",
+      "grassColor": "#B6D1CB",
+      "foliageColor": "#E6ECEF"
     }
   ],
   "generators": [
@@ -69,98 +72,6 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "mode": "MIN_HEIGHT",
-      "place": [
-        "trees/mixed/pollup1",
-        "trees/mixed/pollup2",
-        "trees/mixed/pollup3",
-        "trees/mixed/pollup4",
-        "trees/mixed/pollup5",
-        "trees/mixed/pollup6",
-        "trees/mixed/pollup7",
-        "trees/mixed/pollup8",
-        "trees/mixed/pollup9",
-        "trees/mixed/pollup10",
-        "trees/mixed/pollup11",
-        "trees/mixed/pollup12",
-        "trees/mixed/pollup13"
-      ],
-      "chance": 0.6,
-      "density": 2,
-      "snow": 0.3,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 45,
-          "min": 0,
-          "max": 360
-        }
-      }
-    },
-    {
-      "chance": 0.3,
-      "density": 3,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/shrub1",
-        "clutter/shrub2",
-        "clutter/shrub3",
-        "clutter/shrub4",
-        "clutter/shrub5",
-        "clutter/shrub6",
-        "clutter/shrub7",
-        "clutter/shrub8",
-        "clutter/shrub9",
-        "clutter/shrub10"
-      ],
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:birch_leaves"
-            },
-            {
-              "block": "minecraft:oak_leaves"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:spruce_leaves"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:spruce_fence"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:spruce_wood"
-              }
-            ]
-          }
-        }
-      ],
-      "snow": 0.3,
-      "mode": "CENTER_HEIGHT"
-    }
-  ],
   "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
   "structures": [
     {
@@ -172,6 +83,183 @@
       "spacing": 40,
       "separation": 16,
       "salt": 7307
+    },
+    {
+      "placementId": "generated-snow-houses",
+      "structures": [
+        "generated/snow-house/snow-house"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 36,
+      "separation": 15,
+      "salt": 7321
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/terralost/ice-bound-fir"
+        ],
+        "chance": 0.55,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/terralost/buried-fir"
+        ],
+        "chance": 0.7,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/terralost/bowed-fir"
+        ],
+        "chance": 0.35,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/erratic"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/pressure-ridge"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/rime-brush"
+        ],
+        "chance": 0.25,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/creeping-pine"
+        ],
+        "chance": 0.35,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.4,
+      "style": {
+        "style": "DUNE",
+        "zoom": 0.8
+      },
+      "palette": [
+        {
+          "block": "minecraft:snow",
+          "weight": 4,
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "weight": 2,
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "weight": 1,
+          "data": {
+            "layers": 3
+          }
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:ice_crystal",
+          "data": {
+            "facing": "up"
+          }
+        }
+      ]
     }
   ]
 }

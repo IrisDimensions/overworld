@@ -1,0 +1,210 @@
+{
+  "variants": 8,
+  "seed": 6131,
+  "joined": true,
+  "materials": [
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:dead_tube_coral_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:dead_horn_coral_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:smooth_sandstone",
+          "height": {
+            "from": 0,
+            "to": 0.12
+          },
+          "chance": 0.5,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:tuff",
+          "chance": 0.2,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "tooth",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "role": "dark",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:sand",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:sandstone",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "floor",
+      "offset": {
+        "y": -1
+      },
+      "blob": {
+        "radius": [
+          6,
+          8
+        ],
+        "height": 0,
+        "depth": 0
+      }
+    },
+    {
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/titan-skull-small"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/titan-skull-middle"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/titan-skull-middle-broken"
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/titan-skull-large"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/titan-skull-large-broken"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "z": -4
+      },
+      "children": [
+        {
+          "blocks": [
+            {
+              "fixture": {
+                "block": "minecraft:chest[facing=south]",
+                "loot": [
+                  "sites/crypt",
+                  "global-treasure"
+                ]
+              }
+            },
+            {
+              "right": 2,
+              "fixture": {
+                "block": "minecraft:dead_tube_coral_block"
+              }
+            },
+            {
+              "right": 2,
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:candle[candles=3,lit=true]"
+              }
+            },
+            {
+              "right": -2,
+              "fixture": {
+                "block": "minecraft:skeleton_skull[rotation=2]"
+              }
+            },
+            {
+              "right": -1,
+              "up": 2,
+              "fixture": {
+                "block": "minecraft:cobweb"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": [
+      0,
+      0.14
+    ],
+    "rubble": 0.35,
+    "keep": [
+      "floor",
+      "tooth",
+      "dark"
+    ]
+  },
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:dead_bush",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:short_dry_grass",
+            "weight": 2
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2.5,
+      "chance": 0.05
+    },
+    {
+      "block": "minecraft:cobweb",
+      "on": [
+        "bone"
+      ],
+      "at": "BELOW",
+      "chance": 0.05,
+      "max": 5
+    }
+  ]
+}

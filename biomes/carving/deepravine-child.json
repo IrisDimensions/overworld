@@ -2,6 +2,20 @@
   "name": "Deepened Ravine Child",
   "derivative": "minecraft:deep_dark",
   "vanillaDerivative": "minecraft:deep_dark",
+  "customDerivitives": [
+    {
+      "id": "carving_deepravine_child",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#586971",
+      "fogColor": "#2A3B42",
+      "waterColor": "#335F6F",
+      "waterFogColor": "#021F2A",
+      "grassColor": "#678861",
+      "foliageColor": "#4B714F"
+    }
+  ],
   "wall": {
     "style": {
       "style": "NOWHERE"
@@ -41,6 +55,67 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/cavern/stone-slab"
+        ],
+        "chance": 0.3,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/stone-rubble"
+        ],
+        "chance": 0.45,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
   "decorators": [
     {
       "partOf": "CEILING",
@@ -79,34 +154,6 @@
           "weight": 3
         }
       ]
-    }
-  ],
-  "objects": [
-    "snippet/object-placer/clutter/stoneclutt-carve-c0-21-d6",
-    "snippet/object-placer/clutter/stoneclutt-rock-boulder-carve-c0-2145-d4",
-    {
-      "chance": 0.13122,
-      "density": 6,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/stoneclutt1",
-        "clutter/stoneclutt2",
-        "clutter/stoneclutt3",
-        "clutter/rock1",
-        "clutter/rock2",
-        "clutter/rock3",
-        "clutter/boulder1",
-        "clutter/boulder2",
-        "clutter/boulder3"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 0.75
-      }
     }
   ],
   "caves": [

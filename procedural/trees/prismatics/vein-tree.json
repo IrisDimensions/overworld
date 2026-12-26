@@ -1,0 +1,83 @@
+{
+  "variants": 10,
+  "seed": 42151,
+  "rootRole": "trunk",
+  "params": [
+    {
+      "name": "size",
+      "value": [0.85, 1.5]
+    }
+  ],
+  "materials": [
+    {
+      "role": "trunk",
+      "block": "minecraft:red_nether_bricks",
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "along": {
+            "from": 0.5,
+            "to": 1
+          }
+        },
+        {
+          "block": "minecraft:red_glazed_terracotta",
+          "height": {
+            "from": 0,
+            "to": 0.3
+          },
+          "chance": 0.14
+        },
+        {
+          "block": "minecraft:nether_wart_block",
+          "height": {
+            "from": 0.35,
+            "to": 1
+          }
+        }
+      ]
+    },
+    {
+      "role": "tip",
+      "block": "minecraft:red_stained_glass"
+    }
+  ],
+  "parts": [
+    {
+      "role": "trunk",
+      "colony": {
+        "crown": "DOME",
+        "radius": {
+          "param": "size",
+          "times": 9
+        },
+        "height": {
+          "param": "size",
+          "times": 13
+        },
+        "trunk": {
+          "param": "size",
+          "times": 3
+        },
+        "trunkRadius": {
+          "param": "size",
+          "times": 1.1,
+          "plus": 0.1
+        },
+        "points": 210,
+        "flatten": 0.82,
+        "gnarl": 0.35,
+        "taper": 2.6,
+        "spacing": 1.6,
+        "part": {
+          "role": "tip",
+          "stem": {
+            "length": [1, 2],
+            "radius": 0.5
+          }
+        }
+      }
+    }
+  ],
+  "joined": true
+}

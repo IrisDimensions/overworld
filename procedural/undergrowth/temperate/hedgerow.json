@@ -1,0 +1,184 @@
+{
+  "variants": 10,
+  "seed": 4121,
+  "materials": [
+    {
+      "role": "leaves",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:oak_leaves",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:azalea_leaves",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:flowering_azalea_leaves",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:flowering_azalea_leaves",
+          "face": "ANY",
+          "chance": 0.22,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "wood",
+      "block": "minecraft:oak_wood"
+    },
+    {
+      "role": "gate",
+      "block": "minecraft:oak_planks"
+    }
+  ],
+  "parts": [
+    {
+      "role": "leaves",
+      "field": {
+        "radius": [
+          1.5,
+          2
+        ],
+        "height": [
+          3.2,
+          4.6
+        ],
+        "stretch": [
+          4.6,
+          6
+        ],
+        "facing": 90,
+        "erosion": 0.5,
+        "scale": 3,
+        "profile": [
+          [
+            0,
+            0.9
+          ],
+          [
+            0.45,
+            1
+          ],
+          [
+            0.8,
+            0.8
+          ],
+          [
+            1,
+            0.35
+          ]
+        ]
+      }
+    },
+    {
+      "cluster": {
+        "layout": "LINE",
+        "count": [
+          3,
+          5
+        ],
+        "radius": [
+          3,
+          5
+        ],
+        "facing": 90,
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": [
+              1,
+              2
+            ],
+            "lean": 0
+          }
+        }
+      }
+    },
+    {
+      "offset": {
+        "x": [
+          -3,
+          3
+        ]
+      },
+      "chance": 0.5,
+      "children": [
+        {
+          "mode": "CARVE",
+          "box": {
+            "width": 3,
+            "height": 6,
+            "depth": 7
+          }
+        },
+        {
+          "role": "gate",
+          "blocks": [
+            {
+              "right": -1,
+              "form": "FENCE"
+            },
+            {
+              "right": -1,
+              "up": 1,
+              "form": "FENCE"
+            },
+            {
+              "right": 1,
+              "form": "FENCE"
+            },
+            {
+              "right": 1,
+              "up": 1,
+              "form": "FENCE"
+            },
+            {
+              "form": "FENCE_GATE"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:short_grass",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:fern",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:oxeye_daisy",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:poppy",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.6,
+      "chance": 0.3
+    }
+  ]
+}

@@ -41,6 +41,10 @@
       "block": "minecraft:stripped_spruce_log[axis=z]"
     },
     {
+      "role": "shaft",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
       "role": "rug",
       "block": "minecraft:moss_carpet"
     },
@@ -135,10 +139,13 @@
         ],
         "rooms": [
           "snippet/procedural-room/storybook/grinding-floor",
-          "snippet/procedural-room/storybook/nook-bedroom",
-          "snippet/procedural-room/storybook/pantry",
-          "snippet/procedural-room/storybook/reading-nook"
-        ]
+          "snippet/procedural-room/storybook/sack-floor",
+          "snippet/procedural-room/storybook/millers-room",
+          "snippet/procedural-room/cellar",
+          "snippet/procedural-room/storeroom"
+        ],
+        "openRoof": true,
+        "basement": 0.5
       }
     },
     {
@@ -419,6 +426,189 @@
           "to": 0.5
         }
       }
+    },
+    {
+      "when": {
+        "decay": {
+          "to": 0.6
+        }
+      },
+      "children": [
+        {
+          "role": "shaft",
+          "box": {
+            "width": 1,
+            "depth": 1,
+            "height": {
+              "param": "storeys",
+              "times": 4,
+              "plus": -3
+            }
+          },
+          "offset": {
+            "y": 1
+          }
+        },
+        {
+          "role": "axle",
+          "box": {
+            "width": 1,
+            "depth": 5,
+            "height": 1
+          },
+          "offset": {
+            "y": {
+              "param": "storeys",
+              "times": 4,
+              "plus": -2
+            },
+            "z": 3
+          }
+        },
+        {
+          "blocks": [
+            {
+              "right": -1,
+              "up": -1,
+              "fixture": {
+                "block": "minecraft:oak_planks"
+              }
+            },
+            {
+              "right": -1,
+              "fixture": {
+                "block": "minecraft:oak_planks"
+              }
+            },
+            {
+              "right": -1,
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:oak_planks"
+              }
+            },
+            {
+              "up": -1,
+              "fixture": {
+                "block": "minecraft:oak_planks"
+              }
+            },
+            {
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:oak_planks"
+              }
+            },
+            {
+              "right": 1,
+              "up": -1,
+              "fixture": {
+                "block": "minecraft:oak_planks"
+              }
+            },
+            {
+              "right": 1,
+              "fixture": {
+                "block": "minecraft:oak_planks"
+              }
+            },
+            {
+              "right": 1,
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:oak_planks"
+              }
+            },
+            {
+              "right": 2,
+              "fixture": {
+                "block": "minecraft:oak_fence"
+              }
+            },
+            {
+              "right": -2,
+              "fixture": {
+                "block": "minecraft:oak_fence"
+              }
+            },
+            {
+              "up": 2,
+              "fixture": {
+                "block": "minecraft:oak_fence"
+              }
+            }
+          ],
+          "offset": {
+            "y": {
+              "param": "storeys",
+              "times": 4,
+              "plus": -2
+            },
+            "z": 2
+          }
+        },
+        {
+          "blocks": [
+            {
+              "right": -1,
+              "out": -1,
+              "fixture": {
+                "block": "minecraft:polished_andesite_slab"
+              }
+            },
+            {
+              "right": -1,
+              "fixture": {
+                "block": "minecraft:polished_andesite_slab"
+              }
+            },
+            {
+              "right": -1,
+              "out": 1,
+              "fixture": {
+                "block": "minecraft:polished_andesite_slab"
+              }
+            },
+            {
+              "out": -1,
+              "fixture": {
+                "block": "minecraft:polished_andesite_slab"
+              }
+            },
+            {
+              "out": 1,
+              "fixture": {
+                "block": "minecraft:polished_andesite_slab"
+              }
+            },
+            {
+              "right": 1,
+              "out": -1,
+              "fixture": {
+                "block": "minecraft:polished_andesite_slab"
+              }
+            },
+            {
+              "right": 1,
+              "fixture": {
+                "block": "minecraft:polished_andesite_slab"
+              }
+            },
+            {
+              "right": 1,
+              "out": 1,
+              "fixture": {
+                "block": "minecraft:polished_andesite_slab"
+              }
+            },
+            {
+              "fixture": {
+                "block": "minecraft:polished_andesite"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "decorations": [

@@ -1,0 +1,261 @@
+{
+  "variants": 10,
+  "seed": 42111,
+  "rootRole": "trunk",
+  "params": [
+    {
+      "name": "size",
+      "value": [1.15, 1.75]
+    }
+  ],
+  "materials": [
+    {
+      "role": "trunk",
+      "block": "minecraft:purpur_pillar"
+    },
+    {
+      "role": "shell",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 3,
+        "palette": [
+          {
+            "block": "minecraft:smooth_basalt"
+          },
+          {
+            "block": "minecraft:purple_glazed_terracotta",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:purple_wool",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "rind",
+      "block": "minecraft:calcite"
+    },
+    {
+      "role": "crystal",
+      "block": "minecraft:amethyst_block",
+      "rules": [
+        {
+          "block": "minecraft:purple_stained_glass",
+          "chance": 0.2
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "trunk",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": 9,
+          "plus": 1
+        },
+        "radius": {
+          "param": "size",
+          "times": 0.8,
+          "plus": 0.2
+        },
+        "lean": [0, 8],
+        "sway": 0.7,
+        "taper": [
+          [0, 1.7],
+          [0.2, 1.1],
+          [1, 0.8]
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": 3,
+            "along": {
+              "from": 0.45,
+              "to": 0.8
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [2, 20],
+            "part": {
+              "role": "trunk",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [6, 9]
+                },
+                "radius": {
+                  "param": "size",
+                  "times": 0.4,
+                  "plus": 0.3
+                },
+                "bend": [-46, -16]
+              },
+              "children": [
+                {
+                  "role": "shell",
+                  "offset": {
+                    "y": 1
+                  },
+                  "blob": {
+                    "radius": {
+                      "param": "size",
+                      "times": [2.3, 2.8]
+                    }
+                  },
+                  "children": [
+                    {
+                      "role": "rind",
+                      "at": 0.5,
+                      "blob": {
+                        "radius": {
+                          "param": "size",
+                          "times": [2.3, 2.8],
+                          "plus": -0.9
+                        }
+                      }
+                    },
+                    {
+                      "role": "crystal",
+                      "at": 0.5,
+                      "blob": {
+                        "radius": {
+                          "param": "size",
+                          "times": [2.3, 2.8],
+                          "plus": -1.6
+                        }
+                      }
+                    },
+                    {
+                      "mode": "CARVE",
+                      "at": 0.5,
+                      "blob": {
+                        "radius": {
+                          "param": "size",
+                          "times": [2.3, 2.8],
+                          "plus": -2.5
+                        }
+                      }
+                    },
+                    {
+                      "mode": "CARVE",
+                      "at": 0.5,
+                      "stem": {
+                        "length": {
+                          "param": "size",
+                          "times": [3.91, 4.76]
+                        },
+                        "radius": {
+                          "param": "size",
+                          "times": [1.886, 2.296]
+                        },
+                        "taper": [
+                          [0, 0.5],
+                          [0.5, 0.85],
+                          [1, 1.1]
+                        ],
+                        "pitch": [8, 24]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "shell",
+          "offset": {
+            "y": 1
+          },
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": [3.4, 3.9]
+            }
+          },
+          "children": [
+            {
+              "role": "rind",
+              "at": 0.5,
+              "blob": {
+                "radius": {
+                  "param": "size",
+                  "times": [3.4, 3.9],
+                  "plus": -0.9
+                }
+              }
+            },
+            {
+              "role": "crystal",
+              "at": 0.5,
+              "blob": {
+                "radius": {
+                  "param": "size",
+                  "times": [3.4, 3.9],
+                  "plus": -1.6
+                }
+              }
+            },
+            {
+              "mode": "CARVE",
+              "at": 0.5,
+              "blob": {
+                "radius": {
+                  "param": "size",
+                  "times": [3.4, 3.9],
+                  "plus": -2.5
+                }
+              }
+            },
+            {
+              "mode": "CARVE",
+              "at": 0.5,
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [5.78, 6.63]
+                },
+                "radius": {
+                  "param": "size",
+                  "times": [2.788, 3.198]
+                },
+                "taper": [
+                  [0, 0.5],
+                  [0.5, 0.85],
+                  [1, 1.1]
+                ],
+                "pitch": [8, 24]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:amethyst_cluster",
+      "on": [
+        "crystal"
+      ],
+      "at": "SIDE",
+      "chance": 0.16
+    },
+    {
+      "block": "minecraft:large_amethyst_bud",
+      "on": [
+        "crystal"
+      ],
+      "at": "ABOVE",
+      "chance": 0.2
+    }
+  ],
+  "joined": true
+}

@@ -1,0 +1,180 @@
+{
+  "variants": 12,
+  "seed": 4251,
+  "joined": true,
+  "materials": [
+    {
+      "role": "twig",
+      "block": "minecraft:pale_oak_wood"
+    },
+    {
+      "role": "rime",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:pale_oak_leaves",
+            "weight": 3
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:snow_block",
+          "face": "UP",
+          "chance": 0.12
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [
+          3,
+          5
+        ],
+        "radius": [
+          1,
+          1.5
+        ],
+        "part": {
+          "role": "twig",
+          "stem": {
+            "length": [
+              3.5,
+              7
+            ],
+            "lean": [
+              24,
+              48
+            ],
+            "leanCurve": [
+              [
+                0,
+                0
+              ],
+              [
+                0.4,
+                0.35
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "sway": 0.5
+          },
+          "children": [
+            {
+              "role": "rime",
+              "blob": {
+                "radius": [
+                  0.8,
+                  1.5
+                ],
+                "height": 0.8,
+                "depth": 0.5,
+                "jitter": 0.4
+              },
+              "mode": "FILL"
+            },
+            {
+              "branches": {
+                "count": [
+                  1,
+                  3
+                ],
+                "along": {
+                  "from": 0.4,
+                  "to": 0.85
+                },
+                "azimuth": "GOLDEN",
+                "pitch": [
+                  5,
+                  35
+                ],
+                "part": {
+                  "role": "twig",
+                  "stem": {
+                    "length": [
+                      1.5,
+                      3
+                    ],
+                    "bend": [
+                      -10,
+                      30
+                    ]
+                  },
+                  "children": [
+                    {
+                      "role": "rime",
+                      "blob": {
+                        "radius": [
+                          0.7,
+                          1.2
+                        ],
+                        "height": 0.6,
+                        "depth": 0.4,
+                        "jitter": 0.4
+                      },
+                      "mode": "FILL"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:snow[layers=2]",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:snow[layers=1]",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:snow[layers=3]",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "ABOVE",
+      "chance": 0.85
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:snow[layers=2]",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:snow[layers=1]",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.3
+    }
+  ]
+}

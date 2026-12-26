@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "prismatics_lime",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#C2D7A5",
+      "fogColor": "#DBEECC",
+      "waterColor": "#95BA5B",
+      "waterFogColor": "#40531F",
+      "grassColor": "#A5CE6F",
+      "foliageColor": "#86BA58"
+    }
+  ],
   "generators": [
     {
       "min": 44,
@@ -12,16 +26,26 @@
     }
   ],
   "wall": {
+    "style": {
+      "style": "MARBLE",
+      "zoom": 0.6
+    },
     "palette": [
       {
-        "block": "minecraft:lime_concrete"
+        "block": "minecraft:moss_block"
+      },
+      {
+        "block": "minecraft:lime_wool"
+      },
+      {
+        "block": "minecraft:lime_stained_glass"
       }
     ]
   },
   "layers": [
     {
       "minHeight": 2,
-      "maxHeight": 3,
+      "maxHeight": 4,
       "palette": [
         {
           "block": "minecraft:lime_concrete_powder"
@@ -29,121 +53,183 @@
       ]
     },
     {
-      "minHeight": 4,
-      "maxHeight": 8,
+      "minHeight": 1,
+      "maxHeight": 1,
       "palette": [
         {
-          "block": "minecraft:lime_concrete"
+          "block": "minecraft:lime_stained_glass"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:lime_wool",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:lime_glazed_terracotta",
+          "data": {
+            "facing": "north"
+          }
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:lime_wool"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:lime_stained_glass"
         }
       ]
     }
   ],
-  "objects": [
-    {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/concretelith1",
-        "clutter/concretelith2",
-        "clutter/concretelith3",
-        "clutter/concretelith4",
-        "clutter/concretelith5",
-        "clutter/concretelith6",
-        "clutter/concretelith7"
-      ],
-      "edit": [
-        "snippet/object-block-replacer/concrete/black-to-lime",
-        "snippet/object-block-replacer/concrete/black-powder-to-lime-powder"
-      ]
-    },
-    {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/concretelith1",
-        "clutter/concretelith2",
-        "clutter/concretelith3",
-        "clutter/concretelith4",
-        "clutter/concretelith5",
-        "clutter/concretelith6",
-        "clutter/concretelith7"
-      ],
-      "edit": [
-        "snippet/object-block-replacer/concrete/black-to-lime",
-        "snippet/object-block-replacer/concrete/black-powder-to-lime-powder"
-      ],
-      "scale": {
-        "minimumScale": 0.5,
-        "maximumScale": 0.75,
-        "variations": 5,
-        "interpolation": "TRILINEAR"
-      }
-    },
-    {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/concretelith1",
-        "clutter/concretelith2",
-        "clutter/concretelith3",
-        "clutter/concretelith4",
-        "clutter/concretelith5",
-        "clutter/concretelith6",
-        "clutter/concretelith7"
-      ],
-      "edit": [
-        "snippet/object-block-replacer/concrete/black-to-lime",
-        "snippet/object-block-replacer/concrete/black-powder-to-lime-powder"
-      ],
-      "scale": {
-        "minimumScale": 2.0,
-        "maximumScale": 4.0,
-        "variations": 7,
-        "interpolation": "TRILINEAR"
-      }
-    },
-    "snippet/object-placer/clutter/bone-c0-006-d1-weathered",
-    "snippet/object-placer/clutter/bonespire-c0-003-d1-weathered"
-  ],
   "lockLayers": true,
-  "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392"
+  "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/prismatics/bubble-tree"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/prismatics/bubble-sprout"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/lime-shards"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/prismatic/lime-rubble"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.12,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet"
+        },
+        {
+          "block": "minecraft:lime_carpet"
+        }
+      ],
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      }
+    },
+    {
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:lime_candle",
+          "data": {
+            "candles": 1,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:lime_candle",
+          "data": {
+            "candles": 2,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:lime_candle",
+          "data": {
+            "candles": 3,
+            "lit": true
+          }
+        }
+      ]
+    }
+  ]
 }

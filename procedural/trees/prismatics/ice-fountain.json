@@ -1,0 +1,253 @@
+{
+  "variants": 10,
+  "seed": 42041,
+  "rootRole": "jet",
+  "params": [
+    {
+      "name": "size",
+      "value": [0.9, 1.5]
+    }
+  ],
+  "materials": [
+    {
+      "role": "jet",
+      "block": "minecraft:packed_ice",
+      "rules": [
+        {
+          "block": "minecraft:light_blue_stained_glass",
+          "along": {
+            "from": 0.45,
+            "to": 1
+          },
+          "chance": 0.75
+        },
+        {
+          "block": "minecraft:blue_ice",
+          "along": {
+            "from": 0,
+            "to": 0.3
+          },
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "role": "drip",
+      "block": "minecraft:light_blue_stained_glass"
+    },
+    {
+      "role": "basin",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:light_blue_glazed_terracotta"
+          },
+          {
+            "block": "minecraft:packed_ice",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:light_blue_stained_glass"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "jet",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": 14,
+          "plus": 2
+        },
+        "radius": {
+          "param": "size",
+          "times": 0.8,
+          "plus": 0.2
+        },
+        "lean": 0,
+        "taper": [
+          [0, 1.8],
+          [0.12, 1.2],
+          [0.8, 0.8],
+          [1, 0.4]
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": 9,
+            "along": {
+              "from": 0.72,
+              "to": 0.72
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [58, 70],
+            "part": {
+              "role": "jet",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [13, 15]
+                },
+                "radius": {
+                  "param": "size",
+                  "times": 0.42,
+                  "plus": 0.2
+                },
+                "bend": [128, 150],
+                "taper": [
+                  [0, 0.8],
+                  [0.5, 1],
+                  [1, 0.4]
+                ]
+              },
+              "children": [
+                {
+                  "role": "drip",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [1.5, 4]
+                    },
+                    "radius": 0.5,
+                    "pitch": -89
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": 7,
+            "along": {
+              "from": 0.86,
+              "to": 0.86
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [58, 70],
+            "part": {
+              "role": "jet",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [8, 10]
+                },
+                "radius": {
+                  "param": "size",
+                  "times": 0.38,
+                  "plus": 0.2
+                },
+                "bend": [128, 150],
+                "taper": [
+                  [0, 0.8],
+                  [0.5, 1],
+                  [1, 0.4]
+                ]
+              },
+              "children": [
+                {
+                  "role": "drip",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [1.5, 4]
+                    },
+                    "radius": 0.5,
+                    "pitch": -89
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": 5,
+            "along": {
+              "from": 1,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [58, 70],
+            "part": {
+              "role": "jet",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [4.5, 6]
+                },
+                "radius": {
+                  "param": "size",
+                  "times": 0.3,
+                  "plus": 0.2
+                },
+                "bend": [128, 150],
+                "taper": [
+                  [0, 0.8],
+                  [0.5, 1],
+                  [1, 0.4]
+                ]
+              },
+              "children": [
+                {
+                  "role": "drip",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [1.5, 4]
+                    },
+                    "radius": 0.5,
+                    "pitch": -89
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "basin",
+          "at": 0,
+          "mode": "FILL",
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": 4.4
+            },
+            "height": 0.4,
+            "depth": 0.4,
+            "roughness": 0.3
+          }
+        },
+        {
+          "role": "basin",
+          "at": 0,
+          "mode": "FILL",
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": 2.6
+            },
+            "height": {
+              "param": "size",
+              "times": 1.2
+            },
+            "depth": 0,
+            "profile": [
+              [0, 1],
+              [1, 0.4]
+            ],
+            "roughness": 0.3
+          }
+        }
+      ]
+    }
+  ],
+  "joined": true
+}

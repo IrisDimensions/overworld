@@ -1,0 +1,171 @@
+{
+  "variants": 12,
+  "seed": 3496,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:dark_oak_wood",
+      "rules": [
+        {
+          "block": "minecraft:pale_moss_block",
+          "chance": 0.28,
+          "face": "UP",
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:dark_oak_leaves",
+      "rules": [
+        {
+          "block": "minecraft:pale_oak_leaves",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [3.4, 5]
+        },
+        "radius": 1.1,
+        "taper": [
+          [0, 1.45],
+          [0.4, 1],
+          [1, 0.9]
+        ],
+        "lean": [16, 30],
+        "facing": 0
+      },
+      "children": [
+        {
+          "at": 0.1,
+          "cluster": {
+            "layout": "RING",
+            "count": [5, 7],
+            "radius": 0.9,
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [2.6, 5],
+                "radius": 0.6,
+                "pitch": 4,
+                "droop": 0.26,
+                "taper": [
+                  [0, 1.2],
+                  [1, 0.55]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "role": "wood",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [3, 5]
+            },
+            "radius": 0.85,
+            "pitch": [52, 70],
+            "azimuth": [150, 210]
+          },
+          "children": [
+            {
+              "branches": {
+                "count": [4, 6],
+                "along": {
+                  "from": 0.3,
+                  "to": 1
+                },
+                "azimuth": "GOLDEN",
+                "azimuthOffset": [0, 360],
+                "pitch": [4, 46],
+                "part": {
+                  "role": "wood",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [3.4, 6]
+                    },
+                    "bend": [-40, 40],
+                    "wave": [0.5, 1],
+                    "wavePeriods": [1, 1.8]
+                  },
+                  "children": [
+                    {
+                      "branches": {
+                        "count": [1, 2],
+                        "along": {
+                          "from": 0.5,
+                          "to": 1
+                        },
+                        "azimuth": "ALTERNATE",
+                        "azimuthOffset": [0, 360],
+                        "pitch": 0,
+                        "part": {
+                          "role": "leaves",
+                          "mode": "FILL",
+                          "blob": {
+                            "radius": [1.4, 2.1],
+                            "height": [0.7, 1.1],
+                            "depth": 0.5,
+                            "roughness": 0.24
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "role": "leaves",
+                      "mode": "FILL",
+                      "blob": {
+                        "radius": [1.5, 2.2],
+                        "height": [0.8, 1.1],
+                        "depth": 0.5,
+                        "roughness": 0.24
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 3,
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:pale_hanging_moss",
+      "on": [
+        "leaves"
+      ],
+      "at": "BELOW",
+      "chance": 0.14,
+      "length": [1, 3]
+    },
+    {
+      "block": "minecraft:brown_mushroom",
+      "at": "GROUND",
+      "chance": 0.1,
+      "radius": 2
+    }
+  ]
+}

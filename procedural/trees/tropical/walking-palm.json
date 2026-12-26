@@ -1,0 +1,99 @@
+{
+  "variants": 10,
+  "seed": 7163,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:jungle_log"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:jungle_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "offset": {
+        "y": 5.5
+      },
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [9, 14]
+        },
+        "sway": 0.4,
+        "lean": [0, 5]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [6, 8],
+            "along": {
+              "from": 0,
+              "to": 0.06
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [-66, -56],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [7.6, 8.4],
+                "bend": [14, 24]
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": 6,
+            "along": {
+              "from": 0.96,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [42, 58],
+            "part": {
+              "role": "leaves",
+              "mode": "FILL",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [4.4, 5.4]
+                },
+                "radius": 0.75,
+                "bend": [70, 95],
+                "taper": [
+                  [0, 0.7],
+                  [0.5, 1.2],
+                  [1, 0.6]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "role": "leaves",
+          "mode": "FILL",
+          "blob": {
+            "radius": 1.2,
+            "height": 1.2,
+            "depth": 0.3
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 6,
+  "joined": true
+}

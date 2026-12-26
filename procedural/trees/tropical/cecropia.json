@@ -1,0 +1,166 @@
+{
+  "variants": 12,
+  "seed": 8926,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:stripped_birch_wood",
+      "rules": [
+        {
+          "block": "minecraft:birch_wood",
+          "chance": 0.3,
+          "pattern": "RANDOM"
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:jungle_leaves",
+      "rules": [
+        {
+          "block": "minecraft:oak_leaves",
+          "chance": 0.2
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [15, 21]
+        },
+        "radius": 0.55,
+        "sway": 0.5,
+        "lean": [0, 4]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [4, 6],
+            "along": {
+              "from": 0.12,
+              "to": 0.2
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": -46,
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [4.4, 5.2],
+                "bend": -20
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [3, 5],
+            "along": {
+              "from": 0.5,
+              "to": 0.86
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [6, 16],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  [
+                    0,
+                    {
+                      "param": "size",
+                      "times": 7.5
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "param": "size",
+                      "times": 4.5
+                    }
+                  ]
+                ],
+                "bend": [-66, -50]
+              },
+              "children": [
+                {
+                  "branches": {
+                    "count": 8,
+                    "along": {
+                      "from": 0.97,
+                      "to": 1
+                    },
+                    "azimuth": "EVEN",
+                    "azimuthOffset": [0, 360],
+                    "pitch": 14,
+                    "part": {
+                      "role": "leaves",
+                      "mode": "FILL",
+                      "stem": {
+                        "length": 3.6,
+                        "bend": [30, 60]
+                      }
+                    }
+                  }
+                },
+                {
+                  "role": "leaves",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": 1.5,
+                    "height": 0.4,
+                    "depth": 0.1
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": 8,
+            "along": {
+              "from": 0.97,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": 14,
+            "part": {
+              "role": "leaves",
+              "mode": "FILL",
+              "stem": {
+                "length": 3.6,
+                "bend": [30, 60]
+              }
+            }
+          }
+        },
+        {
+          "role": "leaves",
+          "mode": "FILL",
+          "blob": {
+            "radius": 1.5,
+            "height": 0.4,
+            "depth": 0.1
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 4,
+  "joined": true
+}

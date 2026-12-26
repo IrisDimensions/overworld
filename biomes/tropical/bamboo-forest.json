@@ -10,10 +10,15 @@
   "customDerivitives": [
     {
       "id": "tropical_bamboo_forest",
-      "foliageColor": "#20A52F",
-      "grassColor": "#1E7307",
-      "waterColor": "#3AB2A2",
-      "waterFogColor": "#3AB2A2"
+      "temperature": 0.95,
+      "humidity": 0.9,
+      "downfallType": "rain",
+      "skyColor": "#86C3CE",
+      "fogColor": "#BEDAD1",
+      "waterColor": "#54A38F",
+      "waterFogColor": "#34675A",
+      "grassColor": "#488B25",
+      "foliageColor": "#40963E"
     }
   ],
   "children": [
@@ -53,186 +58,33 @@
     "snippet/biome-palette/soil/dirt-coarse-1-3",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.5,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/boulder1",
-        "clutter/boulder2",
-        "clutter/boulder4",
-        "clutter/boulder5",
-        "clutter/boulder6",
-        "clutter/boulder7",
-        "clutter/boulder8"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.5,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:birch_fence"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:air"
-              }
-            ]
-          }
-        },
-        "snippet/object-block-replacer/leaves/birch-to-jungle",
-        {
-          "find": [
-            {
-              "block": "minecraft:stripped_birch_log"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:jungle_wood"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:stripped_birch_wood"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:oak_wood"
-              }
-            ]
-          }
-        }
-      ],
-      "place": [
-        "trees/jungle/bmbogeneric1",
-        "trees/jungle/bmbogeneric2",
-        "trees/jungle/bmbogeneric3",
-        "trees/jungle/bmbogeneric4",
-        "trees/jungle/bmbogeneric5",
-        "trees/jungle/bmbogeneric6",
-        "trees/jungle/bmbogeneric7",
-        "trees/jungle/bmbogeneric8",
-        "trees/jungle/bmbogeneric9"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.35,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:birch_fence"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:air"
-              }
-            ]
-          }
-        },
-        "snippet/object-block-replacer/leaves/birch-to-jungle",
-        {
-          "find": [
-            {
-              "block": "minecraft:stripped_birch_log"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:stripped_jungle_log"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:stripped_birch_wood"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:stripped_jungle_wood"
-              }
-            ]
-          }
-        }
-      ],
-      "place": [
-        "trees/jungle/spire1",
-        "trees/jungle/spire2",
-        "trees/jungle/spire3",
-        "trees/jungle/spire4",
-        "trees/jungle/spire5",
-        "trees/jungle/spire6",
-        "trees/jungle/spire7"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
-    },
-    "snippet/object-placer/clutter/melons-paint-c0-008-raised1"
-  ],
   "decorators": [
     {
-      "chance": 0.25,
+      "chance": 0.07,
+      "stackMin": 2,
+      "stackMax": 12,
       "palette": [
         {
-          "weight": 3,
-          "block": "minecraft:short_grass"
+          "block": "minecraft:bamboo[age=1,leaves=none,stage=0]"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:bamboo[age=1,leaves=large,stage=1]",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:bamboo[age=1,leaves=small,stage=1]"
+        }
+      ],
+      "topThreshold": 0.7
+    },
+    {
+      "chance": 0.12,
+      "palette": [
+        {
+          "block": "minecraft:short_grass",
+          "weight": 3
         },
         {
           "block": "minecraft:tall_grass"
@@ -240,119 +92,42 @@
       ]
     },
     {
-      "stackMin": 1,
-      "stackMax": 11,
-      "chance": 0.07,
-      "variance": {
-        "style": "STATIC",
-        "zoom": 0.1
+      "chance": 0.4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
       },
-      "topPalette": [
-        {
-          "data": {
-            "stage": 0,
-            "age": 0,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        }
-      ],
       "palette": [
         {
-          "data": {
-            "stage": 0,
-            "age": 0,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:leaf_litter[segment_amount=1,facing=north]"
         },
         {
-          "data": {
-            "stage": 1,
-            "age": 0,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:leaf_litter[segment_amount=2,facing=east]"
         },
         {
-          "data": {
-            "stage": 0,
-            "age": 1,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:leaf_litter[segment_amount=3,facing=south]"
         },
         {
-          "data": {
-            "stage": 1,
-            "age": 1,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:leaf_litter[segment_amount=4,facing=west]"
         },
         {
-          "data": {
-            "stage": 0,
-            "age": 0,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
+      "palette": [
         {
-          "data": {
-            "stage": 1,
-            "age": 0,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
+          "block": "minecraft:bamboo_sapling"
+        }
+      ]
+    },
+    {
+      "chance": 0.06,
+      "palette": [
         {
-          "data": {
-            "stage": 0,
-            "age": 1,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 1,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 0,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 0,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 1,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 1,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:fern"
         }
       ]
     }
@@ -398,5 +173,108 @@
       "separation": 24,
       "salt": 7302
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/giant-bamboo"
+        ],
+        "chance": 0.5,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tropical/arching-bamboo"
+        ],
+        "chance": 0.4,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/jungle-stones"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/split-boulder"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/taro"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/karst-tower"
+        ],
+        "chance": 0.004,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/melon-patch"
+        ],
+        "chance": 0.01,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

@@ -24,13 +24,15 @@
   "customDerivitives": [
     {
       "id": "frozen_vander",
-      "waterColor": "#216FC4",
-      "fogColor": "#A6D1FF",
-      "waterFogColor": "#216FC4",
-      "downfallType": "snow",
       "temperature": -3,
-      "foliageColor": "#B8D0E1",
-      "grassColor": "#D0E1FF"
+      "humidity": 0.4,
+      "downfallType": "snow",
+      "skyColor": "#A7D3E0",
+      "fogColor": "#D6EDF2",
+      "waterColor": "#6DB4C4",
+      "waterFogColor": "#2E5E68",
+      "grassColor": "#CCE7EC",
+      "foliageColor": "#A9D4D8"
     }
   ],
   "generators": [
@@ -75,39 +77,6 @@
   ],
   "objects": [
     {
-      "chance": 0.02,
-      "mode": "FAST_MIN_HEIGHT",
-      "density": 3,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "trees/mushroom/ice1",
-        "trees/mushroom/ice2",
-        "trees/mushroom/ice3",
-        "trees/mushroom/ice4",
-        "trees/mushroom/ice5",
-        "trees/mushroom/ice6",
-        "trees/mushroom/ice7",
-        "trees/mushroom/ice8",
-        "trees/mushroom/ice9"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -5,
-        "z": 0
-      },
-      "edit": [
-        "snippet/object-block-replacer/ice/white-stained-glass-to-ice"
-      ]
-    },
-    {
       "chance": 0.1,
       "mode": "CENTER_STILT",
       "density": 3,
@@ -138,85 +107,124 @@
       }
     },
     {
-      "chance": 0.45,
-      "density": 1,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:spruce_planks"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:stripped_spruce_wood"
-              }
-            ]
-          }
-        },
-        "snippet/object-block-replacer/wood/oak-to-dark-oak",
-        {
-          "find": [
-            {
-              "block": "minecraft:spruce_fence"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:dark_oak_fence"
-              }
-            ]
-          }
-        },
-        "snippet/object-block-replacer/leaves/spruce-to-oak-dark-oak-perlin"
+      "place": [
+        "procedural/trees/frozen/ice-parasol"
       ],
+      "chance": 0.06,
       "rotation": {
+        "enabled": true,
         "yAxis": {
+          "enabled": true,
           "min": 0,
           "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+          "interval": 90
+        }
       },
+      "mirror": "RANDOM"
+    },
+    {
       "place": [
-        "trees/sproak/generic1",
-        "trees/sproak/generic2",
-        "trees/sproak/generic3",
-        "trees/sproak/generic4",
-        "trees/sproak/generic5",
-        "trees/sproak/generic7",
-        "trees/sproak/generic8",
-        "trees/sproak/generic9",
-        "trees/sproak/generic10",
-        "trees/sproak/generic11",
-        "trees/sproak/generic12"
+        "procedural/trees/frozen/glazed-willow"
       ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
+      "chance": 0.4,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM"
+    },
+    {
+      "place": [
+        "procedural/rocks/frost/pressure-ridge"
+      ],
+      "chance": 0.08
     }
   ],
   "decorators": [
     {
       "chance": 0.5,
       "style": {
-        "style": "NOWHERE",
-        "zoom": 0.7
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
       },
       "palette": [
         {
+          "block": "minecraft:snow",
           "data": {
             "layers": 1
-          },
-          "block": "minecraft:snow"
+          }
         },
         {
-          "block": "minecraft:air"
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "whitelist": [
+        {
+          "block": "minecraft:snow_block"
+        },
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:ice"
+        },
+        {
+          "block": "minecraft:blue_ice"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:ice_crystal",
+          "data": {
+            "facing": "up",
+            "waterlogged": false
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.016,
+      "whitelist": [
+        {
+          "block": "minecraft:snow_block"
+        },
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:ice"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:icicle",
+          "data": {
+            "thickness": "tip",
+            "vertical_direction": "up",
+            "attached": false,
+            "waterlogged": false
+          }
         }
       ]
     }

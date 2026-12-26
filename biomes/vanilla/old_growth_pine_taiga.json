@@ -23,30 +23,93 @@
   },
   "wall": "snippet/biome-palette/wall/stone-andesite-gravel-cyan-terracotta",
   "layers": [
-    "snippet/biome-palette/grass/top-1-1-flat2-6",
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "slopeCondition": {
+        "minimumSlope": 0,
+        "maximumSlope": 2.6
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
+      "palette": [
+        {
+          "block": "minecraft:coarse_dirt",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:podzol",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:moss_block",
+          "weight": 4
+        }
+      ]
+    },
     "snippet/biome-palette/gravel/cyan-terracotta-2-4-steep3-95",
     "snippet/biome-palette/stone/cobble-2-4-steep3-95",
     "snippet/biome-palette/grass/top-1-1-flat4",
     "snippet/biome-palette/soil/dirt-3-3-flat3"
   ],
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-trioctave-z0-3",
     {
-      "chance": 0.01,
+      "chance": 0.45,
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:fern",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:large_fern",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:short_grass",
+          "weight": 3
+        }
+      ]
+    },
+    "snippet/decorator/mushrooms/brown-mushroom-mix-patches-c0-08",
+    {
+      "chance": 0.03,
+      "whitelist": [
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:podzol"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
         }
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.15,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:moss_carpet"
+        },
+        {
+          "block": "minecraft:air"
         }
       ]
-    }
+    },
+    "snippet/decorator/shrubs/sweet-berry-c0-01"
   ],
   "childStyle": {
     "style": "STATIC",
@@ -61,11 +124,16 @@
   "slab": "snippet/biome-palette/slab/stone-cobble-sparse",
   "customDerivitives": [
     {
-      "id": "old_growth_pine_taiga",
-      "grassColor": "#86B783",
-      "foliageColor": "#68A464",
+      "id": "vanilla_old_growth_pine_taiga",
+      "temperature": 0.3,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#8AB2DC",
+      "fogColor": "#B4CFE0",
       "waterColor": "#287082",
-      "downfallType": "none"
+      "waterFogColor": "#022E38",
+      "grassColor": "#86B783",
+      "foliageColor": "#68A464"
     }
   ],
   "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
@@ -91,8 +159,7 @@
         "generated/temple/plains-temple",
         "generated/camp/plains-camp",
         "generated/manor/haunted-manor",
-        "generated/graveyard/crooked-graveyard",
-        "generated/cottage/gingerbread-house"
+        "generated/graveyard/crooked-graveyard"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
@@ -112,6 +179,99 @@
       "spacing": 80,
       "separation": 34,
       "salt": 7310
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/taiga-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/old-growth-pine"
+        ],
+        "chance": 0.6,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/old-growth-spruce"
+        ],
+        "chance": 0.45,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/old-pine-snag"
+        ],
+        "chance": 0.12,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/sword-fern"
+        ],
+        "chance": 0.35
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/erratic"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/boulder-nest"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/windthrown-spruce"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/ground/forest-floor"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      }
+    ]
+  }
 }

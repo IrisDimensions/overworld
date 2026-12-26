@@ -13,19 +13,40 @@
   },
   "customDerivitives": [
     {
-      "foliageColor": "#194569",
-      "id": "winter_mountain_forest1",
-      "grassColor": "#FFFAFA"
+      "id": "frozen_fields_cold_plains_deep",
+      "temperature": 0.0,
+      "humidity": 0.5,
+      "downfallType": "snow",
+      "skyColor": "#B2C7DE",
+      "fogColor": "#D7E3EE",
+      "waterColor": "#6595B9",
+      "waterFogColor": "#2D4C63",
+      "grassColor": "#D0E2E5",
+      "foliageColor": "#2D567A"
     },
     {
-      "foliageColor": "#5F84A2",
-      "id": "winter_mountain_forest2",
-      "grassColor": "#FFFAFA"
+      "id": "frozen_fields_cold_plains_middle",
+      "temperature": 0.0,
+      "humidity": 0.5,
+      "downfallType": "snow",
+      "skyColor": "#B5CAE0",
+      "fogColor": "#DAE6F1",
+      "waterColor": "#6899BB",
+      "waterFogColor": "#2E4E64",
+      "grassColor": "#D4E5E8",
+      "foliageColor": "#678BA8"
     },
     {
-      "foliageColor": "#91AEC4",
-      "id": "winter_mountain_forest3",
-      "grassColor": "#FFFAFA"
+      "id": "frozen_fields_cold_plains_pale",
+      "temperature": 0.0,
+      "humidity": 0.5,
+      "downfallType": "snow",
+      "skyColor": "#B8CDE1",
+      "fogColor": "#DEEAF3",
+      "waterColor": "#6C9CBC",
+      "waterFogColor": "#305064",
+      "grassColor": "#D8E8EA",
+      "foliageColor": "#98B5CB"
     }
   ],
   "generators": [
@@ -41,37 +62,113 @@
     "snippet/biome-palette/soil/dirt-3-3-flat3",
     "snippet/biome-palette/soil/dirt-stone-3-3-flat3"
   ],
-  "objects": [
-    {
-      "mode": "PAINT",
-      "chance": 0.025,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ]
-    },
-    "snippet/object-placer/clutter/stone-stoneboulder-paint-c0-055"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/frost/erratic"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/ground/stone-rings"
+        ],
+        "chance": 0.1,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/rime-brush"
+        ],
+        "chance": 0.12
+      },
+      {
+        "place": [
+          "procedural/remains/iced-ribs"
+        ],
+        "chance": 0.002,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-simplex-z0-2",
     {
-      "chance": 0.01,
+      "chance": 1,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
         }
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "forceBlock": {
+        "block": "minecraft:grass_block"
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:short_grass",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
+        },
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 2
+          }
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 6
         }
       ]
-    },
-    "snippet/decorator/shrubs/sweet-berry-young-c0-02"
+    }
   ],
   "terrain3D": {
     "enabled": true,

@@ -4,6 +4,20 @@
   "rarity": 3,
   "derivative": "minecraft:flower_forest",
   "vanillaDerivative": "minecraft:flower_forest",
+  "customDerivitives": [
+    {
+      "id": "temperate_lush_plains_red",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#A6BCDF",
+      "fogColor": "#CBDCE8",
+      "waterColor": "#5A8DAA",
+      "waterFogColor": "#254456",
+      "grassColor": "#91AA55",
+      "foliageColor": "#818F40"
+    }
+  ],
   "generators": [
     {
       "min": 7,
@@ -55,59 +69,114 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/clutter/camp-paint-c0-009",
-    "snippet/object-placer/trees/oak-hoak-shoak-generic-c0-01",
-    "snippet/object-placer/clutter/obelisk-genericpeak-statue-c0-004",
-    "snippet/object-placer/clutter/pumpkins-melons-paint-c0-004"
-  ],
-  "decorators": [
-    {
-      "chance": 0.04,
-      "palette": [
-        {
-          "block": "minecraft:rose_bush",
-          "weight": 6
-        },
-        {
-          "block": "minecraft:poppy",
-          "weight": 8
-        }
-      ]
-    },
-    {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.5,
-      "palette": [
-        {
-          "block": "minecraft:short_grass",
-          "weight": 15
-        },
-        {
-          "block": "minecraft:fern",
-          "weight": 1
-        }
-      ]
-    },
-    {
-      "chance": 0.07,
-      "palette": [
-        {
-          "block": "minecraft:oak_leaves",
-          "data": {
-            "persistent": true
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/flame-tree"
+        ],
+        "chance": 0.04,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
           }
         }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/bare-rock"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/pumpkin-patch"
+        ],
+        "chance": 0.006,
+        "mode": "PAINT",
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/menhir"
+        ],
+        "chance": 0.003
+      },
+      {
+        "place": [
+          "procedural/remains/tent-camp"
+        ],
+        "chance": 0.005,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.4,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.7
+      },
+      "palette": [
+        {
+          "block": "minecraft:poppy",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:red_tulip",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 7
+        }
       ]
     },
-    "snippet/decorator/shrubs/bush"
+    "snippet/decorator/grass/short-grass-mix-scatter-c0-4",
+    {
+      "chance": 0.071,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45,
+        "exponent": 2
+      },
+      "palette": [
+        {
+          "block": "minecraft:rose_bush"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.076,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55,
+        "exponent": 2
+      },
+      "palette": [
+        {
+          "block": "minecraft:red_shrub"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    }
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
 }

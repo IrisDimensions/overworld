@@ -1,0 +1,6900 @@
+{
+  "variants": 8,
+  "seed": 1,
+  "params": [
+    {
+      "name": "rampart",
+      "whole": true,
+      "value": 8
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "upper",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "gable",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "inner",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "trim",
+      "takes": "masonry-trim",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "role": "roof",
+      "takes": "tiles",
+      "block": "minecraft:deepslate_tiles"
+    },
+    {
+      "role": "chimney",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:red_carpet"
+    },
+    {
+      "role": "mat",
+      "block": "minecraft:yellow_carpet"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:spruce_shelf"
+    },
+    {
+      "role": "ladder",
+      "block": "minecraft:ladder[facing=south]"
+    },
+    {
+      "role": "ladder-north",
+      "block": "minecraft:ladder[facing=north]"
+    },
+    {
+      "role": "ladder-east",
+      "block": "minecraft:ladder[facing=east]"
+    },
+    {
+      "role": "ladder-west",
+      "block": "minecraft:ladder[facing=west]"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "role": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "masonry-trim",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "role": "masonry-floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_bricks"
+          },
+          {
+            "block": "minecraft:andesite"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "offset": {},
+                "role": "masonry",
+                "box": {
+                  "width": 13,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 13,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart"
+                  }
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 13,
+                  "height": 4,
+                  "depth": 7,
+                  "walls": 1,
+                  "floor": false
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": 3
+                },
+                "role": "masonry-trim",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": -3
+                },
+                "role": "masonry-trim",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  }
+                },
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  }
+                },
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  }
+                },
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 5
+                  }
+                },
+                "role": "roof",
+                "roof": {
+                  "shape": "GABLE",
+                  "width": 7,
+                  "depth": 7,
+                  "pitch": 1.25,
+                  "ridge": "SIDEWAYS",
+                  "overhang": 1,
+                  "flare": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 8,
+                  "max": 11
+                },
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 4,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    },
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 12,
+                  "max": 15
+                },
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 5,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    },
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 16,
+                  "max": 30
+                },
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 6,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    },
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": -9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -8,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -9,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -3,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 4
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 3
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -10
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -10,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 8,
+                  "max": 11
+                },
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 4,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    },
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 12,
+                  "max": 15
+                },
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 5,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    },
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 16,
+                  "max": 30
+                },
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 6,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    },
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": 3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 3,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 8,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 4
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 3
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 10
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 10,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {},
+                "mode": "CARVE",
+                "box": {
+                  "width": 3,
+                  "height": 4,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": 4
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 4,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": -3
+                },
+                "role": "masonry-trim",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 270
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 90
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": 3
+                },
+                "role": "masonry-trim",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 270
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 90
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:lantern[hanging=true]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "y": 2,
+                  "z": -1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:wall_torch[facing=east]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": 2,
+                  "z": -1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:wall_torch[facing=west]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:red_wall_banner[facing=south]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:red_wall_banner[facing=south]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "role": "fence"
+                  },
+                  {
+                    "right": 1,
+                    "role": "fence"
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:iron_chain[axis=y]"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "up": 1,
+                    "role": "fence",
+                    "form": "SLAB"
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "role": "fence",
+                    "form": "SLAB"
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:stripped_oak_log[axis=x]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:iron_trapdoor[half=top]"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:iron_trapdoor[half=top]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 3
+                  }
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:lantern[hanging=true]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "buildings/guard"
+                      ]
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:candle[candles=2,lit=true]"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "turn": 180
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 1
+                  },
+                  "z": 3
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 1
+                  },
+                  "z": -3
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "offset": {},
+                "role": "masonry",
+                "box": {
+                  "width": 13,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 13,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart"
+                  }
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 13,
+                  "height": 4,
+                  "depth": 7,
+                  "walls": 1,
+                  "floor": false
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": 3
+                },
+                "role": "masonry-trim",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": -3
+                },
+                "role": "masonry-trim",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 11,
+                  "height": 1,
+                  "depth": 5
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 5
+                  },
+                  "z": -3
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 6
+                  },
+                  "z": -3
+                },
+                "role": "masonry",
+                "blocks": [
+                  {
+                    "right": -2
+                  },
+                  {},
+                  {
+                    "right": 2
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 5
+                  },
+                  "z": 3
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 6
+                  },
+                  "z": 3
+                },
+                "role": "masonry",
+                "blocks": [
+                  {
+                    "right": -2
+                  },
+                  {},
+                  {
+                    "right": 2
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 8,
+                  "max": 11
+                },
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 4,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 12,
+                  "max": 15
+                },
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 5,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 16,
+                  "max": 30
+                },
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 6,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": -9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -8,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -9,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -3,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 4
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 3
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  }
+                },
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": 1
+                },
+                "role": "ladder",
+                "box": {
+                  "width": 1,
+                  "height": 4,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -5,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 8
+                  }
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 4,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 3,
+                    "up": 4,
+                    "role": "cloth"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -8,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 8
+                  },
+                  "z": 1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "buildings/guard"
+                      ]
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "role": "light"
+                  },
+                  {
+                    "out": -1
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 8
+                  },
+                  "z": 1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:hay_block"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:target"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "role": "trim",
+                    "form": "SLAB"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 8
+                  },
+                  "z": -1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:campfire[lit=true]"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "role": "trim",
+                    "form": "STAIRS",
+                    "turn": 90
+                  },
+                  {
+                    "right": 1,
+                    "role": "trim",
+                    "form": "STAIRS",
+                    "turn": 270
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -10
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -10,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 8,
+                  "max": 11
+                },
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 4,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 12,
+                  "max": 15
+                },
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 5,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 16,
+                  "max": 30
+                },
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 6,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": 3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 3,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 8,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 4
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 3
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  }
+                },
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": 1
+                },
+                "role": "ladder",
+                "box": {
+                  "width": 1,
+                  "height": 4,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 7,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 8
+                  }
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 4,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 3,
+                    "up": 4,
+                    "role": "cloth"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 8
+                  },
+                  "z": 1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "buildings/guard"
+                      ]
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "role": "light"
+                  },
+                  {
+                    "out": -1
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 8,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 8
+                  },
+                  "z": 1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:hay_block"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:target"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "role": "trim",
+                    "form": "SLAB"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 8
+                  },
+                  "z": -1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:campfire[lit=true]"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "role": "trim",
+                    "form": "STAIRS",
+                    "turn": 90
+                  },
+                  {
+                    "right": 1,
+                    "role": "trim",
+                    "form": "STAIRS",
+                    "turn": 270
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 10
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 10,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {},
+                "mode": "CARVE",
+                "box": {
+                  "width": 3,
+                  "height": 4,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": 4
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 4,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": -3
+                },
+                "role": "masonry-trim",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 270
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 90
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": 3
+                },
+                "role": "masonry-trim",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 270
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 90
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:lantern[hanging=true]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "y": 2,
+                  "z": -1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:wall_torch[facing=east]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": 2,
+                  "z": -1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:wall_torch[facing=west]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:red_wall_banner[facing=south]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:red_wall_banner[facing=south]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "role": "fence"
+                  },
+                  {
+                    "right": 1,
+                    "role": "fence"
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:iron_chain[axis=y]"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "up": 1,
+                    "role": "fence",
+                    "form": "SLAB"
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "role": "fence",
+                    "form": "SLAB"
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:stripped_oak_log[axis=x]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:iron_trapdoor[half=top]"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:iron_trapdoor[half=top]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 3
+                  }
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:lantern[hanging=true]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "buildings/guard"
+                      ]
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:candle[candles=2,lit=true]"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "turn": 180
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 1
+                  },
+                  "z": 3
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 1
+                  },
+                  "z": -3
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": -2
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": -2
+                },
+                "role": "ladder",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "offset": {},
+                "role": "masonry",
+                "box": {
+                  "width": 13,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 13,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart"
+                  }
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 13,
+                  "height": 4,
+                  "depth": 7,
+                  "walls": 1,
+                  "floor": false
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": 3
+                },
+                "role": "masonry-trim",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": -3
+                },
+                "role": "masonry-trim",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  }
+                },
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  }
+                },
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  }
+                },
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 5
+                  }
+                },
+                "role": "roof",
+                "roof": {
+                  "shape": "GABLE",
+                  "width": 7,
+                  "depth": 7,
+                  "pitch": 1.25,
+                  "ridge": "SIDEWAYS",
+                  "overhang": 1,
+                  "flare": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 8,
+                  "max": 11
+                },
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 3,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 12,
+                  "max": 15
+                },
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 4,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 16,
+                  "max": 30
+                },
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 5,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": -9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -8,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -9,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -3,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart"
+                  }
+                },
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "ladder",
+                "box": {
+                  "width": 1,
+                  "height": 4,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -5,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  }
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 4,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 3,
+                    "up": 4,
+                    "role": "cloth"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -8,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": 1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "buildings/guard"
+                      ]
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "role": "light"
+                  },
+                  {
+                    "out": -1
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": 1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:hay_block"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:target"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "role": "trim",
+                    "form": "SLAB"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": -1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:campfire[lit=true]"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "role": "trim",
+                    "form": "STAIRS",
+                    "turn": 90
+                  },
+                  {
+                    "right": 1,
+                    "role": "trim",
+                    "form": "STAIRS",
+                    "turn": 270
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -10
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -10,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 8,
+                  "max": 11
+                },
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 3,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 12,
+                  "max": 15
+                },
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 4,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 16,
+                  "max": 30
+                },
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 5,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": 3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 3,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 8,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart"
+                  }
+                },
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "ladder",
+                "box": {
+                  "width": 1,
+                  "height": 4,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 7,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  }
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 4,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 3,
+                    "up": 4,
+                    "role": "cloth"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": 1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "buildings/guard"
+                      ]
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "role": "light"
+                  },
+                  {
+                    "out": -1
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 8,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": 1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:hay_block"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:target"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "role": "trim",
+                    "form": "SLAB"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": -1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:campfire[lit=true]"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "role": "trim",
+                    "form": "STAIRS",
+                    "turn": 90
+                  },
+                  {
+                    "right": 1,
+                    "role": "trim",
+                    "form": "STAIRS",
+                    "turn": 270
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 10
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 10,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {},
+                "mode": "CARVE",
+                "box": {
+                  "width": 3,
+                  "height": 4,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": 4
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 4,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": -3
+                },
+                "role": "masonry-trim",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 270
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 90
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": 3
+                },
+                "role": "masonry-trim",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 270
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 90
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:lantern[hanging=true]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "y": 2,
+                  "z": -1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:wall_torch[facing=east]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": 2,
+                  "z": -1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:wall_torch[facing=west]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:red_wall_banner[facing=south]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:red_wall_banner[facing=south]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "role": "fence"
+                  },
+                  {
+                    "right": 1,
+                    "role": "fence"
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:iron_chain[axis=y]"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "up": 1,
+                    "role": "fence",
+                    "form": "SLAB"
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "role": "fence",
+                    "form": "SLAB"
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:stripped_oak_log[axis=x]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:iron_trapdoor[half=top]"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:iron_trapdoor[half=top]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 3
+                  }
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:lantern[hanging=true]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "buildings/guard"
+                      ]
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:candle[candles=2,lit=true]"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "turn": 180
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 1
+                  },
+                  "z": 3
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 1
+                  },
+                  "z": -3
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "offset": {},
+                "role": "masonry",
+                "box": {
+                  "width": 13,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 13,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart"
+                  }
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 13,
+                  "height": 4,
+                  "depth": 7,
+                  "walls": 1,
+                  "floor": false
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": 3
+                },
+                "role": "masonry-trim",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": -3
+                },
+                "role": "masonry-trim",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 11,
+                  "height": 1,
+                  "depth": 5
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 5
+                  },
+                  "z": -3
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 6
+                  },
+                  "z": -3
+                },
+                "role": "masonry",
+                "blocks": [
+                  {
+                    "right": -2
+                  },
+                  {},
+                  {
+                    "right": 2
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 5
+                  },
+                  "z": 3
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 6
+                  },
+                  "z": 3
+                },
+                "role": "masonry",
+                "blocks": [
+                  {
+                    "right": -2
+                  },
+                  {},
+                  {
+                    "right": 2
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 8,
+                  "max": 11
+                },
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 3,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    },
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 12,
+                  "max": 15
+                },
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 4,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    },
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 16,
+                  "max": 30
+                },
+                "offset": {
+                  "x": -6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 5,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    },
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": -9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -8,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -9,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -3,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "offset": {
+                  "x": -6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "offset": {
+                  "x": -10
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": -10,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 8,
+                  "max": 11
+                },
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 3,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    },
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 12,
+                  "max": 15
+                },
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 4,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    },
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 7,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 7,
+                  "round": true
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "when": {
+                  "param": "rampart",
+                  "min": 16,
+                  "max": 30
+                },
+                "offset": {
+                  "x": 6,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "z": 1
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 5,
+                  "frames": [
+                    "COURSES"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 100,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.75
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.6,
+                      "sills": false,
+                      "surrounds": true
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    },
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom"
+                  ]
+                },
+                "turn": 180
+              },
+              {
+                "offset": {
+                  "x": 3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 3,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 3,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 8,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 1
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -8
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 9,
+                  "max": 11
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -12
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 13,
+                  "max": 15
+                }
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": -4
+                },
+                "role": "ladder-north",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -16
+                  },
+                  "depth": 1
+                },
+                "when": {
+                  "param": "rampart",
+                  "min": 17,
+                  "max": 30
+                }
+              },
+              {
+                "offset": {
+                  "x": 10
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": 10,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "masonry-floor",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 3
+                }
+              },
+              {
+                "offset": {},
+                "mode": "CARVE",
+                "box": {
+                  "width": 3,
+                  "height": 4,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "y": 4
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 7
+                }
+              },
+              {
+                "offset": {
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 4,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": -3
+                },
+                "role": "masonry-trim",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 270
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 90
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": 3
+                },
+                "role": "masonry-trim",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 270
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 90
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:lantern[hanging=true]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "y": 2,
+                  "z": -1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:wall_torch[facing=east]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": 2,
+                  "z": -1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:wall_torch[facing=west]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:red_wall_banner[facing=south]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  },
+                  "z": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:red_wall_banner[facing=south]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 1
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "role": "fence"
+                  },
+                  {
+                    "right": 1,
+                    "role": "fence"
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:iron_chain[axis=y]"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "up": 1,
+                    "role": "fence",
+                    "form": "SLAB"
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "role": "fence",
+                    "form": "SLAB"
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:stripped_oak_log[axis=x]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": -1
+                  }
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:iron_trapdoor[half=top]"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:iron_trapdoor[half=top]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 3
+                  }
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:lantern[hanging=true]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "buildings/guard"
+                      ]
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:candle[candles=2,lit=true]"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "turn": 180
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 1
+                  },
+                  "z": 3
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": {
+                    "param": "rampart",
+                    "plus": 1
+                  },
+                  "z": -3
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:iron_bars"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": {
+                    "param": "rampart",
+                    "plus": 4
+                  },
+                  "z": -2
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": {
+                    "param": "rampart"
+                  },
+                  "z": -2
+                },
+                "role": "ladder",
+                "box": {
+                  "width": 1,
+                  "height": 5,
+                  "depth": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.02,
+        "block": "minecraft:bone_block",
+        "on": [
+          "floor"
+        ],
+        "max": 2,
+        "marker": "buildings/undead",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.006,
+        "block": "minecraft:spawner",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "spawner": "minecraft:zombie",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "BELOW",
+        "chance": 0.05,
+        "block": "minecraft:cobweb",
+        "on": [
+          "floor",
+          "roof",
+          "frame"
+        ],
+        "max": 6
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.02,
+        "block": "minecraft:chest",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "loot": [
+          "buildings/ruin"
+        ],
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      }
+    ]
+  }
+}

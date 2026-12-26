@@ -2,6 +2,20 @@
   "name": "Ember Rifts Child",
   "derivative": "minecraft:deep_dark",
   "vanillaDerivative": "minecraft:deep_dark",
+  "customDerivitives": [
+    {
+      "id": "carving_ember_rifts_child",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#744D45",
+      "fogColor": "#441F1B",
+      "waterColor": "#5E3B2E",
+      "waterFogColor": "#220D06",
+      "grassColor": "#765F38",
+      "foliageColor": "#674D28"
+    }
+  ],
   "wall": {
     "palette": [
       {
@@ -42,6 +56,116 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/cavern/magma-spine"
+        ],
+        "chance": 0.35,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/ember-rubble"
+        ],
+        "chance": 0.35,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/ember-spikes"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "mode": "CEILING_HANG",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/lava-cup"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
   "decorators": [
     {
       "chance": 0.0275,
@@ -62,59 +186,6 @@
           "block": "minecraft:fire"
         }
       ]
-    }
-  ],
-  "objects": [
-    "snippet/object-placer/clutter/lava-cup-carve-organic-stilt-floor-c0-01-d1",
-    "snippet/object-placer/clutter/magmaspire-carve-c0-21-d6",
-    {
-      "chance": 0.2145,
-      "density": 4,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/magmaspire1",
-        "clutter/magmaspire2",
-        "clutter/magmaspire3",
-        "clutter/rock1",
-        "clutter/rock2",
-        "clutter/rock3",
-        "clutter/boulder1",
-        "clutter/boulder2",
-        "clutter/boulder3",
-        "clutter/boulder4"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 0.75
-      }
-    },
-    {
-      "chance": 0.13122,
-      "density": 6,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/magmaspire1",
-        "clutter/magmaspire2",
-        "clutter/magmaspire3",
-        "clutter/rock1",
-        "clutter/rock2",
-        "clutter/rock3",
-        "clutter/boulder7",
-        "clutter/boulder8",
-        "clutter/boulder9"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 0.75
-      }
     }
   ],
   "caves": [

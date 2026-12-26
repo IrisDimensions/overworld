@@ -6,14 +6,16 @@
   "vanillaDerivative": "minecraft:snowy_taiga",
   "customDerivitives": [
     {
-      "id": "frozen_hills",
-      "waterColor": "#216FC4",
-      "downfallType": "snow",
+      "id": "frozen_hills_extended",
       "temperature": -3,
-      "fogColor": "#A6D1FF",
-      "waterFogColor": "#216FC4",
-      "foliageColor": "#B8D0E1",
-      "grassColor": "#D0E1FF"
+      "humidity": 0.4,
+      "downfallType": "snow",
+      "skyColor": "#B2C8E5",
+      "fogColor": "#D7E4F1",
+      "waterColor": "#5D94BD",
+      "waterFogColor": "#274C66",
+      "grassColor": "#CFE0F4",
+      "foliageColor": "#B2CBDE"
     }
   ],
   "generators": [
@@ -44,12 +46,124 @@
     "snippet/biome-palette/soil/dirt-7-18-flat3-5",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/spruce-pine-c0-12-oak-dark-oak-leaves",
-    "snippet/object-placer/clutter/obelisk-paint-c0-005-no-vine"
-  ],
   "decorators": [
-    "snippet/decorator/snow/patchy-layer-c1"
+    {
+      "chance": 1,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "palette": [
+        {
+          "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 3
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:pale_moss_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "whitelist": [
+        {
+          "block": "minecraft:snow_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:ice_crystal",
+          "data": {
+            "facing": "up",
+            "waterlogged": false
+          }
+        }
+      ]
+    }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp24-simplex-crack448"
+  "terrain3D": "snippet/terrain-3d/hilly/amp24-simplex-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/frozen/bowed-birch"
+        ],
+        "chance": 0.16,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/crag"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/outcrop"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.12,
+        "mode": "PAINT"
+      }
+    ]
+  }
 }

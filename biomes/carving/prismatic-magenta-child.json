@@ -2,6 +2,20 @@
   "name": "Prismatic Magenta Caves Child",
   "derivative": "minecraft:lush_caves",
   "vanillaDerivative": "minecraft:lush_caves",
+  "customDerivitives": [
+    {
+      "id": "carving_prismatic_magenta_child",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#AA7199",
+      "fogColor": "#7F4770",
+      "waterColor": "#A75091",
+      "waterFogColor": "#441639",
+      "grassColor": "#C274A7",
+      "foliageColor": "#AE5B9C"
+    }
+  ],
   "wall": {
     "style": {
       "style": "CELLULAR_IRIS",
@@ -9,7 +23,7 @@
     },
     "palette": [
       {
-        "block": "minecraft:magenta_concrete",
+        "block": "minecraft:magenta_wool",
         "weight": 4
       },
       {
@@ -50,6 +64,119 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/crystals/prismatic/magenta-shards"
+        ],
+        "chance": 0.3667,
+        "density": 3,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/magenta-shards"
+        ],
+        "chance": 0.4,
+        "density": 2,
+        "mode": "CEILING_HANG",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/prismatic/magenta-rubble"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/magenta-prisms"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 18
+        }
+      }
+    ]
+  },
   "caveCeilingLayers": [
     {
       "minHeight": 2,
@@ -60,7 +187,7 @@
       },
       "palette": [
         {
-          "block": "minecraft:magenta_concrete",
+          "block": "minecraft:magenta_wool",
           "weight": 4
         },
         {
@@ -82,39 +209,5 @@
     "noise/biomes/carving/prismatic-magenta-child",
     "shapes/prismatic/orchid-buds"
   ],
-  "caveMinDepthBelowSurface": 16,
-  "objects": [
-    "snippet/object-placer/clutter/stoneclutt-rock-boulder-carve-c0-18-d4",
-    {
-      "chance": 0.12,
-      "density": 3,
-      "carvingSupport": "CARVING_ONLY",
-      "bottom": true,
-      "place": [
-        "clutter/amethyst-cluster1",
-        "clutter/amethyst-cluster2",
-        "clutter/amethyst-cluster3"
-      ],
-      "scale": {
-        "size": 1
-      }
-    },
-    {
-      "chance": 0.07,
-      "density": 2,
-      "carvingSupport": "CARVING_ONLY",
-      "bottom": true,
-      "place": [
-        "structures/crystal1",
-        "structures/crystal2",
-        "structures/crystal3"
-      ],
-      "scale": {
-        "size": 0.75
-      }
-    },
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-size0-75",
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-scale0-5-0-75",
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-scale2-4"
-  ]
+  "caveMinDepthBelowSurface": 16
 }

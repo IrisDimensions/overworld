@@ -10,26 +10,28 @@
   "vanillaDerivative": "minecraft:taiga",
   "customDerivitives": [
     {
-      "id": "terralost_alpine_highlands1",
-      "skyColor": "#78A7FF",
-      "fogColor": "#C0D8FF",
+      "id": "terralost_alpine_highlands_1",
+      "temperature": 0.45,
       "humidity": 0.1,
       "downfallType": "rain",
-      "temperature": 0.45,
-      "waterColor": "#3F76E4",
-      "grassColor": "#5AC410",
-      "waterFogColor": "#50533"
+      "skyColor": "#9ABAE4",
+      "fogColor": "#C0D8EE",
+      "waterColor": "#5C9CB4",
+      "waterFogColor": "#27505F",
+      "grassColor": "#87B250",
+      "foliageColor": "#6A994A"
     },
     {
-      "id": "terralost_alpine_highlands2",
-      "skyColor": "#78A7FF",
-      "fogColor": "#C0D8FF",
+      "id": "terralost_alpine_highlands_2",
+      "temperature": 0.45,
       "humidity": 0.1,
       "downfallType": "rain",
-      "temperature": 0.45,
-      "grassColor": "#3DE232",
-      "waterColor": "#3F76E4",
-      "waterFogColor": "#50533"
+      "skyColor": "#91B8E3",
+      "fogColor": "#B9D5EA",
+      "waterColor": "#5298AA",
+      "waterFogColor": "#214E59",
+      "grassColor": "#6EAF5B",
+      "foliageColor": "#539556"
     }
   ],
   "generators": [
@@ -105,148 +107,76 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "mode": "PAINT",
-      "place": [
-        "clutter/boulder1",
-        "clutter/boulder2",
-        "clutter/boulder3",
-        "clutter/boulder4",
-        "clutter/boulder5",
-        "clutter/boulder6",
-        "clutter/boulder7",
-        "clutter/boulder8",
-        "clutter/boulder9",
-        "clutter/boulder10"
-      ],
-      "chance": 0.1,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 30,
-          "min": 0,
-          "max": 360
-        }
-      }
-    },
-    {
-      "mode": "CENTER_HEIGHT",
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ],
-      "edit": [
-        {
-          "chance": 0.25,
-          "find": [
-            {
-              "block": "minecraft:oak_leaves"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:birch_leaves"
-              }
-            ]
-          }
-        }
-      ],
-      "chance": 0.6,
-      "density": 2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 45,
-          "min": 0,
-          "max": 360
-        }
-      }
-    },
-    {
-      "mode": "CENTER_HEIGHT",
-      "place": [
-        "trees/mixed/pollup1",
-        "trees/mixed/pollup2",
-        "trees/mixed/pollup3",
-        "trees/mixed/pollup4",
-        "trees/mixed/pollup5",
-        "trees/mixed/pollup6",
-        "trees/mixed/pollup7",
-        "trees/mixed/pollup8",
-        "trees/mixed/pollup9",
-        "trees/mixed/pollup10",
-        "trees/mixed/pollup11",
-        "trees/mixed/pollup12",
-        "trees/mixed/pollup13"
-      ],
-      "chance": 0.6,
-      "density": 2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 45,
-          "min": 0,
-          "max": 360
-        }
-      }
-    },
-    "snippet/object-placer/clutter/stump-paint-c0-075",
-    {
-      "chance": 0.008,
-      "mode": "PAINT",
-      "place": [
-        "clutter/pumpkins1",
-        "clutter/pumpkins2",
-        "clutter/pumpkins3",
-        "clutter/pumpkins4",
-        "clutter/pumpkins5",
-        "clutter/pumpkins6"
-      ],
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "max": 360,
-          "min": 0,
-          "interval": 30
-        }
-      },
-      "translate": {
-        "y": 1
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.0001,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.8
+      },
       "palette": [
         {
-          "block": "minecraft:cornflower"
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
         }
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.1,
       "palette": [
         {
+          "block": "minecraft:large_fern",
+          "data": {
+            "half": "lower"
+          }
+        },
+        {
           "block": "minecraft:tall_grass",
-          "weight": 5
+          "data": {
+            "half": "lower"
+          }
         },
         {
-          "block": "minecraft:short_grass",
-          "weight": 3
+          "block": "minecraft:bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:cornflower"
         },
         {
-          "block": "minecraft:fern"
+          "block": "minecraft:oxeye_daisy"
         },
         {
-          "block": "minecraft:large_fern"
+          "block": "minecraft:azure_bluet"
+        }
+      ],
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      }
+    },
+    {
+      "chance": 0.012,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 2
+          }
         }
       ]
     }
@@ -282,5 +212,142 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/terralost/upturned-fir"
+        ],
+        "chance": 0.62,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/terralost/young-upturned-fir"
+        ],
+        "chance": 0.42,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/terralost/silver-snag"
+        ],
+        "chance": 0.09,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/gorse"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/tor"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/jagged-stump"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/pumpkin-patch"
+        ],
+        "chance": 0.005,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

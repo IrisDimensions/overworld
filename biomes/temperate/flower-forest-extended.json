@@ -9,9 +9,16 @@
   ],
   "customDerivitives": [
     {
-      "id": "flower_forest",
-      "foliageColor": "#64C329",
-      "grassColor": "#48A620"
+      "id": "temperate_flower_forest_extended",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#ADC4EB",
+      "fogColor": "#E1DFF4",
+      "waterColor": "#599EBA",
+      "waterFogColor": "#234E5E",
+      "grassColor": "#82B34E",
+      "foliageColor": "#92B750"
     }
   ],
   "generators": [
@@ -57,143 +64,84 @@
     "snippet/biome-palette/soil/dirt-coarse-1-3",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/oak-hoak-shoak-c0-07",
-    "snippet/object-placer/clutter/camp-paint-c0-00975-set1",
-    {
-      "mode": "PAINT",
-      "chance": 0.33,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/flowering-dogwood"
+        ],
+        "chance": 0.8,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       },
-      "place": [
-        "clutter/hive1"
-      ]
-    },
-    {
-      "chance": 0.25,
-      "density": 3,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+      {
+        "place": [
+          "procedural/trees/temperate/honey-linden"
+        ],
+        "chance": 0.65,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       },
-      "place": [
-        "trees/oak/antioch3",
-        "trees/oak/antioch4",
-        "trees/oak/antioch5",
-        "trees/oak/antioch6",
-        "trees/oak/antioch7",
-        "trees/oak/antioch8",
-        "trees/oak/antioch9",
-        "trees/oak/antioch10",
-        "trees/oak/antioch11",
-        "trees/oak/antioch12",
-        "trees/oak/antioch13"
-      ]
-    },
-    "snippet/object-placer/trees/birch-antioch-c0-07-d4",
-    "snippet/object-placer/trees/birch-antioch-c1-d2",
-    "snippet/object-placer/trees/oak-thoakgeneric-c0-18",
-    "snippet/object-placer/clutter/obelisk-c0-01",
-    "snippet/object-placer/clutter/literalgarbage-c0-001",
-    "snippet/object-placer/clutter/stoneclutt-boulder-paint-c0-4",
-    {
-      "chance": 0.2,
-      "mode": "PAINT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bee-tree"
+        ],
+        "chance": 0.07,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
       },
-      "place": [
-        "clutter/rock1",
-        "clutter/rock3"
-      ],
-      "translate": {
-        "x": 0,
-        "y": 1,
-        "z": 0
+      {
+        "place": [
+          "procedural/rocks/meadow/outcrop"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/meadow/crag"
+        ],
+        "chance": 0.006
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/stone-circle"
+        ],
+        "chance": 0.002
+      },
+      {
+        "place": [
+          "procedural/remains/tent-camp"
+        ],
+        "chance": 0.005,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
       }
-    },
-    {
-      "chance": 0.2,
-      "mode": "PAINT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/rock2",
-        "clutter/rock3",
-        "clutter/rock4"
-      ]
-    },
-    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
-  ],
+    ]
+  },
   "decorators": [
     "snippet/decorator/flowers/meadow-mix-grass-c0-3",
     "snippet/decorator/flowers/meadow-mix-doubled-grass-c0-1",
-    {
-      "chance": 0.04,
-      "palette": [
-        {
-          "block": "minecraft:oak_leaves"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.5,
-      "palette": [
-        {
-          "block": "minecraft:short_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:rose_bush"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:cobblestone_slab"
-        }
-      ]
-    },
-    "snippet/decorator/flowers/wildflowers",
+    "snippet/decorator/grass/short-grass-mix-scatter-c0-4",
+    "snippet/decorator/flowers/pink-petals-veins-c0-3",
+    "snippet/decorator/flowers/peony-mix-patches-c0-086",
     "snippet/decorator/shrubs/bush",
     "snippet/decorator/flowers/golden-dandelion-c0-0008"
   ],

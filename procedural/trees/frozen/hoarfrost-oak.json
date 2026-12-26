@@ -1,0 +1,133 @@
+{
+  "variants": 10,
+  "seed": 73301,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:dark_oak_wood"
+    },
+    {
+      "role": "hoar",
+      "block": "minecraft:pale_oak_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "colony": {
+        "crown": "ROUND",
+        "radius": [
+          7,
+          9.5
+        ],
+        "height": [
+          10,
+          13
+        ],
+        "trunk": [
+          5,
+          7
+        ],
+        "trunkRadius": [
+          1.2,
+          1.6
+        ],
+        "taper": 2.6,
+        "points": [
+          90,
+          120
+        ],
+        "spacing": 2,
+        "hollow": 0.25,
+        "gnarl": 0.35,
+        "part": {
+          "role": "hoar",
+          "mode": "FILL",
+          "density": 0.8,
+          "blob": {
+            "radius": [
+              0.9,
+              1.2
+            ],
+            "height": 0.6,
+            "depth": 0.5,
+            "jitter": 0.45
+          }
+        }
+      },
+      "children": [
+        {
+          "branches": {
+            "count": 6,
+            "along": {
+              "from": 0.02,
+              "to": 0.07
+            },
+            "azimuth": "EVEN",
+            "pitch": [
+              -22,
+              -8
+            ],
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  2.5,
+                  4
+                ],
+                "radius": 0.7,
+                "droop": 0.15,
+                "taper": [
+                  [
+                    0,
+                    1.2
+                  ],
+                  [
+                    1,
+                    0.7
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "rootExtension": 7,
+  "canopyRole": "hoar",
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:snow",
+      "on": [
+        "wood"
+      ],
+      "at": "ABOVE",
+      "chance": 0.7
+    },
+    {
+      "block": "minecraft:snow",
+      "on": [
+        "hoar"
+      ],
+      "at": "TOP",
+      "chance": 0.8,
+      "pattern": "PATCHES"
+    },
+    {
+      "block": "minecraft:icicle[thickness=tip,vertical_direction=down]",
+      "on": [
+        "hoar",
+        "wood"
+      ],
+      "at": "BELOW",
+      "chance": 0.05
+    }
+  ]
+}

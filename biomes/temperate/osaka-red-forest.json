@@ -9,18 +9,28 @@
   ],
   "customDerivitives": [
     {
-      "id": "osaka_red",
-      "foliageColor": "#D42828",
+      "id": "temperate_osaka_red_forest_scarlet",
+      "temperature": 0.7,
+      "humidity": 0.8,
       "downfallType": "rain",
-      "waterColor": "#A5FFED",
-      "grassColor": "#64A522"
+      "skyColor": "#D0B9A5",
+      "fogColor": "#E7D8C5",
+      "waterColor": "#599198",
+      "waterFogColor": "#24474B",
+      "grassColor": "#919D53",
+      "foliageColor": "#BC4A41"
     },
     {
-      "id": "osaka_red_child_forest",
-      "foliageColor": "#AA2323",
+      "id": "temperate_osaka_red_forest_garnet",
+      "temperature": 0.7,
+      "humidity": 0.8,
       "downfallType": "rain",
-      "waterColor": "#A5FFED",
-      "grassColor": "#64A522"
+      "skyColor": "#CFB0A1",
+      "fogColor": "#E5D0BE",
+      "waterColor": "#4C8589",
+      "waterFogColor": "#1D4043",
+      "grassColor": "#8E8E46",
+      "foliageColor": "#983B38"
     }
   ],
   "generators": [
@@ -36,9 +46,21 @@
   "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:grass_block"
+          "block": "minecraft:podzol",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 7
         }
       ]
     },
@@ -52,146 +74,173 @@
     "snippet/biome-palette/soil/dirt-coarse-1-3",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "trees/oak/hoakgeneric3",
-        "trees/oak/hoakgeneric4",
-        "trees/oak/hoakgeneric5",
-        "trees/oak/hoakgeneric6",
-        "trees/oak/hoakgeneric7",
-        "trees/oak/hoakgeneric8",
-        "trees/oak/hoakgeneric9",
-        "trees/oak/hoakgeneric1",
-        "trees/oak/shoakgeneric3",
-        "trees/oak/shoakgeneric4",
-        "trees/oak/shoakgeneric5",
-        "trees/oak/shoakgeneric6",
-        "trees/oak/shoakgeneric7",
-        "trees/oak/shoakgeneric8",
-        "trees/oak/shoakgeneric9",
-        "trees/oak/shoakgeneric1",
-        "trees/oak/shoakgeneric2"
-      ]
-    },
-    {
-      "mode": "PAINT",
-      "chance": 0.008,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/camp1",
-        "clutter/camp4",
-        "clutter/camp5",
-        "clutter/camp3"
-      ]
-    },
-    {
-      "chance": 0.35,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "trees/sakura/genericsak1",
-        "trees/sakura/genericsak2",
-        "trees/sakura/genericsak3",
-        "trees/sakura/genericsak4",
-        "trees/sakura/genericsak5"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.003,
-      "mode": "MIN_HEIGHT",
-      "translate": {
-        "y": -1
-      },
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/obelisk1",
-        "clutter/obelisk2",
-        "clutter/obelisk3",
-        "clutter/obelisk4",
-        "clutter/obelisk5",
-        "clutter/obelisk6",
-        "clutter/obelisk7"
-      ]
-    },
-    "snippet/object-placer/clutter/literalgarbage-c0-001",
-    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
-  ],
   "decorators": [
-    "snippet/decorator/grass/short-c0-6",
     {
-      "chance": 0.03,
+      "chance": 0.45,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.55
+      },
       "palette": [
         {
-          "block": "minecraft:oak_leaves"
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 10
         }
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.28,
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:fern",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:short_grass",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:large_fern"
         }
       ]
     },
     {
-      "chance": 0.06,
+      "chance": 0.095,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
       "palette": [
         {
-          "block": "minecraft:poppy"
+          "block": "minecraft:red_shrub"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.01,
+      "chance": 0.008,
       "palette": [
         {
-          "block": "minecraft:blackstone_slab"
+          "block": "minecraft:red_mushroom"
         }
       ]
-    },
-    "snippet/decorator/plants/leaf-litter",
-    "snippet/decorator/shrubs/bush"
+    }
   ],
   "effects": [
     {
@@ -227,13 +276,92 @@
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
         "generated/camp/plains-camp",
-        "generated/temple/pagoda-shrine",
-        "generated/cottage/gingerbread-house"
+        "generated/temple/pagoda-shrine"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/red-maple"
+        ],
+        "chance": 0.6,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/tall-red-maple"
+        ],
+        "chance": 0.95,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/young-red-maple"
+        ],
+        "chance": 0.3,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/outcrop"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/river-stones"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/remains/blossom-rest"
+        ],
+        "chance": 0.005,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.05
+      }
+    ]
+  }
 }

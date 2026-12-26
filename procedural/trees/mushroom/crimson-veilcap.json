@@ -1,0 +1,143 @@
+{
+  "variants": 12,
+  "seed": 41101,
+  "rootRole": "stalk",
+  "params": [
+    {
+      "name": "tall",
+      "value": [11, 19]
+    },
+    {
+      "name": "cap",
+      "value": [3.2, 4.6]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:stripped_crimson_stem"
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:nether_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:red_nether_bricks",
+          "chance": 0.16
+        },
+        {
+          "block": "minecraft:shroomlight",
+          "chance": 0.05
+        }
+      ]
+    },
+    {
+      "role": "veil",
+      "block": "minecraft:stripped_crimson_hyphae"
+    }
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "stem": {
+        "length": {
+          "param": "tall"
+        },
+        "radius": 0.95,
+        "lean": [0, 6],
+        "sway": 0.8,
+        "taper": [
+          [0, 1.7],
+          [0.15, 1.1],
+          [1, 0.85]
+        ]
+      },
+      "children": [
+        {
+          "role": "veil",
+          "at": 0.76,
+          "offset": {
+            "y": -1
+          },
+          "blob": {
+            "radius": {
+              "param": "cap",
+              "times": 0.98
+            },
+            "height": 0,
+            "depth": 0,
+            "shell": 1
+          }
+        },
+        {
+          "branches": {
+            "count": 12,
+            "along": {
+              "from": 0.93,
+              "to": 0.96
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": 8,
+            "part": {
+              "role": "veil",
+              "stem": {
+                "length": {
+                  "param": "tall",
+                  "times": 0.46
+                },
+                "radius": 0.5,
+                "bend": [78, 92],
+                "bendCurve": [
+                  [0, 0],
+                  [0.4, 0.8],
+                  [1, 1]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "role": "cap",
+          "blob": {
+            "radius": {
+              "param": "cap",
+              "times": 0.78
+            },
+            "height": {
+              "param": "cap",
+              "times": 1.5
+            },
+            "depth": 1,
+            "profile": [
+              [0, 0.9],
+              [0.15, 1],
+              [0.45, 0.8],
+              [0.8, 0.42],
+              [1, 0.2]
+            ],
+            "roughness": 0.1
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "veil"
+      ],
+      "at": "BOTTOM",
+      "length": [1, 3],
+      "chance": 0.3
+    },
+    {
+      "block": "minecraft:crimson_fungus",
+      "at": "GROUND",
+      "radius": 3,
+      "chance": 0.06
+    }
+  ],
+  "joined": true
+}

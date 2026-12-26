@@ -1,0 +1,174 @@
+{
+  "variants": 12,
+  "seed": 8111,
+  "joined": true,
+  "params": [
+    {
+      "name": "ring",
+      "value": [
+        4,
+        6.5
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "name": "red",
+      "weight": 2,
+      "materials": [
+        {
+          "role": "cap",
+          "block": "minecraft:red_mushroom_block",
+          "rules": [
+            {
+              "block": "minecraft:mushroom_stem",
+              "face": "UP",
+              "chance": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "brown",
+      "materials": [
+        {
+          "role": "cap",
+          "block": "minecraft:brown_mushroom_block"
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:mushroom_stem"
+    },
+    {
+      "role": "cap",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_mushroom_block",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:mushroom_stem",
+          "face": "UP",
+          "chance": 0.05
+        }
+      ]
+    },
+    {
+      "role": "moss",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:moss_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:podzol",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "moss",
+      "offset": {
+        "y": -1
+      },
+      "blob": {
+        "radius": {
+          "param": "ring"
+        },
+        "height": 0,
+        "depth": 0
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [
+          6,
+          9
+        ],
+        "radius": {
+          "param": "ring"
+        },
+        "part": {
+          "role": "stalk",
+          "stem": {
+            "length": [
+              1.5,
+              4.2
+            ],
+            "lean": [
+              0,
+              14
+            ]
+          },
+          "children": [
+            {
+              "role": "cap",
+              "blob": {
+                "radius": [
+                  1.1,
+                  1.9
+                ],
+                "height": [
+                  0.8,
+                  1.4
+                ],
+                "depth": 0
+              },
+              "mode": "FILL"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_mushroom",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:brown_mushroom",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:moss_carpet",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:fern",
+            "weight": 2
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.14
+    }
+  ]
+}

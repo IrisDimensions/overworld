@@ -1,0 +1,88 @@
+{
+  "variants": 8,
+  "seed": 8517,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:jungle_log"
+    },
+    {
+      "role": "stalk",
+      "block": "minecraft:bamboo_block"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:jungle_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [4, 9]
+        },
+        "radius": 0.6
+      },
+      "children": [
+        {
+          "branches": {
+            "count": 11,
+            "along": {
+              "from": 0.74,
+              "to": 1
+            },
+            "azimuth": "ALTERNATE",
+            "azimuthOffset": 0,
+            "pitch": [
+              [0, -8],
+              [0.74, -8],
+              [1, 86]
+            ],
+            "part": {
+              "role": "stalk",
+              "mode": "FILL",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [4.4, 5.4]
+                }
+              },
+              "children": [
+                {
+                  "role": "leaves",
+                  "mode": "FILL",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [4.4, 5.6]
+                    },
+                    "radius": 0.7,
+                    "bend": [14, 40],
+                    "taper": [
+                      [0, 0.6],
+                      [0.3, 1.2],
+                      [0.8, 1.1],
+                      [1, 0.5]
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 4,
+  "joined": true
+}

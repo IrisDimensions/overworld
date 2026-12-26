@@ -1,0 +1,139 @@
+{
+  "variants": 12,
+  "seed": 7766,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:jungle_log"
+    },
+    {
+      "role": "nut",
+      "block": "minecraft:stripped_spruce_wood"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:jungle_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [11, 17]
+        },
+        "radius": 0.62,
+        "facing": 90,
+        "lean": [16, 34],
+        "leanCurve": [
+          [0, 0],
+          [0.3, 0.5],
+          [0.6, 0.85],
+          [1, 1]
+        ],
+        "taper": [
+          [0, 1.7],
+          [0.08, 1],
+          [1, 0.8]
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [8, 10],
+            "along": {
+              "from": 0.97,
+              "to": 1
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [5, 66],
+            "part": {
+              "role": "leaves",
+              "mode": "FILL",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [6, 7.6]
+                },
+                "radius": 0.62,
+                "bend": [78, 125],
+                "bendCurve": [
+                  [0, 0],
+                  [0.35, 0.3],
+                  [1, 1]
+                ]
+              },
+              "children": [
+                {
+                  "branches": {
+                    "count": 6,
+                    "along": {
+                      "from": 0.2,
+                      "to": 0.85
+                    },
+                    "azimuth": "ALTERNATE",
+                    "azimuthOffset": 90,
+                    "pitch": -15,
+                    "part": {
+                      "role": "leaves",
+                      "mode": "FILL",
+                      "stem": {
+                        "length": 1.6,
+                        "droop": 0.5
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [2, 4],
+            "along": {
+              "from": 0.95,
+              "to": 0.98
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [0, 360],
+            "pitch": 0,
+            "part": {
+              "role": "nut",
+              "mode": "ADD",
+              "offset": {
+                "y": -1
+              },
+              "blob": {
+                "radius": 0.5,
+                "height": 0.4,
+                "depth": 0.4
+              }
+            }
+          }
+        },
+        {
+          "role": "leaves",
+          "mode": "FILL",
+          "blob": {
+            "radius": 1,
+            "height": 0.8,
+            "depth": 0.3
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 5,
+  "joined": true
+}

@@ -1,0 +1,116 @@
+{
+  "variants": 12,
+  "seed": 2743,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.8, 1.15]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:mangrove_roots[waterlogged=false]"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:azalea_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [6, 11]
+        },
+        "lean": [0, 16],
+        "sway": 0.5
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [7, 9],
+            "along": {
+              "from": 0.96,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [28, 46],
+            "part": {
+              "role": "leaves",
+              "mode": "FILL",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [4.6, 6]
+                },
+                "bend": [95, 125],
+                "bendCurve": [
+                  [0, 0],
+                  [0.4, 0.4],
+                  [1, 1]
+                ]
+              },
+              "children": [
+                {
+                  "branches": {
+                    "count": 4,
+                    "along": {
+                      "from": 0.25,
+                      "to": 0.8
+                    },
+                    "azimuth": "ALTERNATE",
+                    "azimuthOffset": 90,
+                    "pitch": 0,
+                    "part": {
+                      "role": "leaves",
+                      "stem": {
+                        "length": 1
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": 3,
+            "along": {
+              "from": 0.98,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": 70,
+            "part": {
+              "role": "leaves",
+              "mode": "FILL",
+              "stem": {
+                "length": 2.2,
+                "bend": -40
+              }
+            }
+          }
+        },
+        {
+          "role": "leaves",
+          "mode": "FILL",
+          "blob": {
+            "radius": 1,
+            "height": 0.6,
+            "depth": 0.2
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 4,
+  "joined": true
+}

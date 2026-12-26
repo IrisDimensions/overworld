@@ -1,0 +1,255 @@
+{
+  "variants": 12,
+  "seed": 43101,
+  "rootRole": "rind",
+  "rootExtension": 6,
+  "params": [
+    {
+      "name": "rock",
+      "value": [3.4, 5.6]
+    }
+  ],
+  "materials": [
+    {
+      "role": "rind",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 3,
+        "palette": [
+          {
+            "block": "minecraft:calcite"
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:tuff"
+          }
+        ]
+      }
+    },
+    {
+      "role": "crystal",
+      "block": "minecraft:amethyst_block",
+      "rules": [
+        {
+          "block": "minecraft:purple_stained_glass",
+          "chance": 0.12
+        }
+      ]
+    },
+    {
+      "role": "wood",
+      "block": "minecraft:acacia_wood",
+      "rules": [
+        {
+          "block": "minecraft:mangrove_wood",
+          "chance": 0.2,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:jungle_leaves",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:flowering_azalea_leaves"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "rind",
+      "blob": {
+        "radius": {
+          "param": "rock"
+        },
+        "height": {
+          "param": "rock",
+          "times": 0.95
+        },
+        "depth": 1.4,
+        "roughness": 0.16
+      }
+    },
+    {
+      "role": "crystal",
+      "blob": {
+        "radius": {
+          "param": "rock",
+          "times": 1,
+          "plus": -1.3
+        },
+        "height": {
+          "param": "rock",
+          "times": 0.95,
+          "plus": -1.3
+        },
+        "depth": 1
+      }
+    },
+    {
+      "mode": "CARVE",
+      "blob": {
+        "radius": {
+          "param": "rock",
+          "times": 1,
+          "plus": -2.3
+        },
+        "height": {
+          "param": "rock",
+          "times": 0.95,
+          "plus": -2.3
+        },
+        "depth": 0
+      }
+    },
+    {
+      "mode": "CARVE",
+      "offset": {
+        "y": 1
+      },
+      "stem": {
+        "length": {
+          "param": "rock",
+          "times": 2
+        },
+        "radius": {
+          "param": "rock",
+          "times": 0.62
+        },
+        "pitch": [4, 16],
+        "azimuth": 0,
+        "taper": [
+          [0, 0.6],
+          [1, 1.25]
+        ]
+      }
+    },
+    {
+      "role": "wood",
+      "offset": {
+        "y": {
+          "param": "rock",
+          "times": 0.95
+        }
+      },
+      "stem": {
+        "length": {
+          "param": "rock",
+          "times": [1.4, 2.2]
+        },
+        "radius": 1,
+        "lean": [14, 34],
+        "facing": [150, 210],
+        "sway": 0.8,
+        "taper": [
+          [0, 1.3],
+          [1, 0.8]
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [6, 8],
+            "along": {
+              "from": 0,
+              "to": 0.05
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [8, 20],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": {
+                  "param": "rock",
+                  "times": 2.3
+                },
+                "radius": 0.75,
+                "bend": [96, 118],
+                "bendCurve": [
+                  [0, 0],
+                  [0.45, 0.6],
+                  [1, 1]
+                ],
+                "taper": [
+                  [0, 1.1],
+                  [1, 0.6]
+                ],
+                "sway": 0.5
+              }
+            }
+          }
+        },
+        {
+          "role": "wood",
+          "colony": {
+            "crown": "DOME",
+            "radius": {
+              "param": "rock",
+              "times": [1.3, 1.7]
+            },
+            "height": {
+              "param": "rock",
+              "times": [0.8, 1.1]
+            },
+            "trunk": 1,
+            "trunkRadius": 0.8,
+            "points": 60,
+            "sweep": [1, 3],
+            "gnarl": 0.3,
+            "hollow": 0.35,
+            "part": {
+              "role": "leaves",
+              "mode": "FILL",
+              "blob": {
+                "radius": [1.8, 2.5],
+                "height": [0.9, 1.4],
+                "depth": 0.8,
+                "roughness": 0.25
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:amethyst_cluster",
+      "on": [
+        "crystal"
+      ],
+      "at": "SIDE",
+      "chance": 0.12
+    },
+    {
+      "block": "minecraft:medium_amethyst_bud",
+      "on": [
+        "crystal"
+      ],
+      "at": "ABOVE",
+      "chance": 0.14
+    },
+    {
+      "block": "minecraft:vine",
+      "on": [
+        "leaves"
+      ],
+      "at": "SIDE",
+      "length": [1, 6],
+      "chance": 0.07
+    }
+  ]
+}

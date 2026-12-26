@@ -2,6 +2,20 @@
   "name": "Prismatic Orange Caves Child",
   "derivative": "minecraft:lush_caves",
   "vanillaDerivative": "minecraft:lush_caves",
+  "customDerivitives": [
+    {
+      "id": "carving_prismatic_orange_child",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#B18965",
+      "fogColor": "#87603A",
+      "waterColor": "#BD7633",
+      "waterFogColor": "#4E2901",
+      "grassColor": "#C88E48",
+      "foliageColor": "#BD7731"
+    }
+  ],
   "wall": {
     "style": {
       "style": "SIMPLEX",
@@ -14,7 +28,7 @@
     },
     "palette": [
       {
-        "block": "minecraft:orange_concrete",
+        "block": "minecraft:orange_wool",
         "weight": 4
       },
       {
@@ -64,6 +78,97 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/prismatic/orange-rubble"
+        ],
+        "chance": 0.45,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/orange-prisms"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 18
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/orange-shards"
+        ],
+        "chance": 0.35,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      }
+    ]
+  },
   "caveCeilingLayers": [
     {
       "minHeight": 2,
@@ -79,7 +184,7 @@
       },
       "palette": [
         {
-          "block": "minecraft:orange_concrete",
+          "block": "minecraft:orange_wool",
           "weight": 4
         },
         {
@@ -147,12 +252,5 @@
     "noise/biomes/carving/prismatic-orange-child",
     "shapes/prismatic/sunstone-vents"
   ],
-  "caveMinDepthBelowSurface": 10,
-  "objects": [
-    "snippet/object-placer/clutter/stoneclutt-rock-boulder-carve-c0-18-d4",
-    "snippet/object-placer/clutter/stoneboulder-carve-c0-06-d2",
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-size0-75",
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-scale0-5-0-75",
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-scale2-4"
-  ]
+  "caveMinDepthBelowSurface": 10
 }

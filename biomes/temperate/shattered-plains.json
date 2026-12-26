@@ -4,6 +4,20 @@
   "rarity": 2,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "temperate_shattered_plains",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#93B4C0",
+      "fogColor": "#BFD0D1",
+      "waterColor": "#547F89",
+      "waterFogColor": "#233D43",
+      "grassColor": "#AEA367",
+      "foliageColor": "#8D894E"
+    }
+  ],
   "generators": [
     {
       "min": -1,
@@ -26,9 +40,21 @@
   },
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:grass_block"
+          "block": "minecraft:coarse_dirt",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 7
         }
       ]
     },
@@ -55,34 +81,99 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/clutter/camp-paint-c0-00975-set1-3-4-5",
-    "snippet/object-placer/clutter/camp-paint-c0-00675",
-    "snippet/object-placer/trees/oak-hoak-shoak-c0-01",
-    "snippet/object-placer/clutter/obelisk-c0-005",
-    "snippet/object-placer/clutter/genericpeak-paint-c0-002",
-    "snippet/object-placer/trees/oak-generic-c0-07",
-    "snippet/object-placer/clutter/pumpkins-statue-paint-c0-008"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/split-oak"
+        ],
+        "chance": 0.12,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-shelves"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-fins"
+        ],
+        "chance": 0.02
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-patch"
+        ],
+        "chance": 0.1,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/toppled-statue"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-004",
     {
-      "chance": 0.01,
+      "chance": 0.35,
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:short_grass",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.12,
+      "whitelist": [
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:dead_bush"
         }
       ]
     },
-    "snippet/decorator/shrubs/bush"
+    {
+      "chance": 0.086,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
+      "palette": [
+        {
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    "snippet/decorator/pebbles/stone-c0-009"
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
 }

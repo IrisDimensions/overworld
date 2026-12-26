@@ -7,19 +7,40 @@
   "vanillaDerivative": "minecraft:snowy_plains",
   "customDerivitives": [
     {
-      "foliageColor": "#194569",
-      "id": "winter_mountain_forest1",
-      "grassColor": "#FFFAFA"
+      "id": "frozen_fields_hilly_plains_deep",
+      "temperature": 0.0,
+      "humidity": 0.5,
+      "downfallType": "snow",
+      "skyColor": "#A9C5DC",
+      "fogColor": "#D1E1EB",
+      "waterColor": "#5D94B3",
+      "waterFogColor": "#274B60",
+      "grassColor": "#CCDFE5",
+      "foliageColor": "#2C5A79"
     },
     {
-      "foliageColor": "#5F84A2",
-      "id": "winter_mountain_forest2",
-      "grassColor": "#FFFAFA"
+      "id": "frozen_fields_hilly_plains_middle",
+      "temperature": 0.0,
+      "humidity": 0.5,
+      "downfallType": "snow",
+      "skyColor": "#ADC8DE",
+      "fogColor": "#D4E4EE",
+      "waterColor": "#6097B5",
+      "waterFogColor": "#294D60",
+      "grassColor": "#CFE2E7",
+      "foliageColor": "#678FA8"
     },
     {
-      "foliageColor": "#91AEC4",
-      "id": "winter_mountain_forest3",
-      "grassColor": "#FFFAFA"
+      "id": "frozen_fields_hilly_plains_pale",
+      "temperature": 0.0,
+      "humidity": 0.5,
+      "downfallType": "snow",
+      "skyColor": "#B1CBDF",
+      "fogColor": "#D8E7F0",
+      "waterColor": "#649AB6",
+      "waterFogColor": "#2C4F61",
+      "grassColor": "#D3E5E9",
+      "foliageColor": "#9AB9CC"
     }
   ],
   "generators": [
@@ -37,14 +58,23 @@
   ],
   "objects": [
     {
-      "mode": "PAINT",
-      "chance": 0.1,
       "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
+        "procedural/rocks/frost/boulder-nest"
       ],
-      "snow": 0.25
+      "chance": 0.04
+    },
+    {
+      "place": [
+        "procedural/undergrowth/frozen/creeping-pine"
+      ],
+      "chance": 0.12
+    },
+    {
+      "place": [
+        "procedural/ground/stone-rings"
+      ],
+      "chance": 0.08,
+      "mode": "PAINT"
     }
   ],
   "terrain3D": {
@@ -60,6 +90,93 @@
       "spacing": 40,
       "separation": 16,
       "salt": 7307
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 1,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "palette": [
+        {
+          "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 3
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.23,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "forceBlock": {
+        "block": "minecraft:grass_block"
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 6
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "whitelist": [
+        {
+          "block": "minecraft:snow_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:ice_crystal",
+          "data": {
+            "facing": "up",
+            "waterlogged": false
+          }
+        }
+      ]
     }
   ]
 }

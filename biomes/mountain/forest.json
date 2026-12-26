@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:old_growth_spruce_taiga",
   "vanillaDerivative": "minecraft:old_growth_spruce_taiga",
+  "customDerivitives": [
+    {
+      "id": "mountain_forest",
+      "temperature": 0.25,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#86ADCE",
+      "fogColor": "#B1C8D7",
+      "waterColor": "#47868C",
+      "waterFogColor": "#184145",
+      "grassColor": "#689765",
+      "foliageColor": "#4C7C51"
+    }
+  ],
   "generators": [
     {
       "generator": "dales",
@@ -19,106 +33,66 @@
     "snippet/biome-palette/grass/top-1-1-flat4",
     "snippet/biome-palette/soil/dirt-3-3-flat3"
   ],
-  "objects": [
-    {
-      "mode": "PAINT",
-      "chance": 0.1,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ]
-    },
-    {
-      "mode": "PAINT",
-      "chance": 0.1,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ]
-    },
-    {
-      "mode": "PAINT",
-      "chance": 0.1,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ]
-    },
-    {
-      "place": [
-        "trees/spruce/vgeneric1",
-        "trees/spruce/vgeneric2",
-        "trees/spruce/vgeneric3",
-        "trees/spruce/vgeneric4",
-        "trees/spruce/vgeneric5",
-        "trees/spruce/vgeneric6",
-        "trees/spruce/vgeneric7",
-        "trees/spruce/vgeneric8",
-        "trees/spruce/vgeneric9",
-        "trees/spruce/vgeneric10",
-        "trees/spruce/vgeneric11",
-        "trees/spruce/vgeneric12",
-        "trees/spruce/vgeneric13",
-        "trees/spruce/vgeneric14",
-        "trees/spruce/vgeneric15",
-        "trees/spruce/vgeneric16",
-        "trees/spruce/vgeneric17",
-        "trees/spruce/vgeneric18",
-        "trees/spruce/vgeneric19",
-        "trees/spruce/vgeneric20",
-        "trees/spruce/vgeneric21",
-        "trees/spruce/vgeneric22",
-        "trees/spruce/vgeneric23",
-        "trees/spruce/vgeneric24",
-        "trees/spruce/vgeneric25",
-        "trees/spruce/vgeneric26",
-        "trees/spruce/vgeneric27",
-        "trees/spruce/vgeneric28",
-        "trees/spruce/vgeneric29",
-        "trees/spruce/vgeneric30",
-        "trees/spruce/vgeneric31",
-        "trees/spruce/vgeneric32"
-      ],
-      "edit": [
-        "snippet/object-block-replacer/leaves/dark-oak-fence-and-gate-to-spruce"
-      ],
-      "chance": 0.314,
-      "density": 3,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      }
-    }
-  ],
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-simplex-z0-2",
     {
-      "chance": 0.01,
+      "chance": 0.18,
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:fern"
         }
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.2,
       "palette": [
         {
           "block": "minecraft:short_grass"
         }
       ]
     },
+    {
+      "chance": 0.34,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.24,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "palette": [
+        {
+          "block": "minecraft:lily_of_the_valley"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:large_fern"
+        }
+      ]
+    },
     "snippet/decorator/shrubs/sweet-berry-young-c0-02",
-    "snippet/decorator/plants/leaf-litter",
-    "snippet/decorator/shrubs/bush"
+    "snippet/decorator/plants/leaf-litter"
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
   "structures": [
@@ -133,5 +107,81 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mountain/nodding-hemlock"
+        ],
+        "chance": 0.85,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mountain/young-hemlock"
+        ],
+        "chance": 0.6,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mountain/boulder-spruce"
+        ],
+        "chance": 0.15,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/sword-fern"
+        ],
+        "chance": 0.3
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.25
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/boulder-nest"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/tor"
+        ],
+        "chance": 0.012
+      }
+    ]
+  }
 }

@@ -5,8 +5,16 @@
   "vanillaDerivative": "minecraft:old_growth_spruce_taiga",
   "customDerivitives": [
     {
-      "id": "frosted-peaks",
-      "grassColor": "#53AEB8"
+      "id": "tundra_frosted_peaks_extended",
+      "temperature": -0.3,
+      "humidity": 0.7,
+      "downfallType": "snow",
+      "skyColor": "#AFCCDE",
+      "fogColor": "#D4E6EE",
+      "waterColor": "#84B4C3",
+      "waterFogColor": "#395963",
+      "grassColor": "#9CC7C9",
+      "foliageColor": "#8AB3B9"
     }
   ],
   "generators": [
@@ -114,34 +122,126 @@
   ],
   "decorators": [
     {
+      "chance": 1,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "palette": [
+        {
+          "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 3
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 4
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.2,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:pale_moss_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
+      "whitelist": [
+        {
+          "block": "minecraft:snow_block"
+        },
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:blue_ice"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:ice_crystal",
+          "data": {
+            "facing": "up",
+            "waterlogged": false
+          }
+        }
+      ]
+    },
+    {
       "chance": 0.01,
-      "palette": [
+      "whitelist": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:pale_moss_block"
         }
-      ]
-    },
-    {
-      "chance": 0.5,
+      ],
       "palette": [
         {
-          "block": "minecraft:short_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.15,
-      "palette": [
-        {
-          "block": "minecraft:fern"
-        }
-      ]
-    },
-    {
-      "chance": 0.15,
-      "palette": [
-        {
-          "block": "minecraft:fern"
+          "block": "minecraft:dead_bush"
         }
       ]
     },
@@ -275,6 +375,49 @@
       "spacing": 18,
       "separation": 7,
       "salt": 7311
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/snow-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    },
+    {
+      "placementId": "generated-snow-houses",
+      "structures": [
+        "generated/snow-house/snow-house"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 36,
+      "separation": 15,
+      "salt": 7321
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/frost/erratic"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/pressure-ridge"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.15,
+        "mode": "PAINT"
+      }
+    ]
+  }
 }

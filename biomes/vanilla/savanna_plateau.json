@@ -6,11 +6,16 @@
   "vanillaDerivative": "minecraft:savanna_plateau",
   "customDerivitives": [
     {
-      "id": "savanna_plateau",
-      "grassColor": "#BFB755",
-      "foliageColor": "#AEA42A",
+      "id": "vanilla_savanna_plateau",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#90B9DF",
+      "fogColor": "#DCD5B9",
       "waterColor": "#2C8B9C",
-      "downfallType": "none"
+      "waterFogColor": "#033B44",
+      "grassColor": "#BFB755",
+      "foliageColor": "#AEA42A"
     }
   ],
   "generators": [
@@ -22,16 +27,7 @@
   ],
   "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
-    {
-      "style": {
-        "style": "FLAT"
-      },
-      "palette": [
-        {
-          "block": "minecraft:grass_block"
-        }
-      ]
-    },
+    "snippet/biome-palette/grass/coarse-dirt-patches-b",
     {
       "palette": [
         {
@@ -50,51 +46,81 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/acacia-denmyre-c0-5-d2-stripped-acacia"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/crooked-acacia"
+        ],
+        "chance": 0.85,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/savanna/kopje"
+        ],
+        "chance": 0.02
+      },
+      {
+        "place": [
+          "procedural/undergrowth/savanna/thorn-parasol"
+        ],
+        "chance": 0.1
+      },
+      {
+        "place": [
+          "procedural/remains/overgrown-bones"
+        ],
+        "chance": 0.005
+      }
+    ]
+  },
   "decorators": [
     {
-      "chance": 0.1,
+      "chance": 0.6,
       "palette": [
         {
-          "weight": 4,
-          "block": "minecraft:dead_bush"
+          "block": "minecraft:tall_grass",
+          "weight": 3
         },
         {
-          "block": "minecraft:brown_mushroom"
+          "block": "minecraft:short_grass",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 3
         }
       ]
     },
+    "snippet/decorator/shrubs/dead-bush-scatter-on-coarse-dirt-c0-06",
     {
-      "chance": 0.0005,
-      "stackMax": 2,
+      "chance": 0.067,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
       "palette": [
         {
-          "block": "minecraft:cactus"
-        }
-      ],
-      "stackMin": 1
-    },
-    "snippet/decorator/plants/cactus-flowering-max2-c0-0005",
-    {
-      "chance": 0.4,
-      "palette": [
+          "block": "minecraft:bush"
+        },
         {
-          "block": "minecraft:short_grass"
-        }
-      ]
-    },
-    "snippet/decorator/pebbles/stone-c0-03",
-    {
-      "chance": 0.017,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:air",
+          "weight": 3
         }
       ]
-    },
-    "snippet/decorator/grass/dry-grass"
+    }
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
 }

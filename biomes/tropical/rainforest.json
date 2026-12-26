@@ -7,10 +7,15 @@
   "customDerivitives": [
     {
       "id": "tropical_rainforest",
-      "foliageColor": "#258F04",
-      "grassColor": "#2DAF09",
-      "waterColor": "#3AB2A2",
-      "waterFogColor": "#3AB2A2"
+      "temperature": 0.95,
+      "humidity": 0.9,
+      "downfallType": "rain",
+      "skyColor": "#7FBEDF",
+      "fogColor": "#B2D8D8",
+      "waterColor": "#429E90",
+      "waterFogColor": "#29645B",
+      "grassColor": "#4CA030",
+      "foliageColor": "#2D832C"
     }
   ],
   "children": [
@@ -50,79 +55,90 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/bincluster-paint-c0-0025",
-    "snippet/object-placer/clutter/camp-c0-00375",
-    {
-      "chance": 0.4,
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "trees/jungle/cocogeneric2",
-        "trees/jungle/cocogeneric3",
-        "trees/jungle/cocogeneric4",
-        "trees/jungle/cocogeneric5",
-        "trees/jungle/lgeneric6",
-        "trees/jungle/lgeneric7",
-        "trees/jungle/lgeneric8",
-        "trees/jungle/lgeneric9",
-        "trees/jungle/lgeneric1",
-        "trees/jungle/lgeneric2",
-        "trees/jungle/lgeneric3"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
-    },
-    "snippet/object-placer/trees/jungle-sgeneric-organic-stilt-c0-45",
-    "snippet/object-placer/clutter/boulder-paint-c0-06",
-    "snippet/object-placer/trees/jungle-largegeneric-paint-c0-01-d3-no-vine",
-    "snippet/object-placer/clutter/melons-paint-c0-008"
-  ],
   "decorators": [
-    "snippet/decorator/grass/jungle-undergrowth-c0-45",
     {
-      "chance": 0.003,
+      "chance": 0.6,
       "palette": [
         {
-          "data": {
-            "face": "floor",
-            "powered": false,
-            "facing": "east"
-          },
-          "block": "minecraft:stone_button"
+          "block": "minecraft:short_grass",
+          "weight": 2
         },
         {
-          "data": {
-            "face": "floor",
-            "powered": false,
-            "facing": "south"
-          },
-          "block": "minecraft:stone_button"
+          "block": "minecraft:fern",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:large_fern"
         }
-      ],
-      "heightVariance": {
-        "style": "NOWHERE"
-      }
+      ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:large_fern",
+          "weight": 2
         },
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:fern",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:jungle_leaves"
+        }
+      ]
+    },
+    {
+      "chance": 0.04,
+      "palette": [
+        {
+          "block": "minecraft:big_dripleaf"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:jungle_sapling"
+        }
+      ]
+    },
+    {
+      "chance": 0.08,
+      "palette": [
+        {
+          "block": "minecraft:leaf_litter[segment_amount=1,facing=north]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=2,facing=east]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=3,facing=south]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=4,facing=west]"
+        }
+      ]
+    },
+    {
+      "chance": 0.12,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     }
@@ -139,5 +155,157 @@
       "particleCount": 3
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp18-nowhere-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp18-nowhere-crack416",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/kapok"
+        ],
+        "chance": 0.6,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tropical/strangler-fig"
+        ],
+        "chance": 0.5,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tropical/tree-fern"
+        ],
+        "chance": 0.7,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tropical/giant-kapok"
+        ],
+        "chance": 0.025,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tropical/fallen-kapok"
+        ],
+        "chance": 0.08,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/root-gripped-boulder"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/taro"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/mossy-ribs"
+        ],
+        "chance": 0.004,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/melon-patch"
+        ],
+        "chance": 0.01,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/jungle-cache"
+        ],
+        "chance": 0.002,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/jungle-lean-to"
+        ],
+        "chance": 0.002,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

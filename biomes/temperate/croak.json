@@ -2,6 +2,20 @@
   "name": "Croak",
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "temperate_croak",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#8FB7D4",
+      "fogColor": "#BDD4DC",
+      "waterColor": "#4D848D",
+      "waterFogColor": "#1E4045",
+      "grassColor": "#A7B363",
+      "foliageColor": "#859948"
+    }
+  ],
   "rarity": 1,
   "layers": [
     {
@@ -21,230 +35,125 @@
       "minHeight": 2
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/sheaf-oak"
+        ],
+        "chance": 0.7,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/split-sheaf-oak"
+        ],
+        "chance": 0.35,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/cloud-azalea"
+        ],
+        "chance": 0.45
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/bare-rock"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/meadow/outcrop"
+        ],
+        "chance": 0.02
+      }
+    ]
+  },
   "decorators": [
     {
-      "stackMin": 1,
-      "stackMax": 7,
-      "chance": 0.005,
-      "forcePlace": false,
+      "chance": 0.4,
       "palette": [
         {
-          "data": {
-            "stage": 0,
-            "age": 0,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:tall_grass",
+          "weight": 3
         },
         {
-          "data": {
-            "stage": 1,
-            "age": 0,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 1,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 1,
-            "leaves": "none"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 0,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 0,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 1,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 1,
-            "leaves": "small"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 0,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 0,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 0,
-            "age": 1,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
-        },
-        {
-          "data": {
-            "stage": 1,
-            "age": 1,
-            "leaves": "large"
-          },
-          "block": "minecraft:bamboo"
+          "block": "minecraft:short_grass",
+          "weight": 6
         }
       ]
     },
     {
+      "chance": 0.122,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "exponent": 2
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass",
-          "weight": 2
+          "block": "minecraft:tall_dry_grass"
         },
         {
-          "block": "minecraft:tall_grass",
-          "weight": 1
+          "block": "minecraft:short_dry_grass"
+        },
+        {
+          "block": "minecraft:air"
         }
-      ],
-      "style": {
-        "style": "STATIC",
-        "zoom": 1
-      },
-      "chance": 0.2
+      ]
     },
     {
+      "chance": 0.12,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      },
       "palette": [
         {
-          "block": "minecraft:red_tulip",
-          "weight": 2
-        },
-        {
-          "block": "minecraft:dandelion",
-          "weight": 2
-        },
-        {
-          "block": "minecraft:oxeye_daisy",
-          "weight": 2
+          "block": "minecraft:oxeye_daisy"
         },
         {
           "block": "minecraft:air",
-          "weight": 70
+          "weight": 2
         }
-      ],
+      ]
+    },
+    {
+      "chance": 0.086,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
+        "style": "SIMPLEX",
+        "zoom": 0.55,
+        "exponent": 2
       },
-      "chance": 0.2
-    },
-    "snippet/decorator/plants/leaf-litter",
-    "snippet/decorator/shrubs/bush"
-  ],
-  "objects": [
-    {
-      "place": [
-        "trees/oak/croak1",
-        "trees/oak/croak2",
-        "trees/oak/croak3",
-        "trees/oak/croak4",
-        "trees/oak/croak5",
-        "trees/oak/croak6",
-        "trees/oak/croak7",
-        "trees/oak/croak8",
-        "trees/oak/croak9",
-        "trees/oak/croak10",
-        "trees/oak/croak11",
-        "trees/oak/croak12",
-        "trees/oak/croak13",
-        "trees/oak/croak14",
-        "trees/oak/croak15",
-        "trees/oak/croak16",
-        "trees/oak/croak17",
-        "trees/oak/croak18",
-        "trees/oak/croak19"
-      ],
-      "edit": [
+      "palette": [
         {
-          "find": [
-            {
-              "block": "minecraft:oak_log"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:oak_wood"
-              }
-            ]
-          }
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
-      ],
-      "mode": "MIN_HEIGHT",
-      "chance": 0.49,
-      "density": 2,
-      "carvingSupport": "SURFACE_ONLY",
-      "rotation": {
-        "yAxis": {
-          "max": 270,
-          "min": 0,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    },
-    {
-      "place": [
-        "clutter/arbusto1",
-        "clutter/arbusto2",
-        "clutter/arbusto3",
-        "clutter/arbusto4",
-        "clutter/arbusto5"
-      ],
-      "mode": "PAINT",
-      "chance": 0.5,
-      "density": 2,
-      "carvingSupport": "SURFACE_ONLY",
-      "rotation": {
-        "yAxis": {
-          "max": 360,
-          "min": 0,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
+      ]
     }
   ],
   "generators": [

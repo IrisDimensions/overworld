@@ -10,12 +10,16 @@
   ],
   "customDerivitives": [
     {
-      "grassColor": "#dcf5f1",
-      "foliageColor": "#e6dcf5",
-      "id": "tunether",
-      "waterColor": "#5C3BEF",
-      "waterFogColor": "#7A768F",
-      "fogColor": "#686090"
+      "id": "tundra_ether_extended",
+      "temperature": 0.3,
+      "humidity": 0.6,
+      "downfallType": "rain",
+      "skyColor": "#B8AED0",
+      "fogColor": "#D3C4DD",
+      "waterColor": "#9389C2",
+      "waterFogColor": "#474066",
+      "grassColor": "#C0DEDF",
+      "foliageColor": "#D1C8EA"
     }
   ],
   "generators": [
@@ -41,23 +45,140 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/gravelsplotch-paint-c0-35",
-    "snippet/object-placer/trees/mixed-dotree-c0-8",
-    "snippet/object-placer/clutter/obelisk-c0-01-sunk4"
-  ],
   "decorators": [
-    "snippet/decorator/flowers/tulip-orchid-poppy-c0-01",
-    "snippet/decorator/shrubs/sweet-berry-c0-001",
     {
-      "chance": 0.2,
+      "chance": 0.12,
       "palette": [
         {
           "block": "minecraft:short_grass"
         }
       ]
+    },
+    {
+      "chance": 0.4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:pale_moss_carpet",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.24,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:white_tulip"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:closed_eyeblossom"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        }
+      ]
     }
   ],
   "childShrinkFactor": 8,
-  "terrain3D": "snippet/terrain-3d/hilly/amp18-iris-half-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp18-iris-half-crack416",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/halo-tree"
+        ],
+        "chance": 0.35,
+        "separation": 22,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/young-halo-tree"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/crook-tree"
+        ],
+        "chance": 0.65,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/bare-rock"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-bar"
+        ],
+        "chance": 0.15,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/menhir"
+        ],
+        "chance": 0.006
+      }
+    ]
+  }
 }

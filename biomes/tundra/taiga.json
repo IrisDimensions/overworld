@@ -7,10 +7,15 @@
   "customDerivitives": [
     {
       "id": "tundra_taiga",
-      "grassColor": "#7BA13C",
-      "waterColor": "#80B4C6",
-      "waterFogColor": "#80B4C6",
-      "fogColor": "#8091C6"
+      "temperature": 0.3,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#90B2D2",
+      "fogColor": "#B6CDDC",
+      "waterColor": "#548291",
+      "waterFogColor": "#1F3F49",
+      "grassColor": "#88A05D",
+      "foliageColor": "#64864E"
     }
   ],
   "generators": [
@@ -33,96 +38,98 @@
     "snippet/biome-palette/soil/dirt-coarse-2-4",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.00256,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/grave1"
-      ]
-    },
-    "snippet/object-placer/clutter/stoneclutt-c0-2",
-    "snippet/object-placer/trees/mixed-tredwoodsmol-c0-25-birch-leaves",
-    "snippet/object-placer/trees/spruce-pine-c0-05",
-    "snippet/object-placer/clutter/stump-paint-c0-01",
-    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
-  ],
   "decorators": [
     {
-      "chance": 0.003,
+      "chance": 0.17,
       "palette": [
         {
-          "block": "minecraft:white_tulip"
+          "block": "minecraft:short_grass",
+          "weight": 2
         },
         {
-          "block": "minecraft:blue_orchid"
+          "block": "minecraft:fern"
         }
       ]
     },
     {
-      "chance": 0.023,
-      "palette": [
-        {
-          "block": "minecraft:short_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.001,
-      "palette": [
-        {
-          "block": "minecraft:poppy"
-        }
-      ]
-    },
-    "snippet/decorator/shrubs/sweet-berry-c0-001",
-    {
-      "chance": 0.001,
-      "palette": [
-        {
-          "block": "minecraft:wither_rose"
-        },
-        {
-          "block": "minecraft:oxeye_daisy"
-        },
-        {
-          "block": "minecraft:pink_tulip"
-        }
-      ],
+      "chance": 0.3,
       "style": {
-        "style": "FRACTAL_SMOKE"
-      }
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
       "palette": [
         {
           "block": "minecraft:large_fern"
         },
         {
           "block": "minecraft:tall_grass"
-        }
-      ],
-      "style": {
-        "style": "FRACTAL_SMOKE"
-      }
-    },
-    {
-      "chance": 0.21,
-      "palette": [
-        {
-          "block": "minecraft:short_grass"
         },
         {
-          "block": "minecraft:fern"
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 1
+          }
+        },
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 2
+          }
+        },
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 3
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "palette": [
+        {
+          "block": "minecraft:red_shrub"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.003,
+      "palette": [
+        {
+          "block": "minecraft:blue_orchid"
         }
       ]
     }
@@ -131,5 +138,96 @@
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
   "children": [
     "tundra/russet-poplar-woods"
-  ]
+  ],
+  "structures": [
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/taiga-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/skirted-fir"
+        ],
+        "chance": 0.2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/weeping-birch"
+        ],
+        "chance": 0.13,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/taiga-snag"
+        ],
+        "chance": 0.05,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/erratic"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/boulder-nest"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/windthrown-spruce"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/remains/old-grave"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

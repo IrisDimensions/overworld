@@ -1,0 +1,91 @@
+{
+  "variants": 8,
+  "seed": 4719,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:mushroom_stem"
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:brown_mushroom_block",
+      "rules": [
+        {
+          "block": "minecraft:mushroom_stem",
+          "chance": 0.5,
+          "height": {
+            "from": 0.85,
+            "to": 1
+          }
+        }
+      ]
+    },
+    {
+      "role": "drip",
+      "block": "minecraft:black_terracotta"
+    }
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [5, 8]
+        },
+        "radius": 0.55,
+        "bend": [30, 60],
+        "bendCurve": [
+          [0, 0],
+          [0.3, 1],
+          [1, -0.2]
+        ]
+      },
+      "children": [
+        {
+          "role": "cap",
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": [2.1, 2.7]
+            },
+            "height": 3.6,
+            "depth": 1,
+            "open": true,
+            "shell": 1.1,
+            "profile": [
+              [0, 1.05],
+              [0.4, 0.85],
+              [1, 0.2]
+            ]
+          },
+          "children": [
+            {
+              "at": 0.0,
+              "cluster": {
+                "layout": "RING",
+                "count": 6,
+                "radius": 2.3,
+                "part": {
+                  "role": "drip",
+                  "mode": "FILL",
+                  "stem": {
+                    "length": [1, 2.4],
+                    "pitch": -90
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "joined": true
+}

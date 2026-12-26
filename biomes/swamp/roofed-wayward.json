@@ -4,6 +4,40 @@
   "rarity": 1,
   "derivative": "minecraft:swamp",
   "vanillaDerivative": "minecraft:dark_forest",
+  "customDerivitives": [
+    {
+      "id": "swamp_roofed_wayward",
+      "temperature": 0.8,
+      "humidity": 0.9,
+      "downfallType": "rain",
+      "skyColor": "#82A2A7",
+      "fogColor": "#97B6AB",
+      "waterColor": "#475940",
+      "waterFogColor": "#1F2B1A",
+      "grassColor": "#617748",
+      "foliageColor": "#4A6838",
+      "spawns": [
+        {
+          "type": "minecraft:frog",
+          "minCount": 2,
+          "maxCount": 5,
+          "weight": 10,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:bogged",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 30,
+          "group": "MONSTER"
+        }
+      ],
+      "tags": [
+        "minecraft:allows_surface_slime_spawns",
+        "minecraft:water_on_map_outlines"
+      ]
+    }
+  ],
   "children": [
     "swamp/sea/lake",
     "swamp/roofed-wayward-extended"
@@ -33,49 +67,192 @@
     "snippet/biome-palette/soil/dirt-coarse-2-4",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/oak-troofed-c0-5-dark-oak-leaves",
-    "snippet/object-placer/trees/oak-mroofed-c0-5-oak-dark-oak-leaves",
-    "snippet/object-placer/trees/mushroom-brown-red-mushclut-c0-02-d1",
-    "snippet/object-placer/trees/mushroom-brown-red-mushclut-c0-07-d1-brown-caps",
-    "snippet/object-placer/clutter/boulder-c0-135",
-    "snippet/object-placer/clutter/stump-paint-c0-1-dark-oak",
-    "snippet/object-placer/clutter/oakclutt-c0-3-dark-oak",
-    {
-      "chance": 0.001,
-      "rotation": {
-        "enabled": false
-      },
-      "place": [
-        "clutter/genericgrave1"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    }
-  ],
   "decorators": [
-    "snippet/decorator/mushrooms/dead-bush-mix-c0-03",
     {
-      "chance": 0.0002,
+      "chance": 0.32,
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:short_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:fern"
         }
       ]
     },
     {
-      "chance": 0.45,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:red_mushroom",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:brown_mushroom"
+        },
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "chance": 0.12,
+      "palette": [
+        {
+          "block": "minecraft:leaf_litter[segment_amount=1,facing=north]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=2,facing=east]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=3,facing=south]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=4,facing=west]"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:dark_oak_button[face=floor]"
         }
       ]
     }
   ],
   "terrain3D": {
     "enabled": false
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/wayward-oak"
+        ],
+        "chance": 0.8,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/young-wayward-oak"
+        ],
+        "chance": 0.5,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/leaning-toadstools"
+        ],
+        "chance": 0.09,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/thorn-tangle"
+        ],
+        "chance": 0.25,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/bog-stones"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/root-gripped-boulder"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/gibbet"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/old-grave"
+        ],
+        "chance": 0.002,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
   }
 }

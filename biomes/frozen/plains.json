@@ -8,13 +8,15 @@
   "customDerivitives": [
     {
       "id": "frozen_plains",
-      "waterColor": "#216FC4",
-      "fogColor": "#A6D1FF",
-      "waterFogColor": "#216FC4",
-      "downfallType": "snow",
       "temperature": -3,
-      "foliageColor": "#B8D0E1",
-      "grassColor": "#D0E1FF"
+      "humidity": 0.4,
+      "downfallType": "snow",
+      "skyColor": "#ADC8E0",
+      "fogColor": "#D4E4EF",
+      "waterColor": "#5A93BB",
+      "waterFogColor": "#254B64",
+      "grassColor": "#D0E0F2",
+      "foliageColor": "#B2CCDB"
     }
   ],
   "generators": [
@@ -66,130 +68,147 @@
   ],
   "objects": [
     {
-      "chance": 0.000256,
-      "density": 1,
-      "snow": 0.25,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
       "place": [
-        "clutter/grave1"
-      ]
+        "procedural/trees/frozen/spruce-island"
+      ],
+      "chance": 0.3,
+      "rotation": {
+        "enabled": false
+      }
     },
     {
-      "chance": 0.005,
-      "density": 1,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:vine"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:air"
-              }
-            ]
-          }
-        }
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
       "place": [
-        "clutter/obelisk1",
-        "clutter/obelisk2",
-        "clutter/obelisk3",
-        "clutter/obelisk4",
-        "clutter/obelisk5",
-        "clutter/obelisk6",
-        "clutter/obelisk7"
-      ]
+        "procedural/trees/frozen/skirted-spruce"
+      ],
+      "chance": 0.45,
+      "rotation": {
+        "enabled": false
+      }
     },
     {
-      "density": 1,
-      "edit": [
-        "snippet/object-block-replacer/leaves/spruce-to-oak-dark-oak-perlin"
-      ],
       "place": [
-        "trees/spruce/pine1",
-        "trees/spruce/pine2",
-        "trees/spruce/pine3",
-        "trees/spruce/pine4",
-        "trees/spruce/pine5",
-        "trees/spruce/pine6",
-        "trees/spruce/pine7",
-        "trees/spruce/pine8",
-        "trees/spruce/pine9"
+        "procedural/rocks/frost/boulder-nest"
       ],
+      "chance": 0.04
+    },
+    {
+      "place": [
+        "procedural/rocks/megalith/stone-man"
+      ],
+      "chance": 0.004
+    },
+    {
+      "place": [
+        "procedural/remains/snowed-grave"
+      ],
+      "chance": 0.002,
       "slopeCondition": {
         "maximumSlope": 2
-      },
-      "chance": 0.6,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": 0,
-          "max": 270
-        }
-      },
-      "warp": {
-        "style": "IRIS",
-        "exponent": 1.2,
-        "zoom": 0.328
-      },
-      "snow": 0.1
+      }
     },
     {
-      "density": 1,
-      "mode": "PAINT",
-      "chance": 0.00975,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
       "place": [
-        "clutter/camp1"
-      ]
+        "procedural/remains/snowbound-camp"
+      ],
+      "chance": 0.005,
+      "slopeCondition": {
+        "maximumSlope": 1
+      }
     }
   ],
   "decorators": [
     {
       "chance": 1,
       "variance": {
-        "style": "NOWHERE",
-        "zoom": 0.5
+        "style": "SIMPLEX",
+        "zoom": 0.35
       },
       "palette": [
         {
+          "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:snow",
           "data": {
             "layers": 1
-          },
-          "block": "minecraft:snow"
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 3
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
         },
         {
           "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "chance": 0.12,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:pale_moss_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:pale_moss_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
         }
       ]
     }

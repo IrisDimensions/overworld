@@ -7,11 +7,19 @@
   "customDerivitives": [
     {
       "id": "mushroom_crimson_forest",
-      "waterColor": "#C41A1A",
-      "foliageColor": "#AB3030",
-      "waterFogColor": "#C41A1A",
-      "grassColor": "#C41A1A",
-      "fogColor": "#C41A1A"
+      "temperature": 0.9,
+      "humidity": 1.0,
+      "downfallType": "rain",
+      "skyColor": "#A96E6A",
+      "fogColor": "#9F4C4A",
+      "waterColor": "#8F3734",
+      "waterFogColor": "#501414",
+      "grassColor": "#973B3C",
+      "foliageColor": "#893541",
+      "ambientParticle": {
+        "particle": "minecraft:crimson_spore",
+        "rarity": 200
+      }
     }
   ],
   "children": [
@@ -46,52 +54,14 @@
     "snippet/biome-palette/soil/dirt-coarse-8-9",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.21,
-      "density": 2,
-      "edit": [
-        "snippet/object-block-replacer/mushroom/brown-block-to-crimson-hyphae",
-        "snippet/object-block-replacer/mushroom/red-block-to-nether-wart"
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "trees/mushroom/mushclut1",
-        "trees/mushroom/mushclut2",
-        "trees/mushroom/mushclut3",
-        "trees/mushroom/mushclut4",
-        "trees/mushroom/mushclut5",
-        "trees/mushroom/mushclut6",
-        "trees/mushroom/mushclut7",
-        "trees/mushroom/mushclut8",
-        "trees/mushroom/mushclut9",
-        "trees/mushroom/mushclut10"
-      ],
-      "mode": "CENTER_STILT",
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    "snippet/object-placer/trees/mushroom-mushclut-c0-21-d2-crimson-red-hyphae",
-    "snippet/object-placer/trees/mushroom-brown-red-c0-5-d2-crimson-brown-hyphae",
-    "snippet/object-placer/trees/mushroom-brown-red-c0-5-d2-crimson-red-hyphae",
-    "snippet/object-placer/trees/mushroom-smolshroom-c0-1-d1-crimson-red-hyphae",
-    "snippet/object-placer/trees/mushroom-smolshroom-c0-1-d1-crimson-brown-hyphae"
-  ],
   "decorators": [
     "snippet/decorator/pebbles/blackstone-crimson-c0-009",
     {
       "chance": 0.05,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      },
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
@@ -103,6 +73,14 @@
       "palette": [
         {
           "block": "minecraft:crimson_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:red_mushroom"
         }
       ]
     }
@@ -127,5 +105,89 @@
       }
     ]
   },
-  "terrain3D": "snippet/terrain-3d/hilly/amp22-nowhere-crack448"
+  "terrain3D": "snippet/terrain-3d/hilly/amp22-nowhere-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mushroom/crimson-stiltcap"
+        ],
+        "chance": 0.55,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/mushroom/crimson-veilcap"
+        ],
+        "chance": 0.6,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/mushroom/bleeding-tooth"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mushroom/crimson-mushroom-rock"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mushroom/crimson-boulder-nest"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

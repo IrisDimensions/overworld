@@ -1,0 +1,206 @@
+{
+  "variants": 10,
+  "seed": 42141,
+  "rootRole": "frond",
+  "params": [
+    {
+      "name": "size",
+      "value": [0.9, 1.4]
+    }
+  ],
+  "materials": [
+    {
+      "role": "frond",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:green_terracotta"
+          },
+          {
+            "block": "minecraft:green_glazed_terracotta",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:green_wool",
+            "weight": 2
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:green_stained_glass",
+          "along": {
+            "from": 0.7,
+            "to": 1
+          },
+          "chance": 0.5
+        }
+      ]
+    },
+    {
+      "role": "leaflet",
+      "block": "minecraft:green_stained_glass"
+    },
+    {
+      "role": "moss",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:moss_block"
+          },
+          {
+            "block": "minecraft:green_terracotta"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [1, 2],
+        "radius": {
+          "param": "size",
+          "times": 1.6
+        },
+        "part": {
+          "role": "frond",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [36, 46]
+            },
+            "radius": {
+              "param": "size",
+              "times": 0.7,
+              "plus": 0.25
+            },
+            "bend": [470, 560],
+            "bendCurve": [
+              [0, 0],
+              [0.34, 0.01],
+              [0.55, 0.2],
+              [0.78, 0.52],
+              [1, 1]
+            ],
+            "lean": [2, 8],
+            "taper": [
+              [0, 1.1],
+              [0.6, 0.9],
+              [1, 0.5]
+            ]
+          },
+          "children": [
+            {
+              "branches": {
+                "count": 22,
+                "along": {
+                  "from": 0.08,
+                  "to": 0.5
+                },
+                "azimuth": "ALTERNATE",
+                "azimuthOffset": 90,
+                "relative": true,
+                "pitch": 0,
+                "part": {
+                  "role": "leaflet",
+                  "stem": {
+                    "length": [
+                      [0, 2],
+                      [0.25, 4],
+                      [0.5, 2]
+                    ],
+                    "radius": 0.5,
+                    "droop": 0.2
+                  },
+                  "mode": "FILL"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [1, 2],
+        "radius": {
+          "param": "size",
+          "times": 2.6
+        },
+        "part": {
+          "role": "frond",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [20, 30]
+            },
+            "radius": {
+              "param": "size",
+              "times": 0.55,
+              "plus": 0.25
+            },
+            "bend": [470, 560],
+            "bendCurve": [
+              [0, 0],
+              [0.34, 0.01],
+              [0.55, 0.2],
+              [0.78, 0.52],
+              [1, 1]
+            ],
+            "lean": [2, 8],
+            "taper": [
+              [0, 1.1],
+              [0.6, 0.9],
+              [1, 0.5]
+            ]
+          },
+          "children": [
+            {
+              "branches": {
+                "count": 22,
+                "along": {
+                  "from": 0.08,
+                  "to": 0.5
+                },
+                "azimuth": "ALTERNATE",
+                "azimuthOffset": 90,
+                "relative": true,
+                "pitch": 0,
+                "part": {
+                  "role": "leaflet",
+                  "stem": {
+                    "length": [
+                      [0, 2],
+                      [0.25, 4],
+                      [0.5, 2]
+                    ],
+                    "radius": 0.5,
+                    "droop": 0.2
+                  },
+                  "mode": "FILL"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "role": "moss",
+      "mode": "FILL",
+      "blob": {
+        "radius": {
+          "param": "size",
+          "times": 2.4
+        },
+        "height": 0.7,
+        "depth": 0.5,
+        "roughness": 0.5
+      }
+    }
+  ],
+  "joined": true
+}

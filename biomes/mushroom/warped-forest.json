@@ -7,11 +7,19 @@
   "customDerivitives": [
     {
       "id": "mushroom_warped_forest",
-      "waterColor": "#A1E8E8",
-      "foliageColor": "#4FCC8D",
-      "waterFogColor": "#80CDA0",
-      "grassColor": "#5BCCB3",
-      "fogColor": "#CACDFF"
+      "temperature": 0.9,
+      "humidity": 1.0,
+      "downfallType": "rain",
+      "skyColor": "#79B8B7",
+      "fogColor": "#61A49A",
+      "waterColor": "#4E9F99",
+      "waterFogColor": "#1C5653",
+      "grassColor": "#5FB7A5",
+      "foliageColor": "#56AC88",
+      "ambientParticle": {
+        "particle": "minecraft:warped_spore",
+        "rarity": 200
+      }
     }
   ],
   "children": [
@@ -54,18 +62,14 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/trees/mushroom-mushclut-c0-21-d2-warped-brown-hyphae",
-    "snippet/object-placer/trees/mushroom-mushclut-c0-21-d2-warped-red-hyphae",
-    "snippet/object-placer/trees/mushroom-brown-red-c0-5-d2-warped-brown-hyphae",
-    "snippet/object-placer/trees/mushroom-brown-red-c0-5-d2-warped-red-hyphae",
-    "snippet/object-placer/trees/mushroom-smolshroom-c0-1-d1-warped-red-hyphae",
-    "snippet/object-placer/trees/mushroom-smolshroom-c0-1-d1-warped-brown-hyphae"
-  ],
   "decorators": [
     "snippet/decorator/pebbles/blackstone-warped-c0-009",
     {
       "chance": 0.05,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      },
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -81,14 +85,26 @@
       ]
     },
     {
-      "chance": 0.03,
-      "stackMax": 7,
+      "chance": 0.1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
       "palette": [
         {
           "block": "minecraft:twisting_vines_plant"
         }
       ],
-      "stackMin": 3
+      "stackMin": 2,
+      "stackMax": 5
     }
   ],
   "childShrinkFactor": 2.4,
@@ -111,5 +127,73 @@
       }
     ]
   },
-  "terrain3D": "snippet/terrain-3d/hilly/amp22-nowhere-crack448"
+  "terrain3D": "snippet/terrain-3d/hilly/amp22-nowhere-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mushroom/warped-trumpet"
+        ],
+        "chance": 0.62,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/mushroom/warped-corkscrew"
+        ],
+        "chance": 0.6,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mushroom/warped-split-boulder"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mushroom/warped-boulder-nest"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

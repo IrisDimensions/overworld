@@ -6,11 +6,16 @@
   "vanillaDerivative": "minecraft:windswept_hills",
   "customDerivitives": [
     {
-      "id": "tundra_sequoia_redwoods",
-      "grassColor": "#7BA13C",
-      "waterColor": "#80B4C6",
-      "waterFogColor": "#80B4C6",
-      "fogColor": "#FFE0AF"
+      "id": "tundra_sequia_redwoods_extended",
+      "temperature": 0.45,
+      "humidity": 0.6,
+      "downfallType": "rain",
+      "skyColor": "#C6BA9A",
+      "fogColor": "#E5DBB8",
+      "waterColor": "#5E8A82",
+      "waterFogColor": "#25443F",
+      "grassColor": "#A8A159",
+      "foliageColor": "#868C45"
     }
   ],
   "generators": [
@@ -51,37 +56,134 @@
     "snippet/biome-palette/soil/dirt-coarse-2-4",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/gravelsplotch-paint-c0-75",
-    "snippet/object-placer/clutter/camp-c0-00375",
-    "snippet/object-placer/clutter/bincluster-paint-c0-0025",
-    "snippet/object-placer/trees/spruce-sup-pine-c0-69",
-    "snippet/object-placer/clutter/boulder-c0-035",
-    "snippet/object-placer/clutter/stump-paint-c0-075",
-    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
-  ],
   "decorators": [
-    "snippet/decorator/pebbles/stone-c0-009",
-    "snippet/decorator/flowers/cool-mix-c0-003",
     {
-      "chance": 0.0445,
+      "chance": 0.1,
       "palette": [
         {
-          "block": "minecraft:fern"
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "west"
+          }
         }
       ]
     },
-    "snippet/decorator/shrubs/sweet-berry-c0-001",
     {
-      "chance": 0.015,
+      "chance": 0.1,
       "palette": [
         {
-          "block": "minecraft:orange_tulip"
+          "block": "minecraft:short_dry_grass"
         }
       ]
     },
     {
-      "chance": 0.01,
+      "chance": 0.02,
       "palette": [
         {
           "block": "minecraft:dead_bush"
@@ -89,13 +191,162 @@
       ]
     },
     {
-      "chance": 0.01,
+      "chance": 0.03,
       "palette": [
         {
+          "block": "minecraft:spruce_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:spruce_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.04,
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.22,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:orange_tulip"
+        },
+        {
           "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
         }
       ]
     }
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448"
+  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/giant-sequoia"
+        ],
+        "chance": 0.22,
+        "separation": 22,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/young-sequoia"
+        ],
+        "chance": 0.65,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/broken-sequoia"
+        ],
+        "chance": 0.14,
+        "separation": 40,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/split-boulder"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/jagged-stump"
+        ],
+        "chance": 0.07
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/windthrown-spruce"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-patch"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/woodland-lean-to"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

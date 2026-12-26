@@ -1,5 +1,5 @@
 {
-  "variants": 6,
+  "variants": 8,
   "seed": 9114,
   "materials": [
     {
@@ -11,9 +11,18 @@
           "pattern": "PATCHES",
           "scale": 3,
           "chance": [
-            [0, 0.7],
-            [0.3, 0.45],
-            [0.6, 0]
+            [
+              0,
+              0.7
+            ],
+            [
+              0.3,
+              0.45
+            ],
+            [
+              0.6,
+              0
+            ]
           ]
         },
         {
@@ -128,10 +137,93 @@
     }
   ],
   "parts": [
-    "snippet/procedural-part/buildings/ruin-arch"
+    {
+      "role": "foundation",
+      "chance": 0.8,
+      "offset": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "box": {
+        "width": 9,
+        "depth": 7,
+        "height": 1
+      }
+    },
+    "snippet/procedural-part/buildings/ruin-arch",
+    {
+      "offset": {
+        "x": -1,
+        "z": -2
+      },
+      "children": [
+        "snippet/procedural-part/sites/ruin-bones"
+      ]
+    },
+    {
+      "offset": {
+        "x": 2,
+        "z": 3
+      },
+      "chance": 0.7,
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-table"
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-stores"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bones"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-dig"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bed"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-shelves"
+            ]
+          }
+        }
+      ]
+    }
   ],
   "wear": {
-    "decay": [0.1, 0.35],
+    "decay": [
+      0.1,
+      0.35
+    ],
     "keep": [
       "foundation",
       "water"

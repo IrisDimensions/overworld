@@ -1,0 +1,961 @@
+{
+  "variants": 12,
+  "seed": 7106,
+  "params": [
+    {
+      "name": "height",
+      "value": [
+        13,
+        18
+      ]
+    },
+    {
+      "name": "girth",
+      "value": [
+        2,
+        2.7
+      ]
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/sites/grey"
+  ],
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:tuff",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:mossy_cobblestone",
+          "chance": [
+            [
+              0,
+              0.5
+            ],
+            [
+              0.5,
+              0.1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "ANY"
+        }
+      ]
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:cracked_stone_bricks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:stone_brick_stairs",
+        "slab": "minecraft:stone_brick_slab",
+        "wall": "minecraft:stone_brick_wall"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_andesite",
+      "forms": {
+        "stairs": "minecraft:polished_andesite_stairs",
+        "slab": "minecraft:polished_andesite_slab",
+        "wall": "minecraft:andesite_wall"
+      }
+    },
+    {
+      "role": "slab",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_brick_slab"
+          },
+          {
+            "block": "minecraft:andesite_slab"
+          }
+        ]
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "rubble": 0.2
+  },
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 4,
+          "part": {
+            "children": [
+              {
+                "role": "rock",
+                "stem": {
+                  "length": {
+                    "param": "height"
+                  },
+                  "radius": {
+                    "param": "girth"
+                  },
+                  "section": "SQUARE",
+                  "lean": [
+                    3,
+                    9
+                  ],
+                  "taper": [
+                    [
+                      0,
+                      1.2
+                    ],
+                    [
+                      0.15,
+                      0.95
+                    ],
+                    [
+                      0.6,
+                      0.85
+                    ],
+                    [
+                      0.88,
+                      0.6
+                    ],
+                    [
+                      1,
+                      0.3
+                    ]
+                  ],
+                  "jitter": 0.06
+                }
+              },
+              {
+                "role": "rock",
+                "cluster": {
+                  "count": [
+                    5,
+                    8
+                  ],
+                  "radius": 4,
+                  "layout": "RING",
+                  "part": {
+                    "blob": {
+                      "radius": [
+                        0.8,
+                        1.5
+                      ],
+                      "height": [
+                        0.6,
+                        1.4
+                      ],
+                      "depth": 1,
+                      "jitter": 0.1
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "role": "rock",
+                "offset": {
+                  "x": 2.4
+                },
+                "stem": {
+                  "length": {
+                    "param": "height"
+                  },
+                  "radius": {
+                    "param": "girth"
+                  },
+                  "section": "SQUARE",
+                  "lean": [
+                    5,
+                    8
+                  ],
+                  "taper": [
+                    [
+                      0,
+                      1.2
+                    ],
+                    [
+                      0.15,
+                      0.95
+                    ],
+                    [
+                      0.6,
+                      0.85
+                    ],
+                    [
+                      0.88,
+                      0.6
+                    ],
+                    [
+                      1,
+                      0.3
+                    ]
+                  ],
+                  "jitter": 0.06,
+                  "facing": 270
+                }
+              },
+              {
+                "role": "rock",
+                "offset": {
+                  "x": -2.2
+                },
+                "stem": {
+                  "length": {
+                    "param": "height",
+                    "times": 0.72
+                  },
+                  "radius": {
+                    "param": "girth",
+                    "times": 0.85
+                  },
+                  "section": "SQUARE",
+                  "lean": [
+                    7,
+                    11
+                  ],
+                  "taper": [
+                    [
+                      0,
+                      1.2
+                    ],
+                    [
+                      0.15,
+                      0.95
+                    ],
+                    [
+                      0.6,
+                      0.85
+                    ],
+                    [
+                      0.88,
+                      0.6
+                    ],
+                    [
+                      1,
+                      0.3
+                    ]
+                  ],
+                  "jitter": 0.06,
+                  "facing": 90
+                }
+              },
+              {
+                "role": "rock",
+                "cluster": {
+                  "count": [
+                    5,
+                    8
+                  ],
+                  "radius": 4,
+                  "layout": "RING",
+                  "part": {
+                    "blob": {
+                      "radius": [
+                        0.8,
+                        1.5
+                      ],
+                      "height": [
+                        0.6,
+                        1.4
+                      ],
+                      "depth": 1,
+                      "jitter": 0.1
+                    }
+                  }
+                }
+              },
+              {
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:chest[facing=south]",
+                      "loot": [
+                        "sites/temple"
+                      ]
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:candle[candles=4,lit=true]"
+                    }
+                  },
+                  {
+                    "out": 2,
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "role": "rock",
+                "blob": {
+                  "radius": {
+                    "param": "girth",
+                    "times": 1.7
+                  },
+                  "height": {
+                    "param": "height"
+                  },
+                  "depth": 2,
+                  "section": "ROUND",
+                  "profile": [
+                    [
+                      0,
+                      0.75
+                    ],
+                    [
+                      0.35,
+                      0.95
+                    ],
+                    [
+                      0.7,
+                      1.05
+                    ],
+                    [
+                      0.9,
+                      0.8
+                    ],
+                    [
+                      1,
+                      0.35
+                    ]
+                  ],
+                  "stretchZ": 0.42,
+                  "jitter": 0.05
+                }
+              },
+              {
+                "role": "rock",
+                "mode": "CARVE",
+                "offset": {
+                  "y": {
+                    "param": "height",
+                    "times": 0.68
+                  }
+                },
+                "blob": {
+                  "radius": 1.6,
+                  "height": 1.6,
+                  "depth": 1.6,
+                  "section": "ROUND",
+                  "profile": [
+                    [
+                      0,
+                      0.7
+                    ],
+                    [
+                      0.3,
+                      1
+                    ],
+                    [
+                      0.7,
+                      1
+                    ],
+                    [
+                      1,
+                      0.7
+                    ]
+                  ],
+                  "stretchZ": 4
+                }
+              },
+              {
+                "role": "rock",
+                "cluster": {
+                  "count": [
+                    5,
+                    8
+                  ],
+                  "radius": 4,
+                  "layout": "RING",
+                  "part": {
+                    "blob": {
+                      "radius": [
+                        0.8,
+                        1.5
+                      ],
+                      "height": [
+                        0.6,
+                        1.4
+                      ],
+                      "depth": 1,
+                      "jitter": 0.1
+                    }
+                  }
+                }
+              },
+              {
+                "blocks": [
+                  {
+                    "out": 3,
+                    "role": "slab"
+                  },
+                  {
+                    "right": -1,
+                    "out": 3,
+                    "fixture": {
+                      "block": "minecraft:candle[candles=3,lit=true]"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": 3,
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "offset": {
+              "y": -2
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": ".",
+                  "clear": true
+                },
+                {
+                  "symbol": "A",
+                  "role": "rock"
+                },
+                {
+                  "symbol": "B",
+                  "role": "slab"
+                },
+                {
+                  "symbol": "C",
+                  "role": "stone"
+                },
+                {
+                  "symbol": "D",
+                  "fixture": {
+                    "block": "minecraft:candle[candles=1,lit=true]"
+                  }
+                },
+                {
+                  "symbol": "E",
+                  "fixture": {
+                    "block": "minecraft:candle[candles=3,lit=true]"
+                  }
+                },
+                {
+                  "symbol": "F",
+                  "fixture": {
+                    "block": "minecraft:cobweb"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "height": 2,
+                  "rows": [
+                    "         ",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    "         "
+                  ]
+                },
+                {
+                  "height": 2,
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "         ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "         ",
+                    "  AAAAA  "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " .AAAAA. ",
+                    " .AAAAA. ",
+                    " .AAAAA. ",
+                    " .AAAAA. ",
+                    " .AAAAA. ",
+                    "  ACCCA  "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " .ACCCA. ",
+                    "  AAAAA  "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AA.E.AA ",
+                    " .A...A. ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    "BAAAAAAAB",
+                    " AA...AA ",
+                    " AA...AA ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    "   AAA   "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    "    A    "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    " AD.A.FA ",
+                    " A..A..A ",
+                    "    A    "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    " A..A..A ",
+                    " A..A..A ",
+                    "    A    "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " CCCCCCC "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " .AAAAA. ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " .AAAAA. ",
+                    " .AAAAA. ",
+                    " .AAAAA. ",
+                    " .AAAAA. ",
+                    " .AAAAA. ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "         ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    "   AAAA  ",
+                    "   AAAA  ",
+                    "   AAAA  ",
+                    "         ",
+                    "         ",
+                    "         "
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "offset": {
+              "y": -2
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": ".",
+                  "clear": true
+                },
+                {
+                  "symbol": "A",
+                  "role": "rock"
+                },
+                {
+                  "symbol": "B",
+                  "role": "slab"
+                },
+                {
+                  "symbol": "C",
+                  "role": "stone"
+                },
+                {
+                  "symbol": "D",
+                  "fixture": {
+                    "block": "minecraft:candle[candles=1,lit=true]"
+                  }
+                },
+                {
+                  "symbol": "E",
+                  "fixture": {
+                    "block": "minecraft:candle[candles=3,lit=true]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "         ",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    "      AAA"
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    "A     AAA"
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    "      AAA"
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    "       B "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "         ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "  AAAAA  ",
+                    "         ",
+                    "  AAAAA  "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " .AAAAA. ",
+                    " .AAAAA. ",
+                    " .AAAAA. ",
+                    " .AAAAA. ",
+                    " .AAAAA. ",
+                    "  ACCCA  "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " .ACCCA. ",
+                    "  AAAAA  "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    " AA.E.AA ",
+                    " .A...A. ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    "BAAAAAAAB",
+                    " AA...AA ",
+                    " AA...AA ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAAAA ",
+                    "AAAAAAAAA",
+                    "AAAAAAAAA",
+                    " AAAAAAA ",
+                    " AAAAAAA ",
+                    "   A     "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAAA   ",
+                    "AAAAAA   ",
+                    "AAAAAA   ",
+                    " AAAAA   ",
+                    " AAAAA   ",
+                    "    A    "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAAA    ",
+                    "AAAAA    ",
+                    "AAAAA    ",
+                    " AD.A    ",
+                    " A..A    ",
+                    "    A    "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAA     ",
+                    "AAAA     ",
+                    "AAAA     ",
+                    " A..     ",
+                    " A..     ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAA     ",
+                    " AAA     ",
+                    " AAA     ",
+                    " AAA     ",
+                    " AAA     ",
+                    " CCC     "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " AAA     ",
+                    " AAA     ",
+                    " AAA     ",
+                    " AAA     ",
+                    " .AA     ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    " .AA     ",
+                    " .AA     ",
+                    " .AA     ",
+                    " .AA     ",
+                    " .AA     ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    "  AA     ",
+                    "  AA     ",
+                    "  AA     ",
+                    "  AA     ",
+                    "         ",
+                    "         "
+                  ]
+                },
+                {
+                  "rows": [
+                    "         ",
+                    "   A     ",
+                    "   A     ",
+                    "   A     ",
+                    "         ",
+                    "         ",
+                    "         "
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

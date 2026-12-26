@@ -1,0 +1,98 @@
+{
+  "variants": 10,
+  "seed": 6588,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "culm",
+      "block": "minecraft:bamboo_block",
+      "rules": [
+        {
+          "block": "minecraft:stripped_bamboo_block",
+          "chance": 0.16
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:jungle_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "GOLDEN",
+        "count": [7, 11],
+        "radius": [3.4, 4.6],
+        "part": {
+          "role": "culm",
+          "stem": {
+            "length": [17, 27],
+            "radius": 0.95,
+            "lean": [2, 13],
+            "leanCurve": [
+              [0, 0],
+              [0.6, 0.35],
+              [1, 1]
+            ],
+            "bend": [10, 55],
+            "bendCurve": [
+              [0, 0],
+              [0.7, 0.15],
+              [1, 1]
+            ]
+          },
+          "children": [
+            {
+              "branches": {
+                "count": [8, 11],
+                "along": {
+                  "from": 0.42,
+                  "to": 1
+                },
+                "azimuth": "GOLDEN",
+                "azimuthOffset": [0, 360],
+                "pitch": [10, 40],
+                "part": {
+                  "role": "leaves",
+                  "mode": "FILL",
+                  "stem": {
+                    "length": [2.4, 4],
+                    "droop": [0.3, 0.6]
+                  },
+                  "children": [
+                    {
+                      "role": "leaves",
+                      "mode": "FILL",
+                      "blob": {
+                        "radius": 1.25,
+                        "height": 0.6,
+                        "depth": 0.3
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "role": "leaves",
+              "mode": "FILL",
+              "blob": {
+                "radius": 1.2,
+                "height": 0.8,
+                "depth": 0.3
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "joined": true,
+  "leafDecay": false
+}

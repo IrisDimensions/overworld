@@ -1,0 +1,212 @@
+{
+  "variants": 8,
+  "seed": 42026,
+  "rootRole": "stalk",
+  "params": [
+    {
+      "name": "size",
+      "value": [0.36, 0.6]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:orange_terracotta"
+    },
+    {
+      "role": "petal",
+      "block": "minecraft:orange_stained_glass",
+      "rules": [
+        {
+          "palette": {
+            "palette": [
+              {
+                "block": "minecraft:resin_block"
+              },
+              {
+                "block": "minecraft:orange_wool"
+              }
+            ]
+          },
+          "along": {
+            "from": 0,
+            "to": 0.5
+          }
+        },
+        {
+          "block": "minecraft:yellow_stained_glass",
+          "along": {
+            "from": 0.86,
+            "to": 1
+          }
+        }
+      ]
+    },
+    {
+      "role": "heart",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:resin_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "leaf",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:orange_terracotta"
+          },
+          {
+            "block": "minecraft:resin_bricks"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": 11,
+          "plus": 2
+        },
+        "radius": {
+          "param": "size",
+          "times": 0.35,
+          "plus": 0.35
+        },
+        "lean": [0, 8],
+        "sway": 0.4,
+        "taper": [
+          [0, 1.3],
+          [1, 0.9]
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": 6,
+            "along": {
+              "from": 1,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": 0,
+            "pitch": [2, 8],
+            "part": {
+              "role": "petal",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": 6.6
+                },
+                "radius": {
+                  "param": "size",
+                  "times": 0.95,
+                  "plus": 0.35
+                },
+                "bend": [-86, -78],
+                "taper": [
+                  [0, 0.5],
+                  [0.45, 1.1],
+                  [0.8, 0.8],
+                  [1, 0.15]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": 5,
+            "along": {
+              "from": 1,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": 30,
+            "pitch": [2, 8],
+            "part": {
+              "role": "petal",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": 7.4
+                },
+                "radius": {
+                  "param": "size",
+                  "times": 0.8,
+                  "plus": 0.35
+                },
+                "bend": [-104, -96],
+                "taper": [
+                  [0, 0.5],
+                  [0.45, 1.1],
+                  [0.8, 0.8],
+                  [1, 0.15]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "role": "heart",
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": 1
+            },
+            "height": {
+              "param": "size",
+              "times": 1.6
+            },
+            "depth": 0.5,
+            "profile": [
+              [0, 1],
+              [1, 0.4]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "branches": {
+        "count": [2, 3],
+        "along": {
+          "from": 0,
+          "to": 0
+        },
+        "azimuth": "EVEN",
+        "azimuthOffset": [0, 360],
+        "pitch": [66, 78],
+        "part": {
+          "role": "leaf",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [7, 9]
+            },
+            "radius": {
+              "param": "size",
+              "times": 0.7,
+              "plus": 0.2
+            },
+            "bend": [45, 90],
+            "taper": [
+              [0, 0.7],
+              [0.4, 1.1],
+              [1, 0.2]
+            ]
+          },
+          "mode": "FILL"
+        }
+      }
+    }
+  ],
+  "joined": true
+}

@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:savanna",
   "vanillaDerivative": "minecraft:savanna",
+  "customDerivitives": [
+    {
+      "id": "savanna_shore_beach",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#97C5DE",
+      "fogColor": "#E6DEC4",
+      "waterColor": "#61B9B7",
+      "waterFogColor": "#29605F",
+      "grassColor": "#C8BD6B",
+      "foliageColor": "#B2A350"
+    }
+  ],
   "generators": [
     {
       "min": 0,
@@ -17,9 +31,21 @@
   "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:grass_block"
+          "block": "minecraft:sand",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 7
         }
       ]
     },
@@ -33,20 +59,100 @@
     "snippet/biome-palette/soil/dirt-coarse-1-3",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/obelisk-c0-001",
-    "snippet/object-placer/clutter/literalgarbage-c0-001"
-  ],
   "decorators": [
     {
-      "chance": 0.35,
+      "chance": 0.4,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:short_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 2
         }
       ]
     },
-    "snippet/decorator/grass/dry-grass",
+    {
+      "chance": 0.12,
+      "whitelist": [
+        {
+          "block": "minecraft:sand"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:tall_dry_grass",
+          "weight": 2
+        }
+      ]
+    },
     "snippet/decorator/plants/sugar-cane-shore-c0-18"
-  ]
+  ],
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/warm-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-junk",
+        "generated/shipwreck/stranded-galleon",
+        "generated/shipwreck/stranded-cog"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/coast/beach-stones"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/shore/driftwood"
+        ],
+        "chance": 0.08
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/tide-pool"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/remains/washed-up-cargo"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

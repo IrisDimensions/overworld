@@ -3,6 +3,29 @@
   "color": "#182960",
   "derivative": "minecraft:deep_ocean",
   "vanillaDerivative": "minecraft:warm_ocean",
+  "customDerivitives": [
+    {
+      "id": "tropical_sea_ocean",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#84C4E5",
+      "fogColor": "#B8DFDE",
+      "waterColor": "#0795B3",
+      "waterFogColor": "#015E72",
+      "grassColor": "#8AB54A",
+      "foliageColor": "#6A9D3F",
+      "spawns": [
+        {
+          "type": "minecraft:cod",
+          "minCount": 3,
+          "maxCount": 6,
+          "weight": 10,
+          "group": "WATER_AMBIENT"
+        }
+      ]
+    }
+  ],
   "children": [
     "tropical/sea/coral-ocean",
     "tropical/sea/coral-ocean-cliffs"
@@ -248,5 +271,152 @@
     }
   ],
   "childShrinkFactor": 3,
-  "slab": "snippet/biome-palette/slab/sandstone-sparse"
+  "slab": "snippet/biome-palette/slab/sandstone-sparse",
+  "objects": [
+    {
+      "place": [
+        "procedural/shipwrecks/sunken-junk",
+        "procedural/shipwrecks/sunken-galleon",
+        "procedural/shipwrecks/sunken-cog"
+      ],
+      "chance": 0.0018,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/warm-town"
+      ],
+      "chance": 0.0009,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/warm-hamlet"
+      ],
+      "chance": 0.0017,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/seabed/seabed-stones"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/sea-stack"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

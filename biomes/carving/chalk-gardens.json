@@ -2,6 +2,20 @@
   "name": "Chalk Gardens",
   "derivative": "minecraft:lush_caves",
   "vanillaDerivative": "minecraft:lush_caves",
+  "customDerivitives": [
+    {
+      "id": "carving_chalk_gardens",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#9BA99C",
+      "fogColor": "#697668",
+      "waterColor": "#8AB9B4",
+      "waterFogColor": "#2A4745",
+      "grassColor": "#89AA77",
+      "foliageColor": "#6F9567"
+    }
+  ],
   "wall": {
     "style": {
       "style": "CELLULAR",
@@ -58,60 +72,6 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "chance": 0.14,
-      "density": 4,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/stoneclutt4",
-        "clutter/stoneclutt5"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 0.75
-      }
-    },
-    {
-      "chance": 0.07,
-      "density": 4,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/amethyst-cluster4"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 1
-      }
-    },
-    "snippet/object-placer/clutter/amethyst-cluster-carve-c0-165-d4",
-    {
-      "chance": 0.0972,
-      "density": 4,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/amethyst-cluster2",
-        "clutter/amethyst-cluster3",
-        "clutter/amethyst-cluster4"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 1
-      }
-    }
-  ],
   "caves": [
     "noise/shared/stone/veined-caverns",
     "shapes/stone/terraced-gardens"
@@ -122,5 +82,180 @@
   ],
   "childStyle": "snippet/style/cave-corners",
   "childShrinkFactor": 1,
-  "proceduralObjects": "snippet/procedural-objects/carving/travertine-gardens"
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/formations/carving/travertine-banks"
+        ],
+        "chance": 0.85,
+        "density": 3,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/carving/travertine-pendants"
+        ],
+        "chance": 0.8,
+        "density": 2,
+        "mode": "CEILING_HANG",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fungi/carving/bank-fungi"
+        ],
+        "chance": 0.7,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/fungi/carving/small-bank-fungi"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/carving/calcite-blossoms"
+        ],
+        "chance": 0.65,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/amethyst-shards"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/chalk-rubble"
+        ],
+        "chance": 0.35,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  }
 }

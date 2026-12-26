@@ -1,0 +1,203 @@
+{
+  "variants": 8,
+  "seed": 42056,
+  "rootRole": "stalk",
+  "params": [
+    {
+      "name": "size",
+      "value": [0.36, 0.6]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:yellow_terracotta"
+          },
+          {
+            "block": "minecraft:sulfur"
+          }
+        ]
+      }
+    },
+    {
+      "role": "disc",
+      "block": "minecraft:yellow_glazed_terracotta"
+    },
+    {
+      "role": "ray",
+      "block": "minecraft:yellow_stained_glass",
+      "rules": [
+        {
+          "palette": {
+            "palette": [
+              {
+                "block": "minecraft:yellow_wool"
+              },
+              {
+                "block": "minecraft:honeycomb_block"
+              }
+            ]
+          },
+          "along": {
+            "from": 0,
+            "to": 0.42
+          }
+        }
+      ]
+    },
+    {
+      "role": "seeds",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:honeycomb_block"
+          },
+          {
+            "block": "minecraft:ochre_froglight"
+          }
+        ]
+      }
+    },
+    {
+      "role": "leaf",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:yellow_terracotta"
+          },
+          {
+            "block": "minecraft:honeycomb_block"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": 13,
+          "plus": 2
+        },
+        "radius": {
+          "param": "size",
+          "times": 0.4,
+          "plus": 0.4
+        },
+        "lean": [0, 5],
+        "facing": 90,
+        "sway": 0.6,
+        "taper": [
+          [0, 1.4],
+          [0.2, 1],
+          [1, 0.85]
+        ]
+      },
+      "children": [
+        {
+          "role": "disc",
+          "offset": {
+            "x": -1
+          },
+          "stem": {
+            "length": 2,
+            "radius": {
+              "param": "size",
+              "times": 3
+            },
+            "pitch": 6,
+            "azimuth": 90
+          },
+          "children": [
+            {
+              "branches": {
+                "count": 11,
+                "along": {
+                  "from": 0.3,
+                  "to": 0.5
+                },
+                "azimuth": "ALTERNATE",
+                "pitch": [
+                  [0.3, -86],
+                  [0.5, 86]
+                ],
+                "part": {
+                  "role": "ray",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [6.2, 8]
+                    },
+                    "radius": {
+                      "param": "size",
+                      "times": 0.8,
+                      "plus": 0.2
+                    },
+                    "taper": [
+                      [0, 0.8],
+                      [0.35, 1.1],
+                      [1, 0.1]
+                    ]
+                  },
+                  "mode": "FILL"
+                }
+              }
+            },
+            {
+              "role": "seeds",
+              "at": 1,
+              "stem": {
+                "length": 1,
+                "radius": {
+                  "param": "size",
+                  "times": 1.6
+                },
+                "pitch": 6,
+                "azimuth": 90
+              }
+            }
+          ]
+        },
+        {
+          "branches": {
+            "count": [2, 3],
+            "along": {
+              "from": 0.2,
+              "to": 0.55
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [10, 34],
+            "part": {
+              "role": "leaf",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [4, 6]
+                },
+                "radius": {
+                  "param": "size",
+                  "times": 0.6,
+                  "plus": 0.2
+                },
+                "bend": [20, 60],
+                "taper": [
+                  [0, 0.7],
+                  [0.4, 1.2],
+                  [1, 0.2]
+                ]
+              },
+              "mode": "FILL"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "joined": true
+}

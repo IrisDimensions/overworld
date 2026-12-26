@@ -4,6 +4,20 @@
   "rarity": 3,
   "derivative": "minecraft:desert",
   "vanillaDerivative": "minecraft:desert",
+  "customDerivitives": [
+    {
+      "id": "hot_mountain_cliffs",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#9CB8D3",
+      "fogColor": "#DCCBB1",
+      "waterColor": "#5A97A1",
+      "waterFogColor": "#284E54",
+      "grassColor": "#ADA76F",
+      "foliageColor": "#8E9156"
+    }
+  ],
   "generators": [
     {
       "min": 16,
@@ -35,6 +49,53 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/red-desert/hoodoos"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/red-desert/yardang"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": false
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/remains/overgrown-bones"
+        ],
+        "chance": 0.005,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
   "terrain3D": {
     "enabled": true,
     "seed": 30113,
@@ -158,6 +219,40 @@
       "spacing": 80,
       "separation": 34,
       "salt": 7310
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.015,
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:stone_button[face=floor]"
+        }
+      ]
+    },
+    {
+      "chance": 0.25,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:tall_dry_grass"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 9
+        }
+      ]
     }
   ]
 }

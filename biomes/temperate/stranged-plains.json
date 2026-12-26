@@ -6,10 +6,16 @@
   "vanillaDerivative": "minecraft:plains",
   "customDerivitives": [
     {
-      "id": "estrangedplains",
-      "humidity": 0.45,
+      "id": "temperate_stranged_plains",
       "temperature": 0.875,
-      "grassColor": "#b9bf4e"
+      "humidity": 0.45,
+      "downfallType": "rain",
+      "skyColor": "#90BFD7",
+      "fogColor": "#C3DBE0",
+      "waterColor": "#538B91",
+      "waterFogColor": "#214347",
+      "grassColor": "#B9BB5B",
+      "foliageColor": "#939944"
     }
   ],
   "generators": [
@@ -60,76 +66,78 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/clutter/camp-paint-c0-00975-set1-3-4-5",
-    "snippet/object-placer/trees/oak-hoak-shoak-c0-01",
-    {
-      "chance": 2e-07,
-      "mode": "CENTER_STILT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "void/void",
-        "void/void",
-        "void/void",
-        "trees/mixed/smoakog80"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -5,
-        "z": 0
-      }
-    },
-    {
-      "place": [
-        "trees/oak/generic1",
-        "trees/oak/generic2",
-        "trees/oak/generic3",
-        "trees/oak/generic4",
-        "trees/oak/generic5",
-        "trees/oak/generic6"
-      ],
-      "chance": 0.07,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/scarecrow-tree"
+        ],
+        "chance": 0.09,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
           "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/pumpkin-patch"
+        ],
+        "chance": 0.01,
+        "mode": "PAINT",
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/menhir"
+        ],
+        "chance": 0.004
+      },
+      {
+        "place": [
+          "procedural/remains/gibbet"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
         }
       }
-    }
-  ],
+    ]
+  },
   "decorators": [
     {
       "chance": 0.36,
+      "style": {
+        "style": "NOWHERE",
+        "zoom": 0.2
+      },
       "forceBlock": {
         "block": "minecraft:farmland",
         "data": {
           "moisture": 7
         }
       },
-      "style": {
-        "style": "NOWHERE",
-        "zoom": 0.2
-      },
       "palette": [
         {
+          "block": "minecraft:wheat",
           "data": {
             "age": 7
-          },
-          "block": "minecraft:wheat"
+          }
         }
-      ],
-      "forcePlace": false
+      ]
     },
     {
       "chance": 0.4,
@@ -143,13 +151,52 @@
           "weight": 4
         },
         {
-          "block": "minecraft:tall_grass",
-          "weight": 1
+          "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.08,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
         }
       ],
-      "forcePlace": false
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
     },
-    "snippet/decorator/shrubs/bush"
+    {
+      "chance": 0.0015,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:pumpkin"
+        }
+      ]
+    }
   ],
   "childStyle": {
     "style": "NOWHERE",

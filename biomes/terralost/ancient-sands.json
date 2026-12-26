@@ -13,14 +13,16 @@
   ],
   "customDerivitives": [
     {
-      "id": "terralost_ancientsands",
+      "id": "terralost_ancient_sands",
       "temperature": 2,
       "humidity": 0,
       "downfallType": "none",
-      "skyColor": "#857769",
-      "fogColor": "#BB9B9D",
-      "waterColor": "#77E0F7",
-      "waterFogColor": "#50533"
+      "skyColor": "#BBA38F",
+      "fogColor": "#D8B5A8",
+      "waterColor": "#66B7BF",
+      "waterFogColor": "#2B5F64",
+      "grassColor": "#B4A46A",
+      "foliageColor": "#988D52"
     }
   ],
   "layers": [
@@ -81,35 +83,32 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/clutter/rsphinx-rbrksphinx-min-height-c0-0014"
-  ],
   "decorators": [
     {
       "chance": 0.002,
-      "stackMax": 5,
       "palette": [
         {
           "block": "minecraft:cactus"
         }
       ],
-      "stackMin": 1
+      "stackMin": 1,
+      "stackMax": 5
     },
     {
-      "chance": 0.002,
-      "stackMax": 5,
+      "chance": 0.003,
       "palette": [
         {
           "block": "minecraft:cactus"
         }
       ],
+      "stackMin": 1,
+      "stackMax": 5,
       "topPalette": [
         {
           "block": "minecraft:cactus_flower",
           "weight": 1
         }
-      ],
-      "stackMin": 1
+      ]
     },
     {
       "chance": 0.005,
@@ -118,7 +117,185 @@
           "block": "minecraft:dead_bush"
         }
       ]
+    },
+    {
+      "chance": 0.05,
+      "style": {
+        "style": "DUNE",
+        "zoom": 0.8
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass"
+        },
+        {
+          "block": "minecraft:tall_dry_grass"
+        }
+      ]
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp20-nowhere-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp20-nowhere-crack416",
+  "structures": [
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/desert-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    },
+    {
+      "placementId": "generated-pyramids",
+      "structures": [
+        "generated/pyramid/white-desert-pyramid",
+        "generated/pyramid/desert-pyramid",
+        "generated/pyramid/mud-desert-pyramid",
+        "generated/pyramid/red-desert-pyramid"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 24,
+      "separation": 10,
+      "salt": 7332
+    },
+    {
+      "placementId": "generated-wells",
+      "structures": [
+        "generated/well/desert-well"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 38,
+      "separation": 16,
+      "salt": 7323
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/terralost/welwitschia"
+        ],
+        "chance": 0.09,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "maximumSlope": 3
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/terralost/petrified-tree"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "maximumSlope": 3
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/red-desert/window-arch"
+        ],
+        "chance": 0.012,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/desert/hoodoos"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/desert-pavement"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/overgrown-bones"
+        ],
+        "chance": 0.006,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/red-sphinx"
+        ],
+        "chance": 0.0007,
+        "density": 1,
+        "mode": "CENTER_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 0.7
+        }
+      }
+    ]
+  }
 }

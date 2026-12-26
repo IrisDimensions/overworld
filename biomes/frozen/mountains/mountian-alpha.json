@@ -2,6 +2,20 @@
   "name": "Mountain",
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "frozen_mountains_mountian_alpha",
+      "temperature": -0.5,
+      "humidity": 0.6,
+      "downfallType": "snow",
+      "skyColor": "#A4C1E0",
+      "fogColor": "#CCDDEC",
+      "waterColor": "#6CA4BE",
+      "waterFogColor": "#305565",
+      "grassColor": "#CDDDEA",
+      "foliageColor": "#AAC1D2"
+    }
+  ],
   "color": "#404040",
   "generators": [
     {
@@ -33,6 +47,68 @@
   "wall": "snippet/biome-palette/wall/stone-andesite-gravel",
   "terrain3D": "snippet/terrain-3d/rugged/amp36-simplex-crack416",
   "decorators": [
+    {
+      "chance": 1,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "palette": [
+        {
+          "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 3
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "whitelist": [
+        {
+          "block": "minecraft:snow_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:ice_crystal",
+          "data": {
+            "facing": "up",
+            "waterlogged": false
+          }
+        }
+      ]
+    },
     "snippet/decorator/ice/icicle-overhang-c0-03"
   ],
   "structures": [
@@ -46,5 +122,21 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/frost/crag"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/pressure-ridge"
+        ],
+        "chance": 0.04
+      }
+    ]
+  }
 }

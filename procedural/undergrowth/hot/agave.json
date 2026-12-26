@@ -1,0 +1,197 @@
+{
+  "variants": 12,
+  "seed": 4711,
+  "joined": true,
+  "params": [
+    {
+      "name": "size",
+      "value": [
+        3,
+        4.6
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "leaf",
+      "block": "minecraft:green_terracotta",
+      "rules": [
+        {
+          "block": "minecraft:lime_terracotta",
+          "along": {
+            "from": 0.75,
+            "to": 1
+          },
+          "chance": 0.8
+        }
+      ]
+    },
+    {
+      "role": "mast",
+      "block": "minecraft:bamboo_block"
+    },
+    {
+      "role": "bloom",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:yellow_poplar_leaves",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:orange_poplar_leaves",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          1,
+          3
+        ],
+        "radius": [
+          4,
+          6
+        ],
+        "part": {
+          "role": "leaf",
+          "children": [
+            {
+              "cluster": {
+                "layout": "RING",
+                "count": [
+                  6,
+                  8
+                ],
+                "radius": 0.8,
+                "part": {
+                  "role": "leaf",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [
+                        0.85,
+                        1.15
+                      ]
+                    },
+                    "radius": 0.55,
+                    "taper": [
+                      [
+                        0,
+                        1.3
+                      ],
+                      [
+                        1,
+                        0.4
+                      ]
+                    ],
+                    "lean": [
+                      46,
+                      66
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "cluster": {
+                "layout": "RING",
+                "count": 4,
+                "radius": 0.6,
+                "part": {
+                  "role": "leaf",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [
+                        0.8,
+                        1
+                      ]
+                    },
+                    "lean": [
+                      12,
+                      28
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "role": "mast",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [
+                    2,
+                    2.8
+                  ]
+                },
+                "lean": [
+                  0,
+                  8
+                ]
+              },
+              "chance": 0.55,
+              "children": [
+                {
+                  "branches": {
+                    "count": [
+                      3,
+                      5
+                    ],
+                    "along": {
+                      "from": 0.6,
+                      "to": 1
+                    },
+                    "azimuth": "GOLDEN",
+                    "part": {
+                      "role": "bloom",
+                      "blob": {
+                        "radius": [
+                          0.6,
+                          1.25
+                        ],
+                        "height": 0.3,
+                        "depth": 0.2
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:dead_bush",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:short_dry_grass",
+            "weight": 3
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.12
+    }
+  ]
+}

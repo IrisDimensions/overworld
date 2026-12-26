@@ -4,6 +4,20 @@
   "rarity": 3,
   "derivative": "minecraft:old_growth_spruce_taiga",
   "vanillaDerivative": "minecraft:old_growth_spruce_taiga",
+  "customDerivitives": [
+    {
+      "id": "mountain_cliffs_extended",
+      "temperature": 0.25,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#A0A8D4",
+      "fogColor": "#BEC7DD",
+      "waterColor": "#7EA7AD",
+      "waterFogColor": "#395256",
+      "grassColor": "#999C75",
+      "foliageColor": "#7B865D"
+    }
+  ],
   "generators": [
     {
       "max": 240,
@@ -32,20 +46,52 @@
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
   "decorators": [
-    "snippet/decorator/shrubs/sweet-berry-c0-001",
     {
-      "chance": 0.12,
-      "slopeCondition": {
-        "maximumSlope": 2.6
-      },
+      "chance": 0.16,
       "palette": [
         {
-          "block": "minecraft:short_grass",
-          "weight": 3
+          "block": "minecraft:short_dry_grass",
+          "weight": 2
         },
         {
-          "block": "minecraft:fern",
-          "weight": 2
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
         }
       ]
     }
@@ -69,5 +115,34 @@
     "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/highland/slate-fins"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/crag"
+        ],
+        "chance": 0.01
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/gorse"
+        ],
+        "chance": 0.12
+      }
+    ]
   }
 }

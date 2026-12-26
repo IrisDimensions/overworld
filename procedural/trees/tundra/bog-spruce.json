@@ -1,0 +1,157 @@
+{
+  "variants": 10,
+  "seed": 71902,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:spruce_wood"
+    },
+    {
+      "role": "needles",
+      "block": "minecraft:spruce_leaves"
+    },
+    {
+      "role": "moss",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:moss_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:mud"
+          },
+          {
+            "block": "minecraft:podzol"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "moss",
+      "blob": {
+        "radius": [
+          2,
+          3
+        ],
+        "height": [
+          1,
+          1.6
+        ],
+        "depth": 1.4,
+        "roughness": 0.35
+      }
+    },
+    {
+      "role": "wood",
+      "stem": {
+        "length": [
+          6,
+          11
+        ],
+        "radius": 0.5,
+        "taper": [
+          [
+            0,
+            1.2
+          ],
+          [
+            1,
+            0.8
+          ]
+        ],
+        "lean": [
+          4,
+          18
+        ],
+        "sway": 0.8
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [
+              5,
+              8
+            ],
+            "along": {
+              "from": 0.35,
+              "to": 0.95
+            },
+            "azimuth": "GOLDEN",
+            "pitch": [
+              -15,
+              10
+            ],
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  1.5,
+                  3
+                ],
+                "radius": 0.5,
+                "droop": 0.3
+              },
+              "children": [
+                {
+                  "role": "needles",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": [
+                      1,
+                      1.5
+                    ],
+                    "height": 0.8,
+                    "depth": 0.4,
+                    "jitter": 0.3
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "needles",
+          "mode": "FILL",
+          "blob": {
+            "radius": [
+              1.2,
+              1.7
+            ],
+            "height": 1.3,
+            "depth": 0.8,
+            "jitter": 0.25
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "rootExtension": 4,
+  "canopyRole": "needles",
+  "joined": true,
+  "sink": 0.05,
+  "decorations": [
+    {
+      "block": "minecraft:pale_hanging_moss",
+      "on": [
+        "needles"
+      ],
+      "at": "BELOW",
+      "chance": 0.12,
+      "length": [
+        1,
+        2
+      ]
+    }
+  ]
+}

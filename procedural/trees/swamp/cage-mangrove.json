@@ -1,0 +1,147 @@
+{
+  "variants": 10,
+  "seed": 7293,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:mangrove_wood",
+      "rules": [
+        {
+          "block": "minecraft:muddy_mangrove_roots",
+          "chance": 0.4,
+          "height": {
+            "from": 0,
+            "to": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:mangrove_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "offset": {
+        "y": 12
+      },
+      "stem": {
+        "length": 2.5,
+        "radius": 1.1
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [9, 12],
+            "along": {
+              "from": 0,
+              "to": 0.3
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [-52, -40],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [13, 16],
+                "bend": [-34, -22],
+                "taper": [
+                  [0, 1.2],
+                  [1, 0.9]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "role": "wood",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [3, 5]
+            },
+            "radius": 0.7
+          },
+          "children": [
+            {
+              "branches": {
+                "count": [6, 8],
+                "along": {
+                  "from": 0.6,
+                  "to": 1
+                },
+                "azimuth": "GOLDEN",
+                "azimuthOffset": [0, 360],
+                "pitch": [20, 40],
+                "part": {
+                  "role": "wood",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [4, 6]
+                    },
+                    "radius": 0.55,
+                    "bend": [14, 30]
+                  },
+                  "children": [
+                    {
+                      "role": "leaves",
+                      "mode": "FILL",
+                      "blob": {
+                        "radius": [2.2, 2.9],
+                        "height": [0.7, 1],
+                        "depth": 0.2,
+                        "roughness": 0.22
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "role": "leaves",
+              "mode": "FILL",
+              "blob": {
+                "radius": [2.4, 3],
+                "height": [0.9, 1.2],
+                "depth": 0.2,
+                "roughness": 0.22
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 12,
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:mangrove_propagule[hanging=true,age=4]",
+      "on": [
+        "leaves"
+      ],
+      "at": "BELOW",
+      "chance": 0.06
+    },
+    {
+      "block": "minecraft:vine",
+      "on": [
+        "leaves"
+      ],
+      "at": "BELOW",
+      "chance": 0.03,
+      "length": [2, 8]
+    }
+  ]
+}

@@ -6,9 +6,16 @@
   "vanillaDerivative": "minecraft:mangrove_swamp",
   "customDerivitives": [
     {
-      "id": "estranged_stiltroot",
-      "foliageColor": "#5E8A3C",
-      "grassColor": "#5E8A3C"
+      "id": "estranged_stiltroot_shallows",
+      "temperature": 0.8,
+      "humidity": 0.9,
+      "downfallType": "rain",
+      "skyColor": "#90B0C3",
+      "fogColor": "#AECCC4",
+      "waterColor": "#4C7A66",
+      "waterFogColor": "#1B3B2E",
+      "grassColor": "#5E8A3C",
+      "foliageColor": "#54803A"
     }
   ],
   "generators": [
@@ -73,35 +80,193 @@
             "interval": 90
           }
         }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/reed-bed"
+        ],
+        "chance": 0.25,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/bog-stones"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/cracked-mud"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.3,
+      "chance": 0.22,
       "palette": [
         {
-          "block": "minecraft:short_grass",
-          "weight": 3
+          "block": "minecraft:short_grass"
         },
         {
-          "block": "minecraft:fern",
-          "weight": 1
+          "block": "minecraft:fern"
         }
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.05,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:brown_mushroom"
+          "block": "minecraft:mangrove_propagule",
+          "data": {
+            "age": 0,
+            "hanging": false
+          }
+        }
+      ],
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:dirt"
         }
       ]
     },
-    "snippet/decorator/plants/leaf-litter",
-    "snippet/decorator/shrubs/bush"
+    {
+      "chance": 0.05,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:big_dripleaf",
+          "data": {
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:big_dripleaf",
+          "data": {
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:big_dripleaf",
+          "data": {
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:big_dripleaf",
+          "data": {
+            "facing": "west"
+          }
+        }
+      ],
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom"
+        },
+        {
+          "block": "minecraft:blue_orchid"
+        }
+      ]
+    },
+    {
+      "chance": 0.12,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:lily_pad"
+        }
+      ],
+      "partOf": "SEA_SURFACE"
+    },
+    {
+      "chance": 0.2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:seagrass"
+        }
+      ],
+      "partOf": "SEA_FLOOR"
+    }
   ],
   "terrain3D": {
     "enabled": false
-  }
+  },
+  "structures": [
+    {
+      "placementId": "generated-bog-huts",
+      "structures": [
+        "generated/bog-hut/bog-hut"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 36,
+      "separation": 15,
+      "salt": 7322,
+      "allowWater": true
+    }
+  ]
 }

@@ -1,0 +1,174 @@
+{
+  "variants": 10,
+  "seed": 2980,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:jungle_wood",
+      "rules": [
+        {
+          "block": "minecraft:stripped_jungle_wood",
+          "chance": 0.06,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.25,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:jungle_leaves",
+      "rules": [
+        {
+          "block": "minecraft:oak_leaves",
+          "chance": 0.25,
+          "pattern": "PATCHES",
+          "scale": 4
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [5, 6],
+        "radius": 3.2,
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": 12.5,
+            "radius": 0.55,
+            "lean": [-13, -10],
+            "wave": 0.7,
+            "wavePeriods": [0.7, 1.2],
+            "taper": [
+              [0, 1.5],
+              [0.15, 1],
+              [1, 1]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": 1,
+        "radius": 0.1,
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": 11,
+            "lean": 0,
+            "helixRadius": [
+              [0, 3.2],
+              [1, 0.7]
+            ],
+            "helixTurns": [0.4, 0.6]
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": 1,
+        "radius": 0.1,
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": 11,
+            "lean": 0,
+            "helixRadius": [
+              [0, 3.2],
+              [1, 0.7]
+            ],
+            "helixTurns": [-0.6, -0.4]
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [5, 7],
+        "radius": 3.2,
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": [3, 5],
+            "pitch": 6,
+            "droop": 0.3
+          }
+        }
+      }
+    },
+    {
+      "role": "wood",
+      "offset": {
+        "y": 10.5
+      },
+      "colony": {
+        "crown": "DOME",
+        "radius": {
+          "param": "size",
+          "times": [6.5, 8.5]
+        },
+        "height": {
+          "param": "size",
+          "times": [5, 6]
+        },
+        "trunk": 1,
+        "trunkRadius": 1.1,
+        "taper": 2.4,
+        "points": [60, 80],
+        "hollow": 0.25,
+        "gnarl": 0.3,
+        "part": {
+          "role": "leaves",
+          "mode": "FILL",
+          "blob": {
+            "radius": [2.1, 2.7],
+            "height": [1.2, 1.6],
+            "depth": 0.6,
+            "roughness": 0.22
+          }
+        }
+      }
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 4,
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:vine",
+      "on": [
+        "leaves"
+      ],
+      "at": "BELOW",
+      "chance": 0.06,
+      "length": [2, 8]
+    },
+    {
+      "block": "minecraft:cocoa[age=2]",
+      "on": [
+        "wood"
+      ],
+      "at": "SIDE",
+      "chance": 0.03,
+      "max": 5
+    }
+  ]
+}

@@ -1,0 +1,851 @@
+{
+  "variants": 4,
+  "seed": 431,
+  "params": [
+    {
+      "name": "rampart",
+      "whole": true,
+      "value": 4
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "inner",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "trim",
+      "takes": "masonry-trim",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "role": "chimney",
+      "takes": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:red_carpet"
+    },
+    {
+      "role": "mat",
+      "block": "minecraft:yellow_carpet"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:spruce_shelf"
+    },
+    {
+      "role": "roof",
+      "takes": "clay-tiles",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:granite"
+          }
+        ]
+      }
+    },
+    {
+      "role": "upper",
+      "takes": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:calcite",
+            "weight": 6
+          },
+          {
+            "block": "minecraft:smooth_quartz"
+          },
+          {
+            "block": "minecraft:polished_diorite"
+          }
+        ]
+      }
+    },
+    {
+      "role": "gable",
+      "takes": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:calcite",
+            "weight": 6
+          },
+          {
+            "block": "minecraft:smooth_quartz"
+          },
+          {
+            "block": "minecraft:polished_diorite"
+          }
+        ]
+      }
+    },
+    {
+      "role": "ladder",
+      "block": "minecraft:ladder[facing=south]"
+    },
+    {
+      "role": "ladder-north",
+      "block": "minecraft:ladder[facing=north]"
+    },
+    {
+      "role": "ladder-east",
+      "block": "minecraft:ladder[facing=east]"
+    },
+    {
+      "role": "ladder-west",
+      "block": "minecraft:ladder[facing=west]"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "role": "masonry",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "masonry-trim",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "role": "masonry-floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_bricks"
+          },
+          {
+            "block": "minecraft:andesite"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "x": -6
+                },
+                "turn": 180,
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "RECTANGLE"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 1,
+                  "frames": [
+                    "QUOINS"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 60,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "shape": "ARCHED"
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "GABLE",
+                      "pitch": 1.25,
+                      "ridge": "FRONT_TO_BACK",
+                      "flare": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/porters-cell"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": -10
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart"
+                  },
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -10,
+                  "y": {
+                    "param": "rampart"
+                  }
+                },
+                "role": "masonry-trim",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 6
+                },
+                "turn": 180,
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "RECTANGLE"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 1,
+                  "frames": [
+                    "QUOINS"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 60,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "shape": "ARCHED"
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "GABLE",
+                      "pitch": 1.25,
+                      "ridge": "FRONT_TO_BACK",
+                      "flare": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/alms-room"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": 10
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart"
+                  },
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 10,
+                  "y": {
+                    "param": "rampart"
+                  }
+                },
+                "role": "masonry-trim",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {},
+                "role": "masonry",
+                "box": {
+                  "width": 5,
+                  "height": 7,
+                  "depth": 5
+                }
+              },
+              {
+                "offset": {},
+                "mode": "CARVE",
+                "box": {
+                  "width": 3,
+                  "height": 3,
+                  "depth": 5
+                }
+              },
+              {
+                "offset": {
+                  "y": 3
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 5
+                }
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": -2
+                },
+                "role": "masonry-trim",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 270
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 90
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": 2
+                },
+                "role": "masonry-trim",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 270
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 90
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 7
+                },
+                "role": "roof",
+                "roof": {
+                  "shape": "GABLE",
+                  "width": 5,
+                  "depth": 5,
+                  "pitch": 1.5,
+                  "ridge": "FRONT_TO_BACK",
+                  "overhang": 1,
+                  "flare": 1
+                }
+              },
+              {
+                "offset": {
+                  "y": 5
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 5
+                }
+              },
+              {
+                "offset": {
+                  "y": 5
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:bell[attachment=ceiling]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 7
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "role": "masonry"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 3
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:lantern[hanging=true]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "out": 1
+                  },
+                  {
+                    "up": 1,
+                    "out": 1,
+                    "role": "plants"
+                  }
+                ],
+                "chance": 0.6
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "x": -6
+                },
+                "turn": 180,
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "RECTANGLE"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 1,
+                  "frames": [
+                    "QUOINS"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 60,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "shape": "ARCHED"
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "HIP",
+                      "pitch": 1.5,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/porters-cell"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": -10
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart"
+                  },
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -10,
+                  "y": {
+                    "param": "rampart"
+                  }
+                },
+                "role": "masonry-trim",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 6
+                },
+                "turn": 180,
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "RECTANGLE"
+                  ],
+                  "storeyHeight": 4,
+                  "storeys": 1,
+                  "frames": [
+                    "QUOINS"
+                  ],
+                  "openRoof": true,
+                  "roomSize": 60,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "shape": "ARCHED"
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE"
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "HIP",
+                      "pitch": 1.5,
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/alms-room"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": 10
+                },
+                "role": "masonry",
+                "box": {
+                  "width": 1,
+                  "height": {
+                    "param": "rampart"
+                  },
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 10,
+                  "y": {
+                    "param": "rampart"
+                  }
+                },
+                "role": "masonry-trim",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "offset": {},
+                "role": "masonry",
+                "box": {
+                  "width": 5,
+                  "height": 7,
+                  "depth": 5
+                }
+              },
+              {
+                "offset": {},
+                "mode": "CARVE",
+                "box": {
+                  "width": 3,
+                  "height": 3,
+                  "depth": 5
+                }
+              },
+              {
+                "offset": {
+                  "y": 3
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 5
+                }
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": -2
+                },
+                "role": "masonry-trim",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 270
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 90
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": 2
+                },
+                "role": "masonry-trim",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 270
+                  },
+                  {
+                    "right": 1,
+                    "form": "STAIRS",
+                    "upper": true,
+                    "turn": 90
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 7
+                },
+                "role": "roof",
+                "roof": {
+                  "shape": "GABLE",
+                  "width": 5,
+                  "depth": 5,
+                  "pitch": 1.5,
+                  "ridge": "FRONT_TO_BACK",
+                  "overhang": 1,
+                  "flare": 1
+                }
+              },
+              {
+                "offset": {
+                  "y": 5
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 2,
+                  "depth": 5
+                }
+              },
+              {
+                "offset": {
+                  "y": 5
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:bell[attachment=ceiling]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 7
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "role": "masonry"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "y": 3
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:lantern[hanging=true]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "out": 1
+                  },
+                  {
+                    "up": 1,
+                    "out": 1,
+                    "role": "plants"
+                  }
+                ],
+                "chance": 0.6
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.01,
+        "block": "minecraft:bone_block",
+        "on": [
+          "floor"
+        ],
+        "max": 2,
+        "marker": "buildings/undead",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.003,
+        "block": "minecraft:spawner",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "spawner": "minecraft:zombie",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "BELOW",
+        "chance": 0.05,
+        "block": "minecraft:cobweb",
+        "on": [
+          "floor",
+          "roof",
+          "frame"
+        ],
+        "max": 6
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.01,
+        "block": "minecraft:chest",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "loot": [
+          "buildings/ruin"
+        ],
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      }
+    ]
+  }
+}

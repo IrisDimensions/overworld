@@ -6,6 +6,20 @@
   "color": "#5C4DEA",
   "derivative": "minecraft:deep_ocean",
   "vanillaDerivative": "minecraft:deep_ocean",
+  "customDerivitives": [
+    {
+      "id": "ocean_deep",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#8AB2DC",
+      "fogColor": "#B6CFDE",
+      "waterColor": "#2B5A8E",
+      "waterFogColor": "#0C2648",
+      "grassColor": "#87AC69",
+      "foliageColor": "#6A9456"
+    }
+  ],
   "generators": [
     {
       "generator": "underwater",
@@ -27,24 +41,182 @@
   ],
   "decorators": [
     {
-      "chance": 0.09,
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
+      "partOf": "SEA_FLOOR",
+      "stackMin": 4,
+      "stackMax": 26,
       "palette": [
         {
           "block": "minecraft:kelp_plant"
         }
-      ],
-      "stackMin": 2,
-      "stackMax": 12,
-      "partOf": "SEA_FLOOR"
+      ]
     },
     {
-      "chance": 0.2,
+      "chance": 0.12,
       "palette": [
         {
           "block": "minecraft:seagrass"
         }
       ]
     },
-    "snippet/decorator/sea/tall-seagrass-c0-2"
-  ]
+    {
+      "chance": 0.05,
+      "palette": [
+        {
+          "block": "minecraft:tall_seagrass[half=lower]"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "procedural/shipwrecks/sunken-cog",
+        "procedural/shipwrecks/sunken-galleon",
+        "procedural/shipwrecks/sunken-whaler"
+      ],
+      "chance": 0.0018,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/cold-town"
+      ],
+      "chance": 0.0009,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/cold-hamlet"
+      ],
+      "chance": 0.0017,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/seabed/seabed-stones"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/sunken-circle"
+        ],
+        "chance": 0.0015,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

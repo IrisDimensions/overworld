@@ -6,11 +6,16 @@
   "vanillaDerivative": "minecraft:windswept_hills",
   "customDerivitives": [
     {
-      "id": "tundra_lake",
-      "grassColor": "#CB6E08",
-      "waterColor": "#80B4C6",
-      "waterFogColor": "#80B4C6",
-      "fogColor": "#8091C6"
+      "id": "tundra_sea_lake",
+      "temperature": 0.3,
+      "humidity": 0.6,
+      "downfallType": "rain",
+      "skyColor": "#91B2CF",
+      "fogColor": "#B7CDDA",
+      "waterColor": "#49798C",
+      "waterFogColor": "#183A47",
+      "grassColor": "#9E9450",
+      "foliageColor": "#7A803E"
     }
   ],
   "generators": [
@@ -51,47 +56,184 @@
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
   "objects": [
-    "snippet/object-placer/clutter/bincluster-paint-c0-0025",
-    "snippet/object-placer/trees/acacia-denmyre-c0-5-d2-spruce",
-    "snippet/object-placer/clutter/oakdenclutt-c0-3-d2-spruce-leaves"
-  ],
-  "decorators": [
-    "snippet/decorator/flowers/cool-mix-c0-003",
-    "snippet/decorator/shrubs/sweet-berry-c0-001",
     {
-      "chance": 0.2,
-      "palette": [
-        {
-          "block": "minecraft:short_grass"
-        },
-        {
-          "block": "minecraft:fern"
-        }
+      "place": [
+        "procedural/shipwrecks/sunken-longship",
+        "procedural/shipwrecks/sunken-whaler",
+        "procedural/shipwrecks/sunken-cog"
       ],
-      "style": {
-        "style": "IRIS",
-        "zoom": 0.82
-      }
-    },
-    {
-      "chance": 0.1,
-      "palette": [
+      "chance": 0.0018,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
         {
-          "block": "minecraft:short_grass"
-        },
-        {
-          "block": "minecraft:fern"
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
         }
       ]
     },
-    "snippet/decorator/pebbles/stone-c0-003",
     {
-      "chance": 0.017,
-      "palette": [
+      "place": [
+        "procedural/sunken-ruins/cold-hamlet"
+      ],
+      "chance": 0.0017,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
         {
-          "block": "minecraft:tall_grass"
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
         }
       ]
     }
-  ]
+  ],
+  "decorators": [
+    {
+      "chance": 0.12,
+      "partOf": "SEA_FLOOR",
+      "palette": [
+        {
+          "block": "minecraft:seagrass"
+        }
+      ]
+    },
+    {
+      "chance": 0.3,
+      "partOf": "SEA_FLOOR",
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "stackMin": 2,
+      "stackMax": 2,
+      "palette": [
+        {
+          "block": "minecraft:tall_seagrass",
+          "data": {
+            "half": "lower"
+          }
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:tall_seagrass",
+          "data": {
+            "half": "upper"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "partOf": "SEA_FLOOR",
+      "stackMin": 2,
+      "stackMax": 9,
+      "palette": [
+        {
+          "block": "minecraft:kelp_plant"
+        }
+      ]
+    },
+    {
+      "chance": 0.26,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "forceBlock": {
+        "block": "minecraft:mud"
+      },
+      "palette": [
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "chance": 0.2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "forceBlock": {
+        "block": "minecraft:gravel"
+      },
+      "palette": [
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/drowned-spruce"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM",
+        "underwater": true,
+        "forcePlace": true
+      },
+      {
+        "place": [
+          "procedural/rocks/seabed/seabed-stones"
+        ],
+        "chance": 0.1,
+        "underwater": true
+      }
+    ]
+  }
 }

@@ -3,6 +3,20 @@
   "color": "#3171BF",
   "derivative": "minecraft:mushroom_fields",
   "vanillaDerivative": "minecraft:mushroom_fields",
+  "customDerivitives": [
+    {
+      "id": "mushroom_sea_lake",
+      "temperature": 0.9,
+      "humidity": 1.0,
+      "downfallType": "rain",
+      "skyColor": "#C0B2DF",
+      "fogColor": "#DAC7E7",
+      "waterColor": "#977FB9",
+      "waterFogColor": "#524168",
+      "grassColor": "#B398C5",
+      "foliageColor": "#C9A5D3"
+    }
+  ],
   "generators": [
     {
       "min": -32,
@@ -35,10 +49,78 @@
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
   "objects": [
-    "snippet/object-placer/trees/mushroom-mushclut-c0-08-d2",
-    "snippet/object-placer/trees/mushroom-mushclut-c0-08-d2-brown-caps",
-    "snippet/object-placer/trees/mushroom-smolshroom-c0-025-d1-brown-caps",
-    "snippet/object-placer/trees/mushroom-smolshroom-c0-1-d1"
+    {
+      "place": [
+        "procedural/shipwrecks/sunken-cog",
+        "procedural/shipwrecks/sunken-galleon",
+        "procedural/shipwrecks/sunken-whaler"
+      ],
+      "chance": 0.0018,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/cold-hamlet"
+      ],
+      "chance": 0.0017,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    }
   ],
   "decorators": [
     "snippet/decorator/pebbles/stone-c0-005",
@@ -52,6 +134,57 @@
           "block": "minecraft:brown_mushroom"
         }
       ]
+    },
+    {
+      "chance": 0.12,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:seagrass"
+        }
+      ],
+      "partOf": "SEA_FLOOR"
+    },
+    {
+      "chance": 0.03,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:sea_pickle",
+          "weight": 2,
+          "data": {
+            "pickles": 1,
+            "waterlogged": true
+          }
+        },
+        {
+          "block": "minecraft:sea_pickle",
+          "data": {
+            "pickles": 3,
+            "waterlogged": true
+          }
+        }
+      ],
+      "partOf": "SEA_FLOOR"
+    },
+    {
+      "chance": 0.02,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.6
+      },
+      "palette": [
+        {
+          "block": "minecraft:lily_pad"
+        }
+      ],
+      "partOf": "SEA_SURFACE"
     }
   ],
   "slab": {
@@ -71,6 +204,44 @@
       {
         "weight": 3,
         "block": "minecraft:air"
+      }
+    ]
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mushroom/sea-bell"
+        ],
+        "chance": 0.35,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "underwater": true
+      },
+      {
+        "place": [
+          "procedural/rocks/seabed/seabed-stones"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   }

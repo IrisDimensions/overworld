@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "prismatics_pink",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#EFBED0",
+      "fogColor": "#FEDCE5",
+      "waterColor": "#E293AE",
+      "waterFogColor": "#683E4D",
+      "grassColor": "#F0A6B6",
+      "foliageColor": "#E18EA8"
+    }
+  ],
   "generators": [
     {
       "min": 44,
@@ -12,16 +26,26 @@
     }
   ],
   "wall": {
+    "style": {
+      "style": "MARBLE",
+      "zoom": 0.6
+    },
     "palette": [
       {
-        "block": "minecraft:pink_concrete"
+        "block": "minecraft:pink_wool"
+      },
+      {
+        "block": "minecraft:pink_terracotta"
+      },
+      {
+        "block": "minecraft:pink_stained_glass"
       }
     ]
   },
   "layers": [
     {
       "minHeight": 2,
-      "maxHeight": 3,
+      "maxHeight": 4,
       "palette": [
         {
           "block": "minecraft:pink_concrete_powder"
@@ -29,121 +53,176 @@
       ]
     },
     {
-      "minHeight": 4,
-      "maxHeight": 8,
+      "minHeight": 1,
+      "maxHeight": 1,
       "palette": [
         {
-          "block": "minecraft:pink_concrete"
+          "block": "minecraft:pink_stained_glass"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:pink_wool"
+        },
+        {
+          "block": "minecraft:pink_terracotta",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:pink_glazed_terracotta",
+          "data": {
+            "facing": "north"
+          }
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:pink_wool"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:pink_stained_glass"
         }
       ]
     }
   ],
-  "objects": [
-    {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
+  "lockLayers": true,
+  "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/prismatics/lotus"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
           "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
         }
       },
-      "translate": {
-        "y": -1
+      {
+        "place": [
+          "procedural/trees/prismatics/lotus-bud"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       },
-      "place": [
-        "clutter/concretelith1",
-        "clutter/concretelith2",
-        "clutter/concretelith3",
-        "clutter/concretelith4",
-        "clutter/concretelith5",
-        "clutter/concretelith6",
-        "clutter/concretelith7"
-      ],
-      "edit": [
-        "snippet/object-block-replacer/concrete/black-to-pink",
-        "snippet/object-block-replacer/concrete/black-powder-to-pink-powder"
+      {
+        "place": [
+          "procedural/crystals/prismatic/pink-shards"
+        ],
+        "chance": 0.15,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/pink-prisms"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.08,
+      "style": {
+        "style": "VASCULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:pink_carpet"
+        }
       ]
     },
     {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:pink_candle",
+          "data": {
+            "candles": 1,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:pink_candle",
+          "data": {
+            "candles": 2,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:pink_candle",
+          "data": {
+            "candles": 3,
+            "lit": true
+          }
         }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/concretelith1",
-        "clutter/concretelith2",
-        "clutter/concretelith3",
-        "clutter/concretelith4",
-        "clutter/concretelith5",
-        "clutter/concretelith6",
-        "clutter/concretelith7"
-      ],
-      "edit": [
-        "snippet/object-block-replacer/concrete/black-to-pink",
-        "snippet/object-block-replacer/concrete/black-powder-to-pink-powder"
-      ],
-      "scale": {
-        "minimumScale": 0.5,
-        "maximumScale": 0.75,
-        "variations": 5,
-        "interpolation": "TRILINEAR"
-      }
-    },
-    {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/concretelith1",
-        "clutter/concretelith2",
-        "clutter/concretelith3",
-        "clutter/concretelith4",
-        "clutter/concretelith5",
-        "clutter/concretelith6",
-        "clutter/concretelith7"
-      ],
-      "edit": [
-        "snippet/object-block-replacer/concrete/black-to-pink",
-        "snippet/object-block-replacer/concrete/black-powder-to-pink-powder"
-      ],
-      "scale": {
-        "minimumScale": 2.0,
-        "maximumScale": 4.0,
-        "variations": 7,
-        "interpolation": "TRILINEAR"
-      }
-    },
-    "snippet/object-placer/clutter/bone-c0-006-d1-weathered",
-    "snippet/object-placer/clutter/bonespire-c0-003-d1-weathered"
-  ],
-  "lockLayers": true,
-  "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392"
+      ]
+    }
+  ]
 }

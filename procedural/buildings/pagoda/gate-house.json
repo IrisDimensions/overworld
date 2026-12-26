@@ -23,7 +23,11 @@
     },
     {
       "role": "lacquer",
-      "block": "minecraft:red_concrete"
+      "block": "minecraft:polished_cinnabar",
+      "forms": {
+        "fence": "minecraft:mangrove_fence",
+        "wall": "minecraft:cinnabar_brick_wall"
+      }
     },
     {
       "role": "lamp",
@@ -45,7 +49,7 @@
     },
     {
       "role": "glow",
-      "block": "minecraft:ochre_froglight[axis=y]"
+      "block": "minecraft:waxed_copper_bulb[lit=true]"
     },
     {
       "role": "horn",
@@ -61,6 +65,41 @@
     {
       "role": "shelf",
       "block": "minecraft:bamboo_shelf"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "role": "bough",
+      "block": "minecraft:spruce_wood",
+      "forms": {
+        "fence": "minecraft:spruce_fence"
+      }
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:spruce_leaves[persistent=true]"
+    },
+    {
+      "role": "cushion",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "role": "banner",
+      "block": "minecraft:red_wall_banner"
+    },
+    {
+      "role": "lattice",
+      "block": "minecraft:bamboo_trapdoor[open=true]"
+    },
+    {
+      "role": "ladder-east",
+      "block": "minecraft:ladder[facing=east]"
+    },
+    {
+      "role": "ladder-west",
+      "block": "minecraft:ladder[facing=west]"
     }
   ],
   "parts": [
@@ -1750,6 +1789,22 @@
       }
     },
     {
+      "role": "upper",
+      "box": {
+        "width": 21,
+        "height": 8,
+        "depth": 9,
+        "walls": 1,
+        "floor": false
+      },
+      "offset": {
+        "y": {
+          "param": "rampart",
+          "plus": 12
+        }
+      }
+    },
+    {
       "turn": 180,
       "building": {
         "width": 23,
@@ -1759,24 +1814,21 @@
         ],
         "storeyHeight": 6,
         "frames": [
-          "CORNERS"
+          "TIMBER"
         ],
         "bay": 4,
         "windows": [
           {
             "width": 2,
             "height": 2,
-            "sills": false
+            "sills": false,
+            "chance": 0.8
           },
           {
             "width": 1,
             "height": 2,
-            "sills": false
-          },
-          {
-            "width": 3,
-            "height": 2,
-            "sills": false
+            "sills": false,
+            "chance": 0.8
           }
         ],
         "doors": [
@@ -1784,36 +1836,27 @@
             "width": 2
           }
         ],
-        "roomSize": 80,
+        "roomSize": 50,
         "roofs": [
           {
             "shape": "FLAT",
             "parapet": 0
           }
         ],
-        "storeys": 2,
+        "storeys": 3,
         "rooms": [
           "snippet/procedural-room/pagoda/guard-mats",
-          "snippet/procedural-room/pagoda/pagoda-lookout"
-        ]
+          "snippet/procedural-room/pagoda/pagoda-lookout",
+          "snippet/procedural-room/pagoda/map-room",
+          "snippet/procedural-room/pagoda/blade-room",
+          "snippet/procedural-room/pagoda/mat-kitchen",
+          "snippet/procedural-room/pagoda/attic-store"
+        ],
+        "taper": 0.5
       },
       "offset": {
         "y": {
           "param": "rampart"
-        }
-      }
-    },
-    {
-      "role": "upper",
-      "box": {
-        "width": 21,
-        "height": 8,
-        "depth": 9
-      },
-      "offset": {
-        "y": {
-          "param": "rampart",
-          "plus": 12
         }
       }
     },
@@ -2514,6 +2557,807 @@
       "anchor": "entrance",
       "offset": {
         "z": 10
+      }
+    },
+    {
+      "role": "base",
+      "mode": "CARVE",
+      "box": {
+        "width": 9,
+        "depth": 11,
+        "height": {
+          "param": "rampart",
+          "plus": -2
+        }
+      },
+      "offset": {
+        "x": -8,
+        "y": 1
+      }
+    },
+    {
+      "role": "stone",
+      "blocks": [
+        {
+          "up": -1,
+          "fixture": {
+            "block": "minecraft:ladder[facing=east]"
+          }
+        },
+        {
+          "up": -2,
+          "fixture": {
+            "block": "minecraft:ladder[facing=east]"
+          }
+        },
+        {
+          "up": -3,
+          "fixture": {
+            "block": "minecraft:ladder[facing=east]"
+          }
+        },
+        {
+          "up": -4,
+          "fixture": {
+            "block": "minecraft:ladder[facing=east]"
+          }
+        },
+        {
+          "up": -5,
+          "fixture": {
+            "block": "minecraft:ladder[facing=east]"
+          }
+        },
+        {
+          "up": -6,
+          "fixture": {
+            "block": "minecraft:ladder[facing=east]"
+          }
+        },
+        {
+          "up": -7,
+          "fixture": {
+            "block": "minecraft:ladder[facing=east]"
+          }
+        }
+      ],
+      "offset": {
+        "x": -12,
+        "y": {
+          "param": "rampart",
+          "plus": 0
+        },
+        "z": -3
+      }
+    },
+    {
+      "role": "ladder-east",
+      "box": {
+        "width": 1,
+        "height": {
+          "param": "rampart",
+          "plus": -8
+        },
+        "depth": 1
+      },
+      "offset": {
+        "x": -12,
+        "y": 1,
+        "z": -3
+      },
+      "when": {
+        "param": "rampart",
+        "min": 9
+      }
+    },
+    {
+      "role": "floor",
+      "box": {
+        "width": 9,
+        "depth": 11,
+        "height": 1
+      },
+      "offset": {
+        "x": -8
+      }
+    },
+    {
+      "role": "frame",
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "lamp"
+          },
+          {
+            "symbol": "+",
+            "role": "frame",
+            "turn": 0
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "",
+              "",
+              "#   #",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "#   #"
+            ]
+          },
+          {
+            "rows": [
+              "+   +",
+              "+   +",
+              "+ + +",
+              "+   +",
+              "+   +",
+              "+ + +",
+              "+   +",
+              "+   +",
+              "+ + +",
+              "+   +",
+              "+   +"
+            ]
+          }
+        ]
+      },
+      "offset": {
+        "x": -8,
+        "y": {
+          "param": "rampart",
+          "plus": -3
+        }
+      }
+    },
+    {
+      "role": "base",
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "stone",
+            "form": "STAIRS",
+            "turn": 270
+          },
+          {
+            "symbol": "+",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]"
+            }
+          },
+          {
+            "symbol": "=",
+            "fixture": {
+              "block": "minecraft:straw_bed[facing=north]"
+            }
+          },
+          {
+            "symbol": "%",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "&",
+            "fixture": {
+              "block": "minecraft:chest",
+              "loot": [
+                "buildings/guard"
+              ]
+            }
+          },
+          {
+            "symbol": "@",
+            "role": "lacquer"
+          },
+          {
+            "symbol": "*",
+            "role": "cushion",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "~",
+            "fixture": {
+              "block": "minecraft:mangrove_door[facing=west,half=lower,hinge=left]"
+            }
+          },
+          {
+            "symbol": "$",
+            "fixture": {
+              "block": "minecraft:water_cauldron[level=3]"
+            }
+          },
+          {
+            "symbol": "?",
+            "fixture": {
+              "block": "minecraft:furnace[facing=east]"
+            }
+          },
+          {
+            "symbol": "!",
+            "form": "FENCE"
+          },
+          {
+            "symbol": ":",
+            "fixture": {
+              "block": "minecraft:lightning_rod[facing=east]"
+            }
+          },
+          {
+            "symbol": ";",
+            "fixture": {
+              "block": "minecraft:flower_pot"
+            }
+          },
+          {
+            "symbol": ",",
+            "fixture": {
+              "block": "minecraft:candle[candles=1,lit=true]"
+            }
+          },
+          {
+            "symbol": "a",
+            "fixture": {
+              "block": "minecraft:decorated_pot"
+            }
+          },
+          {
+            "symbol": "b",
+            "fixture": {
+              "block": "minecraft:mangrove_door[facing=west,half=upper,hinge=left]"
+            }
+          },
+          {
+            "symbol": "c",
+            "fixture": {
+              "block": "minecraft:candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "d",
+            "fixture": {
+              "block": "minecraft:hay_block[axis=y]"
+            }
+          },
+          {
+            "symbol": "e",
+            "fixture": {
+              "block": "minecraft:lightning_rod[facing=up]"
+            }
+          },
+          {
+            "symbol": "f",
+            "role": "window",
+            "form": "PANE"
+          },
+          {
+            "symbol": "g",
+            "fixture": {
+              "block": "minecraft:target"
+            }
+          },
+          {
+            "symbol": "h",
+            "fixture": {
+              "block": "minecraft:red_wall_banner[facing=west]"
+            }
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "          #"
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "+ =%=%=&",
+              "",
+              "",
+              "",
+              "         @",
+              "%  ***   ~",
+              "$  %%%   @",
+              "?  ***",
+              "",
+              "",
+              "! !!!!:!"
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "   ; ,",
+              "",
+              "",
+              "",
+              "         @",
+              "a        b",
+              "   ; c   @",
+              "",
+              "",
+              "",
+              "d eee!:!"
+            ]
+          },
+          {
+            "rows": [
+              "  f f f",
+              "",
+              "",
+              "",
+              "",
+              "         @",
+              "         @",
+              "         @",
+              "",
+              "",
+              "",
+              "g",
+              "  f f f"
+            ]
+          },
+          {
+            "rows": [
+              "  f f f",
+              "",
+              "",
+              "        h",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "        h",
+              "",
+              "",
+              "  f f f"
+            ]
+          }
+        ]
+      },
+      "offset": {
+        "x": -7
+      }
+    },
+    {
+      "role": "base",
+      "mode": "CARVE",
+      "box": {
+        "width": 9,
+        "depth": 11,
+        "height": {
+          "param": "rampart",
+          "plus": -2
+        }
+      },
+      "offset": {
+        "x": 8,
+        "y": 1
+      }
+    },
+    {
+      "role": "stone",
+      "blocks": [
+        {
+          "up": -1,
+          "fixture": {
+            "block": "minecraft:ladder[facing=west]"
+          }
+        },
+        {
+          "up": -2,
+          "fixture": {
+            "block": "minecraft:ladder[facing=west]"
+          }
+        },
+        {
+          "up": -3,
+          "fixture": {
+            "block": "minecraft:ladder[facing=west]"
+          }
+        },
+        {
+          "up": -4,
+          "fixture": {
+            "block": "minecraft:ladder[facing=west]"
+          }
+        },
+        {
+          "up": -5,
+          "fixture": {
+            "block": "minecraft:ladder[facing=west]"
+          }
+        },
+        {
+          "up": -6,
+          "fixture": {
+            "block": "minecraft:ladder[facing=west]"
+          }
+        },
+        {
+          "up": -7,
+          "fixture": {
+            "block": "minecraft:ladder[facing=west]"
+          }
+        }
+      ],
+      "offset": {
+        "x": 12,
+        "y": {
+          "param": "rampart",
+          "plus": 0
+        },
+        "z": -3
+      }
+    },
+    {
+      "role": "ladder-west",
+      "box": {
+        "width": 1,
+        "height": {
+          "param": "rampart",
+          "plus": -8
+        },
+        "depth": 1
+      },
+      "offset": {
+        "x": 12,
+        "y": 1,
+        "z": -3
+      },
+      "when": {
+        "param": "rampart",
+        "min": 9
+      }
+    },
+    {
+      "role": "floor",
+      "box": {
+        "width": 9,
+        "depth": 11,
+        "height": 1
+      },
+      "offset": {
+        "x": 8
+      }
+    },
+    {
+      "role": "frame",
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "lamp"
+          },
+          {
+            "symbol": "+",
+            "role": "frame",
+            "turn": 0
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "",
+              "",
+              "#   #",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "#   #"
+            ]
+          },
+          {
+            "rows": [
+              "+   +",
+              "+   +",
+              "+ + +",
+              "+   +",
+              "+   +",
+              "+ + +",
+              "+   +",
+              "+   +",
+              "+ + +",
+              "+   +",
+              "+   +"
+            ]
+          }
+        ]
+      },
+      "offset": {
+        "x": 8,
+        "y": {
+          "param": "rampart",
+          "plus": -3
+        }
+      }
+    },
+    {
+      "role": "base",
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "stone",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "+",
+            "fixture": {
+              "block": "minecraft:decorated_pot"
+            }
+          },
+          {
+            "symbol": "=",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]"
+            }
+          },
+          {
+            "symbol": "%",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]",
+              "loot": [
+                "buildings/shop"
+              ]
+            }
+          },
+          {
+            "symbol": "&",
+            "fixture": {
+              "block": "minecraft:chest",
+              "loot": [
+                "buildings/warehouse"
+              ]
+            }
+          },
+          {
+            "symbol": "@",
+            "fixture": {
+              "block": "minecraft:hay_block[axis=x]"
+            }
+          },
+          {
+            "symbol": "*",
+            "role": "cushion",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "~",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "$",
+            "role": "lacquer"
+          },
+          {
+            "symbol": "?",
+            "fixture": {
+              "block": "minecraft:mangrove_door[facing=east,half=lower,hinge=left]"
+            }
+          },
+          {
+            "symbol": "!",
+            "fixture": {
+              "block": "minecraft:lectern[facing=west]"
+            }
+          },
+          {
+            "symbol": ":",
+            "fixture": {
+              "block": "minecraft:iron_bars"
+            }
+          },
+          {
+            "symbol": ";",
+            "fixture": {
+              "block": "minecraft:cauldron"
+            }
+          },
+          {
+            "symbol": ",",
+            "fixture": {
+              "block": "minecraft:bookshelf"
+            }
+          },
+          {
+            "symbol": "a",
+            "fixture": {
+              "block": "minecraft:straw_bed[facing=east]"
+            }
+          },
+          {
+            "symbol": "b",
+            "role": "cloth"
+          },
+          {
+            "symbol": "c",
+            "fixture": {
+              "block": "minecraft:candle[candles=2,lit=true]"
+            }
+          },
+          {
+            "symbol": "d",
+            "fixture": {
+              "block": "minecraft:bell[attachment=floor,facing=west]"
+            }
+          },
+          {
+            "symbol": "e",
+            "fixture": {
+              "block": "minecraft:mangrove_door[facing=east,half=upper,hinge=left]"
+            }
+          },
+          {
+            "symbol": "f",
+            "fixture": {
+              "block": "minecraft:flower_pot"
+            }
+          },
+          {
+            "symbol": "g",
+            "fixture": {
+              "block": "minecraft:chiseled_bookshelf[facing=north,slot_0_occupied=true,slot_2_occupied=true,slot_3_occupied=true]"
+            }
+          },
+          {
+            "symbol": "h",
+            "role": "window",
+            "form": "PANE"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "#"
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "  + ==%==&@",
+              "  *",
+              "  *  ~",
+              "     ~",
+              " $   ~*",
+              " ?   ~",
+              " $   ~!",
+              "     ~:: ::",
+              "  +   :   ;",
+              "      :",
+              "   ,, :+  a"
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "    =  b  @",
+              "",
+              "     c",
+              "",
+              " $   d",
+              " e",
+              " $   f",
+              "      :: ::",
+              "      :",
+              "      :",
+              "   gg :"
+            ]
+          },
+          {
+            "rows": [
+              "    h h h",
+              "",
+              "",
+              "",
+              "",
+              " $",
+              " $",
+              " $",
+              "      :::::",
+              "      :",
+              "      :",
+              "      :",
+              "    h h h"
+            ]
+          },
+          {
+            "rows": [
+              "    h h h",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "    h h h"
+            ]
+          }
+        ]
+      },
+      "offset": {
+        "x": 7
+      }
+    },
+    {
+      "role": "frame",
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "lamp"
+          },
+          {
+            "symbol": ".",
+            "clear": true
+          },
+          {
+            "symbol": "+",
+            "role": "frame",
+            "turn": 0
+          },
+          {
+            "symbol": "=",
+            "role": "frame",
+            "turn": 90
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "",
+              " #...#...#...#...#",
+              " .................",
+              " .................",
+              " .................",
+              " #...#...#...#...#"
+            ]
+          },
+          {
+            "rows": [
+              ".+...+...+...+...+.",
+              ".+...+...+...+...+.",
+              ".+...+...+...+...+.",
+              "===================",
+              ".+...+...+...+...+.",
+              ".+...+...+...+...+.",
+              ".+...+...+...+...+."
+            ]
+          }
+        ]
+      },
+      "offset": {
+        "y": {
+          "param": "rampart",
+          "plus": 16
+        }
       }
     }
   ],

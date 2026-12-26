@@ -9,34 +9,28 @@
   ],
   "customDerivitives": [
     {
-      "downfallType": "rain",
-      "foliageColor": "#562135",
+      "id": "temperate_sakura_forest_light",
+      "temperature": 0.6,
       "humidity": 0.4,
-      "id": "sakura_forest_pink1"
+      "downfallType": "rain",
+      "skyColor": "#DAC2D7",
+      "fogColor": "#F0DFE8",
+      "waterColor": "#BFA7CA",
+      "waterFogColor": "#7A5D80",
+      "grassColor": "#9DBE7D",
+      "foliageColor": "#E4B0C3"
     },
     {
-      "downfallType": "rain",
-      "foliageColor": "#c3829e",
+      "id": "temperate_sakura_forest_deep",
+      "temperature": 0.6,
       "humidity": 0.4,
-      "id": "sakura_forest_pink2"
-    },
-    {
       "downfallType": "rain",
-      "foliageColor": "#e9b1cd",
-      "humidity": 0.4,
-      "id": "sakura_forest_pink3"
-    },
-    {
-      "downfallType": "rain",
-      "foliageColor": "#ffe7de",
-      "humidity": 0.4,
-      "id": "sakura_forest_pink4"
-    },
-    {
-      "downfallType": "rain",
-      "foliageColor": "#fcd1d7",
-      "humidity": 0.4,
-      "id": "sakura_forest_pink5"
+      "skyColor": "#D1B7D4",
+      "fogColor": "#ECD7E5",
+      "waterColor": "#AD92BE",
+      "waterFogColor": "#694A76",
+      "grassColor": "#87B375",
+      "foliageColor": "#CD8AA7"
     }
   ],
   "generators": [
@@ -52,9 +46,21 @@
   "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:grass_block"
+          "block": "minecraft:moss_block",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 7
         }
       ]
     },
@@ -68,123 +74,227 @@
     "snippet/biome-palette/soil/dirt-coarse-1-3",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/oak-hoak-shoak-c0-2-birch-jungle",
-    "snippet/object-placer/clutter/camp-min-height-c0-008",
-    {
-      "chance": 0.2,
-      "mode": "MIN_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "edit": [
-        "snippet/object-block-replacer/leaves/oak-birch-to-jungle-c0-05"
-      ],
-      "place": [
-        "trees/sakura/genericsak1",
-        "trees/sakura/genericsak2",
-        "trees/sakura/genericsak3",
-        "trees/sakura/genericsak4",
-        "trees/sakura/genericsak5"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    "snippet/object-placer/clutter/obelisk-c0-003",
-    "snippet/object-placer/clutter/literalgarbage-paint-c0-001"
-  ],
   "decorators": [
-    "snippet/decorator/grass/short-c0-6",
     {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:stone_button",
-          "data": {
-            "face": "floor",
-            "facing": "east"
-          }
+      "chance": 0.45,
+      "style": {
+        "style": "VASCULAR",
+        "zoom": 0.3,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 16
         }
-      ]
-    },
-    {
-      "chance": 0.05,
+      },
       "palette": [
         {
-          "block": "minecraft:stone_button",
+          "block": "minecraft:pink_petals",
           "data": {
-            "face": "floor",
+            "flower_amount": 1,
             "facing": "north"
           }
-        }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
+        },
         {
-          "block": "minecraft:stone_button",
+          "block": "minecraft:pink_petals",
           "data": {
-            "face": "floor",
+            "flower_amount": 1,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 1,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 1,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 3,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 3,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 3,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 3,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
             "facing": "west"
           }
         }
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.3,
+      "palette": [
+        {
+          "block": "minecraft:short_grass",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.1,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:azalea"
+        },
+        {
+          "block": "minecraft:flowering_azalea",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 12
+        }
+      ]
+    },
+    {
+      "chance": 0.092,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35,
+        "exponent": 2
+      },
       "palette": [
         {
           "block": "minecraft:stone_button",
           "data": {
             "face": "floor",
+            "powered": false,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
             "facing": "south"
           }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.106,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
       "palette": [
         {
-          "block": "minecraft:oak_leaves"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
+          "block": "minecraft:moss_carpet"
+        },
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:air"
         }
       ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:allium"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:cobblestone_slab"
-        }
-      ]
-    },
-    "snippet/decorator/shrubs/bush"
+    }
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
   "structures": [
@@ -208,13 +318,70 @@
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
         "generated/camp/plains-camp",
-        "generated/temple/pagoda-shrine",
-        "generated/cottage/gingerbread-house"
+        "generated/temple/pagoda-shrine"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/weeping-cherry"
+        ],
+        "chance": 0.75,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/young-weeping-cherry"
+        ],
+        "chance": 0.3,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/split-boulder"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/cloud-azalea"
+        ],
+        "chance": 0.1
+      },
+      {
+        "place": [
+          "procedural/remains/blossom-rest"
+        ],
+        "chance": 0.006,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

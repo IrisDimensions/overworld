@@ -3,6 +3,29 @@
   "color": "#213780",
   "derivative": "minecraft:lukewarm_ocean",
   "vanillaDerivative": "minecraft:warm_ocean",
+  "customDerivitives": [
+    {
+      "id": "tropical_sea_coral_ocean",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#86CDE7",
+      "fogColor": "#BFE5E2",
+      "waterColor": "#47C7C8",
+      "waterFogColor": "#2E7F7F",
+      "grassColor": "#98BA4A",
+      "foliageColor": "#78A23E",
+      "spawns": [
+        {
+          "type": "minecraft:cod",
+          "minCount": 3,
+          "maxCount": 6,
+          "weight": 15,
+          "group": "WATER_AMBIENT"
+        }
+      ]
+    }
+  ],
   "generators": [
     {
       "min": -71,
@@ -52,33 +75,61 @@
     },
     "snippet/biome-palette/soil/dirt2-coarse-1-3"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/stonedirtsetter-c0-0025-coral-fire-bubble",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-fire-horn",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-fire-tube",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-fire-brain",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-fire",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-005-coral-bubble",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-0025-coral-bubble-horn",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-0025-coral-bubble-tube",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-0025-coral-bubble-brain",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-0025-coral-bubble",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-0025-coral-horn-bubble",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-horn",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-horn-tube",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-horn-brain",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-horn",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-tube-bubble",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-tube-horn",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-tube",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-tube-brain",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-tube",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-brain-bubble",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-brain-horn",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-brain-tube",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-brain",
-    "snippet/object-placer/clutter/stonedirtsetter-c0-025-coral-brain"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/reef/coral-ridge"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/reef/coral-head"
+        ],
+        "chance": 0.15,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/reef/table-coral"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
   "decorators": [
     {
       "chance": 0.005,

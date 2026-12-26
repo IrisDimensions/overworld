@@ -1,0 +1,111 @@
+{
+  "variants": 12,
+  "seed": 8141,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:jungle_wood"
+    },
+    {
+      "role": "fruit",
+      "block": "minecraft:melon",
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.15
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:jungle_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [9, 13]
+        },
+        "radius": 0.95,
+        "taper": [
+          [0, 1.3],
+          [0.2, 1],
+          [1, 0.7]
+        ],
+        "sway": 0.5,
+        "lean": [0, 6]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [4, 5],
+            "along": {
+              "from": 0.25,
+              "to": 0.66
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [0, 360],
+            "pitch": 5,
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": 2.2
+              },
+              "children": [
+                {
+                  "role": "fruit",
+                  "stem": {
+                    "length": 2,
+                    "pitch": -90
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "wood",
+          "colony": {
+            "crown": "ROUND",
+            "radius": {
+              "param": "size",
+              "times": [4, 5.2]
+            },
+            "height": {
+              "param": "size",
+              "times": [7, 9]
+            },
+            "trunk": 0,
+            "trunkRadius": 0.8,
+            "points": [60, 80],
+            "hollow": 0.2,
+            "gnarl": 0.2,
+            "part": {
+              "role": "leaves",
+              "mode": "FILL",
+              "blob": {
+                "radius": [1.9, 2.4],
+                "height": [1.3, 1.7],
+                "depth": 1,
+                "roughness": 0.22
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 4,
+  "joined": true
+}

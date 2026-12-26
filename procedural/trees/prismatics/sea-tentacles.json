@@ -1,0 +1,154 @@
+{
+  "variants": 10,
+  "seed": 42101,
+  "rootRole": "arm",
+  "params": [
+    {
+      "name": "size",
+      "value": [0.9, 1.45]
+    }
+  ],
+  "materials": [
+    {
+      "role": "arm",
+      "block": "minecraft:cyan_wool",
+      "rules": [
+        {
+          "block": "minecraft:cyan_stained_glass",
+          "along": {
+            "from": 0.7,
+            "to": 1
+          }
+        },
+        {
+          "palette": {
+            "palette": [
+              {
+                "block": "minecraft:prismarine_bricks"
+              },
+              {
+                "block": "minecraft:cyan_glazed_terracotta"
+              }
+            ]
+          },
+          "face": "SIDE",
+          "chance": 0.2
+        },
+        {
+          "block": "minecraft:dark_prismarine",
+          "along": {
+            "from": 0,
+            "to": 0.35
+          },
+          "chance": 0.5,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "foam",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:cyan_wool"
+          },
+          {
+            "block": "minecraft:prismarine"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [2, 3],
+        "radius": {
+          "param": "size",
+          "times": 2.2
+        },
+        "part": {
+          "role": "arm",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [22, 31]
+            },
+            "radius": {
+              "param": "size",
+              "times": 1.2,
+              "plus": 0.2
+            },
+            "bend": [250, 390],
+            "bendCurve": [
+              [0, 0],
+              [0.35, 0.04],
+              [0.62, 0.3],
+              [0.82, 0.62],
+              [1, 1]
+            ],
+            "lean": [4, 14],
+            "taper": [
+              [0, 1.25],
+              [0.5, 0.85],
+              [1, 0.3]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [2, 4],
+        "radius": {
+          "param": "size",
+          "times": 3.8
+        },
+        "part": {
+          "role": "arm",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [12, 18]
+            },
+            "radius": {
+              "param": "size",
+              "times": 0.8,
+              "plus": 0.2
+            },
+            "bend": [250, 390],
+            "bendCurve": [
+              [0, 0],
+              [0.35, 0.04],
+              [0.62, 0.3],
+              [0.82, 0.62],
+              [1, 1]
+            ],
+            "lean": [4, 14],
+            "taper": [
+              [0, 1.25],
+              [0.5, 0.85],
+              [1, 0.3]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "role": "foam",
+      "mode": "FILL",
+      "blob": {
+        "radius": {
+          "param": "size",
+          "times": 3.2
+        },
+        "height": 0.5,
+        "depth": 0.6,
+        "roughness": 0.6
+      }
+    }
+  ],
+  "joined": true
+}

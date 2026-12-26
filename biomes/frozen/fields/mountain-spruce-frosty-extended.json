@@ -6,19 +6,40 @@
   "vanillaDerivative": "minecraft:snowy_plains",
   "customDerivitives": [
     {
-      "foliageColor": "#194569",
-      "id": "winter_mountain_forest1",
-      "grassColor": "#FFFAFA"
+      "id": "frozen_fields_mountain_spruce_frosty_extended_deep",
+      "temperature": 0.0,
+      "humidity": 0.5,
+      "downfallType": "snow",
+      "skyColor": "#A9C7DF",
+      "fogColor": "#D1E1ED",
+      "waterColor": "#5395AD",
+      "waterFogColor": "#214C5C",
+      "grassColor": "#C6E1E3",
+      "foliageColor": "#275C72"
     },
     {
-      "foliageColor": "#5F84A2",
-      "id": "winter_mountain_forest2",
-      "grassColor": "#FFFAFA"
+      "id": "frozen_fields_mountain_spruce_frosty_extended_middle",
+      "temperature": 0.0,
+      "humidity": 0.5,
+      "downfallType": "snow",
+      "skyColor": "#ACCAE1",
+      "fogColor": "#D4E5EF",
+      "waterColor": "#5798AE",
+      "waterFogColor": "#234E5C",
+      "grassColor": "#CAE4E5",
+      "foliageColor": "#608EA0"
     },
     {
-      "foliageColor": "#91AEC4",
-      "id": "winter_mountain_forest3",
-      "grassColor": "#FFFAFA"
+      "id": "frozen_fields_mountain_spruce_frosty_extended_pale",
+      "temperature": 0.0,
+      "humidity": 0.5,
+      "downfallType": "snow",
+      "skyColor": "#B1CDE2",
+      "fogColor": "#D8E8F1",
+      "waterColor": "#5C9BAF",
+      "waterFogColor": "#26505D",
+      "grassColor": "#CEE7E7",
+      "foliageColor": "#92B8C6"
     }
   ],
   "generators": [
@@ -34,101 +55,67 @@
     "snippet/biome-palette/soil/dirt-3-3-flat3",
     "snippet/biome-palette/soil/dirt-stone-3-3-flat3"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/camp-paint-c0-005-d1",
-    {
-      "mode": "PAINT",
-      "chance": 0.1,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ]
-    },
-    {
-      "mode": "PAINT",
-      "chance": 0.1,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ]
-    },
-    {
-      "mode": "PAINT",
-      "chance": 0.1,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ]
-    },
-    "snippet/object-placer/trees/spruce-vgeneric-c1-d2-oak-leaves"
-  ],
   "decorators": [
-    "snippet/decorator/flowers/cool-mix-c0-003",
-    "snippet/decorator/shrubs/sweet-berry-c0-01",
     {
-      "chance": 0.25,
+      "chance": 0.34,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
       "palette": [
         {
-          "block": "minecraft:snow"
-        }
-      ]
-    },
-    {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:stone_button",
+          "block": "minecraft:snow",
           "data": {
-            "facing": "north",
-            "face": "floor"
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 3
           }
         }
       ]
     },
     {
-      "chance": 0.01,
+      "chance": 0.12,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:stone_button",
-          "data": {
-            "facing": "east",
-            "face": "floor"
-          }
+          "block": "minecraft:short_dry_grass"
         }
       ]
     },
     {
-      "chance": 0.06,
-      "palette": [
+      "chance": 0.03,
+      "whitelist": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:grass_block"
         }
-      ]
-    },
-    {
-      "chance": 0.25,
+      ],
       "palette": [
         {
-          "block": "minecraft:short_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:fern"
-        }
-      ]
-    },
-    {
-      "chance": 0.1,
-      "palette": [
-        {
-          "block": "minecraft:large_fern"
+          "block": "minecraft:bush"
         }
       ]
     },
@@ -136,7 +123,33 @@
       "chance": 0.05,
       "palette": [
         {
-          "block": "minecraft:cobblestone_slab"
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:cornflower"
         }
       ]
     }
@@ -160,5 +173,52 @@
     "slopeFade": 0.6,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/frozen/rime-spruce"
+        ],
+        "chance": 0.8,
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/frozen/rime-shrub"
+        ],
+        "chance": 0.9,
+        "density": 2,
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/crag"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/boulder-nest"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/creeping-pine"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/remains/snowed-cairn"
+        ],
+        "chance": 0.004
+      }
+    ]
   }
 }

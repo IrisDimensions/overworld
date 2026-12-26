@@ -1,138 +1,33 @@
 {
-  "variants": 20,
-  "seed": 9003,
+  "variants": 15,
+  "seed": 4496,
   "joined": true,
-  "params": [
-    {
-      "name": "size",
-      "value": [0.95, 1.12]
-    }
-  ],
   "materials": [
     {
-      "role": "stone",
-      "block": "minecraft:stone",
-      "smooth": true,
-      "rules": [
-        {
-          "block": "minecraft:mossy_cobblestone",
-          "face": "UP",
-          "pattern": "PATCHES",
-          "scale": 4,
-          "chance": [
-            [0, 0],
-            [0.5, 0.3],
-            [0.8, 0.65],
-            [1, 0.65]
-          ]
-        },
-        {
-          "block": "minecraft:andesite",
-          "pattern": "PATCHES",
-          "scale": 5,
-          "chance": [
-            [0, 0.8],
-            [0.5, 0.45],
-            [1, 0.15]
-          ]
-        }
-      ]
+      "role": "rock",
+      "block": "minecraft:stone"
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:andesite"
+    },
+    {
+      "role": "rubble",
+      "block": "minecraft:cobblestone"
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:gravel"
+    },
+    {
+      "role": "trail",
+      "block": "minecraft:vine"
     }
   ],
   "themes": [
-    {
-      "name": "mossy",
-      "weight": 3,
-      "materials": [
-        {
-          "role": "stone",
-          "block": "minecraft:stone",
-          "smooth": true,
-          "rules": [
-            {
-              "block": "minecraft:mossy_cobblestone",
-              "face": "UP",
-              "pattern": "PATCHES",
-              "scale": 4,
-              "chance": [
-                [0, 0],
-                [0.5, 0.3],
-                [0.8, 0.65],
-                [1, 0.65]
-              ]
-            },
-            {
-              "block": "minecraft:andesite",
-              "pattern": "PATCHES",
-              "scale": 5,
-              "chance": [
-                [0, 0.8],
-                [0.5, 0.45],
-                [1, 0.15]
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "overgrown",
-      "weight": 2,
-      "materials": [
-        {
-          "role": "stone",
-          "block": "minecraft:stone",
-          "smooth": true,
-          "rules": [
-            {
-              "block": "minecraft:moss_block",
-              "face": "UP",
-              "pattern": "PATCHES",
-              "scale": 4,
-              "chance": [
-                [0, 0],
-                [0.5, 0.3],
-                [0.8, 0.65],
-                [1, 0.65]
-              ]
-            },
-            {
-              "block": "minecraft:cobblestone",
-              "pattern": "PATCHES",
-              "scale": 5,
-              "chance": [
-                [0, 0.8],
-                [0.5, 0.45],
-                [1, 0.15]
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "bare",
-      "weight": 2,
-      "materials": [
-        {
-          "role": "stone",
-          "block": "minecraft:andesite",
-          "smooth": true,
-          "rules": [
-            {
-              "block": "minecraft:stone",
-              "pattern": "PATCHES",
-              "scale": 5,
-              "chance": [
-                [0, 0.8],
-                [0.5, 0.45],
-                [1, 0.15]
-              ]
-            }
-          ]
-        }
-      ]
-    }
+    "snippet/procedural-theme/rocks/fieldstone",
+    "snippet/procedural-theme/rocks/lichen-stone",
+    "snippet/procedural-theme/rocks/granite"
   ],
   "parts": [
     {
@@ -142,28 +37,65 @@
           "part": {
             "children": [
               {
-                "role": "stone",
+                "role": "rock",
+                "offset": {
+                  "x": [
+                    -3.2,
+                    -2.6
+                  ]
+                },
                 "field": {
-                  "radius": {
-                    "param": "size",
-                    "times": [3.2, 3.8]
-                  },
-                  "height": {
-                    "param": "size",
-                    "times": [5.6, 6.6]
-                  },
-                  "profile": [
-                    [0, 0.8],
-                    [0.3, 0.98],
-                    [0.5, 1],
-                    [0.7, 0.9],
-                    [0.87, 0.66],
-                    [1, 0.3]
+                  "radius": [
+                    3,
+                    3.8
                   ],
-                  "erosion": [0.05, 0.12],
-                  "scale": [5, 7],
-                  "stretch": [1.15, 1.45],
-                  "lean": [0, 0.8]
+                  "height": [
+                    8.5,
+                    11
+                  ],
+                  "facets": [
+                    8,
+                    11
+                  ],
+                  "erosion": 0.08,
+                  "stretch": [
+                    1.1,
+                    1.4
+                  ],
+                  "facing": 0
+                }
+              },
+              {
+                "role": "rock",
+                "offset": {
+                  "x": [
+                    2.6,
+                    3.2
+                  ],
+                  "z": [
+                    -1,
+                    1
+                  ]
+                },
+                "field": {
+                  "radius": [
+                    2.6,
+                    3.4
+                  ],
+                  "height": [
+                    7,
+                    9.5
+                  ],
+                  "facets": [
+                    8,
+                    11
+                  ],
+                  "erosion": 0.08,
+                  "stretch": [
+                    1.1,
+                    1.4
+                  ],
+                  "facing": 0
                 }
               }
             ]
@@ -172,58 +104,30 @@
         {
           "weight": 3,
           "part": {
-            "children": [
-              {
-                "role": "stone",
-                "field": {
-                  "radius": {
-                    "param": "size",
-                    "times": [3.4, 3.9]
-                  },
-                  "height": {
-                    "param": "size",
-                    "times": [6, 6.8]
-                  },
-                  "profile": [
-                    [0, 0.8],
-                    [0.3, 0.98],
-                    [0.5, 1],
-                    [0.7, 0.9],
-                    [0.87, 0.66],
-                    [1, 0.3]
-                  ],
-                  "erosion": [0.05, 0.12],
-                  "scale": [5, 7],
-                  "stretch": [1.25, 1.45],
-                  "facing": 0
-                }
-              },
-              {
-                "offset": {
-                  "z": [-0.8, 0.8]
-                },
-                "cluster": {
-                  "layout": "LINE",
-                  "count": 20,
-                  "radius": 6.5,
-                  "facing": [80, 100],
-                  "part": {
-                    "mode": "CARVE",
-                    "stem": {
-                      "length": 9,
-                      "radius": 0.5,
-                      "taper": [
-                        [0, 1],
-                        [0.4, 1.2],
-                        [1, 2.4]
-                      ],
-                      "lean": [5, 12],
-                      "facing": 90
-                    }
-                  }
-                }
-              }
-            ]
+            "role": "rock",
+            "field": {
+              "radius": [
+                3.6,
+                4.8
+              ],
+              "height": [
+                8.5,
+                11.5
+              ],
+              "facets": [
+                8,
+                12
+              ],
+              "stretch": [
+                1.1,
+                1.45
+              ],
+              "lean": [
+                -1.5,
+                1.5
+              ],
+              "erosion": 0.06
+            }
           }
         },
         {
@@ -231,155 +135,79 @@
           "part": {
             "children": [
               {
-                "role": "stone",
+                "role": "rock",
                 "field": {
-                  "radius": {
-                    "param": "size",
-                    "times": [2.8, 3.1]
-                  },
-                  "height": {
-                    "param": "size",
-                    "times": [6.2, 7]
-                  },
-                  "profile": [
-                    [0, 0.8],
-                    [0.3, 0.98],
-                    [0.5, 1],
-                    [0.7, 0.9],
-                    [0.87, 0.66],
-                    [1, 0.3]
+                  "radius": [
+                    3.2,
+                    4.2
                   ],
-                  "erosion": [0.05, 0.12],
-                  "scale": [5, 7],
-                  "stretch": [1.1, 1.25]
+                  "height": [
+                    8,
+                    10
+                  ],
+                  "erosion": 0.1,
+                  "facets": [
+                    9,
+                    13
+                  ],
+                  "stretch": [
+                    1,
+                    1.25
+                  ]
                 }
               },
               {
-                "role": "stone",
+                "role": "rubble",
                 "offset": {
-                  "x": {
-                    "param": "size",
-                    "times": [3.3, 3.6]
-                  },
-                  "z": [-1, 1]
+                  "x": [
+                    3.2,
+                    4.2
+                  ],
+                  "z": [
+                    1,
+                    3
+                  ]
                 },
                 "field": {
-                  "radius": {
-                    "param": "size",
-                    "times": [1.7, 2]
-                  },
-                  "height": {
-                    "param": "size",
-                    "times": [5.4, 6]
-                  },
-                  "profile": [
-                    [0, 0.8],
-                    [0.35, 1],
-                    [0.7, 0.95],
-                    [0.88, 0.7],
-                    [1, 0.35]
+                  "radius": [
+                    2.2,
+                    3
                   ],
-                  "erosion": [0.05, 0.12],
-                  "scale": [5, 7],
-                  "lean": [1.8, 2.6],
-                  "facing": 270
-                }
-              }
-            ]
-          }
-        },
-        {
-          "weight": 2,
-          "part": {
-            "children": [
-              {
-                "role": "stone",
-                "field": {
-                  "radius": {
-                    "param": "size",
-                    "times": [2.9, 3.3]
-                  },
-                  "height": {
-                    "param": "size",
-                    "times": [5.4, 6.2]
-                  },
-                  "profile": [
-                    [0, 0.8],
-                    [0.3, 0.98],
-                    [0.5, 1],
-                    [0.7, 0.9],
-                    [0.87, 0.66],
-                    [1, 0.3]
+                  "height": [
+                    5.5,
+                    7
                   ],
-                  "erosion": [0.05, 0.12],
-                  "scale": [5, 7],
-                  "stretch": [1.1, 1.3]
-                }
-              },
-              {
-                "role": "stone",
-                "offset": {
-                  "x": {
-                    "param": "size",
-                    "times": [3.8, 4.3]
-                  },
-                  "z": [-1.5, 1.5]
-                },
-                "field": {
-                  "radius": {
-                    "param": "size",
-                    "times": [1.5, 1.9]
-                  },
-                  "height": {
-                    "param": "size",
-                    "times": [4, 4.6]
-                  },
-                  "profile": [
-                    [0, 0.8],
-                    [0.3, 0.98],
-                    [0.5, 1],
-                    [0.7, 0.9],
-                    [0.87, 0.66],
-                    [1, 0.3]
-                  ],
-                  "erosion": [0.05, 0.12],
-                  "scale": [5, 7]
-                }
-              },
-              {
-                "role": "stone",
-                "offset": {
-                  "x": [-2.5, -1],
-                  "z": {
-                    "param": "size",
-                    "times": [3.6, 4]
-                  }
-                },
-                "field": {
-                  "radius": {
-                    "param": "size",
-                    "times": [1.1, 1.4]
-                  },
-                  "height": {
-                    "param": "size",
-                    "times": [3.7, 4]
-                  },
-                  "profile": [
-                    [0, 0.8],
-                    [0.3, 0.98],
-                    [0.5, 1],
-                    [0.7, 0.9],
-                    [0.87, 0.66],
-                    [1, 0.3]
-                  ],
-                  "erosion": [0.05, 0.12],
-                  "scale": [5, 7]
+                  "erosion": 0.1,
+                  "facets": [
+                    8,
+                    11
+                  ]
                 }
               }
             ]
           }
         }
       ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:moss_carpet",
+      "at": "ABOVE",
+      "chance": 0.1,
+      "on": [
+        "rock"
+      ],
+      "takes": "sprig",
+      "pattern": "PATCHES",
+      "scale": 3
+    },
+    {
+      "block": "minecraft:short_grass",
+      "at": "GROUND",
+      "chance": 0.2,
+      "takes": "tuft",
+      "radius": 2
     }
   ]
 }

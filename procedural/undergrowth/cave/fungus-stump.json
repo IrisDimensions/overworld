@@ -1,0 +1,137 @@
+{
+  "variants": 12,
+  "seed": 5061,
+  "joined": true,
+  "params": [
+    {
+      "name": "girth",
+      "value": [
+        1.5,
+        2.4
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "log",
+      "block": "minecraft:dark_oak_wood"
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:brown_mushroom_block"
+    },
+    {
+      "role": "stalk",
+      "block": "minecraft:mushroom_stem"
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:brown_mushroom_block",
+      "rules": [
+        {
+          "block": "minecraft:mushroom_stem",
+          "face": "UP",
+          "chance": 0.12
+        }
+      ]
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/jagged-stump",
+    {
+      "offset": {
+        "y": 0.5
+      },
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          1,
+          3
+        ],
+        "radius": [
+          0.8,
+          1.6
+        ],
+        "part": {
+          "role": "stalk",
+          "stem": {
+            "length": [
+              2,
+              4.6
+            ],
+            "lean": [
+              0,
+              20
+            ]
+          },
+          "children": [
+            {
+              "role": "cap",
+              "blob": {
+                "radius": [
+                  1.3,
+                  2.3
+                ],
+                "height": 1,
+                "depth": 0
+              },
+              "mode": "FILL"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:shelf_mushroom[age=1]",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:shelf_mushroom[age=0]",
+            "weight": 1
+          }
+        ]
+      },
+      "on": [
+        "log"
+      ],
+      "at": "SIDE",
+      "chance": 0.12
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:brown_mushroom",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:red_mushroom",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.14
+    },
+    {
+      "block": "minecraft:hanging_roots",
+      "on": [
+        "cap"
+      ],
+      "at": "BELOW",
+      "chance": 0.1
+    }
+  ]
+}

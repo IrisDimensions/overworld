@@ -1,0 +1,72 @@
+{
+  "variants": 8,
+  "seed": 2185,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "leaves",
+      "block": "minecraft:azalea_leaves"
+    },
+    {
+      "role": "spike",
+      "block": "minecraft:moss_block",
+      "rules": [
+        {
+          "block": "minecraft:azalea_leaves",
+          "chance": 0.4
+        },
+        {
+          "block": "minecraft:flowering_azalea_leaves",
+          "chance": 0.35,
+          "height": {
+            "from": 0.35,
+            "to": 1
+          }
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "leaves",
+      "offset": {
+        "y": 0.5
+      },
+      "blob": {
+        "radius": {
+          "param": "size",
+          "times": [1.9, 2.6]
+        },
+        "height": 1,
+        "depth": 0.2,
+        "roughness": 0.3
+      }
+    },
+    {
+      "role": "spike",
+      "offset": {
+        "y": 1
+      },
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [5, 9]
+        },
+        "radius": 1.05,
+        "taper": [
+          [0, 1],
+          [0.8, 1],
+          [1, 0.4]
+        ],
+        "lean": [0, 3]
+      }
+    }
+  ],
+  "joined": true,
+  "leafDecay": false
+}

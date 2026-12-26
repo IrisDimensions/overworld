@@ -1,0 +1,200 @@
+{
+  "variants": 8,
+  "seed": 7148,
+  "themes": [
+    "snippet/procedural-theme/sites/grey"
+  ],
+  "materials": [
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:cracked_stone_bricks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:stone_brick_stairs",
+        "slab": "minecraft:stone_brick_slab",
+        "wall": "minecraft:stone_brick_wall"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_andesite",
+      "forms": {
+        "stairs": "minecraft:polished_andesite_stairs",
+        "slab": "minecraft:polished_andesite_slab",
+        "wall": "minecraft:andesite_wall"
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_brick_wall"
+          },
+          {
+            "block": "minecraft:cobblestone_wall"
+          }
+        ]
+      }
+    },
+    {
+      "role": "light",
+      "block": "minecraft:lantern"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "role": "trim",
+                "blocks": [
+                  {}
+                ]
+              },
+              {
+                "role": "wall",
+                "blocks": [
+                  {
+                    "up": 1,
+                    "role": "wall"
+                  },
+                  {
+                    "up": 2,
+                    "role": "wall"
+                  }
+                ]
+              },
+              {
+                "role": "light",
+                "blocks": [
+                  {
+                    "up": 3,
+                    "role": "light"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "role": "trim",
+                "blocks": [
+                  {}
+                ]
+              },
+              {
+                "blocks": [
+                  {
+                    "up": 1,
+                    "role": "wall"
+                  },
+                  {
+                    "up": 2,
+                    "role": "wall"
+                  },
+                  {
+                    "up": 3,
+                    "role": "wall"
+                  },
+                  {
+                    "up": 4,
+                    "role": "trim"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "trim",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:iron_chain[axis=y]"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "up": 2,
+                    "fixture": {
+                      "block": "minecraft:lantern[hanging=true]"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:candle[candles=2,lit=false]"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "blocks": [
+              {
+                "role": "stone"
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:candle[candles=4,lit=true]"
+                }
+              },
+              {
+                "right": 1,
+                "fixture": {
+                  "block": "minecraft:candle[candles=3,lit=true]"
+                }
+              },
+              {
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:candle[candles=2,lit=false]"
+                }
+              },
+              {
+                "right": -1,
+                "fixture": {
+                  "block": "minecraft:potted_dead_bush"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

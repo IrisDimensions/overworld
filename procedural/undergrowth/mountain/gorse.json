@@ -1,0 +1,134 @@
+{
+  "variants": 10,
+  "seed": 4211,
+  "joined": true,
+  "materials": [
+    {
+      "role": "spray",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:azalea_leaves",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:spruce_leaves",
+            "weight": 2
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:yellow_poplar_leaves",
+          "face": "ANY",
+          "height": {
+            "from": 0.3,
+            "to": 1
+          },
+          "chance": 0.5,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "wood",
+      "block": "minecraft:mangrove_roots"
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          2,
+          5
+        ],
+        "radius": [
+          1.8,
+          3.6
+        ],
+        "part": {
+          "children": [
+            {
+              "role": "spray",
+              "blob": {
+                "radius": [
+                  1,
+                  1.5
+                ],
+                "height": 1.1,
+                "depth": 0.6,
+                "jitter": 0.4
+              }
+            },
+            {
+              "offset": {
+                "y": 0.6
+              },
+              "cluster": {
+                "layout": "RANDOM",
+                "count": [
+                  4,
+                  6
+                ],
+                "radius": [
+                  0.8,
+                  1.6
+                ],
+                "part": {
+                  "role": "spray",
+                  "stem": {
+                    "length": [
+                      1.6,
+                      3.4
+                    ],
+                    "lean": [
+                      0,
+                      42
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "role": "wood",
+              "stem": {
+                "length": 1
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:short_grass",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:dandelion",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:fern",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.2
+    }
+  ]
+}

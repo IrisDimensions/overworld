@@ -7,10 +7,15 @@
   "customDerivitives": [
     {
       "id": "tropical_mountain_extreme",
-      "foliageColor": "#478F04",
-      "grassColor": "#41A726",
-      "waterColor": "#3AB2A2",
-      "waterFogColor": "#3FE727"
+      "temperature": 0.95,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#90B4E0",
+      "fogColor": "#B2D3DD",
+      "waterColor": "#6AAFB4",
+      "waterFogColor": "#436F72",
+      "grassColor": "#68A457",
+      "foliageColor": "#638839"
     }
   ],
   "generators": [
@@ -49,69 +54,62 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ],
-      "chance": 0.87,
-      "density": 5
-    },
-    {
-      "place": [
-        "trees/jungle/lgeneric1",
-        "trees/jungle/lgeneric2",
-        "trees/jungle/lgeneric3",
-        "trees/jungle/lgeneric4",
-        "trees/jungle/lgeneric5",
-        "trees/jungle/lgeneric6",
-        "trees/jungle/lgeneric7",
-        "trees/jungle/lgeneric8",
-        "trees/jungle/lgeneric9"
-      ],
-      "chance": 0.85,
-      "density": 2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      },
-      "translate": {
-        "y": -2
-      }
-    },
-    "snippet/object-placer/clutter/pumpkins-melons-paint-c0-004"
-  ],
   "decorators": [
     {
-      "chance": 0.7,
+      "chance": 0.6,
       "palette": [
         {
-          "weight": 2,
           "block": "minecraft:short_grass"
-        },
-        {
-          "weight": 1,
-          "block": "minecraft:tall_grass"
         }
       ]
     },
-    "snippet/decorator/flowers/meadow-mix-c0-2-trioctave-z0-3",
-    "snippet/decorator/grass/jungle-undergrowth-c0-45",
     {
-      "chance": 0.5,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:azalea",
+          "weight": 2
         },
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:flowering_azalea"
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.12,
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.04,
+      "palette": [
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
         }
       ]
     }
@@ -147,5 +145,114 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/giant-groundsel"
+        ],
+        "chance": 0.7,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tropical/giant-lobelia"
+        ],
+        "chance": 0.6,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.8,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/needles"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/bare-rock"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/pumpkin-patch"
+        ],
+        "chance": 0.002,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/melon-patch"
+        ],
+        "chance": 0.002,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

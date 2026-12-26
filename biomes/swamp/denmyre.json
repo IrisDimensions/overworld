@@ -4,6 +4,40 @@
   "rarity": 1,
   "derivative": "minecraft:swamp",
   "vanillaDerivative": "minecraft:dark_forest",
+  "customDerivitives": [
+    {
+      "id": "swamp_denmyre",
+      "temperature": 0.8,
+      "humidity": 0.9,
+      "downfallType": "rain",
+      "skyColor": "#859F97",
+      "fogColor": "#A0B09C",
+      "waterColor": "#525232",
+      "waterFogColor": "#272710",
+      "grassColor": "#60743F",
+      "foliageColor": "#4B6432",
+      "spawns": [
+        {
+          "type": "minecraft:frog",
+          "minCount": 2,
+          "maxCount": 5,
+          "weight": 10,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:bogged",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 30,
+          "group": "MONSTER"
+        }
+      ],
+      "tags": [
+        "minecraft:allows_surface_slime_spawns",
+        "minecraft:water_on_map_outlines"
+      ]
+    }
+  ],
   "generators": [
     {
       "min": 6,
@@ -41,164 +75,76 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/bincluster-paint-c0-0025",
-    {
-      "chance": 0.7,
-      "density": 2,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:acacia_planks"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:stripped_dark_oak_wood"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:acacia_leaves"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:dark_oak_leaves"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:acacia_fence"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:dark_oak_fence"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:acacia_wood"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:dark_oak_wood"
-              }
-            ]
-          }
-        }
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "trees/acacia/denmyre1",
-        "trees/acacia/denmyre2",
-        "trees/acacia/denmyre3",
-        "trees/acacia/denmyre4",
-        "trees/acacia/denmyre5",
-        "trees/acacia/denmyre6",
-        "trees/acacia/denmyre7"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    "snippet/object-placer/clutter/obelisk-c0-001",
-    {
-      "chance": 0.3,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:spruce_leaves"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:dark_oak_leaves"
-              }
-            ]
-          }
-        },
-        "snippet/object-block-replacer/leaves/birch-to-dark-oak",
-        "snippet/object-block-replacer/leaves/dark-oak-fence-to-dark-oak"
-      ],
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/oakdenclutt1",
-        "clutter/oakdenclutt2",
-        "clutter/oakdenclutt3",
-        "clutter/oakdenclutt4",
-        "clutter/oakdenclutt5",
-        "clutter/oakdenclutt6",
-        "clutter/oakdenclutt7",
-        "clutter/oakdenclutt8",
-        "clutter/oakdenclutt9",
-        "clutter/oakdenclutt10"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:dead_bush"
-        },
-        {
-          "block": "minecraft:brown_mushroom"
-        }
-      ]
-    },
-    {
-      "chance": 0.4,
+      "chance": 0.35,
       "palette": [
         {
           "block": "minecraft:short_grass"
         }
       ]
     },
-    "snippet/decorator/twigs/dark-oak-c0-003",
+    {
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.1,
+      "palette": [
+        {
+          "block": "minecraft:leaf_litter[segment_amount=1,facing=north]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=2,facing=east]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=3,facing=south]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=4,facing=west]"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom"
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
+      "palette": [
+        {
+          "block": "minecraft:sweet_berry_bush[age=2]"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:dark_oak_button[face=floor]"
+        }
+      ]
+    },
     {
       "chance": 0.017,
       "palette": [
@@ -210,5 +156,101 @@
   ],
   "terrain3D": {
     "enabled": false
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/den-oak"
+        ],
+        "chance": 0.6,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/root-gripped-boulder"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/thorn-tangle"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/bog-stones"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/menhir"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/supply-cache"
+        ],
+        "chance": 0.002,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
   }
 }

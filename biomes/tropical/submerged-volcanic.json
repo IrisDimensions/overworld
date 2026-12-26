@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:warm_ocean",
   "vanillaDerivative": "minecraft:warm_ocean",
+  "customDerivitives": [
+    {
+      "id": "tropical_submerged_volcanic",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#BCA193",
+      "fogColor": "#D4B8A1",
+      "waterColor": "#407373",
+      "waterFogColor": "#274748",
+      "grassColor": "#8D9157",
+      "foliageColor": "#737E46"
+    }
+  ],
   "generators": [
     {
       "min": -24,
@@ -88,5 +102,163 @@
         "block": "minecraft:air"
       }
     ]
-  }
+  },
+  "objects": [
+    {
+      "place": [
+        "procedural/shipwrecks/sunken-junk",
+        "procedural/shipwrecks/sunken-galleon",
+        "procedural/shipwrecks/sunken-cog"
+      ],
+      "chance": 0.0018,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/warm-hamlet"
+      ],
+      "chance": 0.0017,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/seabed/black-smoker"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/volcanic/basalt-columns"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.012,
+      "stackMin": 1,
+      "stackMax": 5,
+      "palette": [
+        {
+          "block": "minecraft:basalt"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:magma_block"
+        }
+      ],
+      "topThreshold": 0.75
+    },
+    {
+      "chance": 0.25,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:magma_block"
+        },
+        {
+          "block": "minecraft:dead_fire_coral_fan[waterlogged=true]",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 6
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:seagrass"
+        }
+      ]
+    }
+  ]
 }

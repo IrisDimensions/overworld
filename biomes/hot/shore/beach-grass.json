@@ -4,6 +4,57 @@
   "rarity": 1,
   "derivative": "minecraft:forest",
   "vanillaDerivative": "minecraft:desert",
+  "customDerivitives": [
+    {
+      "id": "hot_shore_beach_grass",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#93C7DA",
+      "fogColor": "#DCD9BF",
+      "waterColor": "#5EBDBA",
+      "waterFogColor": "#276261",
+      "grassColor": "#AFB55F",
+      "foliageColor": "#8C9F49",
+      "spawns": [
+        {
+          "type": "minecraft:sheep",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 12,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:pig",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 10,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:chicken",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 10,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:cow",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 8,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:wolf",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 5,
+          "group": "CREATURE"
+        }
+      ]
+    }
+  ],
   "generators": [
     {
       "min": 0,
@@ -44,39 +95,158 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "density": 3,
-      "mode": "MIN_HEIGHT",
-      "chance": 0.62,
-      "place": [
-        "trees/jungle/palm1",
-        "trees/jungle/palm2",
-        "trees/jungle/palm3",
-        "trees/jungle/palm4",
-        "trees/jungle/palm6",
-        "trees/jungle/palm7"
-      ]
-    }
-  ],
   "decorators": [
-    "snippet/decorator/twigs/jungle-c0-01",
-    "snippet/decorator/plants/sugar-cane-shore-c0-18",
     {
-      "chance": 0.01,
+      "chance": 0.18,
+      "partOf": "SHORE_LINE",
+      "stackMin": 1,
+      "stackMax": 4,
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:sugar_cane"
         }
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.4,
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:short_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:short_dry_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:tall_dry_grass",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:tall_grass"
+        },
+        {
+          "block": "minecraft:bush"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:dandelion",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "palette": [
+        {
+          "block": "minecraft:jungle_button[face=floor]"
         }
       ]
     }
-  ]
+  ],
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/warm-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-junk",
+        "generated/shipwreck/stranded-galleon",
+        "generated/shipwreck/stranded-cog"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/hot/doum-palm"
+        ],
+        "chance": 0.62,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/tide-pool"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/sea-arch"
+        ],
+        "chance": 0.004,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/beach-stones"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

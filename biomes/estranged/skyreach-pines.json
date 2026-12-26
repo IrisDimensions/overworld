@@ -6,9 +6,16 @@
   "vanillaDerivative": "minecraft:grove",
   "customDerivitives": [
     {
-      "id": "estranged_skyreach",
-      "foliageColor": "#39613F",
-      "grassColor": "#5C8C5A"
+      "id": "estranged_skyreach_pines",
+      "temperature": 0.3,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#94ABD8",
+      "fogColor": "#C2C0E0",
+      "waterColor": "#54809C",
+      "waterFogColor": "#1F3E50",
+      "grassColor": "#5C8C5A",
+      "foliageColor": "#39613F"
     }
   ],
   "generators": [
@@ -78,33 +85,129 @@
             "interval": 90
           }
         }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-fins"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/needles"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/creeping-pine"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   },
   "decorators": [
     {
       "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.8
+      },
       "palette": [
         {
-          "block": "minecraft:fern",
-          "weight": 2
+          "block": "minecraft:fern"
         },
         {
-          "block": "minecraft:short_grass",
-          "weight": 2
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:short_grass"
         }
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.09,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      },
       "palette": [
         {
-          "block": "minecraft:large_fern"
+          "block": "minecraft:large_fern",
+          "data": {
+            "half": "lower"
+          }
         }
       ]
     },
-    "snippet/decorator/plants/leaf-litter",
-    "snippet/decorator/shrubs/bush"
+    {
+      "chance": 0.03,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 3
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:lily_of_the_valley"
+        },
+        {
+          "block": "minecraft:brown_mushroom"
+        }
+      ]
+    },
+    {
+      "chance": 0.06,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet"
+        }
+      ]
+    }
   ],
   "terrain3D": {
     "enabled": true,

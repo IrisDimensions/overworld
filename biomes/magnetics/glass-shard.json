@@ -1,10 +1,147 @@
 {
-  "proceduralObjects": "snippet/procedural-objects/glass/dense-glass-spikes",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/formations/glass/large-glass-needle"
+        ],
+        "chance": 0.42,
+        "density": 5,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/glass/large-leaning-glass-lance"
+        ],
+        "chance": 0.34,
+        "density": 4,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/glass/large-glass-shard-fan"
+        ],
+        "chance": 0.28,
+        "density": 3,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/surface/amethyst-cluster"
+        ],
+        "chance": 0.45,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/amethyst-shards"
+        ],
+        "chance": 0.6,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/great-geode"
+        ],
+        "chance": 0.008,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
   "name": "Magnetics Glass Shard",
   "color": "#A8D4E8",
   "rarity": 1,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "magnetics_glass_shard",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#95C4E7",
+      "fogColor": "#BCDDF2",
+      "waterColor": "#64B3D9",
+      "waterFogColor": "#205972",
+      "grassColor": "#8FC1CB",
+      "foliageColor": "#79AEBD"
+    }
+  ],
   "generators": [
     {
       "min": 0,
@@ -84,47 +221,6 @@
         {
           "block": "minecraft:small_amethyst_bud"
         }
-      ]
-    }
-  ],
-  "objects": [
-    {
-      "place": [
-        "clutter/amethyst-cluster1",
-        "clutter/amethyst-cluster2",
-        "clutter/amethyst-cluster3",
-        "clutter/amethyst-cluster4",
-        "clutter/amethyst-cluster5"
-      ],
-      "chance": 0.55,
-      "mode": "CENTER_HEIGHT",
-      "density": 8,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:ice"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:glass"
-              }
-            ]
-          }
-        },
-        "snippet/object-block-replacer/glass/packed-ice-to-light-blue-stained-glass",
-        "snippet/object-block-replacer/glass/blue-ice-to-tinted-glass"
       ]
     }
   ],

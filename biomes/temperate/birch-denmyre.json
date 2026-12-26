@@ -4,6 +4,29 @@
   "rarity": 1,
   "derivative": "minecraft:forest",
   "vanillaDerivative": "minecraft:birch_forest",
+  "customDerivitives": [
+    {
+      "id": "temperate_birch_denmyre",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#8CB6C5",
+      "fogColor": "#BCD1D2",
+      "waterColor": "#528585",
+      "waterFogColor": "#214040",
+      "grassColor": "#7CAB69",
+      "foliageColor": "#719656",
+      "spawns": [
+        {
+          "type": "minecraft:wolf",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 5,
+          "group": "CREATURE"
+        }
+      ]
+    }
+  ],
   "generators": [
     {
       "min": 7,
@@ -14,12 +37,21 @@
   "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
       "style": {
-        "style": "FLAT"
+        "style": "SIMPLEX",
+        "zoom": 0.6
       },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:grass_block"
+          "block": "minecraft:moss_block",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 8
         }
       ]
     },
@@ -41,33 +73,124 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/bincluster-paint-c0-0025",
-    "snippet/object-placer/clutter/camp-paint-c0-00375",
-    "snippet/object-placer/trees/acacia-denmyre-c0-5-d2-birch",
-    "snippet/object-placer/clutter/oakdenclutt-c0-3-d2-birch-leaves"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/bowed-birch"
+        ],
+        "chance": 0.5,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/twin-bowed-birch"
+        ],
+        "chance": 0.7,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/river-stones"
+        ],
+        "chance": 0.07
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/split-boulder"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/birch-stool"
+        ],
+        "chance": 0.3
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.12
+      },
+      {
+        "place": [
+          "procedural/remains/woodland-lean-to"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/flowers/tulip-cornflower-c0-01",
+    {
+      "chance": 0.146,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6,
+        "exponent": 2
+      },
+      "palette": [
+        {
+          "block": "minecraft:lily_of_the_valley",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
     {
       "chance": 0.35,
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:fern",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:short_grass",
+          "weight": 5
         }
       ]
     },
-    "snippet/decorator/pebbles/stone-c0-003",
     {
-      "chance": 0.027,
+      "chance": 0.2,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:moss_carpet",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air"
         }
       ]
-    },
-    "snippet/decorator/flowers/wildflowers",
-    "snippet/decorator/shrubs/bush"
+    }
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
 }

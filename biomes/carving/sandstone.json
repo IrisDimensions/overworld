@@ -2,6 +2,20 @@
   "name": "Sandstone Oasis Caverns",
   "derivative": "minecraft:dripstone_caves",
   "vanillaDerivative": "minecraft:dripstone_caves",
+  "customDerivitives": [
+    {
+      "id": "carving_sandstone",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#AB9D7F",
+      "fogColor": "#7A694C",
+      "waterColor": "#629F98",
+      "waterFogColor": "#133D39",
+      "grassColor": "#B0AB67",
+      "foliageColor": "#919451"
+    }
+  ],
   "wall": {
     "style": {
       "style": "FRACTAL_WATER",
@@ -66,6 +80,124 @@
       }
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/cavern/sand-pillars"
+        ],
+        "chance": 0.5,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/sandstone-rubble"
+        ],
+        "chance": 0.45,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/sandstone-slab"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/cave/oasis-palm"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      }
+    ]
+  },
   "caveCeilingLayers": [
     {
       "maxHeight": 2,
@@ -77,12 +209,6 @@
         }
       ]
     }
-  ],
-  "objects": [
-    "snippet/object-placer/clutter/jungleclutt-junglestone-carve-c0-21-d4",
-    "snippet/object-placer/clutter/desertpost-rock-carve-c0-36-d4",
-    "snippet/object-placer/clutter/desertpost-rock-carve-c0-0972-d4",
-    "snippet/object-placer/structures/mlandstone-carve-c0-135-d4"
   ],
   "caves": [
     "noise/shared/sand/open-hollows",

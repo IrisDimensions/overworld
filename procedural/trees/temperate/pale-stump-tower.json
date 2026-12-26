@@ -1,0 +1,177 @@
+{
+  "variants": 8,
+  "seed": 81693,
+  "params": [
+    {
+      "name": "leaf",
+      "value": [
+        0.95,
+        1.12
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "heartwood",
+      "block": "minecraft:pale_oak_wood",
+      "rules": [
+        {
+          "block": "minecraft:pale_moss_block",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 3,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "crown",
+      "block": "minecraft:pale_oak_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "heartwood",
+      "stem": {
+        "length": [
+          5,
+          9
+        ],
+        "radius": 1.9,
+        "taper": [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.3,
+            1
+          ],
+          [
+            0.9,
+            0.95
+          ],
+          [
+            1,
+            0.6
+          ]
+        ],
+        "lean": [
+          0,
+          8
+        ],
+        "jitter": 0.35
+      },
+      "children": [
+        {
+          "at": 0,
+          "mode": "CARVE",
+          "offset": {
+            "y": 2
+          },
+          "stem": {
+            "length": 9,
+            "radius": 0.95,
+            "lean": 0
+          }
+        },
+        {
+          "branches": {
+            "count": [
+              2,
+              4
+            ],
+            "along": {
+              "from": 0.4,
+              "to": 0.95
+            },
+            "pitch": [
+              5,
+              50
+            ],
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "heartwood",
+              "stem": {
+                "length": [
+                  2.5,
+                  5
+                ],
+                "radius": 0.5,
+                "bend": [
+                  -50,
+                  10
+                ],
+                "sway": 0.5
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [
+              5,
+              7
+            ],
+            "along": {
+              "from": 0.02,
+              "to": 0.12
+            },
+            "pitch": [
+              -20,
+              -6
+            ],
+            "azimuth": "EVEN",
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "heartwood",
+              "stem": {
+                "length": [
+                  3,
+                  5.5
+                ],
+                "radius": 0.85,
+                "droop": [
+                  0.3,
+                  0.5
+                ],
+                "sway": 0.3,
+                "taper": [
+                  [
+                    0,
+                    1.1
+                  ],
+                  [
+                    1,
+                    0.75
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "heartwood",
+  "canopyRole": "crown",
+  "rootExtension": 4,
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:pale_moss_carpet",
+      "on": [
+        "heartwood"
+      ],
+      "at": "TOP",
+      "chance": 0.3
+    }
+  ]
+}

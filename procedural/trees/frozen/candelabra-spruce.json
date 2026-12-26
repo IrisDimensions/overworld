@@ -1,0 +1,275 @@
+{
+  "variants": 10,
+  "seed": 73202,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:spruce_wood"
+    },
+    {
+      "role": "needles",
+      "block": "minecraft:spruce_leaves",
+      "rules": [
+        {
+          "block": "minecraft:dark_oak_leaves",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 2.4
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": [
+          7,
+          11
+        ],
+        "radius": [
+          1.1,
+          1.4
+        ],
+        "taper": [
+          [
+            0,
+            1.4
+          ],
+          [
+            0.25,
+            1
+          ],
+          [
+            1,
+            0.95
+          ]
+        ],
+        "lean": [
+          0,
+          3
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": 6,
+            "along": {
+              "from": 0.02,
+              "to": 0.07
+            },
+            "azimuth": "EVEN",
+            "pitch": [
+              -22,
+              -8
+            ],
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  2.5,
+                  4
+                ],
+                "radius": 0.6,
+                "droop": 0.15,
+                "taper": [
+                  [
+                    0,
+                    1.2
+                  ],
+                  [
+                    1,
+                    0.7
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [
+              3,
+              6
+            ],
+            "along": {
+              "from": 0.35,
+              "to": 0.75
+            },
+            "azimuth": "GOLDEN",
+            "pitch": [
+              -15,
+              5
+            ],
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  2,
+                  4
+                ],
+                "radius": 0.5,
+                "droop": 0.2
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [
+              3,
+              5
+            ],
+            "along": {
+              "from": 0.72,
+              "to": 0.98
+            },
+            "azimuth": "EVEN",
+            "pitch": 8,
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  15,
+                  22
+                ],
+                "radius": [
+                  0.6,
+                  0.8
+                ],
+                "taper": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0.5
+                  ]
+                ],
+                "bend": [
+                  -84,
+                  -74
+                ],
+                "bendCurve": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0.18,
+                    0.85
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "children": [
+                {
+                  "branches": {
+                    "count": [
+                      22,
+                      28
+                    ],
+                    "along": {
+                      "from": 0.3,
+                      "to": 0.97
+                    },
+                    "azimuth": "GOLDEN",
+                    "pitch": [
+                      -12,
+                      4
+                    ],
+                    "azimuthOffset": [
+                      0,
+                      360
+                    ],
+                    "part": {
+                      "role": "wood",
+                      "stem": {
+                        "length": [
+                          [
+                            0,
+                            3.2
+                          ],
+                          [
+                            1,
+                            0.8
+                          ]
+                        ],
+                        "radius": 0.5,
+                        "droop": [
+                          0.05,
+                          0.25
+                        ]
+                      },
+                      "children": [
+                        {
+                          "role": "needles",
+                          "mode": "FILL",
+                          "blob": {
+                            "radius": [
+                              [
+                                0,
+                                1.8
+                              ],
+                              [
+                                1,
+                                1
+                              ]
+                            ],
+                            "height": 1,
+                            "depth": 0.5,
+                            "jitter": 0.18
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "role": "needles",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": 0.7,
+                    "height": 2.4,
+                    "depth": 1
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "rootExtension": 7,
+  "canopyRole": "needles",
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:snow",
+      "on": [
+        "needles"
+      ],
+      "at": "TOP",
+      "chance": 0.55,
+      "pattern": "PATCHES"
+    }
+  ]
+}

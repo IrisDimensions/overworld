@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:mushroom_fields",
   "vanillaDerivative": "minecraft:mushroom_fields",
+  "customDerivitives": [
+    {
+      "id": "magnetics_mycelium",
+      "temperature": 0.9,
+      "humidity": 1.0,
+      "downfallType": "rain",
+      "skyColor": "#B199CA",
+      "fogColor": "#CFB3D1",
+      "waterColor": "#7E65A9",
+      "waterFogColor": "#3D2C59",
+      "grassColor": "#A280B0",
+      "foliageColor": "#9A6EA0"
+    }
+  ],
   "generators": [
     {
       "min": -1,
@@ -88,72 +102,36 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "trees/mushroom/browngeneric1",
-        "trees/mushroom/browngeneric2",
-        "trees/mushroom/redgeneric3",
-        "trees/mushroom/redgeneric4",
-        "trees/mushroom/redgeneric5",
-        "trees/mushroom/redgeneric6",
-        "trees/mushroom/redgeneric7",
-        "trees/mushroom/redgeneric8",
-        "trees/mushroom/redgeneric9",
-        "trees/mushroom/redgeneric10",
-        "trees/mushroom/redgeneric11"
-      ],
-      "chance": 0.25,
-      "mode": "CENTER_STILT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    },
-    {
-      "place": [
-        "clutter/stoneboulder1",
-        "clutter/stoneboulder2",
-        "clutter/stoneboulder3",
-        "clutter/boulder1",
-        "clutter/boulder2",
-        "clutter/boulder3"
-      ],
-      "chance": 0.06,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.08,
+      "chance": 0.12,
+      "style": {
+        "style": "WOOD",
+        "zoom": 0.4
+      },
       "palette": [
         {
           "block": "minecraft:red_mushroom"
-        },
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
+      "palette": [
         {
           "block": "minecraft:brown_mushroom"
         }
       ]
     },
     {
-      "chance": 0.4,
+      "chance": 0.03,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:mycelium"
+          "block": "minecraft:moss_carpet"
         }
       ]
     }
@@ -257,143 +235,74 @@
       "topObjectOverrides": [
         {
           "place": [
-            "trees/mushroom/mushclut1",
-            "trees/mushroom/mushclut2",
-            "trees/mushroom/mushclut3",
-            "trees/mushroom/mushclut4",
-            "trees/mushroom/mushclut5",
-            "trees/mushroom/mushclut6",
-            "trees/mushroom/mushclut7",
-            "trees/mushroom/mushclut8",
-            "trees/mushroom/mushclut9",
-            "trees/mushroom/mushclut10"
+            "procedural/trees/magnetics/facing-caps"
           ],
-          "chance": 0.82,
-          "mode": "CENTER_HEIGHT",
-          "density": 7,
-          "scale": {
-            "size": 0.85
-          },
-          "warp": {
-            "style": "SIMPLEX",
-            "zoom": 0.28,
-            "multiplier": 1.15
-          },
+          "chance": 0.8,
+          "density": 3,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "CENTER_HEIGHT"
         },
         {
           "place": [
-            "trees/mushroom/browngeneric1",
-            "trees/mushroom/browngeneric2",
-            "trees/mushroom/redgeneric3",
-            "trees/mushroom/redgeneric4",
-            "trees/mushroom/redgeneric5",
-            "trees/mushroom/redgeneric6",
-            "trees/mushroom/redgeneric7",
-            "trees/mushroom/redgeneric8",
-            "trees/mushroom/redgeneric9",
-            "trees/mushroom/redgeneric10",
-            "trees/mushroom/redgeneric11",
-            "trees/mushroom/redlumotall1",
-            "trees/mushroom/redlumotall2",
-            "trees/mushroom/redlumotall3",
-            "trees/mushroom/redlumotall4",
-            "trees/mushroom/redlumotall5",
-            "trees/mushroom/greygeneric1",
-            "trees/mushroom/greygeneric2",
-            "trees/mushroom/greygeneric3",
-            "trees/mushroom/greygeneric4",
-            "trees/mushroom/greygeneric5",
-            "trees/mushroom/blackgeneric1",
-            "trees/mushroom/blackgeneric2",
-            "trees/mushroom/blackgeneric3",
-            "trees/mushroom/blackgeneric4",
-            "trees/mushroom/blackgeneric5"
+            "procedural/trees/mushroom/king-bolete"
           ],
-          "chance": 0.66,
-          "mode": "CENTER_STILT",
-          "density": 5,
-          "scale": {
-            "size": 0.75
-          },
-          "warp": {
-            "style": "SIMPLEX_VASCULAR",
-            "zoom": 0.32,
-            "multiplier": 1.05
-          },
+          "chance": 0.5,
+          "density": 1,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "CENTER_HEIGHT"
         },
         {
           "place": [
-            "trees/mushroom/smolshroom1",
-            "trees/mushroom/smolshroom2",
-            "trees/mushroom/smolshroom3",
-            "trees/mushroom/smolshroom4",
-            "trees/mushroom/smolshroom5"
+            "procedural/trees/mushroom/bonnet-tuft"
           ],
-          "chance": 0.9,
-          "mode": "CENTER_HEIGHT",
-          "density": 9,
-          "scale": {
-            "size": 0.8
-          },
-          "warp": {
-            "style": "SIMPLEX",
-            "zoom": 0.2,
-            "multiplier": 0.75
-          },
+          "chance": 0.6,
+          "density": 2,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "CENTER_HEIGHT"
         }
       ],
       "bottomObjectMode": "INHERIT_ONLY",
       "bottomObjectOverrides": [
         {
           "place": [
-            "trees/mushroom/browngeneric1",
-            "trees/mushroom/browngeneric2",
-            "trees/mushroom/redgeneric3",
-            "trees/mushroom/redgeneric4",
-            "trees/mushroom/redgeneric5",
-            "trees/mushroom/blackgeneric1",
-            "trees/mushroom/blackgeneric2",
-            "trees/mushroom/blackgeneric3"
+            "procedural/trees/magnetics/facing-caps"
           ],
           "chance": 0.6,
-          "mode": "FAST_MIN_HEIGHT",
-          "density": 6,
+          "density": 3,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "FAST_MIN_HEIGHT"
         }
       ]
     }
@@ -417,5 +326,57 @@
     "slopeFade": 0.6,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/magnetics/facing-caps"
+        ],
+        "chance": 0.28,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mushroom/mushroom-rock"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/magnetic/ferro-bloom"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
   }
 }

@@ -1,0 +1,178 @@
+{
+  "variants": 10,
+  "seed": 42011,
+  "rootRole": "stalk",
+  "params": [
+    {
+      "name": "size",
+      "value": [0.9, 1.7]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:calcite"
+          },
+          {
+            "block": "minecraft:quartz_pillar",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "heart",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "role": "spoke",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "role": "puff",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:white_wool"
+          },
+          {
+            "block": "minecraft:snow_block",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": 12,
+          "plus": 2
+        },
+        "radius": {
+          "param": "size",
+          "times": 0.35,
+          "plus": 0.35
+        },
+        "bend": [4, 24],
+        "sway": 0.5,
+        "taper": [
+          [0, 1.5],
+          [0.2, 1],
+          [1, 0.8]
+        ]
+      },
+      "children": [
+        {
+          "role": "heart",
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": 0.9
+            }
+          }
+        },
+        {
+          "choose": [
+            {
+              "weight": 3,
+              "part": {
+                "branches": {
+                  "count": 40,
+                  "along": {
+                    "from": 0.9,
+                    "to": 1
+                  },
+                  "azimuth": "GOLDEN",
+                  "pitch": [
+                    [0.9, -70],
+                    [1, 88]
+                  ],
+                  "part": {
+                    "role": "spoke",
+                    "stem": {
+                      "length": {
+                        "param": "size",
+                        "times": 4.4
+                      },
+                      "radius": 0.5
+                    },
+                    "children": [
+                      {
+                        "role": "puff",
+                        "blob": {
+                          "radius": 0.9,
+                          "height": 0,
+                          "depth": 0
+                        }
+                      },
+                      {
+                        "role": "puff",
+                        "blob": {
+                          "radius": 0.5,
+                          "height": 1,
+                          "depth": 0
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "part": {
+                "branches": {
+                  "count": 20,
+                  "along": {
+                    "from": 0.9,
+                    "to": 1
+                  },
+                  "azimuth": "GOLDEN",
+                  "pitch": [
+                    [0.9, -10],
+                    [1, 88]
+                  ],
+                  "part": {
+                    "role": "spoke",
+                    "stem": {
+                      "length": {
+                        "param": "size",
+                        "times": 4.4
+                      },
+                      "radius": 0.5
+                    },
+                    "children": [
+                      {
+                        "role": "puff",
+                        "blob": {
+                          "radius": 0.9,
+                          "height": 0,
+                          "depth": 0
+                        }
+                      },
+                      {
+                        "role": "puff",
+                        "blob": {
+                          "radius": 0.5,
+                          "height": 1,
+                          "depth": 0
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "joined": true
+}

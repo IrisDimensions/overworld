@@ -6,14 +6,16 @@
   "vanillaDerivative": "minecraft:snowy_taiga",
   "customDerivitives": [
     {
-      "id": "frozen_spruce_hills",
-      "waterColor": "#216FC4",
-      "fogColor": "#A6D1FF",
-      "downfallType": "snow",
+      "id": "frozen_spruce_hills_extended",
       "temperature": -3,
-      "waterFogColor": "#216FC4",
-      "foliageColor": "#B8D0E1",
-      "grassColor": "#D0E1FF"
+      "humidity": 0.4,
+      "downfallType": "snow",
+      "skyColor": "#B6C6E5",
+      "fogColor": "#D8E3F2",
+      "waterColor": "#628FB9",
+      "waterFogColor": "#2B4964",
+      "grassColor": "#CCD8EE",
+      "foliageColor": "#8DA8C5"
     }
   ],
   "generators": [
@@ -63,11 +65,181 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/spruce-l-m-evergreen-c0-8-oak-dark-oak-leaves"
-  ],
   "decorators": [
-    "snippet/decorator/snow/patchy-layer-c1"
+    {
+      "chance": 1,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "palette": [
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 3
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.08,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:pale_moss_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:pale_moss_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 1
+          }
+        },
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 2
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp24-simplex-crack448"
+  "terrain3D": "snippet/terrain-3d/hilly/amp24-simplex-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/frozen/tent-spruce"
+        ],
+        "chance": 0.45,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/frozen/young-tent-spruce"
+        ],
+        "chance": 0.9,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/crag"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/outcrop"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.1,
+        "mode": "PAINT"
+      }
+    ]
+  }
 }

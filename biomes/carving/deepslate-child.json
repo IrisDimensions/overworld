@@ -2,6 +2,20 @@
   "name": "Deepslate Cavern Child",
   "derivative": "minecraft:deep_dark",
   "vanillaDerivative": "minecraft:deep_dark",
+  "customDerivitives": [
+    {
+      "id": "carving_deepslate_child",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#5D606A",
+      "fogColor": "#2F333C",
+      "waterColor": "#3D4E66",
+      "waterFogColor": "#0D1826",
+      "grassColor": "#5F7E5F",
+      "foliageColor": "#486A4F"
+    }
+  ],
   "wall": {
     "palette": [
       {
@@ -38,6 +52,89 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/cavern/deepslate-rubble"
+        ],
+        "chance": 0.4,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/deepslate-slab"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/deepslate-spikes"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "mode": "CEILING_HANG",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "headroom": {
+          "min": 9
+        }
+      }
+    ]
+  },
   "caveCeilingLayers": [
     {
       "maxHeight": 2,
@@ -53,11 +150,6 @@
         }
       ]
     }
-  ],
-  "objects": [
-    "snippet/object-placer/clutter/stoneclutt-carve-c0-21-d6",
-    "snippet/object-placer/clutter/stoneclutt-rock-boulder-carve-c0-20625-d4",
-    "snippet/object-placer/clutter/stoneclutt-rock-boulder-carve-c0-12636-d6"
   ],
   "caves": [
     "noise/biomes/carving/deepslate-child",

@@ -1,0 +1,209 @@
+{
+  "variants": 10,
+  "seed": 71103,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:spruce_wood"
+    },
+    {
+      "role": "needles",
+      "block": "minecraft:spruce_leaves",
+      "rules": [
+        {
+          "block": "minecraft:azalea_leaves",
+          "chance": 0.22,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone"
+          },
+          {
+            "block": "minecraft:andesite"
+          },
+          {
+            "block": "minecraft:mossy_cobblestone"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "face": "UP",
+          "chance": 0.45,
+          "pattern": "PATCHES",
+          "scale": 3
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "rock",
+      "field": {
+        "radius": [
+          3.6,
+          4.8
+        ],
+        "height": [
+          4.5,
+          6
+        ],
+        "erosion": 0.45,
+        "scale": 4
+      }
+    },
+    {
+      "role": "wood",
+      "offset": {
+        "y": 4
+      },
+      "stem": {
+        "length": [
+          12,
+          17
+        ],
+        "radius": [
+          0.8,
+          1.1
+        ],
+        "taper": [
+          [
+            0,
+            1.4
+          ],
+          [
+            0.4,
+            1
+          ],
+          [
+            1,
+            0.4
+          ]
+        ],
+        "sway": 1.2,
+        "lean": [
+          0,
+          10
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [
+              9,
+              12
+            ],
+            "along": {
+              "from": 0.35,
+              "to": 0.95
+            },
+            "azimuth": "WHORL",
+            "pitch": [
+              2,
+              12
+            ],
+            "whorl": 3,
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  [
+                    0,
+                    5.5
+                  ],
+                  [
+                    1,
+                    1.6
+                  ]
+                ],
+                "radius": 0.5,
+                "bend": [
+                  -22,
+                  -6
+                ]
+              },
+              "children": [
+                {
+                  "role": "needles",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": [
+                      [
+                        0,
+                        2.5
+                      ],
+                      [
+                        1,
+                        1.4
+                      ]
+                    ],
+                    "height": 0.9,
+                    "depth": 0.2,
+                    "roughness": 0.35
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "needles",
+          "mode": "FILL",
+          "blob": {
+            "radius": 1.6,
+            "height": 0.9,
+            "depth": 0.2,
+            "roughness": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [
+          5,
+          7
+        ],
+        "radius": 1.2,
+        "part": {
+          "role": "wood",
+          "offset": {
+            "y": 5
+          },
+          "stem": {
+            "length": [
+              5,
+              8
+            ],
+            "radius": 0.5,
+            "pitch": [
+              -64,
+              -50
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "rootRole": "rock",
+  "rootExtension": 7,
+  "canopyRole": "needles",
+  "joined": true,
+  "sink": 0.08
+}

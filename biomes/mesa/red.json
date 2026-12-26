@@ -4,6 +4,43 @@
   "rarity": 1,
   "derivative": "minecraft:windswept_savanna",
   "vanillaDerivative": "minecraft:badlands",
+  "customDerivitives": [
+    {
+      "id": "mesa_red",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#D9AEAE",
+      "fogColor": "#F3C4BC",
+      "waterColor": "#A56763",
+      "waterFogColor": "#56312F",
+      "grassColor": "#B79562",
+      "foliageColor": "#A87D4B",
+      "spawns": [
+        {
+          "type": "minecraft:horse",
+          "minCount": 2,
+          "maxCount": 6,
+          "weight": 1,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:donkey",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 1,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:zombie_horse",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 5,
+          "group": "MONSTER"
+        }
+      ]
+    }
+  ],
   "generators": [
     {
       "min": 16,
@@ -80,17 +117,95 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/mesa/red-fin"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/red-hoodoos"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/red-balanced-rock"
+        ],
+        "chance": 0.02,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/pebbles/stone-c0-009",
     {
-      "chance": 0.01,
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
       "palette": [
         {
-          "block": "minecraft:dead_bush"
+          "block": "minecraft:dead_bush",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:short_dry_grass"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 12
         }
       ]
     },
-    "snippet/decorator/grass/dry-grass"
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:stone_button[face=floor]"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:resin_clump[down=true]"
+        }
+      ]
+    }
   ],
   "lockLayers": true,
   "deposits": [

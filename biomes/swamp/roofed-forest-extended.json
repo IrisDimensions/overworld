@@ -4,6 +4,40 @@
   "rarity": 1,
   "derivative": "minecraft:swamp",
   "vanillaDerivative": "minecraft:dark_forest",
+  "customDerivitives": [
+    {
+      "id": "swamp_roofed_forest_extended",
+      "temperature": 0.8,
+      "humidity": 0.9,
+      "downfallType": "rain",
+      "skyColor": "#8CAAA9",
+      "fogColor": "#A3BCAD",
+      "waterColor": "#5B6040",
+      "waterFogColor": "#2C2F18",
+      "grassColor": "#76814C",
+      "foliageColor": "#5F713B",
+      "spawns": [
+        {
+          "type": "minecraft:frog",
+          "minCount": 2,
+          "maxCount": 5,
+          "weight": 10,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:bogged",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 30,
+          "group": "MONSTER"
+        }
+      ],
+      "tags": [
+        "minecraft:allows_surface_slime_spawns",
+        "minecraft:water_on_map_outlines"
+      ]
+    }
+  ],
   "children": [
     "swamp/sea/lake"
   ],
@@ -20,48 +54,190 @@
     "snippet/biome-palette/soil/dirt-coarse-2-4",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/oak-mroofed-c0-1-oak-dark-oak-leaves",
-    "snippet/object-placer/trees/mushroom-brown-red-c0-02-d1",
-    "snippet/object-placer/trees/mushroom-brown-red-c0-07-d1-brown-caps",
-    "snippet/object-placer/trees/oak-troofed-c0-7-dark-oak-leaves",
-    "snippet/object-placer/clutter/boulder-c0-135",
-    "snippet/object-placer/clutter/stump-paint-c0-1-dark-oak",
-    "snippet/object-placer/clutter/oakclutt-c0-3-dark-oak",
-    {
-      "chance": 0.001,
-      "rotation": {
-        "enabled": false
-      },
-      "place": [
-        "clutter/genericgrave1"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    }
-  ],
   "decorators": [
-    "snippet/decorator/mushrooms/dead-bush-mix-c0-01",
     {
-      "chance": 0.0002,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    "snippet/decorator/twigs/dark-oak-c0-003",
-    {
-      "chance": 0.45,
+      "chance": 0.3,
       "palette": [
         {
           "block": "minecraft:short_grass"
         }
       ]
+    },
+    {
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:leaf_litter[segment_amount=1,facing=north]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=2,facing=east]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=3,facing=south]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=4,facing=west]"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.06,
+      "palette": [
+        {
+          "block": "minecraft:large_fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
+      "palette": [
+        {
+          "block": "minecraft:lily_of_the_valley"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:red_mushroom"
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
+      "palette": [
+        {
+          "block": "minecraft:dark_oak_button[face=floor]"
+        }
+      ]
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp24-nowhere-crack448"
+  "terrain3D": "snippet/terrain-3d/hilly/amp24-nowhere-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/thatch-oak"
+        ],
+        "chance": 0.9,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/young-thatch-oak"
+        ],
+        "chance": 0.8,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/penny-bun"
+        ],
+        "chance": 0.09,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.15,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/root-gripped-boulder"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/moss-bed"
+        ],
+        "chance": 0.15,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fungi/surface/fairy-ring"
+        ],
+        "chance": 0.02,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/old-grave"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

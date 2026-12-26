@@ -2,6 +2,20 @@
   "name": "Prismatic Lime Caves Child",
   "derivative": "minecraft:lush_caves",
   "vanillaDerivative": "minecraft:lush_caves",
+  "customDerivitives": [
+    {
+      "id": "carving_prismatic_lime_child",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#8DA978",
+      "fogColor": "#637E4D",
+      "waterColor": "#7BAC54",
+      "waterFogColor": "#2A4414",
+      "grassColor": "#8EBF69",
+      "foliageColor": "#6EAB54"
+    }
+  ],
   "wall": {
     "style": {
       "style": "SIMPLEX",
@@ -9,7 +23,7 @@
     },
     "palette": [
       {
-        "block": "minecraft:lime_concrete",
+        "block": "minecraft:lime_wool",
         "weight": 4
       },
       {
@@ -54,6 +68,146 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/undergrowth/cave/lime-fiddleheads"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 12
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/lime-shards"
+        ],
+        "chance": 0.3,
+        "density": 2,
+        "mode": "CEILING_HANG",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/prismatic/lime-rubble"
+        ],
+        "chance": 0.3,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/lime-shards"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/lime-prisms"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 18
+        }
+      }
+    ]
+  },
   "caveCeilingLayers": [
     {
       "minHeight": 2,
@@ -64,7 +218,7 @@
       },
       "palette": [
         {
-          "block": "minecraft:lime_concrete",
+          "block": "minecraft:lime_wool",
           "weight": 3
         },
         {
@@ -112,40 +266,5 @@
     "noise/biomes/carving/prismatic-lime-child",
     "shapes/prismatic/peridot-fins"
   ],
-  "caveMinDepthBelowSurface": 12,
-  "objects": [
-    "snippet/object-placer/clutter/stoneclutt-rock-boulder-carve-c0-18-d4",
-    {
-      "chance": 0.09,
-      "density": 3,
-      "carvingSupport": "CARVING_ONLY",
-      "bottom": true,
-      "place": [
-        "clutter/shrub1",
-        "clutter/shrub2",
-        "clutter/shrub3",
-        "clutter/shrub4"
-      ],
-      "scale": {
-        "size": 0.75
-      }
-    },
-    {
-      "chance": 0.06,
-      "density": 2,
-      "carvingSupport": "CARVING_ONLY",
-      "bottom": true,
-      "place": [
-        "clutter/oakshrub1",
-        "clutter/oakshrub2",
-        "clutter/oakshrub3"
-      ],
-      "scale": {
-        "size": 0.75
-      }
-    },
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-size0-75",
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-scale0-5-0-75",
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-scale2-4"
-  ]
+  "caveMinDepthBelowSurface": 12
 }

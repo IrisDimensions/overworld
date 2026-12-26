@@ -10,13 +10,16 @@
   ],
   "customDerivitives": [
     {
-      "grassColor": "#ca80e9",
-      "foliageColor": "#9f19d7",
-      "id": "tunmagvioletforest",
-      "waterColor": "#5C3BEF",
-      "waterFogColor": "#7A768F",
-      "fogColor": "#bf66e5",
-      "skyColor": "#bf66e5"
+      "id": "temperate_reaching_forest_violet",
+      "temperature": 0.6,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#B98DD3",
+      "fogColor": "#CDA8D9",
+      "waterColor": "#795BB0",
+      "waterFogColor": "#3A285A",
+      "grassColor": "#B889CD",
+      "foliageColor": "#8A4FB4"
     }
   ],
   "generators": [
@@ -42,37 +45,56 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/gravelsplotch-paint-c0-35",
-    "snippet/object-placer/trees/mixed-dotree-c0-8",
-    "snippet/object-placer/clutter/obelisk-c0-01-sunk4"
-  ],
   "decorators": [
     {
-      "chance": 0.01,
+      "chance": 0.35,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:white_tulip"
+          "block": "minecraft:short_grass",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.106,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:allium",
+          "weight": 3
         },
         {
           "block": "minecraft:lilac"
         },
         {
-          "block": "minecraft:poppy"
-        }
-      ]
-    },
-    "snippet/decorator/shrubs/sweet-berry-c0-001",
-    {
-      "chance": 0.2,
-      "palette": [
-        {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:air",
+          "weight": 5
         }
       ]
     },
     {
-      "chance": 0.015,
+      "chance": 0.05,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.35
+      },
       "palette": [
         {
           "block": "minecraft:amethyst_cluster"
@@ -82,10 +104,35 @@
         },
         {
           "block": "minecraft:medium_amethyst_bud"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
         }
       ]
     },
-    "snippet/decorator/shrubs/bush"
+    {
+      "chance": 0.062,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    }
   ],
   "childShrinkFactor": 8,
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
@@ -111,8 +158,7 @@
         "generated/temple/plains-temple",
         "generated/camp/plains-camp",
         "generated/manor/haunted-manor",
-        "generated/graveyard/crooked-graveyard",
-        "generated/cottage/gingerbread-house"
+        "generated/graveyard/crooked-graveyard"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
@@ -132,6 +178,75 @@
       "spacing": 80,
       "separation": 34,
       "salt": 7310
+    },
+    {
+      "placementId": "generated-mansions",
+      "structures": [
+        "generated/mansion/ash-mansion",
+        "generated/mansion/wine-mansion",
+        "generated/mansion/moss-mansion"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7334
+    },
+    {
+      "placementId": "generated-buried-keeps",
+      "structures": [
+        "generated/buried-keep/raven-buried-keep",
+        "generated/buried-keep/mossy-buried-keep"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 84,
+      "separation": 37,
+      "salt": 7353
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/chandelier-tree"
+        ],
+        "chance": 0.55,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-bar"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/outcrop"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/bare-rock"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/cairn"
+        ],
+        "chance": 0.006
+      }
+    ]
+  }
 }

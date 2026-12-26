@@ -7,13 +7,15 @@
   "customDerivitives": [
     {
       "id": "frozen_pine_hills",
-      "downfallType": "snow",
       "temperature": -3,
-      "waterColor": "#216FC4",
-      "fogColor": "#A6D1FF",
-      "waterFogColor": "#216FC4",
-      "foliageColor": "#B8D0E1",
-      "grassColor": "#D0E1FF"
+      "humidity": 0.4,
+      "downfallType": "snow",
+      "skyColor": "#A8C9E2",
+      "fogColor": "#D2E4F0",
+      "waterColor": "#5291B5",
+      "waterFogColor": "#204A61",
+      "grassColor": "#BED9E7",
+      "foliageColor": "#98BFCC"
     }
   ],
   "generators": [
@@ -68,59 +70,92 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
+  "decorators": [
     {
-      "edit": [
+      "chance": 1,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "palette": [
         {
-          "find": [
-            {
-              "block": "minecraft:dark_oak_fence"
-            },
-            {
-              "block": "minecraft:dark_oak_fence_gate"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:spruce_wood"
-              }
-            ]
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
           }
         },
-        "snippet/object-block-replacer/leaves/spruce-to-oak-dark-oak-perlin"
-      ],
-      "place": [
-        "trees/spruce/pine1",
-        "trees/spruce/pine2",
-        "trees/spruce/pine3",
-        "trees/spruce/pine4",
-        "trees/spruce/pine5",
-        "trees/spruce/pine6",
-        "trees/spruce/pine7",
-        "trees/spruce/pine8",
-        "trees/spruce/pine9"
-      ],
-      "chance": 0.9,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": 0,
-          "max": 270
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 3
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 3
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
         }
-      },
-      "warp": {
-        "style": "IRIS",
-        "exponent": 1.2,
-        "zoom": 0.328
-      },
-      "snow": 0.1
+      ]
+    },
+    {
+      "chance": 0.1,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:pale_moss_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.025,
+      "palette": [
+        {
+          "block": "minecraft:spruce_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:spruce_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
     }
-  ],
-  "decorators": [
-    "snippet/decorator/snow/patchy-layer-c1"
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp18-simplex-crack416",
   "structures": [
@@ -134,5 +169,79 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/frozen/lodgepole-pine"
+        ],
+        "chance": 0.95,
+        "density": 3,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/frozen/leaning-lodgepole-pine"
+        ],
+        "chance": 0.45,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/frozen/fallen-lodgepoles"
+        ],
+        "chance": 0.25,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/boulder-nest"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/crag"
+        ],
+        "chance": 0.008
+      },
+      {
+        "place": [
+          "procedural/remains/snowbound-camp"
+        ],
+        "chance": 0.004,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

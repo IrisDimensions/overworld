@@ -2,6 +2,20 @@
   "name": "Fancy Plains",
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "temperate_fancyplains",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#8DBFDF",
+      "fogColor": "#C0DBE3",
+      "waterColor": "#4A99A8",
+      "waterFogColor": "#194B54",
+      "grassColor": "#87B965",
+      "foliageColor": "#6AA45A"
+    }
+  ],
   "layers": [
     {
       "palette": [
@@ -51,10 +65,7 @@
         "trees/oak/oakfancy7",
         "trees/oak/oakfancy8",
         "trees/oak/oakfancy9",
-        "trees/oak/oakfancy10",
-        "trees/oak/antioch5",
-        "trees/oak/antioch3",
-        "trees/oak/antioch4"
+        "trees/oak/oakfancy10"
       ],
       "carvingSupport": "SURFACE_ONLY",
       "chance": 1,
@@ -74,6 +85,31 @@
       }
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/undergrowth/temperate/hedgerow"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/meadow/outcrop"
+        ],
+        "chance": 0.02
+      },
+      {
+        "place": [
+          "procedural/remains/toppled-statue"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  },
   "decorators": [
     "snippet/decorator/flowers/meadow-mix-c0-2-simplex-z0-2",
     {
@@ -121,8 +157,8 @@
       ]
     },
     {
-      "stackMin": 1,
-      "stackMax": 7,
+      "stackMin": 2,
+      "stackMax": 5,
       "chance": 0.025,
       "palette": [
         {
@@ -131,6 +167,15 @@
             "waterlogged": false
           },
           "block": "minecraft:big_dripleaf_stem"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:big_dripleaf",
+          "data": {
+            "facing": "north",
+            "waterlogged": false
+          }
         }
       ]
     },

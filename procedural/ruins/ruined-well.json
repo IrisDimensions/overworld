@@ -1,5 +1,5 @@
 {
-  "variants": 4,
+  "variants": 6,
   "seed": 9114,
   "materials": [
     {
@@ -11,9 +11,18 @@
           "pattern": "PATCHES",
           "scale": 3,
           "chance": [
-            [0, 0.7],
-            [0.3, 0.45],
-            [0.6, 0]
+            [
+              0,
+              0.7
+            ],
+            [
+              0.3,
+              0.45
+            ],
+            [
+              0.6,
+              0
+            ]
           ]
         },
         {
@@ -128,13 +137,75 @@
     }
   ],
   "parts": [
-    "snippet/procedural-part/buildings/ruin-well"
+    "snippet/procedural-part/buildings/ruin-well",
+    {
+      "offset": {
+        "x": 4,
+        "z": 3
+      },
+      "turn": 270,
+      "chance": 0.7,
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-table"
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-stores"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bones"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-dig"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bed"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-shelves"
+            ]
+          }
+        }
+      ]
+    }
   ],
   "wear": {
-    "decay": [0.2, 0.5],
+    "decay": [
+      0.2,
+      0.5
+    ],
     "keep": [
       "foundation",
-      "water"
+      "water",
+      "wall"
     ],
     "rubble": 0.45,
     "overgrowth": [

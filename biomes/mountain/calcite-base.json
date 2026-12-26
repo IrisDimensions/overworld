@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:windswept_hills",
   "vanillaDerivative": "minecraft:windswept_hills",
+  "customDerivitives": [
+    {
+      "id": "mountain_calcite_base",
+      "temperature": 0.2,
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "skyColor": "#AAC4DD",
+      "fogColor": "#D1E1EB",
+      "waterColor": "#93BDC1",
+      "waterFogColor": "#445E61",
+      "grassColor": "#9EAF83",
+      "foliageColor": "#7C9666"
+    }
+  ],
   "generators": [
     {
       "min": 24,
@@ -47,15 +61,59 @@
     }
   ],
   "decorators": [
-    "snippet/decorator/flowers/oxeye-tulip-lily-c0-003",
     {
-      "chance": 0.12,
-      "slopeCondition": {
-        "maximumSlope": 3.6
-      },
+      "chance": 0.14,
       "palette": [
         {
           "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.08,
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.26,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:oxeye_daisy"
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
         }
       ]
     }
@@ -92,5 +150,33 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/chalk/limestone-pavement"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/chalk/needles"
+        ],
+        "chance": 0.02
+      },
+      {
+        "place": [
+          "procedural/rocks/chalk/outcrop"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/chalk/boulder-nest"
+        ],
+        "chance": 0.03
+      }
+    ]
+  }
 }

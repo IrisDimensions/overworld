@@ -1,0 +1,226 @@
+{
+  "variants": 10,
+  "seed": 69637,
+  "params": [
+    {
+      "name": "leaf",
+      "value": [
+        0.95,
+        1.12
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "heartwood",
+      "block": "minecraft:mangrove_wood",
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.2,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "height": {
+            "from": 0,
+            "to": 0.5
+          },
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "roots",
+      "block": "minecraft:mangrove_roots",
+      "rules": [
+        {
+          "block": "minecraft:muddy_mangrove_roots",
+          "height": {
+            "from": 0,
+            "to": 0.14
+          }
+        },
+        {
+          "block": "minecraft:mangrove_wood",
+          "chance": 0.25,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "crown",
+      "block": "minecraft:mangrove_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "heartwood",
+      "offset": {
+        "y": [
+          2,
+          3
+        ]
+      },
+      "stem": {
+        "length": [
+          3,
+          5
+        ],
+        "radius": 0.5
+      },
+      "children": [
+        {
+          "role": "heartwood",
+          "at": 0,
+          "stem": {
+            "length": 5,
+            "radius": 0.5,
+            "pitch": -90,
+            "lean": 0
+          }
+        },
+        {
+          "branches": {
+            "count": [
+              4,
+              5
+            ],
+            "along": {
+              "from": 0,
+              "to": 0.1
+            },
+            "pitch": [
+              -12,
+              2
+            ],
+            "azimuth": "EVEN",
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "roots",
+              "stem": {
+                "length": [
+                  3.5,
+                  5
+                ],
+                "radius": 0.5,
+                "droop": [
+                  0.6,
+                  0.85
+                ]
+              }
+            }
+          }
+        },
+        {
+          "role": "crown",
+          "mode": "FILL",
+          "blob": {
+            "radius": {
+              "param": "leaf",
+              "times": [
+                1.6,
+                2.1
+              ]
+            },
+            "height": {
+              "param": "leaf",
+              "times": [
+                1.3,
+                1.7
+              ]
+            },
+            "depth": {
+              "param": "leaf",
+              "times": 0.6
+            },
+            "roughness": 0.25
+          }
+        },
+        {
+          "branches": {
+            "count": [
+              2,
+              3
+            ],
+            "along": {
+              "from": 0.5,
+              "to": 0.95
+            },
+            "pitch": [
+              15,
+              45
+            ],
+            "azimuth": "EVEN",
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "heartwood",
+              "stem": {
+                "length": [
+                  1.8,
+                  3
+                ],
+                "radius": 0.5
+              },
+              "children": [
+                {
+                  "role": "crown",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": {
+                      "param": "leaf",
+                      "times": [
+                        1.4,
+                        1.9
+                      ]
+                    },
+                    "height": {
+                      "param": "leaf",
+                      "times": [
+                        1,
+                        1.3
+                      ]
+                    },
+                    "depth": {
+                      "param": "leaf",
+                      "times": 0.4
+                    },
+                    "roughness": 0.28
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "heartwood",
+  "canopyRole": "crown",
+  "rootExtension": 6,
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:mangrove_propagule[hanging=true,age=4]",
+      "on": [
+        "crown"
+      ],
+      "at": "BELOW",
+      "chance": 0.05
+    },
+    {
+      "block": "minecraft:moss_carpet",
+      "on": [
+        "roots"
+      ],
+      "at": "TOP",
+      "chance": 0.3,
+      "pattern": "PATCHES"
+    }
+  ]
+}

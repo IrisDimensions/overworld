@@ -1,5 +1,5 @@
 {
-  "variants": 16,
+  "variants": 12,
   "seed": 9101,
   "materials": [
     {
@@ -11,9 +11,18 @@
           "pattern": "PATCHES",
           "scale": 3,
           "chance": [
-            [0, 0.7],
-            [0.3, 0.45],
-            [0.6, 0]
+            [
+              0,
+              0.7
+            ],
+            [
+              0.3,
+              0.45
+            ],
+            [
+              0.6,
+              0
+            ]
           ]
         },
         {
@@ -125,6 +134,43 @@
     {
       "role": "water",
       "block": "minecraft:water"
+    },
+    {
+      "role": "apse",
+      "block": "minecraft:stone_bricks",
+      "rules": [
+        {
+          "block": "minecraft:mossy_stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": [
+            [
+              0,
+              0.7
+            ],
+            [
+              0.3,
+              0.45
+            ],
+            [
+              0.6,
+              0
+            ]
+          ]
+        },
+        {
+          "block": "minecraft:cracked_stone_bricks",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.22
+        },
+        {
+          "block": "minecraft:cobblestone",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.28
+        }
+      ]
     }
   ],
   "parts": [
@@ -146,10 +192,127 @@
           "part": "snippet/procedural-part/buildings/ruin-watchtower"
         }
       ]
+    },
+    {
+      "offset": {
+        "x": 3,
+        "z": 3
+      },
+      "chance": 0.8,
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-table"
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-stores"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bones"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-dig"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bed"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-shelves"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -3,
+        "z": 2
+      },
+      "chance": 0.5,
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-table"
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-stores"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bones"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-dig"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bed"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-shelves"
+            ]
+          }
+        }
+      ]
     }
   ],
   "wear": {
-    "decay": [0.2, 0.45],
+    "decay": [
+      0.2,
+      0.45
+    ],
     "keep": [
       "foundation",
       "water"

@@ -1,6 +1,6 @@
 {
   "variants": 8,
-  "seed": 716,
+  "seed": 5,
   "params": [
     {
       "name": "bow",
@@ -35,7 +35,7 @@
   "materials": [
     {
       "role": "wall",
-      "block": "minecraft:cyan_concrete"
+      "block": "minecraft:cyan_glazed_terracotta"
     },
     {
       "role": "inner",
@@ -100,11 +100,29 @@
     },
     {
       "role": "spike",
-      "block": "minecraft:yellow_concrete"
+      "block": "minecraft:honeycomb_block"
     },
     {
       "role": "glow",
-      "block": "minecraft:ochre_froglight"
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:waxed_copper_bulb[lit=true]",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:yellow_stained_glass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:orange_stained_glass",
+            "weight": 2
+          }
+        ]
+      }
     },
     {
       "role": "rug",
@@ -129,11 +147,15 @@
     },
     {
       "role": "tip",
-      "block": "minecraft:cyan_concrete"
+      "block": "minecraft:waxed_oxidized_copper"
     },
     {
       "role": "band",
-      "block": "minecraft:cyan_concrete"
+      "block": "minecraft:cyan_glazed_terracotta"
+    },
+    {
+      "role": "trunk",
+      "block": "minecraft:stripped_jungle_log"
     }
   ],
   "parts": [
@@ -464,7 +486,8 @@
             "rooms": [
               "snippet/procedural-room/domed/small-cushion-room",
               "snippet/procedural-room/domed/star-study",
-              "snippet/procedural-room/domed/cushion-room"
+              "snippet/procedural-room/domed/cushion-room",
+              "snippet/procedural-room/domed/callers-room"
             ],
             "roomSize": 600
           }
@@ -928,7 +951,8 @@
             "rooms": [
               "snippet/procedural-room/domed/small-cushion-room",
               "snippet/procedural-room/domed/star-study",
-              "snippet/procedural-room/domed/cushion-room"
+              "snippet/procedural-room/domed/cushion-room",
+              "snippet/procedural-room/domed/callers-room"
             ],
             "roomSize": 600
           },
@@ -1354,6 +1378,70 @@
           "offset": {
             "y": 10
           }
+        },
+        {
+          "offset": {
+            "x": 2,
+            "y": 6,
+            "z": -1
+          },
+          "role": "trunk",
+          "box": {
+            "width": 1,
+            "depth": 1,
+            "height": 5
+          }
+        },
+        {
+          "mode": "CARVE",
+          "offset": {
+            "x": 2,
+            "y": 6,
+            "z": 0
+          },
+          "box": {
+            "width": 1,
+            "depth": 1,
+            "height": 7
+          }
+        },
+        {
+          "offset": {
+            "x": 2,
+            "y": 6,
+            "z": 0
+          },
+          "blocks": [
+            {
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            },
+            {
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            },
+            {
+              "up": 2,
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            },
+            {
+              "up": 3,
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            },
+            {
+              "up": 4,
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            }
+          ]
         }
       ]
     },
@@ -1828,7 +1916,8 @@
             "rooms": [
               "snippet/procedural-room/domed/small-cushion-room",
               "snippet/procedural-room/domed/star-study",
-              "snippet/procedural-room/domed/cushion-room"
+              "snippet/procedural-room/domed/cushion-room",
+              "snippet/procedural-room/domed/callers-room"
             ],
             "roomSize": 600
           }

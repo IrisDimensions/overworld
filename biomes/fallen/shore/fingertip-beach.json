@@ -1,0 +1,165 @@
+{
+  "name": "Fingertip Beach",
+  "color": "#C4C2B4",
+  "rarity": 1,
+  "derivative": "minecraft:beach",
+  "vanillaDerivative": "minecraft:beach",
+  "customDerivitives": [
+    {
+      "id": "fallen_fingertip_beach",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#AAB3B3",
+      "fogColor": "#B5BDBA",
+      "waterColor": "#638583",
+      "waterFogColor": "#33504F",
+      "grassColor": "#8E9A7E",
+      "foliageColor": "#849074",
+      "ambientParticle": {
+        "particle": "minecraft:white_ash",
+        "rarity": 140
+      }
+    }
+  ],
+  "generators": [
+    {
+      "generator": "plain",
+      "min": -4,
+      "max": 2
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:gravel",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:mud",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:moss_block",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:coarse_dirt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:andesite",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/fallen/coast/fingertips"
+        ],
+        "chance": 0.05,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/coast/small-hands"
+        ],
+        "chance": 0.025,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/coast/maimed-hand",
+          "procedural/fallen/coast/limp-hand"
+        ],
+        "chance": 0.05,
+        "separation": 48,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass"
+        },
+        {
+          "block": "minecraft:leaf_litter"
+        }
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "interval": 24000,
+      "sound": "minecraft:ambient.soul_sand_valley.mood",
+      "soundDistance": 8,
+      "volume": 3.0,
+      "minPitch": 0.4,
+      "maxPitch": 0.6,
+      "chance": 4
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "variants": 12,
+  "seed": 7684,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:dark_oak_wood"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:oak_leaves",
+      "rules": [
+        {
+          "block": "minecraft:dark_oak_leaves",
+          "chance": 0.2
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [4, 6],
+        "radius": [1, 1.5],
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [8, 13]
+            },
+            "lean": [6, 20],
+            "bend": [0, 18],
+            "sway": 0.6
+          },
+          "children": [
+            {
+              "branches": {
+                "count": [6, 8],
+                "along": {
+                  "from": 0.4,
+                  "to": 0.97
+                },
+                "azimuth": "GOLDEN",
+                "azimuthOffset": [0, 360],
+                "pitch": [10, 50],
+                "part": {
+                  "role": "wood",
+                  "stem": {
+                    "length": [1.4, 2.8]
+                  },
+                  "children": [
+                    {
+                      "role": "leaves",
+                      "mode": "FILL",
+                      "blob": {
+                        "radius": [1.2, 1.7],
+                        "height": [0.9, 1.3],
+                        "depth": 0.4,
+                        "roughness": 0.35
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "role": "leaves",
+              "mode": "FILL",
+              "blob": {
+                "radius": 1.3,
+                "height": 1.4,
+                "depth": 0.4
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [4, 6],
+        "radius": 1.4,
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": [2, 4],
+            "pitch": 4,
+            "droop": 0.3
+          }
+        }
+      }
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 5,
+  "joined": true
+}

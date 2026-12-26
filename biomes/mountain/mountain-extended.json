@@ -3,6 +3,20 @@
   "color": "#829098",
   "derivative": "minecraft:old_growth_spruce_taiga",
   "vanillaDerivative": "minecraft:old_growth_spruce_taiga",
+  "customDerivitives": [
+    {
+      "id": "mountain_mountain_extended",
+      "temperature": 0.25,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#95AFDB",
+      "fogColor": "#BBCCE1",
+      "waterColor": "#77A4AD",
+      "waterFogColor": "#355156",
+      "grassColor": "#8CA172",
+      "foliageColor": "#6B8759"
+    }
+  ],
   "children": [
     "mountain/cliffs"
   ],
@@ -25,20 +39,59 @@
     "snippet/biome-palette/soil/dirt-3-3-flat3"
   ],
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-trioctave-z0-3",
     {
-      "chance": 0.01,
+      "chance": 0.28,
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:short_grass"
         }
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.16,
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:short_dry_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:white_tulip"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
         }
       ]
     }
@@ -73,5 +126,34 @@
     "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/highland/needles"
+        ],
+        "chance": 0.02
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-shelves"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.3,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.12
+      }
+    ]
   }
 }

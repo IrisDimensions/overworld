@@ -1,0 +1,231 @@
+{
+  "variants": 10,
+  "seed": 42031,
+  "rootRole": "rachis",
+  "params": [
+    {
+      "name": "size",
+      "value": [0.85, 1.4]
+    }
+  ],
+  "materials": [
+    {
+      "role": "rachis",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:pink_wool"
+          },
+          {
+            "block": "minecraft:magenta_glazed_terracotta"
+          }
+        ]
+      }
+    },
+    {
+      "role": "vane",
+      "block": "minecraft:magenta_stained_glass",
+      "rules": [
+        {
+          "block": "minecraft:magenta_wool",
+          "along": {
+            "from": 0,
+            "to": 0.45
+          }
+        },
+        {
+          "block": "minecraft:pink_stained_glass",
+          "along": {
+            "from": 0.8,
+            "to": 1
+          },
+          "chance": 0.5
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "rachis",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": 23
+        },
+        "radius": {
+          "param": "size",
+          "times": 0.35,
+          "plus": 0.3
+        },
+        "bend": [58, 92],
+        "bendCurve": [
+          [0, 0],
+          [0.3, 0.1],
+          [1, 1]
+        ],
+        "facing": [0, 30],
+        "taper": [
+          [0, 1.3],
+          [0.5, 1],
+          [1, 0.6]
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": 76,
+            "along": {
+              "from": 0.18,
+              "to": 1
+            },
+            "azimuth": "ALTERNATE",
+            "azimuthOffset": 90,
+            "relative": true,
+            "pitch": [4, 12],
+            "part": {
+              "role": "vane",
+              "stem": {
+                "length": [
+                  [0.1, 1],
+                  [0.25, 5],
+                  [0.55, 6.4],
+                  [0.8, 5],
+                  [1, 2]
+                ],
+                "radius": 0.5,
+                "droop": 0.22
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 1,
+        "z": -1
+      },
+      "children": [
+        {
+          "role": "rachis",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": 15
+            },
+            "radius": {
+              "param": "size",
+              "times": 0.35,
+              "plus": 0.3
+            },
+            "bend": [58, 92],
+            "bendCurve": [
+              [0, 0],
+              [0.3, 0.1],
+              [1, 1]
+            ],
+            "facing": [110, 150],
+            "taper": [
+              [0, 1.3],
+              [0.5, 1],
+              [1, 0.6]
+            ]
+          },
+          "children": [
+            {
+              "branches": {
+                "count": 76,
+                "along": {
+                  "from": 0.18,
+                  "to": 1
+                },
+                "azimuth": "ALTERNATE",
+                "azimuthOffset": 90,
+                "relative": true,
+                "pitch": [4, 12],
+                "part": {
+                  "role": "vane",
+                  "stem": {
+                    "length": [
+                      [0.1, 1],
+                      [0.25, 5],
+                      [0.55, 6.4],
+                      [0.8, 5],
+                      [1, 2]
+                    ],
+                    "radius": 0.5,
+                    "droop": 0.22
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -1
+      },
+      "chance": 0.7,
+      "children": [
+        {
+          "role": "rachis",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": 11
+            },
+            "radius": {
+              "param": "size",
+              "times": 0.35,
+              "plus": 0.3
+            },
+            "bend": [58, 92],
+            "bendCurve": [
+              [0, 0],
+              [0.3, 0.1],
+              [1, 1]
+            ],
+            "facing": [220, 270],
+            "taper": [
+              [0, 1.3],
+              [0.5, 1],
+              [1, 0.6]
+            ]
+          },
+          "children": [
+            {
+              "branches": {
+                "count": 76,
+                "along": {
+                  "from": 0.18,
+                  "to": 1
+                },
+                "azimuth": "ALTERNATE",
+                "azimuthOffset": 90,
+                "relative": true,
+                "pitch": [4, 12],
+                "part": {
+                  "role": "vane",
+                  "stem": {
+                    "length": [
+                      [0.1, 1],
+                      [0.25, 5],
+                      [0.55, 6.4],
+                      [0.8, 5],
+                      [1, 2]
+                    ],
+                    "radius": 0.5,
+                    "droop": 0.22
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "joined": true
+}

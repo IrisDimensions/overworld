@@ -1,0 +1,154 @@
+{
+  "variants": 8,
+  "seed": 42066,
+  "rootRole": "stalk",
+  "params": [
+    {
+      "name": "size",
+      "value": [0.42, 0.66]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:lime_terracotta"
+          },
+          {
+            "block": "minecraft:lime_wool"
+          }
+        ]
+      }
+    },
+    {
+      "role": "bubble",
+      "block": "minecraft:lime_stained_glass",
+      "rules": [
+        {
+          "block": "minecraft:lime_glazed_terracotta",
+          "chance": 0.04
+        },
+        {
+          "block": "minecraft:yellow_stained_glass",
+          "chance": 0.12,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "pip",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:verdant_froglight"
+          },
+          {
+            "block": "minecraft:slime_block"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": 10,
+          "plus": 2
+        },
+        "radius": {
+          "param": "size",
+          "times": 0.5,
+          "plus": 0.35
+        },
+        "sway": 0.8,
+        "lean": [0, 8],
+        "taper": [
+          [0, 1.5],
+          [0.2, 1],
+          [1, 0.7]
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": 3,
+            "along": {
+              "from": 0.3,
+              "to": 0.85
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [0, 26],
+            "part": {
+              "role": "stalk",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [5, 8]
+                },
+                "radius": 0.5,
+                "bend": [-50, -20]
+              },
+              "children": [
+                {
+                  "role": "bubble",
+                  "offset": {
+                    "y": 1
+                  },
+                  "blob": {
+                    "radius": {
+                      "param": "size",
+                      "times": [1.6, 2.5]
+                    },
+                    "shell": 1
+                  },
+                  "children": [
+                    {
+                      "role": "pip",
+                      "at": 0.5,
+                      "blob": {
+                        "radius": 0.7,
+                        "height": 0.5,
+                        "depth": 0.5
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "bubble",
+          "offset": {
+            "y": 1
+          },
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": [3, 3.6]
+            },
+            "shell": 1
+          },
+          "children": [
+            {
+              "role": "pip",
+              "at": 0.5,
+              "blob": {
+                "radius": 0.7,
+                "height": 0.5,
+                "depth": 0.5
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "joined": true
+}

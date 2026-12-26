@@ -6,11 +6,16 @@
   "vanillaDerivative": "minecraft:forest",
   "customDerivitives": [
     {
-      "humidity": 0.8,
+      "id": "temperate_meadows",
       "temperature": 0.5,
-      "id": "meadow",
+      "humidity": 0.8,
       "downfallType": "rain",
-      "grassColor": "#83BB6D"
+      "skyColor": "#99BFE6",
+      "fogColor": "#C5DEEA",
+      "waterColor": "#5396B2",
+      "waterFogColor": "#1F495A",
+      "grassColor": "#89BB71",
+      "foliageColor": "#78A154"
     }
   ],
   "generators": [
@@ -64,79 +69,244 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/clutter/camp-paint-c0-009",
-    "snippet/object-placer/trees/oak-hoak-shoak-generic-c0-01",
-    "snippet/object-placer/clutter/obelisk-genericpeak-statue-c0-004"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/orchard-apple"
+        ],
+        "chance": 0.045,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/blossoming-apple"
+        ],
+        "chance": 0.035,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/hedgerow"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/remains/broken-cart"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  },
   "decorators": [
     {
-      "chance": 0.04,
-      "variance": {
+      "chance": 0.146,
+      "style": {
         "style": "SIMPLEX",
-        "octaves": 3,
-        "zoom": 6,
-        "fracture": {
-          "style": "STATIC",
-          "zoom": 0.2,
-          "multiplier": 10
-        }
+        "zoom": 0.75,
+        "exponent": 2
       },
       "palette": [
         {
-          "block": "minecraft:cornflower"
+          "block": "minecraft:cornflower",
+          "weight": 3
         },
         {
           "block": "minecraft:allium"
         },
         {
-          "block": "minecraft:cornflower"
+          "block": "minecraft:air",
+          "weight": 4
         }
       ]
     },
     {
-      "chance": 0.02,
-      "variance": {
+      "chance": 0.122,
+      "style": {
         "style": "SIMPLEX",
-        "octaves": 3,
-        "zoom": 6,
-        "fracture": {
-          "style": "STATIC",
-          "zoom": 0.2,
-          "multiplier": 10
-        }
+        "zoom": 0.55,
+        "exponent": 2
       },
       "palette": [
         {
-          "block": "minecraft:poppy"
+          "block": "minecraft:oxeye_daisy",
+          "weight": 2
         },
         {
-          "block": "minecraft:pink_tulip"
+          "block": "minecraft:azure_bluet",
+          "weight": 2
         },
         {
-          "block": "minecraft:lily_of_the_valley"
+          "block": "minecraft:air",
+          "weight": 5
         }
       ]
     },
     {
-      "chance": 0.005,
+      "chance": 0.4,
       "palette": [
+        {
+          "block": "minecraft:short_grass",
+          "weight": 8
+        },
         {
           "block": "minecraft:tall_grass"
         }
       ]
     },
     {
-      "chance": 0.1,
+      "chance": 0.2,
+      "style": {
+        "style": "VASCULAR",
+        "zoom": 0.3,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 16
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "west"
+          }
         }
       ]
     },
-    "snippet/decorator/plants/leaf-litter",
-    "snippet/decorator/flowers/wildflowers",
-    "snippet/decorator/shrubs/bush",
     "snippet/decorator/flowers/golden-dandelion-c0-0008"
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"

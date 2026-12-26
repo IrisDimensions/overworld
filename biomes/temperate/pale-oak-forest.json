@@ -7,9 +7,15 @@
   "customDerivitives": [
     {
       "id": "temperate_pale_oak_forest",
-      "foliageColor": "#A8AAA5",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#B4BCBE",
+      "fogColor": "#A6AAA7",
+      "waterColor": "#75868F",
+      "waterFogColor": "#364046",
       "grassColor": "#7E867A",
-      "fogColor": "#A6AAA7"
+      "foliageColor": "#A8AAA5"
     }
   ],
   "generators": [
@@ -171,8 +177,7 @@
         "generated/temple/plains-temple",
         "generated/camp/plains-camp",
         "generated/manor/haunted-manor",
-        "generated/graveyard/crooked-graveyard",
-        "generated/cottage/gingerbread-house"
+        "generated/graveyard/crooked-graveyard"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
@@ -192,6 +197,63 @@
       "spacing": 80,
       "separation": 34,
       "salt": 7310
+    },
+    {
+      "placementId": "generated-mansions",
+      "structures": [
+        "generated/mansion/ash-mansion",
+        "generated/mansion/wine-mansion",
+        "generated/mansion/moss-mansion"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7334
+    },
+    {
+      "placementId": "generated-buried-keeps",
+      "structures": [
+        "generated/buried-keep/raven-buried-keep"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 84,
+      "separation": 37,
+      "salt": 7353
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/pale/outcrop"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/ground/pale-moss-bed"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/pallid-grave"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/pallid-gibbet"
+        ],
+        "chance": 0.002,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

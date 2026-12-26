@@ -6,9 +6,16 @@
   "vanillaDerivative": "minecraft:dark_forest",
   "customDerivitives": [
     {
-      "id": "estranged_snarlwood",
-      "foliageColor": "#3E5C2A",
-      "grassColor": "#445A30"
+      "id": "estranged_snarlwood_thicket",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#8C90AB",
+      "fogColor": "#AEA7B9",
+      "waterColor": "#405165",
+      "waterFogColor": "#192532",
+      "grassColor": "#50663A",
+      "foliageColor": "#435B2E"
     }
   ],
   "generators": [
@@ -90,41 +97,129 @@
             "interval": 90
           }
         }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/split-boulder"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/erratic"
+        ],
+        "chance": 0.02,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.35,
+      "chance": 0.3,
       "palette": [
         {
-          "block": "minecraft:fern",
-          "weight": 2
+          "block": "minecraft:fern"
         },
         {
-          "block": "minecraft:short_grass",
-          "weight": 3
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:bush"
+        }
+      ],
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.3
+      }
+    },
+    {
+      "chance": 0.1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:large_fern",
+          "data": {
+            "half": "lower"
+          }
         }
       ]
     },
     {
-      "chance": 0.04,
+      "chance": 0.05,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
+        },
+        {
+          "block": "minecraft:red_shrub"
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
       "palette": [
         {
           "block": "minecraft:red_mushroom"
-        }
-      ]
-    },
-    {
-      "chance": 0.04,
-      "palette": [
+        },
         {
           "block": "minecraft:brown_mushroom"
         }
       ]
     },
-    "snippet/decorator/plants/leaf-litter",
-    "snippet/decorator/shrubs/bush"
+    {
+      "chance": 0.006,
+      "palette": [
+        {
+          "block": "minecraft:cobweb"
+        }
+      ]
+    }
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp18-iris-half-crack416"
 }

@@ -41,6 +41,18 @@
     {
       "role": "foundation",
       "block": "minecraft:cobblestone"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:chiseled_stone_bricks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "boards",
+      "block": "minecraft:dark_oak_planks"
     }
   ],
   "parts": [
@@ -54,19 +66,32 @@
         "storeys": 1,
         "storeyHeight": 6,
         "frames": [
-          "PILASTERS"
+          "PILASTERS",
+          "BUTTRESSES"
         ],
         "doors": [
           {
             "width": 2,
-            "shape": "ARCHED"
+            "shape": "POINTED",
+            "surround": true
+          },
+          {
+            "width": 2,
+            "shape": "ARCHED",
+            "surround": true
           }
         ],
         "windows": [
           {
             "width": 1,
+            "height": 3,
+            "shape": "POINTED",
+            "chance": 0.6
+          },
+          {
+            "width": 1,
             "height": 2,
-            "chance": 0.4
+            "chance": 0.5
           }
         ],
         "openRoof": true,
@@ -74,11 +99,29 @@
         "roofs": [
           {
             "shape": "GABLE",
-            "pitch": 1,
-            "ridge": "FRONT_TO_BACK"
+            "pitch": 1.75,
+            "ridge": "FRONT_TO_BACK",
+            "flare": 1,
+            "finial": 2
+          },
+          {
+            "shape": "GABLE",
+            "pitch": 1.5,
+            "ridge": "FRONT_TO_BACK",
+            "finial": 1
+          },
+          {
+            "shape": "GABLE",
+            "pitch": 2,
+            "ridge": "FRONT_TO_BACK",
+            "flare": 1,
+            "finial": 2
           }
         ],
-        "roomSize": 400
+        "roomSize": 400,
+        "rooms": [
+          "snippet/procedural-room/sites/mausoleum"
+        ]
       }
     }
   ]

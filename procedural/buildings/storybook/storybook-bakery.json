@@ -3,12 +3,21 @@
   "seed": 308,
   "params": [
     {
-      "name": "width",
+      "name": "half-width",
       "whole": true,
       "value": [
-        17,
-        21
+        8,
+        10
       ]
+    },
+    {
+      "name": "width",
+      "whole": true,
+      "value": {
+        "param": "half-width",
+        "times": 2,
+        "plus": 1
+      }
     },
     {
       "name": "depth",
@@ -35,6 +44,10 @@
     {
       "role": "shelf",
       "block": "minecraft:oak_shelf"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:white_wool"
     }
   ],
   "parts": [
@@ -133,8 +146,13 @@
           "snippet/procedural-room/storybook/pantry",
           "snippet/procedural-room/storybook/nook-bedroom",
           "snippet/procedural-room/storybook/reading-nook",
-          "snippet/procedural-room/hallway"
-        ]
+          "snippet/procedural-room/hallway",
+          "snippet/procedural-room/storybook/baker-loft",
+          "snippet/procedural-room/storybook/quilt-bedroom",
+          "snippet/procedural-room/cellar"
+        ],
+        "openRoof": true,
+        "basement": 0.6
       }
     },
     {
@@ -142,7 +160,7 @@
         "x": {
           "param": "width",
           "times": 0.5,
-          "plus": -2
+          "plus": -1
         },
         "z": -1
       },

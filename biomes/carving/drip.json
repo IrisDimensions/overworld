@@ -2,6 +2,20 @@
   "name": "Dripstone Cavern",
   "derivative": "minecraft:dripstone_caves",
   "vanillaDerivative": "minecraft:dripstone_caves",
+  "customDerivitives": [
+    {
+      "id": "carving_drip",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#8B7567",
+      "fogColor": "#5B4539",
+      "waterColor": "#7E6750",
+      "waterFogColor": "#302214",
+      "grassColor": "#8C8956",
+      "foliageColor": "#727645"
+    }
+  ],
   "wall": {
     "palette": [
       {
@@ -34,6 +48,89 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/cavern/dripstone-spikes"
+        ],
+        "chance": 0.4,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/dripstone-spikes"
+        ],
+        "chance": 0.4,
+        "density": 2,
+        "mode": "CEILING_HANG",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/dripstone-rubble"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
   "decorators": [
     {
       "chance": 0.066,
@@ -78,11 +175,6 @@
         }
       ]
     }
-  ],
-  "objects": [
-    "snippet/object-placer/clutter/stoneclutt-carve-c0-21-d4",
-    "snippet/object-placer/clutter/stoneclutt-rock-boulder-carve-c0-165-d4",
-    "snippet/object-placer/clutter/stoneclutt-rock-boulder-carve-c0-0972-d4-set5-7"
   ],
   "caves": [
     "noise/shared/stone/ravine-chambers",

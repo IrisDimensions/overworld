@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:desert",
   "vanillaDerivative": "minecraft:desert",
+  "customDerivitives": [
+    {
+      "id": "magnetics_dunes",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#B8AED1",
+      "fogColor": "#E6C1B5",
+      "waterColor": "#6486B0",
+      "waterFogColor": "#29405C",
+      "grassColor": "#AD9E68",
+      "foliageColor": "#938B50"
+    }
+  ],
   "generators": [
     {
       "min": -1,
@@ -85,102 +99,43 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "clutter/desertpost1",
-        "clutter/desertpost2",
-        "clutter/desertpost3"
-      ],
-      "chance": 0.002,
-      "density": 3,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    },
-    {
-      "place": [
-        "clutter/boulder1",
-        "clutter/boulder2",
-        "clutter/boulder3",
-        "clutter/boulder4",
-        "clutter/boulder5",
-        "clutter/savrock1",
-        "clutter/savrock2",
-        "clutter/savrock3",
-        "clutter/savrock4"
-      ],
-      "chance": 0.08,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    },
-    {
-      "place": [
-        "clutter/bone1",
-        "clutter/bone2",
-        "clutter/bone3",
-        "clutter/bone4",
-        "clutter/bone5",
-        "clutter/skull1"
-      ],
-      "scale": {
-        "size": 0.25
-      },
-      "chance": 0.01,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    },
-    {
-      "place": [
-        "clutter/shrub1",
-        "clutter/shrub2",
-        "clutter/shrub3",
-        "clutter/shrub4",
-        "clutter/sshrubb1",
-        "clutter/sshrubb2",
-        "clutter/sshrubb3"
-      ],
-      "chance": 0.12,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.03,
+      "chance": 0.02,
       "palette": [
         {
           "block": "minecraft:dead_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
+      "style": {
+        "style": "DUNE",
+        "zoom": 0.6
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass"
+        },
+        {
+          "block": "minecraft:tall_dry_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:pointed_dripstone",
+          "data": {
+            "thickness": "tip",
+            "vertical_direction": "up"
+          }
         }
       ]
     }
@@ -305,42 +260,36 @@
       "topObjectOverrides": [
         {
           "place": [
-            "clutter/boulder1",
-            "clutter/boulder2",
-            "clutter/boulder3",
-            "clutter/savrock1",
-            "clutter/savrock2"
+            "procedural/rocks/desert/desert-stones"
           ],
-          "chance": 0.55,
+          "chance": 0.6,
+          "density": 1,
           "mode": "CENTER_HEIGHT",
-          "density": 5,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
+              "interval": 90
+            }
           }
         },
         {
           "place": [
-            "clutter/shrub1",
-            "clutter/shrub2",
-            "clutter/sshrubb1"
+            "procedural/undergrowth/magnetics/dead-filing-bush"
           ],
-          "chance": 0.42,
+          "chance": 0.7,
+          "density": 2,
           "mode": "CENTER_HEIGHT",
-          "density": 4,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
+              "interval": 90
+            }
           }
         }
       ],
@@ -348,20 +297,19 @@
       "bottomObjectOverrides": [
         {
           "place": [
-            "clutter/bone4",
-            "clutter/bone5"
+            "procedural/rocks/magnetic/ferro-bloom"
           ],
-          "chance": 0.04,
-          "mode": "FAST_MIN_HEIGHT",
+          "chance": 0.45,
           "density": 1,
+          "mode": "FAST_MIN_HEIGHT",
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
+              "interval": 90
+            }
           }
         }
       ]
@@ -386,5 +334,116 @@
     "slopeFade": 0.6,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/magnetics/filings-burst"
+        ],
+        "chance": 0.07,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "maximumSlope": 3
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/desert/mushroom-rock"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/magnetics/dead-filing-bush"
+        ],
+        "chance": 0.15,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/magnetic/ferro-bloom"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/dry-ribs"
+        ],
+        "chance": 0.008,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/titan-skull"
+        ],
+        "chance": 0.0006,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1
+        }
+      }
+    ]
   }
 }

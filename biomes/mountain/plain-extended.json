@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "mountain_plain_extended",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#94B9D8",
+      "fogColor": "#BFD5E2",
+      "waterColor": "#5A909C",
+      "waterFogColor": "#24464E",
+      "grassColor": "#9CA96B",
+      "foliageColor": "#7B8F55"
+    }
+  ],
   "generators": [
     {
       "generator": "upland",
@@ -51,28 +65,115 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/trees/oak-truegeneric-c0-07"
-  ],
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-trioctave-z0-3",
     {
-      "chance": 0.01,
+      "chance": 0.2,
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:short_dry_grass"
         }
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.14,
       "palette": [
         {
           "block": "minecraft:short_grass"
         }
       ]
     },
-    "snippet/decorator/shrubs/bush"
+    {
+      "chance": 0.04,
+      "palette": [
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.28,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:white_tulip"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
+        }
+      ]
+    }
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448"
+  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mountain/bristlecone-pine"
+        ],
+        "chance": 0.09,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/tor"
+        ],
+        "chance": 0.008
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/menhir"
+        ],
+        "chance": 0.003
+      }
+    ]
+  }
 }

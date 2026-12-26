@@ -1,0 +1,240 @@
+{
+  "variants": 10,
+  "seed": 6731,
+  "materials": [
+    {
+      "role": "cloth",
+      "block": "minecraft:light_gray_wool"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:blue_wool"
+    },
+    {
+      "role": "wood",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "role": "log",
+      "block": "minecraft:spruce_log"
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:cobblestone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:mossy_cobblestone",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "hay",
+      "block": "minecraft:hay_block"
+    },
+    {
+      "role": "ore",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:coal_ore",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:raw_iron_block",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:iron_ore",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "cushion",
+      "block": "minecraft:blue_wool"
+    },
+    {
+      "role": "drift",
+      "block": "minecraft:snow_block"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/remains/ridge-tent"
+              },
+              {
+                "cluster": {
+                  "layout": "RING",
+                  "count": [
+                    4,
+                    6
+                  ],
+                  "radius": [
+                    4,
+                    5.5
+                  ],
+                  "facing": 180,
+                  "part": {
+                    "role": "drift",
+                    "blob": {
+                      "radius": [
+                        1.4,
+                        2.8
+                      ],
+                      "height": [
+                        0.8,
+                        1.8
+                      ],
+                      "depth": 0
+                    },
+                    "mode": "FILL"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/remains/torn-tent"
+              },
+              {
+                "role": "drift",
+                "offset": {
+                  "x": 4,
+                  "z": -1
+                },
+                "blob": {
+                  "radius": [
+                    2.5,
+                    3.5
+                  ],
+                  "height": [
+                    1.4,
+                    2.4
+                  ],
+                  "depth": 0
+                },
+                "mode": "FILL"
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/remains/lean-to"
+              },
+              {
+                "offset": {
+                  "z": -4
+                },
+                "cluster": {
+                  "layout": "LINE",
+                  "facing": 90,
+                  "count": [
+                    2,
+                    3
+                  ],
+                  "radius": 4,
+                  "part": {
+                    "role": "drift",
+                    "blob": {
+                      "radius": [
+                        1.6,
+                        2.8
+                      ],
+                      "height": [
+                        0.8,
+                        1.6
+                      ],
+                      "depth": 0
+                    },
+                    "mode": "FILL"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:snow[layers=2]",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:snow[layers=3]",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:snow[layers=1]",
+            "weight": 2
+          }
+        ]
+      },
+      "on": [
+        "cloth",
+        "trim",
+        "wood",
+        "log",
+        "drift",
+        "stone"
+      ],
+      "at": "ABOVE",
+      "chance": 0.75
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:snow[layers=2]",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:snow[layers=1]",
+            "weight": 2
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.3
+    }
+  ]
+}

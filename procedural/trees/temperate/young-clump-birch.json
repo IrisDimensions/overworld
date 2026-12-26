@@ -1,0 +1,172 @@
+{
+  "variants": 8,
+  "seed": 84021,
+  "params": [
+    {
+      "name": "leaf",
+      "value": [
+        0.95,
+        1.12
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "heartwood",
+      "block": "minecraft:birch_wood"
+    },
+    {
+      "role": "crown",
+      "block": "minecraft:birch_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [
+          2,
+          4
+        ],
+        "radius": [
+          0.7,
+          1.1
+        ],
+        "part": {
+          "role": "heartwood",
+          "stem": {
+            "length": [
+              9,
+              14
+            ],
+            "radius": 0.5,
+            "pitch": [
+              80,
+              87
+            ],
+            "sway": 1.1,
+            "taper": [
+              [
+                0,
+                1.25
+              ],
+              [
+                0.5,
+                1
+              ],
+              [
+                1,
+                0.8
+              ]
+            ]
+          },
+          "children": [
+            {
+              "role": "crown",
+              "mode": "FILL",
+              "blob": {
+                "radius": {
+                  "param": "leaf",
+                  "times": 1.3
+                },
+                "height": {
+                  "param": "leaf",
+                  "times": 2.2
+                },
+                "depth": {
+                  "param": "leaf",
+                  "times": 0.5
+                },
+                "roughness": 0.3
+              }
+            },
+            {
+              "branches": {
+                "count": [
+                  5,
+                  7
+                ],
+                "along": {
+                  "from": 0.35,
+                  "to": 0.98
+                },
+                "pitch": [
+                  28,
+                  50
+                ],
+                "azimuth": "GOLDEN",
+                "azimuthOffset": [
+                  0,
+                  360
+                ],
+                "part": {
+                  "role": "heartwood",
+                  "stem": {
+                    "length": [
+                      [
+                        0,
+                        4
+                      ],
+                      [
+                        0.6,
+                        3
+                      ],
+                      [
+                        1,
+                        1.6
+                      ]
+                    ],
+                    "radius": 0.5,
+                    "bend": [
+                      0,
+                      35
+                    ]
+                  },
+                  "children": [
+                    {
+                      "role": "crown",
+                      "mode": "FILL",
+                      "blob": {
+                        "radius": {
+                          "param": "leaf",
+                          "times": [
+                            1.3,
+                            1.9
+                          ]
+                        },
+                        "height": {
+                          "param": "leaf",
+                          "times": [
+                            1,
+                            1.5
+                          ]
+                        },
+                        "depth": {
+                          "param": "leaf",
+                          "times": 0.8
+                        },
+                        "roughness": 0.35
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "role": "heartwood",
+      "stem": {
+        "length": 1.2,
+        "radius": 1,
+        "lean": 0
+      }
+    }
+  ],
+  "rootRole": "heartwood",
+  "canopyRole": "crown",
+  "rootExtension": 4,
+  "joined": true
+}

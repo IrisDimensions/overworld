@@ -1,0 +1,185 @@
+{
+  "variants": 10,
+  "seed": 4521,
+  "joined": true,
+  "params": [
+    {
+      "name": "size",
+      "value": [
+        7,
+        11
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "liana",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:jungle_wood",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:mangrove_roots",
+            "weight": 2
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "face": "UP",
+          "chance": 0.22,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:jungle_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          2,
+          3
+        ],
+        "radius": {
+          "param": "size",
+          "times": 0.5
+        },
+        "part": {
+          "role": "liana",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [
+                1.8,
+                2.8
+              ]
+            },
+            "radius": 0.55,
+            "pitch": [
+              60,
+              84
+            ],
+            "azimuth": [
+              0,
+              360
+            ],
+            "facing": [
+              0,
+              360
+            ],
+            "bend": [
+              180,
+              340
+            ],
+            "bendCurve": [
+              [
+                0,
+                0
+              ],
+              [
+                0.5,
+                0.45
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "sway": [
+              0.8,
+              1.8
+            ],
+            "helixRadius": [
+              0,
+              1.2
+            ],
+            "helixTurns": [
+              0.5,
+              1.5
+            ]
+          },
+          "children": [
+            {
+              "branches": {
+                "count": [
+                  2,
+                  4
+                ],
+                "along": {
+                  "from": 0.2,
+                  "to": 0.9
+                },
+                "part": {
+                  "role": "leaves",
+                  "blob": {
+                    "radius": [
+                      0.8,
+                      1.5
+                    ],
+                    "height": 0.8,
+                    "depth": 0.6,
+                    "jitter": 0.4
+                  },
+                  "mode": "FILL"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:vine",
+      "on": [
+        "leaves"
+      ],
+      "at": "SIDE",
+      "length": [
+        2,
+        4
+      ],
+      "chance": 0.12
+    },
+    {
+      "block": "minecraft:hanging_roots",
+      "on": [
+        "liana"
+      ],
+      "at": "BELOW",
+      "chance": 0.08
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:fern",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:short_grass",
+            "weight": 3
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.2
+    }
+  ]
+}

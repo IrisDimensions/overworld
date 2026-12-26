@@ -1,0 +1,140 @@
+{
+  "variants": 8,
+  "seed": 45031,
+  "rootRole": "bark",
+  "materials": [
+    {
+      "role": "bark",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:blackstone"
+          },
+          {
+            "block": "minecraft:dark_oak_wood",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:poplar_wood",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "ember",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:magma_block"
+          },
+          {
+            "block": "minecraft:resin_block"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "bark",
+      "stem": {
+        "length": [7, 15],
+        "radius": [1.1, 1.5],
+        "lean": [0, 10],
+        "sway": 0.9,
+        "taper": [
+          [0, 1.6],
+          [0.15, 1.05],
+          [1, 0.7]
+        ],
+        "roughness": 0.18
+      },
+      "children": [
+        {
+          "role": "ember",
+          "at": 0,
+          "offset": {
+            "y": 1
+          },
+          "stem": {
+            "length": [4, 7],
+            "radius": 0.6
+          }
+        },
+        {
+          "mode": "CARVE",
+          "at": 0,
+          "offset": {
+            "x": 1,
+            "y": 1
+          },
+          "stem": {
+            "length": [4, 6],
+            "radius": 0.8,
+            "pitch": [70, 86],
+            "azimuth": [0, 360]
+          }
+        },
+        {
+          "branches": {
+            "count": [4, 6],
+            "along": {
+              "from": 0.45,
+              "to": 1
+            },
+            "azimuth": "GOLDEN",
+            "pitch": [14, 46],
+            "depth": 2,
+            "part": {
+              "role": "bark",
+              "stem": {
+                "length": [
+                  [0.4, 5],
+                  [1, 2]
+                ],
+                "radius": 0.5,
+                "bend": [-50, 10]
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": 4,
+            "along": {
+              "from": 0,
+              "to": 0.03
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [-10, 6],
+            "part": {
+              "role": "bark",
+              "stem": {
+                "length": [2, 4],
+                "radius": 0.5,
+                "droop": 0.5
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:shelf_mushroom[age=1]",
+      "on": [
+        "bark"
+      ],
+      "at": "SIDE",
+      "chance": 0.05
+    }
+  ],
+  "joined": true
+}

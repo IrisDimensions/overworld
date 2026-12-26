@@ -11,10 +11,15 @@
   "customDerivitives": [
     {
       "id": "savanna_forest",
-      "grassColor": "#E2EF3B",
-      "foliageColor": "#D6A513",
-      "waterColor": "#33CB99",
-      "downfallType": "none"
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#8DBDCD",
+      "fogColor": "#D5D7B9",
+      "waterColor": "#4F8471",
+      "waterFogColor": "#224337",
+      "grassColor": "#C0C65C",
+      "foliageColor": "#ABA63E"
     }
   ],
   "generators": [
@@ -30,25 +35,25 @@
   "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
     {
-      "zoom": 0.75,
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "weight": 2,
-          "block": "minecraft:grass_block"
+          "block": "minecraft:mud",
+          "weight": 4
         },
         {
-          "block": "minecraft:brown_concrete_powder"
+          "block": "minecraft:grass_block",
+          "weight": 9
         },
         {
-          "weight": 4,
-          "block": "minecraft:grass_block"
-        },
-        {
-          "block": "minecraft:brown_concrete_powder"
-        },
-        {
-          "weight": 7,
-          "block": "minecraft:grass_block"
+          "block": "minecraft:podzol",
+          "weight": 3
         }
       ]
     },
@@ -63,199 +68,255 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/bincluster-paint-c0-0025",
-    {
-      "chance": 0.05,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/hay1",
-        "clutter/hay3",
-        "clutter/hay2"
-      ],
-      "translate": {
-        "x": 0,
-        "y": 1,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.335,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:oak_wood"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:stripped_oak_wood"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:oak_log"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:stripped_oak_log"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:spruce_slab"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:oak_slab"
-              }
-            ]
-          }
-        }
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "trees/oak/dadwood1",
-        "trees/oak/dadwood2",
-        "trees/oak/dadwood3",
-        "trees/oak/dadwood4",
-        "trees/oak/dadwood5",
-        "trees/oak/dadwood6"
-      ]
-    },
-    {
-      "chance": 0.05,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/hay1",
-        "clutter/hay3",
-        "clutter/hay2"
-      ]
-    },
-    {
-      "chance": 0.15,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/oakclutt1",
-        "clutter/oakclutt2",
-        "clutter/oakclutt3",
-        "clutter/oakclutt4",
-        "clutter/oakclutt5"
-      ]
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.00435,
+      "chance": 0.55,
       "palette": [
         {
-          "data": {
-            "face": "floor",
-            "powered": false,
-            "facing": "east"
-          },
-          "block": "minecraft:stone_button"
+          "block": "minecraft:short_grass",
+          "weight": 6
         },
         {
+          "block": "minecraft:tall_grass",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.106,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6,
+        "exponent": 2
+      },
+      "palette": [
+        {
+          "block": "minecraft:wildflowers",
           "data": {
-            "face": "floor",
-            "powered": false,
+            "flower_amount": 1,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
             "facing": "south"
-          },
-          "block": "minecraft:stone_button"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 16
         }
       ]
     },
     {
-      "chance": 0.092,
+      "chance": 0.08,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:dead_bush"
+          "block": "minecraft:bush"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.1,
+      "chance": 0.006,
       "palette": [
         {
-          "block": "minecraft:short_grass"
-        },
-        {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:firefly_bush"
         }
       ]
-    },
-    {
-      "chance": 0.000001,
-      "palette": [
-        {
-          "weight": 8,
-          "block": "minecraft:air"
-        },
-        {
-          "block": "minecraft:pumpkin"
-        },
-        {
-          "weight": 4,
-          "block": "minecraft:air"
-        },
-        {
-          "block": "minecraft:carved_pumpkin"
-        },
-        {
-          "weight": 8,
-          "block": "minecraft:air"
-        }
-      ]
-    },
-    "snippet/decorator/grass/dry-grass"
+    }
   ],
   "biomeSkyScatter": [
     "minecraft:desert"
   ],
-  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
+  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
+  "structures": [
+    {
+      "placementId": "generated-wells",
+      "structures": [
+        "generated/well/savanna-well"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 38,
+      "separation": 16,
+      "salt": 7323
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/savanna/fever-tree"
+        ],
+        "chance": 0.28,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/savanna/fever-tree-snag"
+        ],
+        "chance": 0.08,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/savanna/thorn-parasol"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/undergrowth/savanna/hay-stooks"
+        ],
+        "chance": 0.04,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/savanna/termite-mound"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/remains/desert-cache"
+        ],
+        "chance": 0.0025,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

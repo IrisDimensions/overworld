@@ -29,16 +29,6 @@
       "block": "minecraft:stone_bricks"
     },
     {
-      "role": "upper",
-      "takes": "masonry",
-      "block": "minecraft:stone_bricks"
-    },
-    {
-      "role": "gable",
-      "takes": "masonry",
-      "block": "minecraft:stone_bricks"
-    },
-    {
       "role": "inner",
       "takes": "masonry",
       "block": "minecraft:stone_bricks"
@@ -49,95 +39,295 @@
       "block": "minecraft:polished_andesite"
     },
     {
-      "role": "roof",
-      "takes": "tiles",
-      "block": "minecraft:deepslate_tiles"
-    },
-    {
       "role": "chimney",
       "takes": "masonry",
       "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:red_carpet"
+    },
+    {
+      "role": "mat",
+      "block": "minecraft:yellow_carpet"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:spruce_shelf"
+    },
+    {
+      "role": "roof",
+      "takes": "clay-tiles",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:granite"
+          }
+        ]
+      }
+    },
+    {
+      "role": "upper",
+      "takes": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:calcite",
+            "weight": 6
+          },
+          {
+            "block": "minecraft:smooth_quartz"
+          },
+          {
+            "block": "minecraft:polished_diorite"
+          }
+        ]
+      }
+    },
+    {
+      "role": "gable",
+      "takes": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:calcite",
+            "weight": 6
+          },
+          {
+            "block": "minecraft:smooth_quartz"
+          },
+          {
+            "block": "minecraft:polished_diorite"
+          }
+        ]
+      }
     }
   ],
   "parts": [
     {
-      "building": {
-        "width": {
-          "param": "width"
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "building": {
+              "width": {
+                "param": "width"
+              },
+              "depth": {
+                "param": "depth"
+              },
+              "footprints": [
+                "RECTANGLE"
+              ],
+              "storeys": 2,
+              "storeyHeight": [
+                4,
+                5
+              ],
+              "raised": [
+                0,
+                1
+              ],
+              "frames": [
+                "BUTTRESSES",
+                "COURSES",
+                "PILASTERS"
+              ],
+              "bay": [
+                3,
+                3
+              ],
+              "attic": 1,
+              "openRoof": true,
+              "basement": 0.3,
+              "dormers": 0.7,
+              "roomSize": [
+                14,
+                40
+              ],
+              "chimneys": [
+                {
+                  "width": 2,
+                  "rise": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "windows": [
+                {
+                  "width": 1,
+                  "height": 2,
+                  "surrounds": true
+                },
+                {
+                  "width": 1,
+                  "height": 3
+                }
+              ],
+              "doors": [
+                {
+                  "shape": "POINTED",
+                  "surround": true
+                },
+                {
+                  "width": 2,
+                  "shape": "ARCHED"
+                }
+              ],
+              "roofs": [
+                {
+                  "shape": "GABLE",
+                  "pitch": [
+                    1,
+                    1.5
+                  ],
+                  "ridge": "SIDEWAYS",
+                  "flare": 1
+                },
+                {
+                  "shape": "HIP",
+                  "pitch": [
+                    1,
+                    1.5
+                  ],
+                  "flare": 1,
+                  "finial": 1
+                }
+              ],
+              "rooms": [
+                "snippet/procedural-room/day-room",
+                "snippet/procedural-room/dormitory-hall",
+                "snippet/procedural-room/occupied-prison-cell",
+                "snippet/procedural-room/prison-cell",
+                "snippet/procedural-room/herb-room",
+                "snippet/procedural-room/scriptorium",
+                "snippet/procedural-room/attic",
+                "snippet/procedural-room/cellar",
+                "snippet/procedural-room/hallway",
+                "snippet/procedural-room/vestry"
+              ]
+            }
+          }
         },
-        "depth": {
-          "param": "depth"
-        },
-        "footprints": [
-          "RECTANGLE",
-          "L",
-          "U"
-        ],
-        "storeys": 2,
-        "storeyHeight": [
-          4,
-          5
-        ],
-        "raised": [
-          0,
-          1
-        ],
-        "frames": [
-          "BUTTRESSES",
-          "COURSES",
-          "PILASTERS"
-        ],
-        "bay": [
-          3,
-          3
-        ],
-        "dormers": 0.6,
-        "roomSize": [
-          14,
-          40
-        ],
-        "windows": [
-          {
-            "width": 1,
-            "height": 2,
-            "surrounds": true
-          },
-          {
-            "width": 1,
-            "height": 3
+        {
+          "weight": 2,
+          "part": {
+            "building": {
+              "width": {
+                "param": "width"
+              },
+              "depth": {
+                "param": "depth"
+              },
+              "footprints": [
+                "L",
+                "U"
+              ],
+              "storeys": 2,
+              "storeyHeight": [
+                4,
+                5
+              ],
+              "raised": [
+                0,
+                1
+              ],
+              "frames": [
+                "BUTTRESSES",
+                "COURSES",
+                "PILASTERS"
+              ],
+              "bay": [
+                3,
+                3
+              ],
+              "openRoof": true,
+              "basement": 0.3,
+              "dormers": 0.7,
+              "roomSize": [
+                14,
+                40
+              ],
+              "chimneys": [
+                {
+                  "width": 2,
+                  "rise": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "windows": [
+                {
+                  "width": 1,
+                  "height": 2,
+                  "surrounds": true
+                },
+                {
+                  "width": 1,
+                  "height": 3
+                }
+              ],
+              "doors": [
+                {
+                  "shape": "POINTED",
+                  "surround": true
+                },
+                {
+                  "width": 2,
+                  "shape": "ARCHED"
+                }
+              ],
+              "roofs": [
+                {
+                  "shape": "GABLE",
+                  "pitch": [
+                    1,
+                    1.5
+                  ],
+                  "ridge": "SIDEWAYS",
+                  "flare": 1
+                },
+                {
+                  "shape": "HIP",
+                  "pitch": [
+                    1,
+                    1.5
+                  ],
+                  "flare": 1,
+                  "finial": 1
+                }
+              ],
+              "rooms": [
+                "snippet/procedural-room/day-room",
+                "snippet/procedural-room/dormitory-hall",
+                "snippet/procedural-room/occupied-prison-cell",
+                "snippet/procedural-room/prison-cell",
+                "snippet/procedural-room/herb-room",
+                "snippet/procedural-room/scriptorium",
+                "snippet/procedural-room/attic",
+                "snippet/procedural-room/cellar",
+                "snippet/procedural-room/hallway",
+                "snippet/procedural-room/vestry"
+              ]
+            }
           }
-        ],
-        "doors": [
-          {
-            "shape": "ARCHED"
-          },
-          {
-            "width": 2,
-            "shape": "ARCHED"
-          }
-        ],
-        "roofs": [
-          {
-            "shape": "GABLE",
-            "pitch": [
-              1,
-              1.5
-            ],
-            "ridge": "SIDEWAYS"
-          },
-          {
-            "shape": "HIP"
-          }
-        ],
-        "rooms": [
-          "snippet/procedural-room/day-room",
-          "snippet/procedural-room/dormitory-hall",
-          "snippet/procedural-room/occupied-prison-cell",
-          "snippet/procedural-room/prison-cell",
-          "snippet/procedural-room/hallway",
-          "snippet/procedural-room/vestry"
-        ]
-      }
+        }
+      ]
     }
   ],
   "wear": {

@@ -5,12 +5,16 @@
   "vanillaDerivative": "minecraft:swamp",
   "customDerivitives": [
     {
-      "id": "k530mangroveswamp",
-      "foliageColor": "#4a532f",
-      "waterColor": "#49521d",
-      "waterFogColor": "#49521d",
-      "fogColor": "#325729",
-      "grassColor": "#4b5332"
+      "id": "swamp_swamp_mangrove_lake",
+      "temperature": 0.8,
+      "humidity": 0.9,
+      "downfallType": "rain",
+      "skyColor": "#7B9E97",
+      "fogColor": "#65876C",
+      "waterColor": "#49664F",
+      "waterFogColor": "#1E3322",
+      "grassColor": "#566B42",
+      "foliageColor": "#5C6A34"
     }
   ],
   "generators": [
@@ -44,64 +48,126 @@
     "snippet/biome-palette/soil/dirt7-coarse-3-3",
     "snippet/biome-palette/soil/dirt7-coarse7-stone8-3-3"
   ],
-  "objects": [
-    {
-      "mode": "MIN_STILT",
-      "onwater": true,
-      "chance": 0.45,
-      "waterloggable": true,
-      "clamp": {
-        "maximumHeight": 225
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/striding-mangrove"
+        ],
+        "chance": 0.5,
+        "onwater": true,
+        "translate": {
+          "y": -2
+        },
+        "mirror": "RANDOM"
       },
-      "density": 3,
-      "place": [
-        "trees/mangrove/mangrove1",
-        "trees/mangrove/mangrove2",
-        "trees/mangrove/mangrove3",
-        "trees/mangrove/mangrove4",
-        "trees/mangrove/mangrove5",
-        "trees/mangrove/mangrove6",
-        "trees/mangrove/mangrove7",
-        "trees/mangrove/mangrove8",
-        "trees/mangrove/mangrove9",
-        "trees/mangrove/mangrove10",
-        "trees/mangrove/mangrove11",
-        "trees/mangrove/mangrove12",
-        "trees/mangrove/mangrove13",
-        "trees/mangrove/mangrove14",
-        "trees/mangrove/mangrove15",
-        "trees/mangrove/mangrove16",
-        "trees/mangrove/mangrove17",
-        "trees/mangrove/mangrove18",
-        "trees/mangrove/mangrove19",
-        "trees/mangrove/mangrove20"
-      ],
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
+      {
+        "place": [
+          "procedural/trees/swamp/cage-mangrove"
+        ],
+        "chance": 0.4,
+        "density": 2,
+        "onwater": true,
+        "translate": {
+          "y": -2
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/mangrove-stilts"
+        ],
+        "chance": 0.25,
+        "density": 1,
+        "rotation": {
           "enabled": true,
-          "interval": 90,
-          "min": 0,
-          "max": 270
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
         }
       },
-      "translate": {
-        "y": -8
-      },
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:oak_fence"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:air"
-              }
-            ]
+      {
+        "place": [
+          "procedural/ground/cracked-mud"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
           }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/giant-lilies"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "onwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.12,
+      "palette": [
+        {
+          "block": "minecraft:seagrass"
+        }
+      ]
+    },
+    {
+      "chance": 0.2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:tall_seagrass[half=lower]"
+        },
+        {
+          "block": "minecraft:seagrass",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.15,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "partOf": "SEA_SURFACE",
+      "palette": [
+        {
+          "block": "minecraft:lily_pad"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
         }
       ]
     }

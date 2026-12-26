@@ -1,0 +1,269 @@
+{
+  "maxSizeChunks": 12,
+  "layout": {
+    "themes": [
+      "snippet/procedural-theme/deep/ashen-silent-city"
+    ],
+    "decay": [
+      0.1,
+      0.35
+    ],
+    "dungeon": {
+      "count": [
+        11,
+        13
+      ],
+      "levels": 1,
+      "branches": 0.45,
+      "loops": 0.45,
+      "spacing": [
+        5,
+        9
+      ],
+      "depth": [
+        40,
+        48
+      ],
+      "cover": 6,
+      "entrance": {
+        "way": "NONE",
+        "caveReach": 48
+      },
+      "corridors": [
+        {
+          "style": "VAULT",
+          "weight": 3,
+          "width": 5,
+          "height": 6,
+          "supports": 5
+        },
+        {
+          "style": "VAULT",
+          "weight": 2,
+          "width": 3,
+          "height": 4,
+          "supports": 4
+        },
+        {
+          "style": "BURROW",
+          "weight": 2,
+          "width": 4,
+          "height": 4,
+          "wander": 1
+        }
+      ],
+      "chambers": [
+        {
+          "weight": 3,
+          "width": 9,
+          "length": [
+            9,
+            11
+          ],
+          "height": 5,
+          "max": 3,
+          "furniture": [
+            "snippet/procedural-furniture/deep/city-bed",
+            "snippet/procedural-furniture/deep/city-table",
+            "snippet/procedural-furniture/deep/city-chest",
+            "snippet/procedural-furniture/deep/city-shelves",
+            "snippet/procedural-furniture/deep/city-candles"
+          ]
+        },
+        {
+          "weight": 2,
+          "width": 9,
+          "length": [
+            13,
+            15
+          ],
+          "height": 6,
+          "max": 2,
+          "furniture": [
+            "snippet/procedural-furniture/deep/city-tomb",
+            "snippet/procedural-furniture/deep/city-shrieker",
+            "snippet/procedural-furniture/deep/city-coffer",
+            "snippet/procedural-furniture/deep/city-candles",
+            "snippet/procedural-furniture/deep/city-catalyst"
+          ]
+        },
+        {
+          "weight": 2,
+          "shape": "RING",
+          "width": 15,
+          "length": 15,
+          "height": 6,
+          "max": 1,
+          "furniture": [
+            "snippet/procedural-furniture/deep/city-wool",
+            "snippet/procedural-furniture/deep/city-sensor",
+            "snippet/procedural-furniture/deep/city-chest",
+            "snippet/procedural-furniture/deep/city-catalyst"
+          ]
+        },
+        {
+          "weight": 2,
+          "width": 5,
+          "length": 5,
+          "height": 4,
+          "min": 1,
+          "max": 1,
+          "secret": 1,
+          "furniture": [
+            "snippet/procedural-furniture/deep/city-coffer",
+            "snippet/procedural-furniture/deep/city-wool",
+            "snippet/procedural-furniture/deep/city-candles"
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "place": [
+            "procedural/deep/silent-city/sunken-street"
+          ],
+          "weight": 3,
+          "min": 1,
+          "max": 2,
+          "zone": [
+            0.15,
+            0.95
+          ],
+          "sink": 1
+        },
+        {
+          "place": [
+            "procedural/deep/silent-city/hushed-square"
+          ],
+          "weight": 5,
+          "min": 1,
+          "max": 2,
+          "zone": [
+            0.3,
+            0.9
+          ],
+          "sink": 1
+        },
+        {
+          "place": [
+            "procedural/deep/silent-city/ice-house"
+          ],
+          "weight": 3,
+          "min": 1,
+          "max": 2,
+          "sink": 1
+        },
+        {
+          "place": [
+            "procedural/deep/silent-city/candle-hall"
+          ],
+          "weight": 3,
+          "min": 1,
+          "max": 1,
+          "sink": 1
+        },
+        {
+          "place": [
+            "procedural/deep/silent-city/sculk-garden"
+          ],
+          "weight": 2,
+          "min": 1,
+          "max": 1,
+          "sink": 1
+        }
+      ],
+      "end": [
+        {
+          "place": [
+            "procedural/deep/silent-city/frame-court"
+          ],
+          "sink": 1
+        }
+      ],
+      "contents": [
+        {
+          "area": "ROOMS",
+          "furniture": [
+            {
+              "at": "WALL",
+              "chance": 0.3,
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:chest",
+                    "loot": [
+                      "minecraft:chests/ancient_city"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "at": "CORNER",
+              "chance": 0.3,
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "area": "CORRIDORS",
+          "furniture": [
+            {
+              "at": "FLOOR",
+              "chance": 0.25,
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:sculk_sensor"
+                  }
+                }
+              ]
+            },
+            {
+              "at": "WALL",
+              "chance": 0.15,
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:candle[candles=2,lit=true]"
+                  }
+                }
+              ]
+            },
+            {
+              "at": "FLOOR",
+              "chance": 0.08,
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:sculk_shrieker[can_summon=true]"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "overgrowth": [
+        {
+          "block": "minecraft:sculk_vein",
+          "at": "SIDE",
+          "chance": 0.22,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:sculk_vein",
+          "at": "ABOVE",
+          "chance": 0.3,
+          "pattern": "PATCHES"
+        }
+      ],
+      "lights": 0.25
+    }
+  }
+}

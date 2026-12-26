@@ -1,0 +1,90 @@
+{
+  "variants": 12,
+  "seed": 44061,
+  "params": [
+    {
+      "name": "size",
+      "value": [4, 9.5]
+    }
+  ],
+  "materials": [
+    {
+      "role": "core",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:basalt"
+          },
+          {
+            "block": "minecraft:polished_basalt"
+          },
+          {
+            "block": "minecraft:tuff"
+          }
+        ]
+      }
+    },
+    {
+      "role": "needle",
+      "block": "minecraft:polished_basalt",
+      "rules": [
+        {
+          "block": "minecraft:smooth_basalt",
+          "chance": 0.3
+        },
+        {
+          "block": "minecraft:sandstone",
+          "along": {
+            "from": 0,
+            "to": 0.3
+          },
+          "chance": 0.4
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "core",
+      "offset": {
+        "y": {
+          "param": "size",
+          "times": 0.18
+        }
+      },
+      "blob": {
+        "radius": {
+          "param": "size",
+          "times": 0.34
+        },
+        "roughness": 0.15
+      }
+    },
+    {
+      "role": "needle",
+      "cluster": {
+        "layout": "SURFACE",
+        "count": [26, 40],
+        "on": "core",
+        "spacing": 1.6,
+        "tilt": [0, 32],
+        "part": {
+          "role": "needle",
+          "mode": "FILL",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [0.5, 1.15]
+            },
+            "radius": [0.5, 0.85],
+            "taper": [
+              [0, 1.3],
+              [1, 0.2]
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "joined": true
+}

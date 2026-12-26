@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:beach",
   "vanillaDerivative": "minecraft:beach",
+  "customDerivitives": [
+    {
+      "id": "temperate_shore_beach",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#98C4E4",
+      "fogColor": "#C8E1EA",
+      "waterColor": "#5FACBD",
+      "waterFogColor": "#25555F",
+      "grassColor": "#ACBA6E",
+      "foliageColor": "#94A860"
+    }
+  ],
   "generators": [
     {
       "min": -5,
@@ -31,48 +45,137 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/clutter/bincluster-paint-c0-0025"
-  ],
   "decorators": [
     {
-      "chance": 0.009,
+      "chance": 0.036,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:sand"
+        }
+      ],
       "palette": [
         {
+          "block": "minecraft:turtle_egg",
+          "weight": 3,
           "data": {
             "eggs": 1,
             "hatch": 0
-          },
-          "block": "minecraft:turtle_egg"
-        }
-      ]
-    },
-    {
-      "chance": 0.005,
-      "palette": [
+          }
+        },
         {
+          "block": "minecraft:turtle_egg",
+          "weight": 2,
           "data": {
             "eggs": 2,
             "hatch": 0
-          },
-          "block": "minecraft:turtle_egg"
+          }
+        },
+        {
+          "block": "minecraft:turtle_egg",
+          "data": {
+            "eggs": 3,
+            "hatch": 0
+          }
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 12
         }
       ]
     },
     {
-      "chance": 0.002,
+      "chance": 0.086,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:sand"
+        }
+      ],
       "palette": [
         {
-          "data": {
-            "eggs": 3,
-            "hatch": 0
-          },
-          "block": "minecraft:turtle_egg"
+          "block": "minecraft:short_dry_grass"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
         }
       ]
     },
     "snippet/decorator/pebbles/stone-gapped-c0-003",
     "snippet/decorator/plants/sugar-cane-shore-c0-18"
   ],
-  "slab": "snippet/biome-palette/slab/sandstone-sparse"
+  "slab": "snippet/biome-palette/slab/sandstone-sparse",
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/mild-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-cog",
+        "generated/shipwreck/stranded-galleon",
+        "generated/shipwreck/stranded-whaler"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/coast/beach-stones"
+        ],
+        "chance": 0.08
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/tide-pool"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/ground/shell-bar"
+        ],
+        "chance": 0.12,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/shore/driftwood"
+        ],
+        "chance": 0.1
+      },
+      {
+        "place": [
+          "procedural/remains/washed-up-cargo"
+        ],
+        "chance": 0.005,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

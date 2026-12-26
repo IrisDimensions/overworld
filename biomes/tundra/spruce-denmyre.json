@@ -7,10 +7,15 @@
   "customDerivitives": [
     {
       "id": "tundra_spruce_denmyre",
-      "grassColor": "#7BA13C",
-      "waterColor": "#80B4C6",
-      "waterFogColor": "#80B4C6",
-      "fogColor": "#8091C6"
+      "temperature": 0.3,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#83A8B6",
+      "fogColor": "#ABC1C5",
+      "waterColor": "#466C63",
+      "waterFogColor": "#1A332E",
+      "grassColor": "#74915A",
+      "foliageColor": "#537749"
     }
   ],
   "generators": [
@@ -50,51 +55,83 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/bincluster-paint-c0-0025",
-    "snippet/object-placer/trees/acacia-denmyre-c0-5-d2-spruce",
-    "snippet/object-placer/clutter/oakdenclutt-c0-3-d2-spruce-leaves",
-    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
-  ],
   "decorators": [
-    "snippet/decorator/flowers/cool-mix-c0-003",
-    "snippet/decorator/shrubs/sweet-berry-c0-001",
+    {
+      "chance": 0.44,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.14,
+      "palette": [
+        {
+          "block": "minecraft:fern",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.035,
+      "palette": [
+        {
+          "block": "minecraft:large_fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:blue_orchid"
+        }
+      ]
+    },
+    {
+      "chance": 0.24,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.25
+      },
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
     {
       "chance": 0.2,
-      "palette": [
-        {
-          "block": "minecraft:short_grass"
-        },
-        {
-          "block": "minecraft:fern"
-        }
-      ],
       "style": {
-        "style": "IRIS",
-        "zoom": 0.82
-      }
-    },
-    {
-      "chance": 0.1,
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "forceBlock": {
+        "block": "minecraft:mud"
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
-        },
-        {
-          "block": "minecraft:fern"
+          "block": "minecraft:air"
         }
       ]
-    },
-    "snippet/decorator/pebbles/stone-c0-003",
-    {
-      "chance": 0.017,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    "snippet/decorator/shrubs/bush"
+    }
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
   "structures": [
@@ -124,6 +161,85 @@
       "spacing": 26,
       "separation": 11,
       "salt": 7301
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/taiga-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/den-spruce"
+        ],
+        "chance": 0.55,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/bog-spruce"
+        ],
+        "chance": 0.8,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/spruce-thicket"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/sword-fern"
+        ],
+        "chance": 0.25
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/river-stones"
+        ],
+        "chance": 0.08
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/root-arches"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/remains/supply-cache"
+        ],
+        "chance": 0.0025,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

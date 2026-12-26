@@ -7,14 +7,16 @@
   "vanillaDerivative": "minecraft:snowy_beach",
   "customDerivitives": [
     {
-      "id": "frozen_beach",
-      "waterColor": "#216FC4",
-      "fogColor": "#A6D1FF",
-      "downfallType": "snow",
+      "id": "frozen_shore_beach",
       "temperature": -3,
-      "waterFogColor": "#216FC4",
-      "foliageColor": "#B8D0E1",
-      "grassColor": "#D0E1FF"
+      "humidity": 0.4,
+      "downfallType": "snow",
+      "skyColor": "#B3CFE2",
+      "fogColor": "#DBEBF3",
+      "waterColor": "#66A5BF",
+      "waterFogColor": "#2C5566",
+      "grassColor": "#CEE2EB",
+      "foliageColor": "#ADCAD5"
     }
   ],
   "generators": [
@@ -53,23 +55,83 @@
       ]
     }
   ],
-  "objects": [],
   "decorators": [
     {
       "chance": 1,
       "variance": {
-        "style": "NOWHERE",
-        "zoom": 0.5
+        "style": "SIMPLEX",
+        "zoom": 0.45
       },
       "palette": [
         {
-          "data": {
-            "layers": 1
-          },
-          "block": "minecraft:snow"
+          "block": "minecraft:air"
         },
         {
           "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.06,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:pale_moss_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass"
         }
       ]
     }
@@ -112,5 +174,48 @@
         "block": "minecraft:snow"
       }
     ]
-  }
+  },
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/cold-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-longship",
+        "generated/shipwreck/stranded-whaler",
+        "generated/shipwreck/stranded-cog"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "procedural/rocks/frost/pressure-ridge"
+      ],
+      "chance": 0.1
+    },
+    {
+      "place": [
+        "procedural/remains/whale-bones"
+      ],
+      "chance": 0.003,
+      "slopeCondition": {
+        "maximumSlope": 1
+      }
+    }
+  ]
 }

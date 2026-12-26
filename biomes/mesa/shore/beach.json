@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:desert",
   "vanillaDerivative": "minecraft:desert",
+  "customDerivitives": [
+    {
+      "id": "mesa_shore_beach",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#D7B6A4",
+      "fogColor": "#F0D1B7",
+      "waterColor": "#A77F68",
+      "waterFogColor": "#573F31",
+      "grassColor": "#BAA75F",
+      "foliageColor": "#A99049"
+    }
+  ],
   "generators": [
     {
       "min": 0,
@@ -41,20 +55,61 @@
       ]
     }
   ],
-  "objects": [
+  "decorators": [
     {
-      "mode": "PAINT",
-      "density": 3,
-      "chance": 1,
-      "place": [
-        "trees/acacia/vexed1",
-        "trees/acacia/vexed2",
-        "trees/acacia/vexed3"
+      "chance": 0.18,
+      "partOf": "SHORE_LINE",
+      "stackMin": 1,
+      "stackMax": 4,
+      "palette": [
+        {
+          "block": "minecraft:sugar_cane"
+        }
+      ]
+    },
+    {
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:tall_dry_grass"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 8
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.003,
+      "stackMin": 1,
+      "stackMax": 3,
+      "palette": [
+        {
+          "block": "minecraft:cactus"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:cactus_flower"
+        }
       ]
     }
-  ],
-  "decorators": [
-    "snippet/decorator/plants/sugar-cane-shore-c0-18"
   ],
   "slab": {
     "palette": [
@@ -68,6 +123,93 @@
       {
         "weight": 2,
         "block": "minecraft:air"
+      }
+    ]
+  },
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/warm-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-junk",
+        "generated/shipwreck/stranded-galleon",
+        "generated/shipwreck/stranded-cog"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mesa/tamarisk"
+        ],
+        "chance": 0.8,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/red-desert/window-arch"
+        ],
+        "chance": 0.006,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/shore/driftwood"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/shell-bar"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   }

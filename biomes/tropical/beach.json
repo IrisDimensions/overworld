@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:jungle",
   "vanillaDerivative": "minecraft:jungle",
+  "customDerivitives": [
+    {
+      "id": "tropical_beach",
+      "temperature": 0.95,
+      "humidity": 0.9,
+      "downfallType": "rain",
+      "skyColor": "#8ACBEB",
+      "fogColor": "#BFE5E4",
+      "waterColor": "#5FCCC9",
+      "waterFogColor": "#3D8280",
+      "grassColor": "#9FB661",
+      "foliageColor": "#7E9F4F"
+    }
+  ],
   "generators": [
     {
       "min": -3,
@@ -38,64 +52,59 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "chance": 0.34,
-      "density": 2,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:player_wall_head"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:air"
-              }
-            ]
-          }
-        }
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "trees/jungle/palm1",
-        "trees/jungle/palm2",
-        "trees/jungle/palm3",
-        "trees/jungle/palm12",
-        "trees/jungle/palm11",
-        "trees/jungle/palm10",
-        "trees/jungle/palm9"
-      ]
-    }
-  ],
   "decorators": [
-    "snippet/decorator/twigs/jungle-c0-01",
     {
-      "partOf": "SHORE_LINE",
       "chance": 0.21,
-      "variance": {
-        "style": "SIMPLEX"
-      },
+      "partOf": "SHORE_LINE",
+      "stackMin": 1,
       "stackMax": 6,
       "palette": [
         {
           "block": "minecraft:sugar_cane"
         }
-      ],
-      "heightVariance": {
-        "style": "NOWHERE"
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:jungle_button[face=floor]"
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:dead_brain_coral_fan[waterlogged=false]"
+        },
+        {
+          "block": "minecraft:dead_horn_coral_fan[waterlogged=false]"
+        },
+        {
+          "block": "minecraft:dead_tube_coral_fan[waterlogged=false]"
+        }
+      ]
+    },
+    {
+      "chance": 0.25,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
       },
-      "stackMin": 1
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:tall_dry_grass"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 9
+        }
+      ]
     }
   ],
   "effects": [
@@ -109,5 +118,128 @@
       "interval": 550,
       "particleCount": 0
     }
-  ]
+  ],
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/warm-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-junk",
+        "generated/shipwreck/stranded-galleon",
+        "generated/shipwreck/stranded-cog"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/coconut-palm"
+        ],
+        "chance": 0.34,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/beach-stones"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/tide-pool"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/shore/driftwood"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/shell-bar"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/washed-up-cargo"
+        ],
+        "chance": 0.002,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

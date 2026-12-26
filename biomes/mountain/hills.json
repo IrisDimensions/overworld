@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:old_growth_spruce_taiga",
   "vanillaDerivative": "minecraft:old_growth_spruce_taiga",
+  "customDerivitives": [
+    {
+      "id": "mountain_hills",
+      "temperature": 0.25,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#8CB1DD",
+      "fogColor": "#B7CEE2",
+      "waterColor": "#5A93A3",
+      "waterFogColor": "#234852",
+      "grassColor": "#82A96C",
+      "foliageColor": "#5F8F54"
+    }
+  ],
   "children": [
     "mountain/forest"
   ],
@@ -27,50 +41,64 @@
     "snippet/biome-palette/grass/top-1-1-flat4",
     "snippet/biome-palette/soil/dirt-3-3-flat3"
   ],
-  "objects": [
-    {
-      "mode": "PAINT",
-      "chance": 0.1,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ]
-    },
-    {
-      "mode": "PAINT",
-      "chance": 0.1,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ]
-    },
-    {
-      "mode": "PAINT",
-      "chance": 0.1,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ]
-    }
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.4
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/gorse"
+        ],
+        "chance": 0.25
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/tor"
+        ],
+        "chance": 0.015
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-simplex-z0-2",
     {
-      "chance": 0.01,
+      "chance": 0.46,
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:short_grass"
         }
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.36,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:dandelion"
+        },
+        {
+          "block": "minecraft:oxeye_daisy"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
         }
       ]
     }

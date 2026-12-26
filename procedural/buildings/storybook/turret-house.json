@@ -3,28 +3,55 @@
   "seed": 305,
   "params": [
     {
-      "name": "round",
+      "name": "half-round",
       "whole": true,
       "value": [
-        13,
-        15
+        6,
+        7
+      ]
+    },
+    {
+      "name": "round",
+      "whole": true,
+      "value": {
+        "param": "half-round",
+        "times": 2,
+        "plus": 1
+      }
+    },
+    {
+      "name": "half-width",
+      "whole": true,
+      "value": [
+        8,
+        10
       ]
     },
     {
       "name": "width",
       "whole": true,
+      "value": {
+        "param": "half-width",
+        "times": 2,
+        "plus": 1
+      }
+    },
+    {
+      "name": "half-depth",
+      "whole": true,
       "value": [
-        17,
-        21
+        7,
+        8
       ]
     },
     {
       "name": "depth",
       "whole": true,
-      "value": [
-        15,
-        18
-      ]
+      "value": {
+        "param": "half-depth",
+        "times": 2,
+        "plus": 1
+      }
     }
   ],
   "themes": [
@@ -50,6 +77,10 @@
     {
       "role": "shelf",
       "block": "minecraft:oak_shelf"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:white_wool"
     }
   ],
   "parts": [
@@ -79,8 +110,10 @@
         ],
         "bay": 4,
         "dormers": 1,
-        "attic": 0.8,
-        "roomSize": 30,
+        "roomSize": [
+          36,
+          50
+        ],
         "windows": [
           {
             "width": 1,
@@ -183,17 +216,18 @@
           "snippet/procedural-room/storybook/pantry",
           "snippet/procedural-room/storybook/attic-store",
           "snippet/procedural-room/storybook/spinning-room",
-          "snippet/procedural-room/hallway"
-        ]
+          "snippet/procedural-room/hallway",
+          "snippet/procedural-room/storybook/quilt-bedroom",
+          "snippet/procedural-room/storybook/star-room",
+          "snippet/procedural-room/storybook/toy-room",
+          "snippet/procedural-room/storybook/potion-nook"
+        ],
+        "openRoof": true
       }
     },
     {
       "offset": {
-        "x": {
-          "param": "round",
-          "times": -0.5,
-          "plus": 4
-        },
+        "x": -4,
         "z": {
           "param": "depth",
           "times": 0.5,
@@ -280,15 +314,24 @@
         "rooms": [
           "snippet/procedural-room/storybook/reading-nook",
           "snippet/procedural-room/storybook/nook-bedroom",
-          "snippet/procedural-room/storybook/pantry"
-        ]
+          "snippet/procedural-room/storybook/pantry",
+          "snippet/procedural-room/storybook/quilt-bedroom",
+          "snippet/procedural-room/storybook/star-room",
+          "snippet/procedural-room/storybook/toy-room",
+          "snippet/procedural-room/storybook/potion-nook",
+          "snippet/procedural-room/cellar"
+        ],
+        "openRoof": true,
+        "basement": 0.4
       }
     },
     {
       "children": [
         {
+          "mode": "CARVE",
           "role": "wall",
           "offset": {
+            "x": -1,
             "z": {
               "param": "depth",
               "times": 0.5,
@@ -296,41 +339,9 @@
             }
           },
           "box": {
-            "width": 3,
-            "depth": 3,
-            "height": 4
-          }
-        },
-        {
-          "role": "foundation",
-          "offset": {
-            "y": -1,
-            "z": {
-              "param": "depth",
-              "times": 0.5,
-              "plus": -7
-            }
-          },
-          "box": {
-            "width": 3,
-            "depth": 3,
-            "height": 1
-          }
-        },
-        {
-          "role": "floor",
-          "offset": {
-            "y": -1,
-            "z": {
-              "param": "depth",
-              "times": 0.5,
-              "plus": -7
-            }
-          },
-          "box": {
-            "width": 3,
+            "width": 1,
             "depth": 1,
-            "height": 1
+            "height": 2
           }
         },
         {
@@ -344,9 +355,40 @@
             }
           },
           "box": {
-            "width": 5,
+            "width": 1,
             "depth": 1,
             "height": 2
+          }
+        },
+        {
+          "role": "rug",
+          "offset": {
+            "x": -1,
+            "z": {
+              "param": "depth",
+              "times": 0.5,
+              "plus": -7
+            }
+          },
+          "box": {
+            "width": 1,
+            "depth": 1,
+            "height": 1
+          }
+        },
+        {
+          "role": "rug",
+          "offset": {
+            "z": {
+              "param": "depth",
+              "times": 0.5,
+              "plus": -7
+            }
+          },
+          "box": {
+            "width": 1,
+            "depth": 1,
+            "height": 1
           }
         }
       ]
@@ -356,7 +398,7 @@
         "x": {
           "param": "width",
           "times": 1,
-          "plus": -5
+          "plus": -4
         },
         "z": -3
       },

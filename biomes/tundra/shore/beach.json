@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:beach",
   "vanillaDerivative": "minecraft:beach",
+  "customDerivitives": [
+    {
+      "id": "tundra_shore_beach",
+      "temperature": 0.3,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#9ABCD9",
+      "fogColor": "#C0D6E4",
+      "waterColor": "#5B8F9F",
+      "waterFogColor": "#224650",
+      "grassColor": "#9AA66C",
+      "foliageColor": "#7A8F59"
+    }
+  ],
   "generators": [
     {
       "min": -5,
@@ -76,5 +90,63 @@
       }
     }
   ],
-  "slab": "snippet/biome-palette/slab/sandstone-sparse"
+  "slab": "snippet/biome-palette/slab/sandstone-sparse",
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/cold-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-longship",
+        "generated/shipwreck/stranded-whaler",
+        "generated/shipwreck/stranded-cog"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/coast/beach-stones"
+        ],
+        "chance": 0.08
+      },
+      {
+        "place": [
+          "procedural/ground/shell-bar"
+        ],
+        "chance": 0.12,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/shore/driftwood"
+        ],
+        "chance": 0.12
+      },
+      {
+        "place": [
+          "procedural/remains/whale-bones"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

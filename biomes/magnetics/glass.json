@@ -1,10 +1,144 @@
 {
-  "proceduralObjects": "snippet/procedural-objects/glass/glass-spikes",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/formations/glass/glass-needle"
+        ],
+        "chance": 0.24,
+        "density": 3,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/glass/leaning-glass-lance"
+        ],
+        "chance": 0.16,
+        "density": 3,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/glass/glass-shard-fan"
+        ],
+        "chance": 0.13,
+        "density": 2,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/geode"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/rose-quartz-seam"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/amethyst-shards"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      }
+    ]
+  },
   "name": "Magnetics Glass",
   "color": "#A8D4E8",
   "rarity": 1,
   "derivative": "minecraft:meadow",
   "vanillaDerivative": "minecraft:meadow",
+  "customDerivitives": [
+    {
+      "id": "magnetics_glass",
+      "temperature": 0.5,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#A6CEE1",
+      "fogColor": "#CDE7EC",
+      "waterColor": "#7DC4D5",
+      "waterFogColor": "#31636E",
+      "grassColor": "#99C9C5",
+      "foliageColor": "#82B6B6"
+    }
+  ],
   "generators": [
     {
       "min": -1,
@@ -88,10 +222,6 @@
         }
       ]
     }
-  ],
-  "objects": [
-    "snippet/object-placer/clutter/amethyst-cluster-center-c0-12",
-    "snippet/object-placer/clutter/stoneboulder-center-c0-05"
   ],
   "decorators": [
     {
@@ -189,7 +319,40 @@
       "objectShrinkFactor": 1.0,
       "topObjectMode": "REPLACE",
       "topObjectOverrides": [
-        "snippet/object-placer/clutter/amethyst-cluster-center-c0-8-d10-glass"
+        {
+          "place": [
+            "procedural/crystals/surface/amethyst-cluster"
+          ],
+          "chance": 0.8,
+          "density": 3,
+          "mode": "CENTER_HEIGHT",
+          "rotation": {
+            "enabled": true,
+            "yAxis": {
+              "enabled": true,
+              "min": 0,
+              "max": 270,
+              "interval": 90
+            }
+          }
+        },
+        {
+          "place": [
+            "procedural/crystals/geodes/amethyst-shards"
+          ],
+          "chance": 0.7,
+          "density": 2,
+          "mode": "CENTER_HEIGHT",
+          "rotation": {
+            "enabled": true,
+            "yAxis": {
+              "enabled": true,
+              "min": 0,
+              "max": 270,
+              "interval": 90
+            }
+          }
+        }
       ],
       "bottomObjectMode": "REPLACE",
       "bottomObjectOverrides": []

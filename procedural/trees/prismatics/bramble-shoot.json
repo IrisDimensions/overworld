@@ -1,0 +1,202 @@
+{
+  "variants": 8,
+  "seed": 42166,
+  "rootRole": "cane",
+  "params": [
+    {
+      "name": "size",
+      "value": [0.34, 0.52]
+    }
+  ],
+  "materials": [
+    {
+      "role": "cane",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:blackstone"
+          },
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:obsidian",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "thorn",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "role": "berry",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:obsidian"
+          },
+          {
+            "block": "minecraft:crying_obsidian",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:black_glazed_terracotta",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "knot",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:black_glazed_terracotta"
+          },
+          {
+            "block": "minecraft:blackstone"
+          },
+          {
+            "block": "minecraft:obsidian"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [2, 3],
+        "radius": {
+          "param": "size",
+          "times": [1, 3]
+        },
+        "part": {
+          "role": "cane",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [20, 27]
+            },
+            "radius": {
+              "param": "size",
+              "times": 1.45,
+              "plus": 0.1
+            },
+            "pitch": [66, 80],
+            "bend": [150, 180],
+            "taper": [
+              [0, 1.25],
+              [0.5, 1],
+              [1, 0.55]
+            ],
+            "sway": 0.8
+          },
+          "children": [
+            {
+              "branches": {
+                "count": 4,
+                "along": {
+                  "from": 0.08,
+                  "to": 0.95
+                },
+                "azimuth": "GOLDEN",
+                "relative": true,
+                "pitch": [40, 70],
+                "part": {
+                  "role": "thorn",
+                  "stem": {
+                    "length": [
+                      [0, 2.4],
+                      [1, 1.4]
+                    ],
+                    "radius": 0.5,
+                    "bend": [10, 40]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [2, 3],
+        "radius": {
+          "param": "size",
+          "times": [3, 5]
+        },
+        "part": {
+          "role": "cane",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [13, 20]
+            },
+            "radius": {
+              "param": "size",
+              "times": 0.85,
+              "plus": 0.1
+            },
+            "pitch": [66, 80],
+            "bend": [150, 180],
+            "taper": [
+              [0, 1.25],
+              [0.5, 1],
+              [1, 0.55]
+            ],
+            "sway": 0.8
+          },
+          "children": [
+            {
+              "branches": {
+                "count": 4,
+                "along": {
+                  "from": 0.08,
+                  "to": 0.95
+                },
+                "azimuth": "GOLDEN",
+                "relative": true,
+                "pitch": [40, 70],
+                "part": {
+                  "role": "thorn",
+                  "stem": {
+                    "length": [
+                      [0, 2.4],
+                      [1, 1.4]
+                    ],
+                    "radius": 0.5,
+                    "bend": [10, 40]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "role": "knot",
+      "mode": "FILL",
+      "blob": {
+        "radius": {
+          "param": "size",
+          "times": 2.9
+        },
+        "height": {
+          "param": "size",
+          "times": 1.4
+        },
+        "depth": 0.6,
+        "roughness": 0.6
+      }
+    }
+  ],
+  "joined": true
+}

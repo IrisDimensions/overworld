@@ -1,0 +1,144 @@
+{
+  "variants": 12,
+  "seed": 41131,
+  "rootRole": "stalk",
+  "params": [
+    {
+      "name": "tall",
+      "value": [15, 26]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:warped_stem",
+      "rules": [
+        {
+          "block": "minecraft:blackstone",
+          "along": {
+            "from": 0,
+            "to": 0.12
+          },
+          "chance": 0.6
+        }
+      ]
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:warped_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:stripped_warped_hyphae",
+          "face": "UP",
+          "chance": 0.14,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "gills",
+      "block": "minecraft:shroomlight"
+    }
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "stem": {
+        "length": {
+          "param": "tall"
+        },
+        "radius": 0.95,
+        "lean": [0, 5],
+        "taper": [
+          [0, 1.5],
+          [0.2, 1],
+          [1, 0.7]
+        ],
+        "helixRadius": [
+          [0, 0.6],
+          [0.2, 2.6],
+          [0.7, 2.8],
+          [1, 0.4]
+        ],
+        "helixTurns": {
+          "param": "tall",
+          "times": 0.115
+        }
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [1, 2],
+            "along": {
+              "from": 0.3,
+              "to": 0.65
+            },
+            "azimuth": "GOLDEN",
+            "pitch": [20, 50],
+            "part": {
+              "role": "stalk",
+              "stem": {
+                "length": [1, 2],
+                "radius": 0.5
+              },
+              "children": [
+                {
+                  "role": "cap",
+                  "offset": {
+                    "y": 1
+                  },
+                  "blob": {
+                    "radius": [1.4, 2.2],
+                    "height": 1,
+                    "depth": 0,
+                    "profile": [
+                      [0, 1],
+                      [1, 0.6]
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "cap",
+          "blob": {
+            "radius": [3.4, 4.4],
+            "height": [2, 2.8],
+            "depth": 0,
+            "profile": [
+              [0, 1],
+              [0.4, 0.94],
+              [0.8, 0.6],
+              [1, 0.3]
+            ],
+            "roughness": 0.06
+          }
+        },
+        {
+          "role": "gills",
+          "mode": "FILL",
+          "offset": {
+            "y": -1
+          },
+          "blob": {
+            "radius": [2, 2.6],
+            "height": 0,
+            "depth": 0
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:warped_fungus",
+      "at": "GROUND",
+      "radius": 3,
+      "chance": 0.06
+    }
+  ],
+  "joined": true
+}

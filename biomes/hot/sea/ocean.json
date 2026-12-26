@@ -3,6 +3,20 @@
   "color": "#103140",
   "derivative": "minecraft:warm_ocean",
   "vanillaDerivative": "minecraft:warm_ocean",
+  "customDerivitives": [
+    {
+      "id": "hot_sea_ocean",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#90C7DD",
+      "fogColor": "#E1DBC5",
+      "waterColor": "#45B3BF",
+      "waterFogColor": "#155D64",
+      "grassColor": "#ACB165",
+      "foliageColor": "#909E54"
+    }
+  ],
   "children": [
     "hot/sea/ocean-cliffs"
   ],
@@ -27,30 +41,110 @@
   ],
   "objects": [
     {
-      "chance": 0.03,
-      "density": 1,
+      "place": [
+        "procedural/shipwrecks/sunken-junk",
+        "procedural/shipwrecks/sunken-galleon",
+        "procedural/shipwrecks/sunken-cog"
+      ],
+      "chance": 0.0018,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
       "edit": [
         {
           "find": [
             {
-              "block": "minecraft:water"
+              "block": "minecraft:structure_void"
             }
           ],
           "replace": {
             "palette": [
               {
-                "block": "minecraft:air"
+                "block": "minecraft:water"
               }
             ]
           }
         }
-      ],
-      "rotation": {
-        "enabled": false
-      },
-      "underwater": true,
+      ]
+    },
+    {
       "place": [
-        "clutter/bomb1"
+        "procedural/sunken-ruins/warm-town"
+      ],
+      "chance": 0.0009,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/warm-hamlet"
+      ],
+      "chance": 0.0017,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
       ]
     }
   ],
@@ -99,5 +193,60 @@
       ]
     }
   ],
-  "slab": "snippet/biome-palette/slab/sandstone-sparse"
+  "slab": "snippet/biome-palette/slab/sandstone-sparse",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/seabed/seabed-stones"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/reef/coral-head"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/reef/table-coral"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

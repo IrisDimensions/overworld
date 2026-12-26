@@ -4,6 +4,20 @@
   "rarity": 2,
   "derivative": "minecraft:flower_forest",
   "vanillaDerivative": "minecraft:flower_forest",
+  "customDerivitives": [
+    {
+      "id": "temperate_lush_plains",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#8BBEE7",
+      "fogColor": "#BEDCE8",
+      "waterColor": "#4498B3",
+      "waterFogColor": "#144B5B",
+      "grassColor": "#81B84D",
+      "foliageColor": "#62A33E"
+    }
+  ],
   "children": [
     "temperate/lush-plains-yellow",
     "temperate/lush-plains-red",
@@ -60,15 +74,67 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/clutter/camp-paint-c0-009",
-    "snippet/object-placer/trees/oak-hoak-shoak-generic-c0-01",
-    "snippet/object-placer/clutter/obelisk-genericpeak-statue-c0-004",
-    "snippet/object-placer/clutter/pumpkins-melons-paint-c0-004"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/horse-chestnut"
+        ],
+        "chance": 0.03,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/meadow/boulder-nest"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/melon-patch"
+        ],
+        "chance": 0.005,
+        "mode": "PAINT",
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/toppled-statue"
+        ],
+        "chance": 0.002,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/tent-camp"
+        ],
+        "chance": 0.005,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  },
   "decorators": [
     {
-      "chance": 0.05,
+      "chance": 0.28,
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
       "palette": [
         {
           "block": "minecraft:orange_tulip"
@@ -77,48 +143,22 @@
           "block": "minecraft:white_tulip"
         },
         {
-          "block": "minecraft:dandelion"
-        },
-        {
-          "block": "minecraft:poppy"
+          "block": "minecraft:azure_bluet"
         },
         {
           "block": "minecraft:blue_orchid"
         },
         {
-          "block": "minecraft:azure_bluet"
-        },
-        {
-          "block": "minecraft:red_tulip"
-        },
-        {
           "block": "minecraft:allium"
-        },
-        {
-          "block": "minecraft:pink_tulip"
-        },
-        {
-          "block": "minecraft:oxeye_daisy"
         },
         {
           "block": "minecraft:cornflower"
         },
         {
-          "block": "minecraft:lily_of_the_valley"
+          "block": "minecraft:oxeye_daisy"
         },
         {
-          "block": "minecraft:rose_bush"
-        },
-        {
-          "block": "minecraft:lilac"
-        }
-      ]
-    },
-    {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:pink_tulip"
         }
       ]
     },
@@ -127,31 +167,17 @@
       "palette": [
         {
           "block": "minecraft:short_grass",
-          "weight": 15
+          "weight": 12
         },
         {
-          "block": "minecraft:fern",
-          "weight": 1
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:tall_grass"
         }
       ]
     },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:oak_leaves",
-          "data": {
-            "persistent": true
-          }
-        }
-      ],
-      "style": {
-        "style": "STATIC",
-        "zoom": 0.8
-      }
-    },
-    "snippet/decorator/flowers/wildflowers-lush-plains",
-    "snippet/decorator/shrubs/bush"
+    "snippet/decorator/shrubs/bush-patches-c0-071"
   ],
   "childStyle": {
     "style": "CELLULAR",

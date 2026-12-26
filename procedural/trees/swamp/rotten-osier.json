@@ -1,0 +1,127 @@
+{
+  "variants": 10,
+  "seed": 4491,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:stripped_dark_oak_wood",
+      "rules": [
+        {
+          "block": "minecraft:dark_oak_wood",
+          "chance": 0.4,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.4,
+          "face": "UP",
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:muddy_mangrove_roots",
+          "chance": 0.3,
+          "height": {
+            "from": 0,
+            "to": 0.15
+          }
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": 2,
+        "radius": 1.2,
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [4, 6.5]
+            },
+            "radius": 0.95,
+            "lean": [14, 30],
+            "taper": [
+              [0, 1.2],
+              [0.6, 0.8],
+              [1, 1.3]
+            ]
+          },
+          "children": [
+            {
+              "role": "wood",
+              "mode": "ADD",
+              "blob": {
+                "radius": 1.3,
+                "height": 1,
+                "depth": 0.6,
+                "roughness": 0.4
+              }
+            },
+            {
+              "cluster": {
+                "layout": "GOLDEN",
+                "count": [3, 5],
+                "radius": 0.9,
+                "tilt": [20, 50],
+                "part": {
+                  "role": "wood",
+                  "stem": {
+                    "length": [2, 5],
+                    "bend": [-20, 40]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "role": "wood",
+      "cluster": {
+        "layout": "RING",
+        "count": 5,
+        "radius": 1.4,
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": [2, 4],
+            "radius": 0.6,
+            "pitch": 2,
+            "droop": 0.2
+          }
+        }
+      }
+    }
+  ],
+  "rootRole": "wood",
+  "rootExtension": 5,
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:shelf_mushroom[age=1,facing=north]",
+      "on": [
+        "wood"
+      ],
+      "at": "SIDE",
+      "chance": 0.035
+    },
+    {
+      "block": "minecraft:brown_mushroom",
+      "on": [
+        "wood"
+      ],
+      "at": "ABOVE",
+      "chance": 0.08
+    }
+  ]
+}

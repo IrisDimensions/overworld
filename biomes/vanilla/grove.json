@@ -6,14 +6,16 @@
   "vanillaDerivative": "minecraft:grove",
   "customDerivitives": [
     {
-      "id": "grove",
-      "waterColor": "#3938C9",
-      "downfallType": "snow",
+      "id": "vanilla_grove",
       "temperature": -3,
-      "fogColor": "#A6D1FF",
-      "waterFogColor": "#216FC4",
-      "foliageColor": "#60A17B",
-      "grassColor": "#80B497"
+      "humidity": 0.8,
+      "downfallType": "snow",
+      "skyColor": "#A9BEE9",
+      "fogColor": "#CBDDF0",
+      "waterColor": "#5D82B6",
+      "waterFogColor": "#1D3657",
+      "grassColor": "#80B497",
+      "foliageColor": "#60A17B"
     }
   ],
   "generators": [
@@ -44,12 +46,87 @@
     "snippet/biome-palette/soil/dirt-7-18-flat3-5",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/spruce-pine-c0-12-oak-dark-oak-leaves",
-    "snippet/object-placer/clutter/obelisk-paint-c0-005-no-vine"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/snow-laden-spruce"
+        ],
+        "chance": 0.6,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/drifted-spruce"
+        ],
+        "chance": 0.5,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/erratic"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/crag"
+        ],
+        "chance": 0.01
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/creeping-pine"
+        ],
+        "chance": 0.12
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/snow/patchy-layer-c1"
+    "snippet/decorator/snow/patchy-layer-c1",
+    {
+      "chance": 0.154,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
+      "palette": [
+        {
+          "block": "minecraft:snow",
+          "weight": 3,
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "weight": 2,
+          "data": {
+            "layers": 3
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 4
+          }
+        }
+      ]
+    }
   ],
   "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448"
 }

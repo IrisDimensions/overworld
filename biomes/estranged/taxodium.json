@@ -7,8 +7,15 @@
   "customDerivitives": [
     {
       "id": "estranged_taxodium",
-      "foliageColor": "#8C7B4A",
-      "grassColor": "#9A8B52"
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#CCB19F",
+      "fogColor": "#E1CEB5",
+      "waterColor": "#766747",
+      "waterFogColor": "#39301A",
+      "grassColor": "#9A8B52",
+      "foliageColor": "#8C7B4A"
     }
   ],
   "generators": [
@@ -61,7 +68,7 @@
         "place": [
           "procedural/trees/estranged/taxodium"
         ],
-        "chance": 0.4,
+        "chance": 0.55,
         "density": 1,
         "rotation": {
           "enabled": true,
@@ -72,20 +79,164 @@
             "interval": 45
           }
         }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/cypress-knees"
+        ],
+        "chance": 0.18,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/river-stones"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-patch"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.2,
+      "chance": 0.16,
       "palette": [
         {
-          "block": "minecraft:short_grass",
-          "weight": 3
+          "block": "minecraft:short_grass"
         },
         {
-          "block": "minecraft:dead_bush",
-          "weight": 1
+          "block": "minecraft:short_dry_grass"
+        }
+      ],
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      }
+    },
+    {
+      "chance": 0.18,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "west"
+          }
         }
       ]
     },
@@ -93,13 +244,48 @@
       "chance": 0.03,
       "palette": [
         {
+          "block": "minecraft:dead_bush"
+        },
+        {
+          "block": "minecraft:bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
           "block": "minecraft:brown_mushroom"
         }
       ]
     },
-    "snippet/decorator/shrubs/bush"
+    {
+      "chance": 0.015,
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        }
+      ]
+    }
   ],
   "terrain3D": {
     "enabled": false
-  }
+  },
+  "structures": [
+    {
+      "placementId": "generated-bog-huts",
+      "structures": [
+        "generated/bog-hut/bog-hut"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 36,
+      "separation": 15,
+      "salt": 7322,
+      "allowWater": true
+    }
+  ]
 }

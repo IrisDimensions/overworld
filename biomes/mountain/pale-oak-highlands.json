@@ -6,11 +6,16 @@
   "vanillaDerivative": "minecraft:pale_garden",
   "customDerivitives": [
     {
-      "id": "pale_oak_highlands",
+      "id": "mountain_pale_oak_highlands",
       "temperature": 0.35,
-      "foliageColor": "#B1B5AF",
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#B7C3C9",
+      "fogColor": "#C5CCCA",
+      "waterColor": "#829A9E",
+      "waterFogColor": "#3C4B4E",
       "grassColor": "#919A8E",
-      "fogColor": "#C5CCCA"
+      "foliageColor": "#B1B5AF"
     }
   ],
   "generators": [
@@ -100,78 +105,6 @@
     }
   ],
   "objects": [
-    {
-      "chance": 0.38,
-      "density": 2,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:spruce_log"
-            },
-            {
-              "block": "minecraft:spruce_wood"
-            },
-            {
-              "block": "minecraft:stripped_spruce_log"
-            },
-            {
-              "block": "minecraft:stripped_spruce_wood"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:pale_oak_wood"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:spruce_leaves"
-            },
-            {
-              "block": "minecraft:dark_oak_fence"
-            },
-            {
-              "block": "minecraft:dark_oak_fence_gate"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:pale_oak_leaves"
-              }
-            ]
-          }
-        }
-      ],
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": -360,
-          "max": 360,
-          "interval": 90
-        }
-      },
-      "place": [
-        "trees/spruce/vgeneric1",
-        "trees/spruce/vgeneric2",
-        "trees/spruce/vgeneric3",
-        "trees/spruce/vgeneric4",
-        "trees/spruce/vgeneric5",
-        "trees/spruce/vgeneric6",
-        "trees/spruce/vgeneric7",
-        "trees/spruce/vgeneric8",
-        "trees/spruce/vgeneric9",
-        "trees/spruce/vgeneric10",
-        "trees/spruce/vgeneric11",
-        "trees/spruce/vgeneric12"
-      ]
-    },
     "snippet/object-placer/trees/pale-oak-creaking-c0-1-d1"
   ],
   "decorators": [
@@ -179,25 +112,43 @@
       "chance": 0.26,
       "palette": [
         {
-          "block": "minecraft:pale_moss_carpet",
-          "weight": 5
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 5
+          "block": "minecraft:pale_moss_carpet"
         }
       ]
     },
     {
-      "chance": 0.012,
+      "chance": 0.09,
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
       "palette": [
         {
           "block": "minecraft:closed_eyeblossom",
           "weight": 3
         },
         {
-          "block": "minecraft:open_eyeblossom",
-          "weight": 1
+          "block": "minecraft:open_eyeblossom"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 6
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
         }
       ]
     }
@@ -241,6 +192,75 @@
       "spacing": 26,
       "separation": 11,
       "salt": 7301
+    },
+    {
+      "placementId": "generated-mansions",
+      "structures": [
+        "generated/mansion/moss-mansion",
+        "generated/mansion/ash-mansion",
+        "generated/mansion/wine-mansion"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7334
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mountain/antler-oak"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mountain/combed-pale-oak"
+        ],
+        "chance": 0.35,
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/pale/split-boulder"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/pale/outcrop"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/pale-moss-bed"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/pallid-grave"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

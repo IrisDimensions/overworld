@@ -6,9 +6,16 @@
   "vanillaDerivative": "minecraft:forest",
   "customDerivitives": [
     {
-      "id": "longtree_forest",
-      "foliageColor": "#58AB24",
-      "grassColor": "#4AB71C"
+      "id": "temperate_longtree_forest",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#85B9D7",
+      "fogColor": "#B9D5DC",
+      "waterColor": "#3D8D9B",
+      "waterFogColor": "#11454D",
+      "grassColor": "#5DAC44",
+      "foliageColor": "#5E992F"
     }
   ],
   "children": [
@@ -22,22 +29,7 @@
     }
   ],
   "layers": [
-    {
-      "zoom": 0.656,
-      "palette": [
-        {
-          "weight": 19,
-          "block": "minecraft:grass_block"
-        },
-        {
-          "block": "minecraft:gravel"
-        },
-        {
-          "weight": 59,
-          "block": "minecraft:grass_block"
-        }
-      ]
-    },
+    "snippet/biome-palette/grass/moss-block-patches",
     {
       "palette": [
         {
@@ -47,127 +39,11 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/stoneclutt-boulder-c0-5",
-    {
-      "mode": "PAINT",
-      "chance": 0.00995,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/camp1"
-      ]
-    },
-    "snippet/object-placer/clutter/log-c0-3-dark-oak-wood",
-    {
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2"
-      ],
-      "chance": 0.3,
-      "density": 2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      }
-    },
-    "snippet/object-placer/trees/oak-toak-c0-55",
-    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
-  ],
   "decorators": [
-    {
-      "chance": 0.0015,
-      "stackMax": 6,
-      "palette": [
-        {
-          "block": "minecraft:sugar_cane"
-        }
-      ],
-      "stackMin": 1
-    },
-    "snippet/decorator/pebbles/stone-c0-003",
-    {
-      "chance": 0.006,
-      "stackMax": 6,
-      "palette": [
-        {
-          "block": "minecraft:sunflower"
-        }
-      ],
-      "stackMin": 3
-    },
-    "snippet/decorator/plants/bamboo-c0-0049",
-    {
-      "chance": 0.4,
-      "palette": [
-        {
-          "weight": 1,
-          "block": "minecraft:short_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:oak_leaves"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "weight": 2,
-          "block": "minecraft:rose_bush"
-        },
-        {
-          "block": "minecraft:peony"
-        },
-        {
-          "block": "minecraft:lilac"
-        },
-        {
-          "block": "minecraft:dandelion"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:poppy"
-        },
-        {
-          "block": "minecraft:dandelion"
-        },
-        {
-          "block": "minecraft:oxeye_daisy"
-        }
-      ]
-    },
-    "snippet/decorator/plants/leaf-litter",
-    "snippet/decorator/shrubs/bush"
+    "snippet/decorator/grass/fern-mix-scatter-c0-5",
+    "snippet/decorator/plants/moss-carpet-cells-c0-2",
+    "snippet/decorator/flowers/lilac-mix-patches-c0-071",
+    "snippet/decorator/plants/bamboo-c0-0049"
   ],
   "effects": [
     {
@@ -202,13 +78,81 @@
         "generated/henge/plains-henge",
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
-        "generated/camp/plains-camp",
-        "generated/cottage/gingerbread-house"
+        "generated/camp/plains-camp"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/long-tree"
+        ],
+        "chance": 0.55,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/young-long-tree"
+        ],
+        "chance": 0.8,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/boulder-nest"
+        ],
+        "chance": 0.09
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.1
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.18
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/remains/woodland-lean-to"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

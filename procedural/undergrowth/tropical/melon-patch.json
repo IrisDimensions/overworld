@@ -1,0 +1,154 @@
+{
+  "variants": 12,
+  "seed": 4811,
+  "params": [
+    {
+      "name": "big",
+      "value": [
+        1.9,
+        3.4
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "small",
+      "block": "minecraft:melon"
+    },
+    {
+      "role": "gourd",
+      "block": "minecraft:melon"
+    },
+    {
+      "role": "vine",
+      "block": "minecraft:moss_carpet"
+    },
+    {
+      "role": "stalk",
+      "block": "minecraft:jungle_planks"
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:rooted_dirt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:moss_block",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "flesh",
+      "block": "minecraft:red_terracotta",
+      "rules": [
+        {
+          "block": "minecraft:black_terracotta",
+          "face": "UP",
+          "chance": 0.12
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "soil",
+      "offset": {
+        "y": -1
+      },
+      "blob": {
+        "radius": [
+          4,
+          5.5
+        ],
+        "height": 0,
+        "depth": 0
+      },
+      "density": 0.7,
+      "pattern": "PATCHES"
+    },
+    "snippet/procedural-part/undergrowth/gourd-patch",
+    {
+      "offset": {
+        "x": [
+          3,
+          5
+        ],
+        "z": [
+          -4,
+          4
+        ]
+      },
+      "chance": 0.6,
+      "children": [
+        {
+          "role": "gourd",
+          "blob": {
+            "radius": {
+              "param": "big",
+              "times": 0.95
+            },
+            "height": 1,
+            "depth": 0,
+            "stretchX": 1.3,
+            "profile": [
+              [
+                0,
+                0.8
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "role": "flesh",
+          "offset": {
+            "y": 1
+          },
+          "blob": {
+            "radius": {
+              "param": "big",
+              "times": 0.95,
+              "plus": -1
+            },
+            "height": 0,
+            "depth": 0,
+            "stretchX": 1.3
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:fern",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:short_grass",
+            "weight": 2
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.12
+    }
+  ]
+}

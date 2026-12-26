@@ -7,6 +7,20 @@
   "biomeScatter": [
     "minecraft:badlands"
   ],
+  "customDerivitives": [
+    {
+      "id": "mesa_plateau_dirt_high",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#D1B8A9",
+      "fogColor": "#EAD3BC",
+      "waterColor": "#927763",
+      "waterFogColor": "#4B3B2E",
+      "grassColor": "#B8A461",
+      "foliageColor": "#A68C4B"
+    }
+  ],
   "generators": [
     {
       "min": 12,
@@ -95,15 +109,55 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/trees/acacia-vexed-c0-2-acacia-wood"
-  ],
   "decorators": [
     {
-      "chance": 0.05,
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:tall_dry_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:short_dry_grass"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:wildflowers[flower_amount=2,facing=north]",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:wildflowers[flower_amount=4,facing=east]"
+        },
+        {
+          "block": "minecraft:wildflowers[flower_amount=3,facing=south]"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
         }
       ]
     }
@@ -130,5 +184,64 @@
     "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mesa/boojum-tree"
+        ],
+        "chance": 0.2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/balanced-rock"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/agave"
+        ],
+        "chance": 0.15,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/tumbleweed"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
   }
 }

@@ -1,0 +1,109 @@
+{
+  "variants": 12,
+  "seed": 5244,
+  "params": [
+    {
+      "name": "size",
+      "value": [5, 9]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:dark_oak_wood"
+    },
+    {
+      "role": "leaves",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.3,
+        "palette": [
+          {
+            "block": "minecraft:azalea_leaves",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:oak_leaves"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": 0.55
+        },
+        "radius": 0.6,
+        "pitch": [70, 88],
+        "bend": [-30, 30]
+      },
+      "children": [
+        {
+          "role": "wood",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": 0.45
+            },
+            "radius": 0.5,
+            "pitch": [30, 60],
+            "bend": [-40, 40]
+          },
+          "children": [
+            {
+              "role": "leaves",
+              "mode": "FILL",
+              "blob": {
+                "radius": {
+                  "param": "size",
+                  "times": 0.24,
+                  "plus": 0.4
+                },
+                "height": [0.8, 1.4],
+                "depth": 0.3,
+                "roughness": 0.24
+              }
+            }
+          ]
+        },
+        {
+          "at": 0.7,
+          "role": "wood",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": 0.3
+            },
+            "radius": 0.5,
+            "pitch": [10, 40]
+          },
+          "children": [
+            {
+              "role": "leaves",
+              "mode": "FILL",
+              "blob": {
+                "radius": {
+                  "param": "size",
+                  "times": 0.17,
+                  "plus": 0.4
+                },
+                "height": [0.6, 1.0],
+                "depth": 0.2,
+                "roughness": 0.24
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "joined": true
+}

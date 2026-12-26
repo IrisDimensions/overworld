@@ -1,0 +1,303 @@
+{
+  "variants": 12,
+  "seed": 7105,
+  "themes": [
+    "snippet/procedural-theme/sites/grey"
+  ],
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:tuff",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:mossy_cobblestone",
+          "chance": [
+            [
+              0,
+              0.5
+            ],
+            [
+              0.5,
+              0.1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "ANY"
+        }
+      ]
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:cracked_stone_bricks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:stone_brick_stairs",
+        "slab": "minecraft:stone_brick_slab",
+        "wall": "minecraft:stone_brick_wall"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_andesite",
+      "forms": {
+        "stairs": "minecraft:polished_andesite_stairs",
+        "slab": "minecraft:polished_andesite_slab",
+        "wall": "minecraft:andesite_wall"
+      }
+    },
+    {
+      "role": "slab",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_brick_slab"
+          },
+          {
+            "block": "minecraft:andesite_slab"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "blocks": [
+              {
+                "fixture": {
+                  "block": "minecraft:decorated_pot"
+                }
+              },
+              {
+                "right": 1,
+                "fixture": {
+                  "block": "minecraft:candle[candles=3,lit=true]"
+                }
+              },
+              {
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:candle[candles=1,lit=false]"
+                }
+              },
+              {
+                "right": -1,
+                "fixture": {
+                  "block": "minecraft:potted_poppy"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "blocks": [
+              {
+                "role": "rock"
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:skeleton_skull[rotation=0]"
+                }
+              },
+              {
+                "right": 1,
+                "fixture": {
+                  "block": "minecraft:candle[candles=4,lit=true]"
+                }
+              },
+              {
+                "right": -1,
+                "fixture": {
+                  "block": "minecraft:candle[candles=2,lit=false]"
+                }
+              },
+              {
+                "out": 1,
+                "role": "slab"
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "blocks": [
+              {
+                "up": -1,
+                "fixture": {
+                  "block": "minecraft:chest[facing=south]",
+                  "loot": [
+                    "sites/temple"
+                  ]
+                }
+              },
+              {
+                "role": "slab"
+              },
+              {
+                "right": 1,
+                "role": "rock"
+              },
+              {
+                "right": -1,
+                "role": "slab"
+              },
+              {
+                "out": -1,
+                "role": "rock"
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "role": "slab"
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "blocks": [
+              {
+                "role": "rock"
+              },
+              {
+                "up": 1,
+                "role": "rock"
+              },
+              {
+                "up": 2,
+                "role": "slab"
+              },
+              {
+                "right": 1,
+                "role": "rock"
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "role": "slab"
+              },
+              {
+                "up": -1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:suspicious_gravel",
+                  "loot": [
+                    "minecraft:archaeology/trail_ruins_common"
+                  ]
+                }
+              },
+              {
+                "right": -1,
+                "up": -1,
+                "fixture": {
+                  "block": "minecraft:suspicious_gravel",
+                  "loot": [
+                    "minecraft:archaeology/trail_ruins_common"
+                  ]
+                }
+              },
+              {
+                "right": -1,
+                "out": -1,
+                "role": "slab"
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "blocks": [
+              {
+                "fixture": {
+                  "block": "minecraft:campfire[lit=false]"
+                }
+              },
+              {
+                "right": 1,
+                "role": "slab"
+              },
+              {
+                "right": -1,
+                "role": "rock"
+              },
+              {
+                "out": 1,
+                "role": "slab"
+              },
+              {
+                "out": -1,
+                "role": "rock"
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block[axis=x]"
+                }
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:candle[candles=2,lit=true]"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

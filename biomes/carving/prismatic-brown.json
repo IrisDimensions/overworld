@@ -2,6 +2,20 @@
   "name": "Prismatic Brown Caves",
   "derivative": "minecraft:lush_caves",
   "vanillaDerivative": "minecraft:lush_caves",
+  "customDerivitives": [
+    {
+      "id": "carving_prismatic_brown",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#8F7460",
+      "fogColor": "#674C38",
+      "waterColor": "#7A533A",
+      "waterFogColor": "#301C0E",
+      "grassColor": "#9D7852",
+      "foliageColor": "#8C613E"
+    }
+  ],
   "wall": {
     "style": {
       "style": "GLOB",
@@ -9,7 +23,7 @@
     },
     "palette": [
       {
-        "block": "minecraft:brown_concrete",
+        "block": "minecraft:brown_wool",
         "weight": 3
       },
       {
@@ -58,6 +72,124 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/prismatic/brown-rubble"
+        ],
+        "chance": 0.5,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/brown-shards"
+        ],
+        "chance": 0.3,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/brown-prisms"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 18
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/cave/fungus-stump"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 7
+        }
+      }
+    ]
+  },
   "caveCeilingLayers": [
     {
       "minHeight": 2,
@@ -68,7 +200,7 @@
       },
       "palette": [
         {
-          "block": "minecraft:brown_concrete",
+          "block": "minecraft:brown_wool",
           "weight": 3
         },
         {
@@ -120,27 +252,5 @@
     "carving/prismatic-brown-child"
   ],
   "childStyle": "snippet/style/cave-rooms",
-  "childShrinkFactor": 1,
-  "objects": [
-    "snippet/object-placer/clutter/stoneclutt-rock-boulder-carve-c0-18-d4",
-    "snippet/object-placer/structures/monolith-carve-c0-135-d4",
-    "snippet/object-placer/clutter/stoneboulder-carve-c0-1-d3",
-    {
-      "chance": 0.04,
-      "density": 2,
-      "carvingSupport": "CARVING_ONLY",
-      "bottom": true,
-      "place": [
-        "clutter/stump1",
-        "clutter/stump2",
-        "clutter/stump3"
-      ],
-      "scale": {
-        "size": 0.75
-      }
-    },
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-size0-75",
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-scale0-5-0-75",
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-scale2-4"
-  ]
+  "childShrinkFactor": 1
 }

@@ -1,12 +1,12 @@
 {
   "variants": 10,
-  "seed": 91,
+  "seed": 4,
   "params": [
     {
       "name": "width",
       "whole": true,
       "value": [
-        23,
+        25,
         33
       ]
     },
@@ -14,7 +14,7 @@
       "name": "depth",
       "whole": true,
       "value": [
-        23,
+        25,
         33
       ]
     },
@@ -25,23 +25,6 @@
         3,
         4
       ]
-    },
-    {
-      "name": "storey",
-      "whole": true,
-      "value": [
-        5,
-        6
-      ]
-    },
-    {
-      "name": "turrets",
-      "whole": true,
-      "value": {
-        "param": "storeys",
-        "times": 6,
-        "plus": 7
-      }
     }
   ],
   "themes": [
@@ -82,386 +65,59 @@
       "role": "chimney",
       "takes": "masonry",
       "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:red_carpet"
+    },
+    {
+      "role": "mat",
+      "block": "minecraft:yellow_carpet"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:spruce_shelf"
+    },
+    {
+      "role": "ladder",
+      "block": "minecraft:ladder[facing=south]"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:red_wool"
     }
   ],
   "parts": [
     {
       "choose": [
         {
-          "weight": 2,
           "part": {
             "children": [
               {
-                "role": "wall",
-                "offset": {
-                  "x": {
-                    "param": "width",
-                    "times": -0.5,
-                    "plus": 3
-                  },
-                  "z": {
-                    "param": "depth",
-                    "times": -0.5,
-                    "plus": 3
-                  }
-                },
-                "box": {
-                  "width": 5,
-                  "depth": 5,
-                  "round": true,
-                  "height": {
-                    "param": "turrets"
-                  }
-                },
-                "children": [
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": -1
-                    },
-                    "box": {
-                      "width": 7,
-                      "depth": 7,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -1
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -2
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -3
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "roof": {
-                      "shape": "FLAT",
-                      "battlements": true,
-                      "round": true
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "wall",
-                "offset": {
-                  "x": {
-                    "param": "width",
-                    "times": -0.5,
-                    "plus": 3
-                  },
-                  "z": {
-                    "param": "depth",
-                    "times": 0.5,
-                    "plus": -4
-                  }
-                },
-                "box": {
-                  "width": 5,
-                  "depth": 5,
-                  "round": true,
-                  "height": {
-                    "param": "turrets"
-                  }
-                },
-                "children": [
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": -1
-                    },
-                    "box": {
-                      "width": 7,
-                      "depth": 7,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -1
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -2
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -3
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "roof": {
-                      "shape": "FLAT",
-                      "battlements": true,
-                      "round": true
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "wall",
-                "offset": {
-                  "x": {
-                    "param": "width",
-                    "times": 0.5,
-                    "plus": -4
-                  },
-                  "z": {
-                    "param": "depth",
-                    "times": -0.5,
-                    "plus": 3
-                  }
-                },
-                "box": {
-                  "width": 5,
-                  "depth": 5,
-                  "round": true,
-                  "height": {
-                    "param": "turrets"
-                  }
-                },
-                "children": [
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": -1
-                    },
-                    "box": {
-                      "width": 7,
-                      "depth": 7,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -1
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -2
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -3
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "roof": {
-                      "shape": "FLAT",
-                      "battlements": true,
-                      "round": true
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "wall",
-                "offset": {
-                  "x": {
-                    "param": "width",
-                    "times": 0.5,
-                    "plus": -4
-                  },
-                  "z": {
-                    "param": "depth",
-                    "times": 0.5,
-                    "plus": -4
-                  }
-                },
-                "box": {
-                  "width": 5,
-                  "depth": 5,
-                  "round": true,
-                  "height": {
-                    "param": "turrets"
-                  }
-                },
-                "children": [
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": -1
-                    },
-                    "box": {
-                      "width": 7,
-                      "depth": 7,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -1
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -2
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -3
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "roof": {
-                      "shape": "FLAT",
-                      "battlements": true,
-                      "round": true
-                    }
-                  }
-                ]
-              },
-              {
                 "building": {
-                  "raised": [
-                    1,
-                    2
-                  ],
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys"
+                  },
+                  "raised": 1,
                   "bay": [
                     3,
                     5
                   ],
                   "basement": 0.9,
-                  "balcony": 0.4,
                   "roomSize": [
                     45,
                     60
+                  ],
+                  "beamEnds": false,
+                  "chimneys": [
+                    {
+                      "width": 1,
+                      "rise": [
+                        2,
+                        3
+                      ]
+                    }
                   ],
                   "windows": [
                     {
@@ -472,15 +128,16 @@
                       "chance": 0.8
                     },
                     {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8,
+                      "lintels": true
+                    },
+                    {
                       "width": 2,
                       "height": 3,
                       "shape": "ARCHED",
                       "chance": 0.85
-                    },
-                    {
-                      "width": 1,
-                      "height": 2,
-                      "chance": 0.8
                     }
                   ],
                   "doors": [
@@ -490,438 +147,1674 @@
                     },
                     {
                       "width": 2,
-                      "shape": "ARCHED"
+                      "shape": "ARCHED",
+                      "surround": true
                     }
                   ],
                   "rooms": [
                     "snippet/procedural-room/great-hall",
+                    "snippet/procedural-room/castle-kitchen",
                     "snippet/procedural-room/guardroom",
                     "snippet/procedural-room/armory",
+                    "snippet/procedural-room/war-room",
                     "snippet/procedural-room/lords-chamber",
-                    "snippet/procedural-room/bunkroom",
+                    "snippet/procedural-room/castle-chapel",
+                    "snippet/procedural-room/sergeants-room",
                     "snippet/procedural-room/bedroom",
-                    "snippet/procedural-room/kitchen",
                     "snippet/procedural-room/book-stacks",
+                    "snippet/procedural-room/solar",
+                    "snippet/procedural-room/trophy-room",
+                    "snippet/procedural-room/wash-room",
+                    "snippet/procedural-room/servants-room",
+                    "snippet/procedural-room/pantry",
+                    "snippet/procedural-room/treasury",
+                    "snippet/procedural-room/gallery",
+                    "snippet/procedural-room/counting-room",
+                    "snippet/procedural-room/loft-store",
                     "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/cellar",
                     "snippet/procedural-room/dungeon",
                     "snippet/procedural-room/hallway"
                   ],
                   "width": {
                     "param": "width",
-                    "times": 1,
-                    "plus": -6
+                    "plus": -10
                   },
                   "depth": {
                     "param": "depth",
-                    "times": 1,
-                    "plus": -6
+                    "plus": -10
                   },
+                  "wingStoreys": {
+                    "param": "storeys"
+                  },
+                  "frames": [
+                    "COURSES",
+                    "QUOINS"
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
                   "footprints": [
-                    "RECTANGLE",
+                    "RECTANGLE"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 4
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 4
+                  }
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys",
+                    "plus": 1
+                  },
+                  "raised": 1,
+                  "openRoof": true,
+                  "roomSize": 60,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "chance": 0.7,
+                      "sills": false
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/tower-study",
+                    "snippet/procedural-room/wash-room",
+                    "snippet/procedural-room/reading-room",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/loft-store"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 4
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -5
+                  }
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys",
+                    "plus": 1
+                  },
+                  "raised": 1,
+                  "openRoof": true,
+                  "roomSize": 60,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "chance": 0.7,
+                      "sills": false
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/loft-store"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 4
+                  }
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys",
+                    "plus": 1
+                  },
+                  "raised": 1,
+                  "openRoof": true,
+                  "roomSize": 60,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "chance": 0.7,
+                      "sills": false
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/dovecote",
+                    "snippet/procedural-room/treasury",
+                    "snippet/procedural-room/pantry",
+                    "snippet/procedural-room/herb-room",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/loft-store"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -5
+                  }
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys",
+                    "plus": 1
+                  },
+                  "raised": 1,
+                  "openRoof": true,
+                  "roomSize": 60,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "chance": 0.7,
+                      "sills": false
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/cell-block",
+                    "snippet/procedural-room/servants-room",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/loft-store"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": 6
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": 11
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": 16
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 4
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 1
+                  }
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": 6
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": 11
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": 16
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 4
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 1
+                  }
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": 6
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": 11
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": 16
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 4
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 1
+                  }
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": 6
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": 11
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": 16
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 4
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 1
+                  }
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": -3,
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 1
+                  },
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]"
+                    }
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "buildings/guard"
+                      ]
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "role": "light"
+                  },
+                  {
+                    "right": 1
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "form": "TRAPDOOR"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 3,
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 1
+                  },
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:hay_block"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:hay_block"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:target"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:target"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 0,
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 1
+                  },
+                  "z": -2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "role": "trim",
+                    "form": "STAIRS"
+                  },
+                  {
+                    "role": "trim"
+                  },
+                  {
+                    "right": 1,
+                    "role": "trim",
+                    "form": "STAIRS"
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:campfire[lit=true]"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "role": "trim",
+                    "form": "STAIRS",
+                    "turn": 180
+                  },
+                  {
+                    "out": -1,
+                    "role": "trim",
+                    "form": "STAIRS"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 1
+                  },
+                  "z": 0
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 4,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 3,
+                    "up": 4,
+                    "role": "cloth"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "building": {
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys"
+                  },
+                  "raised": 1,
+                  "bay": [
+                    3,
+                    5
+                  ],
+                  "basement": 0.9,
+                  "roomSize": [
+                    45,
+                    60
+                  ],
+                  "beamEnds": false,
+                  "chimneys": [
+                    {
+                      "width": 1,
+                      "rise": [
+                        2,
+                        3
+                      ]
+                    }
+                  ],
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "surrounds": true,
+                      "sills": false,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8,
+                      "lintels": true
+                    },
+                    {
+                      "width": 2,
+                      "height": 3,
+                      "shape": "ARCHED",
+                      "chance": 0.85
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "width": 3,
+                      "shape": "ARCHED"
+                    },
+                    {
+                      "width": 2,
+                      "shape": "ARCHED",
+                      "surround": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/great-hall",
+                    "snippet/procedural-room/castle-kitchen",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/war-room",
+                    "snippet/procedural-room/lords-chamber",
+                    "snippet/procedural-room/castle-chapel",
+                    "snippet/procedural-room/sergeants-room",
+                    "snippet/procedural-room/bedroom",
+                    "snippet/procedural-room/book-stacks",
+                    "snippet/procedural-room/solar",
+                    "snippet/procedural-room/trophy-room",
+                    "snippet/procedural-room/wash-room",
+                    "snippet/procedural-room/servants-room",
+                    "snippet/procedural-room/pantry",
+                    "snippet/procedural-room/treasury",
+                    "snippet/procedural-room/gallery",
+                    "snippet/procedural-room/counting-room",
+                    "snippet/procedural-room/loft-store",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/cellar",
+                    "snippet/procedural-room/dungeon",
+                    "snippet/procedural-room/hallway"
+                  ],
+                  "width": {
+                    "param": "width",
+                    "plus": -10
+                  },
+                  "depth": {
+                    "param": "depth",
+                    "plus": -10
+                  },
+                  "wingStoreys": {
+                    "param": "storeys"
+                  },
+                  "frames": [
+                    "PILASTERS"
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "footprints": [
                     "COURTYARD"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 4
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 4
+                  }
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
                   ],
+                  "storeyHeight": 5,
                   "storeys": {
-                    "param": "storeys"
+                    "param": "storeys",
+                    "plus": 2
                   },
-                  "wingStoreys": {
-                    "param": "storeys"
-                  },
-                  "storeyHeight": {
-                    "param": "storey"
-                  },
-                  "frames": [
-                    "COURSES"
+                  "raised": 1,
+                  "openRoof": true,
+                  "roomSize": 60,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "chance": 0.7,
+                      "sills": false
+                    }
                   ],
                   "roofs": [
                     {
-                      "shape": "FLAT",
-                      "battlements": true
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
                     }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/tower-study",
+                    "snippet/procedural-room/wash-room",
+                    "snippet/procedural-room/reading-room",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/loft-store"
                   ]
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 4
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -5
+                  }
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys",
+                    "plus": 1
+                  },
+                  "raised": 1,
+                  "openRoof": true,
+                  "roomSize": 60,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "chance": 0.7,
+                      "sills": false
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 2
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/loft-store"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 4
+                  }
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys",
+                    "plus": 2
+                  },
+                  "raised": 1,
+                  "openRoof": true,
+                  "roomSize": 60,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "chance": 0.7,
+                      "sills": false
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/dovecote",
+                    "snippet/procedural-room/treasury",
+                    "snippet/procedural-room/pantry",
+                    "snippet/procedural-room/herb-room",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/loft-store"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -5
+                  }
+                },
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys",
+                    "plus": 1
+                  },
+                  "raised": 1,
+                  "openRoof": true,
+                  "roomSize": 60,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "chance": 0.7,
+                      "sills": false
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 2
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/cell-block",
+                    "snippet/procedural-room/servants-room",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/loft-store"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": 6
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": 11
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": 16
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 4
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 1
+                  }
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": 6
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": 11
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": 16
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 4
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 1
+                  }
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": 6
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": 11
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": 16
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 4
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 1
+                  }
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": 6
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": 11
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": 16
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 4
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -7
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 1
+                  }
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 2
                 }
               }
             ]
           }
         },
         {
-          "weight": 2,
           "part": {
             "children": [
               {
-                "role": "wall",
                 "offset": {
-                  "x": {
-                    "param": "width",
-                    "times": -0.5,
-                    "plus": 3
-                  },
-                  "z": {
-                    "param": "depth",
-                    "times": -0.5,
-                    "plus": 3
-                  }
+                  "x": 3,
+                  "z": 3
                 },
-                "box": {
-                  "width": 5,
-                  "depth": 5,
-                  "round": true,
-                  "height": {
-                    "param": "turrets"
-                  }
-                },
-                "children": [
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": -1
-                    },
-                    "box": {
-                      "width": 7,
-                      "depth": 7,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -1
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -2
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -3
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "roof": {
-                      "shape": "CONE",
-                      "pitch": 2,
-                      "overhang": 1,
-                      "round": true
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "wall",
-                "offset": {
-                  "x": {
-                    "param": "width",
-                    "times": -0.5,
-                    "plus": 3
-                  },
-                  "z": {
-                    "param": "depth",
-                    "times": 0.5,
-                    "plus": -4
-                  }
-                },
-                "box": {
-                  "width": 5,
-                  "depth": 5,
-                  "round": true,
-                  "height": {
-                    "param": "turrets"
-                  }
-                },
-                "children": [
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": -1
-                    },
-                    "box": {
-                      "width": 7,
-                      "depth": 7,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -1
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -2
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -3
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "roof": {
-                      "shape": "CONE",
-                      "pitch": 2,
-                      "overhang": 1,
-                      "round": true
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "wall",
-                "offset": {
-                  "x": {
-                    "param": "width",
-                    "times": 0.5,
-                    "plus": -4
-                  },
-                  "z": {
-                    "param": "depth",
-                    "times": -0.5,
-                    "plus": 3
-                  }
-                },
-                "box": {
-                  "width": 5,
-                  "depth": 5,
-                  "round": true,
-                  "height": {
-                    "param": "turrets"
-                  }
-                },
-                "children": [
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": -1
-                    },
-                    "box": {
-                      "width": 7,
-                      "depth": 7,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -1
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -2
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -3
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "roof": {
-                      "shape": "CONE",
-                      "pitch": 2,
-                      "overhang": 1,
-                      "round": true
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "wall",
-                "offset": {
-                  "x": {
-                    "param": "width",
-                    "times": 0.5,
-                    "plus": -4
-                  },
-                  "z": {
-                    "param": "depth",
-                    "times": 0.5,
-                    "plus": -4
-                  }
-                },
-                "box": {
-                  "width": 5,
-                  "depth": 5,
-                  "round": true,
-                  "height": {
-                    "param": "turrets"
-                  }
-                },
-                "children": [
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": -1
-                    },
-                    "box": {
-                      "width": 7,
-                      "depth": 7,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -1
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -2
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -3
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "roof": {
-                      "shape": "CONE",
-                      "pitch": 2,
-                      "overhang": 1,
-                      "round": true
-                    }
-                  }
-                ]
-              },
-              {
                 "building": {
-                  "raised": [
-                    1,
-                    2
-                  ],
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys"
+                  },
+                  "raised": 1,
                   "bay": [
                     3,
                     5
                   ],
                   "basement": 0.9,
-                  "balcony": 0.4,
                   "roomSize": [
                     45,
                     60
+                  ],
+                  "beamEnds": false,
+                  "chimneys": [
+                    {
+                      "width": 1,
+                      "rise": [
+                        2,
+                        3
+                      ]
+                    }
                   ],
                   "windows": [
                     {
@@ -932,15 +1825,16 @@
                       "chance": 0.8
                     },
                     {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8,
+                      "lintels": true
+                    },
+                    {
                       "width": 2,
                       "height": 3,
                       "shape": "ARCHED",
                       "chance": 0.85
-                    },
-                    {
-                      "width": 1,
-                      "height": 2,
-                      "chance": 0.8
                     }
                   ],
                   "doors": [
@@ -950,733 +1844,1543 @@
                     },
                     {
                       "width": 2,
-                      "shape": "ARCHED"
-                    }
-                  ],
-                  "rooms": [
-                    "snippet/procedural-room/great-hall",
-                    "snippet/procedural-room/guardroom",
-                    "snippet/procedural-room/armory",
-                    "snippet/procedural-room/lords-chamber",
-                    "snippet/procedural-room/bunkroom",
-                    "snippet/procedural-room/bedroom",
-                    "snippet/procedural-room/kitchen",
-                    "snippet/procedural-room/book-stacks",
-                    "snippet/procedural-room/storeroom",
-                    "snippet/procedural-room/dungeon",
-                    "snippet/procedural-room/hallway"
-                  ],
-                  "width": {
-                    "param": "width",
-                    "times": 1,
-                    "plus": -6
-                  },
-                  "depth": {
-                    "param": "depth",
-                    "times": 1,
-                    "plus": -6
-                  },
-                  "footprints": [
-                    "U",
-                    "RECTANGLE"
-                  ],
-                  "storeys": {
-                    "param": "storeys"
-                  },
-                  "wingStoreys": {
-                    "param": "storeys"
-                  },
-                  "storeyHeight": {
-                    "param": "storey"
-                  },
-                  "frames": [
-                    "COURSES"
-                  ],
-                  "roofs": [
-                    {
-                      "shape": "FLAT",
-                      "battlements": true
-                    }
-                  ]
-                }
-              }
-            ]
-          }
-        },
-        {
-          "weight": 1,
-          "part": {
-            "children": [
-              {
-                "role": "wall",
-                "offset": {
-                  "x": {
-                    "param": "width",
-                    "times": -0.5,
-                    "plus": 3
-                  },
-                  "z": {
-                    "param": "depth",
-                    "times": -0.5,
-                    "plus": 3
-                  }
-                },
-                "box": {
-                  "width": 5,
-                  "depth": 5,
-                  "round": true,
-                  "height": {
-                    "param": "turrets"
-                  }
-                },
-                "children": [
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": -1
-                    },
-                    "box": {
-                      "width": 7,
-                      "depth": 7,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -1
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -2
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -3
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "roof": {
-                      "shape": "CONE",
-                      "pitch": 2.5,
-                      "overhang": 1,
-                      "round": true
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "wall",
-                "offset": {
-                  "x": {
-                    "param": "width",
-                    "times": -0.5,
-                    "plus": 3
-                  },
-                  "z": {
-                    "param": "depth",
-                    "times": 0.5,
-                    "plus": -4
-                  }
-                },
-                "box": {
-                  "width": 5,
-                  "depth": 5,
-                  "round": true,
-                  "height": {
-                    "param": "turrets"
-                  }
-                },
-                "children": [
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": -1
-                    },
-                    "box": {
-                      "width": 7,
-                      "depth": 7,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -1
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -2
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -3
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "roof": {
-                      "shape": "CONE",
-                      "pitch": 2.5,
-                      "overhang": 1,
-                      "round": true
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "wall",
-                "offset": {
-                  "x": {
-                    "param": "width",
-                    "times": 0.5,
-                    "plus": -4
-                  },
-                  "z": {
-                    "param": "depth",
-                    "times": -0.5,
-                    "plus": 3
-                  }
-                },
-                "box": {
-                  "width": 5,
-                  "depth": 5,
-                  "round": true,
-                  "height": {
-                    "param": "turrets"
-                  }
-                },
-                "children": [
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": -1
-                    },
-                    "box": {
-                      "width": 7,
-                      "depth": 7,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -1
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -2
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -3
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "roof": {
-                      "shape": "CONE",
-                      "pitch": 2.5,
-                      "overhang": 1,
-                      "round": true
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "wall",
-                "offset": {
-                  "x": {
-                    "param": "width",
-                    "times": 0.5,
-                    "plus": -4
-                  },
-                  "z": {
-                    "param": "depth",
-                    "times": 0.5,
-                    "plus": -4
-                  }
-                },
-                "box": {
-                  "width": 5,
-                  "depth": 5,
-                  "round": true,
-                  "height": {
-                    "param": "turrets"
-                  }
-                },
-                "children": [
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": -1
-                    },
-                    "box": {
-                      "width": 7,
-                      "depth": 7,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -1
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -2
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "offset": {
-                      "y": {
-                        "param": "storey",
-                        "times": -3
-                      }
-                    },
-                    "box": {
-                      "width": 5,
-                      "depth": 5,
-                      "round": true,
-                      "height": 1
-                    }
-                  },
-                  {
-                    "roof": {
-                      "shape": "CONE",
-                      "pitch": 2.5,
-                      "overhang": 1,
-                      "round": true
-                    }
-                  }
-                ]
-              },
-              {
-                "building": {
-                  "raised": [
-                    1,
-                    2
-                  ],
-                  "bay": [
-                    3,
-                    5
-                  ],
-                  "basement": 0.9,
-                  "balcony": 0.4,
-                  "roomSize": [
-                    45,
-                    60
-                  ],
-                  "windows": [
-                    {
-                      "width": 1,
-                      "height": 3,
-                      "surrounds": true,
-                      "sills": false,
-                      "chance": 0.8
-                    },
-                    {
-                      "width": 2,
-                      "height": 3,
                       "shape": "ARCHED",
-                      "chance": 0.85
-                    },
-                    {
-                      "width": 1,
-                      "height": 2,
-                      "chance": 0.8
-                    }
-                  ],
-                  "doors": [
-                    {
-                      "width": 3,
-                      "shape": "ARCHED"
-                    },
-                    {
-                      "width": 2,
-                      "shape": "ARCHED"
+                      "surround": true
                     }
                   ],
                   "rooms": [
                     "snippet/procedural-room/great-hall",
+                    "snippet/procedural-room/castle-kitchen",
                     "snippet/procedural-room/guardroom",
                     "snippet/procedural-room/armory",
+                    "snippet/procedural-room/war-room",
                     "snippet/procedural-room/lords-chamber",
-                    "snippet/procedural-room/bunkroom",
+                    "snippet/procedural-room/castle-chapel",
+                    "snippet/procedural-room/sergeants-room",
                     "snippet/procedural-room/bedroom",
-                    "snippet/procedural-room/kitchen",
                     "snippet/procedural-room/book-stacks",
+                    "snippet/procedural-room/solar",
+                    "snippet/procedural-room/trophy-room",
+                    "snippet/procedural-room/wash-room",
+                    "snippet/procedural-room/servants-room",
+                    "snippet/procedural-room/pantry",
+                    "snippet/procedural-room/treasury",
+                    "snippet/procedural-room/gallery",
+                    "snippet/procedural-room/counting-room",
+                    "snippet/procedural-room/loft-store",
                     "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/cellar",
                     "snippet/procedural-room/dungeon",
                     "snippet/procedural-room/hallway"
                   ],
                   "width": {
                     "param": "width",
-                    "times": 1,
                     "plus": -6
                   },
                   "depth": {
                     "param": "depth",
-                    "times": 1,
                     "plus": -6
                   },
                   "footprints": [
                     "RECTANGLE"
                   ],
-                  "storeys": {
-                    "param": "storeys"
-                  },
-                  "wingStoreys": {
-                    "param": "storeys"
-                  },
-                  "storeyHeight": {
-                    "param": "storey"
-                  },
                   "frames": [
-                    "COURSES"
+                    "BUTTRESSES",
+                    "QUOINS"
                   ],
                   "roofs": [
+                    {
+                      "shape": "GABLE",
+                      "pitch": [
+                        1.25,
+                        1.5
+                      ],
+                      "ridge": "SIDEWAYS",
+                      "flare": 1,
+                      "finial": 1
+                    },
                     {
                       "shape": "HIP",
-                      "pitch": 1
+                      "pitch": [
+                        1.25,
+                        1.75
+                      ],
+                      "flare": 1,
+                      "finial": 1
                     }
+                  ],
+                  "openRoof": true,
+                  "dormers": 0.7
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": -3
+                  }
+                },
+                "role": "wall",
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": 6
+                },
+                "children": [
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2.5,
+                      "flare": 1,
+                      "finial": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": -5
+                  }
+                },
+                "role": "trim",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "round": true,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 7
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": -3
+                  }
+                },
+                "role": "wall",
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": 6
+                },
+                "children": [
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2.5,
+                      "flare": 1,
+                      "finial": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 7
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": -5
+                  }
+                },
+                "role": "trim",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "round": true,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": -3
+                  }
+                },
+                "role": "wall",
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": 6
+                },
+                "children": [
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2.5,
+                      "flare": 1,
+                      "finial": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": -5
+                  }
+                },
+                "role": "trim",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "round": true,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 5
+                  }
+                },
+                "building": {
+                  "width": 11,
+                  "depth": 11,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys",
+                    "plus": 2
+                  },
+                  "raised": 1,
+                  "openRoof": true,
+                  "roomSize": 70,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "chance": 0.7,
+                      "sills": false
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/tower-study",
+                    "snippet/procedural-room/wash-room",
+                    "snippet/procedural-room/reading-room",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/loft-store"
                   ]
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 8
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 8
+                  },
+                  "y": 6
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 2,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 8
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 8
+                  },
+                  "y": 11
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 2,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 8
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 8
+                  },
+                  "y": 16
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 2,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 4
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 5
+                  }
+                },
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 5
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  }
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 6
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 6
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 6
+                  }
+                },
+                "role": "ladder",
+                "box": {
+                  "width": 1,
+                  "depth": 1,
+                  "height": 5
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 11
+                  }
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 4,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 3,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": -2,
+                    "out": -2,
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "buildings/guard"
+                      ]
+                    }
+                  },
+                  {
+                    "right": -2,
+                    "up": 1,
+                    "out": -2,
+                    "role": "light"
+                  },
+                  {
+                    "right": 2,
+                    "out": -2,
+                    "fixture": {
+                      "block": "minecraft:hay_block"
+                    }
+                  },
+                  {
+                    "right": 2,
+                    "up": 1,
+                    "out": -2,
+                    "fixture": {
+                      "block": "minecraft:target"
+                    }
+                  },
+                  {
+                    "out": -3,
+                    "fixture": {
+                      "block": "minecraft:campfire[lit=true]"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "x": 3,
+                  "z": 3
+                },
+                "building": {
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys"
+                  },
+                  "raised": 1,
+                  "bay": [
+                    3,
+                    5
+                  ],
+                  "basement": 0.9,
+                  "roomSize": [
+                    45,
+                    60
+                  ],
+                  "beamEnds": false,
+                  "chimneys": [
+                    {
+                      "width": 1,
+                      "rise": [
+                        2,
+                        3
+                      ]
+                    }
+                  ],
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "surrounds": true,
+                      "sills": false,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8,
+                      "lintels": true
+                    },
+                    {
+                      "width": 2,
+                      "height": 3,
+                      "shape": "ARCHED",
+                      "chance": 0.85
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "width": 3,
+                      "shape": "ARCHED"
+                    },
+                    {
+                      "width": 2,
+                      "shape": "ARCHED",
+                      "surround": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/great-hall",
+                    "snippet/procedural-room/castle-kitchen",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/war-room",
+                    "snippet/procedural-room/lords-chamber",
+                    "snippet/procedural-room/castle-chapel",
+                    "snippet/procedural-room/sergeants-room",
+                    "snippet/procedural-room/bedroom",
+                    "snippet/procedural-room/book-stacks",
+                    "snippet/procedural-room/solar",
+                    "snippet/procedural-room/trophy-room",
+                    "snippet/procedural-room/wash-room",
+                    "snippet/procedural-room/servants-room",
+                    "snippet/procedural-room/pantry",
+                    "snippet/procedural-room/treasury",
+                    "snippet/procedural-room/gallery",
+                    "snippet/procedural-room/counting-room",
+                    "snippet/procedural-room/loft-store",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/cellar",
+                    "snippet/procedural-room/dungeon",
+                    "snippet/procedural-room/hallway"
+                  ],
+                  "width": {
+                    "param": "width",
+                    "plus": -6
+                  },
+                  "depth": {
+                    "param": "depth",
+                    "plus": -6
+                  },
+                  "footprints": [
+                    "RECTANGLE"
+                  ],
+                  "frames": [
+                    "BUTTRESSES",
+                    "QUOINS"
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "GABLE",
+                      "pitch": [
+                        1.25,
+                        1.5
+                      ],
+                      "ridge": "SIDEWAYS",
+                      "flare": 1,
+                      "finial": 1
+                    },
+                    {
+                      "shape": "HIP",
+                      "pitch": [
+                        1.25,
+                        1.75
+                      ],
+                      "flare": 1,
+                      "finial": 1
+                    }
+                  ],
+                  "openRoof": true,
+                  "dormers": 0.7
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": -3
+                  }
+                },
+                "role": "wall",
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": 6
+                },
+                "children": [
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2.5,
+                      "flare": 1,
+                      "finial": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 7
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": -5
+                  }
+                },
+                "role": "trim",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "round": true,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 7
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": -3
+                  }
+                },
+                "role": "wall",
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": 6
+                },
+                "children": [
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2.5,
+                      "flare": 1,
+                      "finial": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 7
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": -5
+                  }
+                },
+                "role": "trim",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "round": true,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": -3
+                  }
+                },
+                "role": "wall",
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "round": true,
+                  "height": 6
+                },
+                "children": [
+                  {
+                    "roof": {
+                      "shape": "CONE",
+                      "pitch": 2.5,
+                      "flare": 1,
+                      "finial": 1,
+                      "round": true
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": -5
+                  }
+                },
+                "role": "trim",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "round": true,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 5
+                  }
+                },
+                "building": {
+                  "width": 11,
+                  "depth": 11,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys",
+                    "plus": 2
+                  },
+                  "raised": 1,
+                  "openRoof": true,
+                  "roomSize": 70,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "chance": 0.7,
+                      "sills": false
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": [
+                        2,
+                        2.5
+                      ],
+                      "flare": 1,
+                      "finial": 2
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/tower-study",
+                    "snippet/procedural-room/wash-room",
+                    "snippet/procedural-room/reading-room",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/loft-store"
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 8
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 8
+                  },
+                  "y": 6
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 2,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 8
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 8
+                  },
+                  "y": 11
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 2,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 3
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5,
+                    "plus": 8
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5,
+                    "plus": 8
+                  },
+                  "y": 16
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "depth": 2,
+                  "height": 2
+                },
+                "when": {
+                  "param": "storeys",
+                  "min": 4
                 }
               }
             ]
           }
         },
         {
-          "weight": 2,
           "part": {
-            "building": {
-              "raised": [
-                1,
-                2
-              ],
-              "bay": [
-                3,
-                5
-              ],
-              "basement": 0.9,
-              "balcony": 0.4,
-              "roomSize": [
-                45,
-                60
-              ],
-              "windows": [
-                {
-                  "width": 1,
-                  "height": 3,
-                  "surrounds": true,
-                  "sills": false,
-                  "chance": 0.8
+            "children": [
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7.5
+                  },
+                  "y": 1
                 },
-                {
-                  "width": 2,
-                  "height": 3,
-                  "shape": "ARCHED",
-                  "chance": 0.85
-                },
-                {
-                  "width": 1,
-                  "height": 2,
-                  "chance": 0.8
+                "role": "wall",
+                "box": {
+                  "width": 6,
+                  "depth": 3,
+                  "height": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 8
+                  }
                 }
-              ],
-              "doors": [
-                {
-                  "width": 3,
-                  "shape": "ARCHED"
+              },
+              {
+                "offset": {
+                  "x": -2
                 },
-                {
-                  "width": 2,
-                  "shape": "ARCHED"
-                }
-              ],
-              "rooms": [
-                "snippet/procedural-room/great-hall",
-                "snippet/procedural-room/guardroom",
-                "snippet/procedural-room/armory",
-                "snippet/procedural-room/lords-chamber",
-                "snippet/procedural-room/bunkroom",
-                "snippet/procedural-room/bedroom",
-                "snippet/procedural-room/kitchen",
-                "snippet/procedural-room/book-stacks",
-                "snippet/procedural-room/storeroom",
-                "snippet/procedural-room/dungeon",
-                "snippet/procedural-room/hallway"
-              ],
-              "width": {
-                "param": "width"
-              },
-              "depth": {
-                "param": "depth"
-              },
-              "footprints": [
-                "T",
-                "U"
-              ],
-              "storeys": {
-                "param": "storeys"
-              },
-              "wingStoreys": {
-                "param": "storeys",
-                "times": 1,
-                "plus": 2
-              },
-              "storeyHeight": {
-                "param": "storey"
-              },
-              "frames": [
-                "BUTTRESSES",
-                "COURSES",
-                "QUOINS"
-              ],
-              "roofs": [
-                {
-                  "shape": "FLAT",
-                  "battlements": true
-                },
-                {
-                  "shape": "HIP",
-                  "pitch": 1
-                }
-              ],
-              "wingRoofs": [
-                {
-                  "shape": "CONE",
-                  "pitch": [
-                    1.5,
-                    2
+                "building": {
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys",
+                    "plus": 1
+                  },
+                  "raised": 1,
+                  "bay": [
+                    3,
+                    5
+                  ],
+                  "basement": 0.9,
+                  "roomSize": [
+                    50,
+                    90
+                  ],
+                  "beamEnds": false,
+                  "chimneys": [
+                    {
+                      "width": 1,
+                      "rise": [
+                        2,
+                        3
+                      ]
+                    }
+                  ],
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 3,
+                      "surrounds": true,
+                      "sills": false,
+                      "chance": 0.8
+                    },
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8,
+                      "lintels": true
+                    },
+                    {
+                      "width": 2,
+                      "height": 3,
+                      "shape": "ARCHED",
+                      "chance": 0.85
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "width": 3,
+                      "shape": "ARCHED"
+                    },
+                    {
+                      "width": 2,
+                      "shape": "ARCHED",
+                      "surround": true
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/great-hall",
+                    "snippet/procedural-room/castle-kitchen",
+                    "snippet/procedural-room/guardroom",
+                    "snippet/procedural-room/armory",
+                    "snippet/procedural-room/war-room",
+                    "snippet/procedural-room/lords-chamber",
+                    "snippet/procedural-room/castle-chapel",
+                    "snippet/procedural-room/sergeants-room",
+                    "snippet/procedural-room/bedroom",
+                    "snippet/procedural-room/book-stacks",
+                    "snippet/procedural-room/solar",
+                    "snippet/procedural-room/trophy-room",
+                    "snippet/procedural-room/wash-room",
+                    "snippet/procedural-room/servants-room",
+                    "snippet/procedural-room/pantry",
+                    "snippet/procedural-room/treasury",
+                    "snippet/procedural-room/gallery",
+                    "snippet/procedural-room/counting-room",
+                    "snippet/procedural-room/loft-store",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/cellar",
+                    "snippet/procedural-room/dungeon",
+                    "snippet/procedural-room/hallway"
+                  ],
+                  "width": {
+                    "param": "width",
+                    "plus": -6
+                  },
+                  "depth": {
+                    "param": "width",
+                    "plus": -6
+                  },
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "frames": [
+                    "COURSES",
+                    "BUTTRESSES"
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "battlements": true
+                    }
                   ]
-                },
-                {
-                  "shape": "FLAT",
-                  "battlements": true
-                },
-                {
-                  "shape": "HIP",
-                  "pitch": 1.5
                 }
-              ]
-            }
-          }
-        },
-        {
-          "weight": 1,
-          "part": {
-            "building": {
-              "raised": [
-                1,
-                2
-              ],
-              "bay": [
-                3,
-                5
-              ],
-              "basement": 0.9,
-              "balcony": 0.4,
-              "roomSize": [
-                45,
-                60
-              ],
-              "windows": [
-                {
-                  "width": 1,
-                  "height": 3,
-                  "surrounds": true,
-                  "sills": false,
-                  "chance": 0.8
-                },
-                {
-                  "width": 2,
-                  "height": 3,
-                  "shape": "ARCHED",
-                  "chance": 0.85
-                },
-                {
-                  "width": 1,
-                  "height": 2,
-                  "chance": 0.8
-                }
-              ],
-              "doors": [
-                {
-                  "width": 3,
-                  "shape": "ARCHED"
-                },
-                {
-                  "width": 2,
-                  "shape": "ARCHED"
-                }
-              ],
-              "rooms": [
-                "snippet/procedural-room/great-hall",
-                "snippet/procedural-room/guardroom",
-                "snippet/procedural-room/armory",
-                "snippet/procedural-room/lords-chamber",
-                "snippet/procedural-room/bunkroom",
-                "snippet/procedural-room/bedroom",
-                "snippet/procedural-room/kitchen",
-                "snippet/procedural-room/book-stacks",
-                "snippet/procedural-room/storeroom",
-                "snippet/procedural-room/dungeon",
-                "snippet/procedural-room/hallway"
-              ],
-              "width": {
-                "param": "width"
               },
-              "depth": {
-                "param": "depth"
-              },
-              "footprints": [
-                "OCTAGON"
-              ],
-              "storeys": {
-                "param": "storeys"
-              },
-              "storeyHeight": {
-                "param": "storey"
-              },
-              "turret": 1,
-              "frames": [
-                "COURSES",
-                "BUTTRESSES"
-              ],
-              "roofs": [
-                {
-                  "shape": "FLAT",
-                  "battlements": true
-                }
-              ],
-              "wingRoofs": [
-                {
-                  "shape": "CONE",
-                  "pitch": 2
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -4.5
+                  },
+                  "z": 0
                 },
-                {
-                  "shape": "FLAT",
-                  "battlements": true
+                "building": {
+                  "width": 9,
+                  "depth": 9,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeyHeight": 5,
+                  "storeys": {
+                    "param": "storeys",
+                    "plus": 2
+                  },
+                  "raised": 1,
+                  "openRoof": true,
+                  "roomSize": 60,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 0.8
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "CONE",
+                      "pitch": 3,
+                      "flare": 1,
+                      "finial": 2
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/watch-room",
+                    "snippet/procedural-room/cell-block",
+                    "snippet/procedural-room/servants-room",
+                    "snippet/procedural-room/lookout-room",
+                    "snippet/procedural-room/storeroom",
+                    "snippet/procedural-room/loft-store"
+                  ]
                 }
-              ]
-            }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7.5
+                  },
+                  "y": 5
+                },
+                "mode": "FILL",
+                "role": "floor",
+                "box": {
+                  "width": 5,
+                  "depth": 1,
+                  "height": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7.5
+                  },
+                  "y": 6
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 5,
+                  "depth": 1,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7.5
+                  },
+                  "y": 10
+                },
+                "mode": "FILL",
+                "role": "floor",
+                "box": {
+                  "width": 5,
+                  "depth": 1,
+                  "height": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7.5
+                  },
+                  "y": 11
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 5,
+                  "depth": 1,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7.5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5
+                  }
+                },
+                "mode": "FILL",
+                "role": "floor",
+                "box": {
+                  "width": 5,
+                  "depth": 1,
+                  "height": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7.5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 1
+                  }
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 5,
+                  "depth": 1,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7.5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 5
+                  }
+                },
+                "mode": "FILL",
+                "role": "floor",
+                "box": {
+                  "width": 5,
+                  "depth": 1,
+                  "height": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -7.5
+                  },
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 6
+                  }
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 5,
+                  "depth": 1,
+                  "height": 2
+                }
+              },
+              {
+                "offset": {
+                  "x": -5,
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 6
+                  },
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]"
+                    }
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "buildings/guard"
+                      ]
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "role": "light"
+                  },
+                  {
+                    "right": 1
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "form": "TRAPDOOR"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 6
+                  },
+                  "z": 2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:hay_block"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:hay_block"
+                    }
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:target"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:target"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -2,
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 6
+                  },
+                  "z": -2
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "role": "trim",
+                    "form": "STAIRS"
+                  },
+                  {
+                    "role": "trim"
+                  },
+                  {
+                    "right": 1,
+                    "role": "trim",
+                    "form": "STAIRS"
+                  },
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:campfire[lit=true]"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "role": "trim",
+                    "form": "STAIRS",
+                    "turn": 180
+                  },
+                  {
+                    "out": -1,
+                    "role": "trim",
+                    "form": "STAIRS"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "y": {
+                    "param": "storeys",
+                    "times": 5,
+                    "plus": 6
+                  },
+                  "z": 0
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 4,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 4,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "role": "cloth"
+                  },
+                  {
+                    "right": 3,
+                    "up": 4,
+                    "role": "cloth"
+                  }
+                ]
+              }
+            ]
           }
         }
       ]

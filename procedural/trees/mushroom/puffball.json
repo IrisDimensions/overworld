@@ -1,0 +1,170 @@
+{
+  "variants": 12,
+  "seed": 41061,
+  "params": [
+    {
+      "name": "size",
+      "value": [2.6, 5.4]
+    }
+  ],
+  "materials": [
+    {
+      "role": "ball",
+      "block": "minecraft:mushroom_stem",
+      "rules": [
+        {
+          "block": "minecraft:white_wool",
+          "face": "UP",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 4
+        }
+      ]
+    },
+    {
+      "role": "dust",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:brown_concrete_powder"
+          },
+          {
+            "block": "minecraft:podzol"
+          },
+          {
+            "block": "minecraft:coarse_dirt"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "role": "ball",
+            "blob": {
+              "radius": {
+                "param": "size"
+              },
+              "height": {
+                "param": "size",
+                "times": 1.6
+              },
+              "depth": 0,
+              "profile": [
+                [0, 0.62],
+                [0.3, 0.97],
+                [0.55, 1],
+                [0.85, 0.68],
+                [1, 0.3]
+              ],
+              "roughness": 0.05
+            }
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "ball",
+            "blob": {
+              "radius": {
+                "param": "size",
+                "times": 1.15
+              },
+              "height": {
+                "param": "size",
+                "times": 1.55
+              },
+              "depth": 0,
+              "shell": 1.3,
+              "open": true,
+              "profile": [
+                [0, 0.68],
+                [0.3, 0.97],
+                [0.55, 1],
+                [0.85, 0.68],
+                [1, 0.3]
+              ],
+              "roughness": 0.05
+            },
+            "children": [
+              {
+                "mode": "CARVE",
+                "offset": {
+                  "x": [-1, 1],
+                  "z": [-1, 1]
+                },
+                "blob": {
+                  "radius": {
+                    "param": "size",
+                    "times": 0.6
+                  },
+                  "height": 2,
+                  "depth": 3,
+                  "roughness": 0.6
+                }
+              },
+              {
+                "mode": "CARVE",
+                "at": 0.25,
+                "stem": {
+                  "length": {
+                    "param": "size",
+                    "times": 2
+                  },
+                  "radius": 1.3,
+                  "pitch": [8, 24],
+                  "azimuth": [0, 360]
+                }
+              },
+              {
+                "role": "dust",
+                "mode": "FILL",
+                "at": 0,
+                "blob": {
+                  "radius": {
+                    "param": "size",
+                    "times": 0.62
+                  },
+                  "height": 0.4,
+                  "depth": 0,
+                  "roughness": 0.5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "cluster": {
+              "layout": "RANDOM",
+              "count": [4, 7],
+              "radius": {
+                "param": "size",
+                "times": 0.95
+              },
+              "part": {
+                "role": "ball",
+                "blob": {
+                  "radius": [1.3, 2.6],
+                  "height": [2, 3.6],
+                  "depth": 0,
+                  "profile": [
+                    [0, 0.7],
+                    [0.4, 1],
+                    [0.85, 0.7],
+                    [1, 0.35]
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

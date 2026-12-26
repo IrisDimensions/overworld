@@ -6,11 +6,16 @@
   "vanillaDerivative": "minecraft:dark_forest",
   "customDerivitives": [
     {
-      "id": "tundra_redwood_cliffs",
-      "grassColor": "#A17E3C",
-      "waterColor": "#80B4C6",
-      "waterFogColor": "#80B4C6",
-      "fogColor": "#8091C6"
+      "id": "tundra_redwood_extended_cliffs",
+      "temperature": 0.45,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#92B4C6",
+      "fogColor": "#B8CDD4",
+      "waterColor": "#507E7F",
+      "waterFogColor": "#1D3D3E",
+      "grassColor": "#A19353",
+      "foliageColor": "#73864C"
     }
   ],
   "generators": [
@@ -90,101 +95,9 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/clutter/boulder-paint-c0-4",
-    "snippet/object-placer/clutter/sbush-paint-c0-6",
-    "snippet/object-placer/trees/mixed-tredwood-c0-35",
-    {
-      "chance": 0.3,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "xAxis": {
-          "min": -9,
-          "max": 9,
-          "interval": 1,
-          "enabled": true
-        },
-        "zAxis": {
-          "min": -9,
-          "max": 9,
-          "interval": 1,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "trees/spruce/sup-pine-1",
-        "trees/spruce/sup-pine-2",
-        "trees/spruce/sup-pine-3",
-        "trees/spruce/sup-pine-4",
-        "trees/spruce/sup-pine-5",
-        "trees/spruce/sup-pine-6",
-        "trees/spruce/sup-pine-7",
-        "trees/spruce/sup-pine-8",
-        "trees/spruce/sup-pine-9",
-        "trees/spruce/sup-pine-10",
-        "trees/spruce/sup-pine-11",
-        "trees/spruce/sup-pine-12"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -6,
-        "z": 0
-      }
-    },
-    "snippet/object-placer/clutter/srock-paint-c0-32-diorite",
-    "snippet/object-placer/trees/mixed-tredwoodsmol-c0-45-birch-leaves",
-    "snippet/object-placer/clutter/spruceclutt-c0-35",
-    {
-      "chance": 0.15,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/rshrub1",
-        "clutter/rshrub2"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -3,
-        "z": 0
-      }
-    },
-    "snippet/object-placer/trees/mixed-tredwoodbee-c0-01",
-    "snippet/object-placer/clutter/stump-paint-c0-075-spruce"
-  ],
   "decorators": [
-    "snippet/decorator/flowers/cool-mix-c0-003",
-    "snippet/decorator/shrubs/sweet-berry-c0-01",
     {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.25,
-      "palette": [
-        {
-          "block": "minecraft:short_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
+      "chance": 0.1,
       "palette": [
         {
           "block": "minecraft:fern"
@@ -192,23 +105,7 @@
       ]
     },
     {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:brown_mushroom"
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:red_mushroom"
-        }
-      ]
-    },
-    {
-      "chance": 0.1,
+      "chance": 0.05,
       "palette": [
         {
           "block": "minecraft:large_fern"
@@ -216,14 +113,176 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.14,
       "palette": [
         {
-          "block": "minecraft:cobblestone_slab"
+          "block": "minecraft:short_grass"
         }
       ]
     },
-    "snippet/decorator/plants/leaf-litter"
+    {
+      "chance": 0.34,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.015,
+      "palette": [
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 0
+          }
+        },
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 1
+          }
+        },
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 2
+          }
+        },
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 3
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.08,
+      "palette": [
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "west"
+          }
+        }
+      ]
+    }
   ],
   "terrain3D": {
     "enabled": true,
@@ -244,5 +303,84 @@
     "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/coast-redwood"
+        ],
+        "chance": 0.24,
+        "separation": 24,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/young-redwood"
+        ],
+        "chance": 0.4,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/redwood-ring"
+        ],
+        "chance": 0.09,
+        "separation": 44,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/sword-fern"
+        ],
+        "chance": 0.45,
+        "density": 2
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/split-boulder"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/spruce-thicket"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/jagged-stump"
+        ],
+        "chance": 0.07
+      }
+    ]
   }
 }

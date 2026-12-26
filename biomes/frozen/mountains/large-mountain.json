@@ -10,14 +10,16 @@
   "vanillaDerivative": "minecraft:snowy_taiga",
   "customDerivitives": [
     {
-      "id": "frozen_hills",
-      "waterColor": "#216FC4",
-      "downfallType": "snow",
+      "id": "frozen_mountains_large_mountain",
       "temperature": -3,
-      "fogColor": "#A6D1FF",
-      "waterFogColor": "#216FC4",
-      "foliageColor": "#B8D0E1",
-      "grassColor": "#D0E1FF"
+      "humidity": 0.4,
+      "downfallType": "snow",
+      "skyColor": "#A2BDE1",
+      "fogColor": "#C9D9EB",
+      "waterColor": "#6A98BD",
+      "waterFogColor": "#304D65",
+      "grassColor": "#C1D3E8",
+      "foliageColor": "#9AB5CD"
     }
   ],
   "generators": [
@@ -51,12 +53,101 @@
     "snippet/biome-palette/soil/dirt-7-18-flat3-5",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/spruce-pine-c0-12-oak-dark-oak-leaves",
-    "snippet/object-placer/clutter/obelisk-paint-c0-005-no-vine"
-  ],
   "decorators": [
-    "snippet/decorator/snow/patchy-layer-c1",
+    {
+      "chance": 1,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "palette": [
+        {
+          "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 3
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 4
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.1,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:pale_moss_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
     "snippet/decorator/ice/icicle-overhang-c0-03"
   ],
   "terrain3D": {
@@ -90,5 +181,46 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/frozen/flag-spruce"
+        ],
+        "chance": 0.2,
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/frozen/krummholz"
+        ],
+        "chance": 0.16,
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/erratic"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/stone-man"
+        ],
+        "chance": 0.004
+      }
+    ]
+  }
 }

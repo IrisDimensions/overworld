@@ -12,11 +12,16 @@
   ],
   "customDerivitives": [
     {
-      "id": "tundra_magical_forest_cliffs",
-      "grassColor": "#B0A747",
-      "waterColor": "#80B4C6",
-      "waterFogColor": "#80B4C6",
-      "fogColor": "#8091C6"
+      "id": "tundra_mountains_extended_cliffs",
+      "temperature": 0.3,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#A0B5D8",
+      "fogColor": "#C1D1E3",
+      "waterColor": "#7192A3",
+      "waterFogColor": "#314752",
+      "grassColor": "#B5A469",
+      "foliageColor": "#8E894E"
     }
   ],
   "generators": [
@@ -76,59 +81,73 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/clutter/gravelsplotch-paint-c0-75",
-    "snippet/object-placer/trees/spruce-l-m-evergreen-c0-8",
-    "snippet/object-placer/clutter/obelisk-c0-005",
-    "snippet/object-placer/clutter/boulder-c0-035",
-    {
-      "chance": 0.075,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:oak_wood"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:spruce_wood"
-              }
-            ]
-          }
-        }
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/stump1",
-        "clutter/stump2",
-        "clutter/stump3",
-        "clutter/stump4",
-        "clutter/stump5",
-        "clutter/stump6"
-      ],
-      "mode": "PAINT"
-    },
-    "snippet/object-placer/trees/spruce-pine-c0-125"
-  ],
   "decorators": [
-    "snippet/decorator/flowers/tulip-orchid-poppy-c0-01",
-    "snippet/decorator/flowers/cool-mix-c0-003",
-    "snippet/decorator/shrubs/sweet-berry-c0-001",
     {
-      "chance": 0.2,
+      "chance": 0.18,
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.08,
       "palette": [
         {
           "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.22,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "palette": [
+        {
+          "block": "minecraft:red_shrub"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "chance": 0.005,
+      "palette": [
+        {
+          "block": "minecraft:poppy"
         }
       ]
     }
@@ -169,5 +188,82 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/curtain-spruce"
+        ],
+        "chance": 0.4,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/lightning-spruce"
+        ],
+        "chance": 0.18,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/pistolbutt-spruce"
+        ],
+        "chance": 0.75,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/needles"
+        ],
+        "chance": 0.025
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.3,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/jagged-stump"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-shelves"
+        ],
+        "chance": 0.03
+      }
+    ]
+  }
 }

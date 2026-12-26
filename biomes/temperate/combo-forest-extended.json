@@ -4,6 +4,20 @@
   "rarity": 2,
   "derivative": "minecraft:forest",
   "vanillaDerivative": "minecraft:forest",
+  "customDerivitives": [
+    {
+      "id": "temperate_combo_forest_extended",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#95BEE1",
+      "fogColor": "#C3DBE5",
+      "waterColor": "#5392A6",
+      "waterFogColor": "#204753",
+      "grassColor": "#94B564",
+      "foliageColor": "#8EA34E"
+    }
+  ],
   "children": [
     "temperate/oak-denmyre"
   ],
@@ -24,13 +38,7 @@
   },
   "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
-    {
-      "palette": [
-        {
-          "block": "minecraft:grass_block"
-        }
-      ]
-    },
+    "snippet/biome-palette/grass/podzol-patches-b",
     {
       "palette": [
         {
@@ -41,132 +49,100 @@
     "snippet/biome-palette/soil/dirt-coarse-1-3",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/oak-hoak-shoak-c0-07",
-    {
-      "mode": "PAINT",
-      "chance": 0.00975,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/camp1",
-        "clutter/camp4",
-        "clutter/camp5",
-        "clutter/camp3"
-      ]
-    },
-    {
-      "chance": 0.452,
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "trees/oak/antioch3",
-        "trees/oak/antioch4",
-        "trees/oak/antioch5",
-        "trees/oak/antioch6",
-        "trees/oak/antioch7",
-        "trees/oak/antioch8",
-        "trees/oak/antioch9",
-        "trees/oak/antioch10",
-        "trees/oak/antioch11",
-        "trees/oak/antioch12",
-        "trees/oak/antioch13"
-      ]
-    },
-    "snippet/object-placer/trees/birch-antioch-c0-9-d1",
-    "snippet/object-placer/trees/oak-toak-c0-18",
-    "snippet/object-placer/clutter/obelisk-c0-001",
-    "snippet/object-placer/clutter/literalgarbage-c0-001",
-    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
-  ],
-  "decorators": [
-    {
-      "chance": 0.8,
-      "palette": [
-        {
-          "weight": 1,
-          "block": "minecraft:short_grass"
-        },
-        {
-          "block": "minecraft:short_grass"
-        },
-        {
-          "block": "minecraft:short_grass"
-        },
-        {
-          "block": "minecraft:short_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:oak_leaves",
-          "data": {
-            "persistent": true
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/entwined-oak-and-birch"
+        ],
+        "chance": 0.36,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
           }
         }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/grey-beech"
+        ],
+        "chance": 0.3,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
         }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:rose_bush"
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/young-beech"
+        ],
+        "chance": 0.45,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
         }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:red_mushroom"
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/outcrop"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/windthrown-oak"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/fungi/surface/fairy-ring"
+        ],
+        "chance": 0.01,
+        "slopeCondition": {
+          "maximumSlope": 2
         }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:poppy"
+      },
+      {
+        "place": [
+          "procedural/ground/forest-floor"
+        ],
+        "chance": 0.15,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/tent-camp"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
         }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:cobblestone_slab"
-        }
-      ]
-    },
-    "snippet/decorator/plants/leaf-litter",
-    "snippet/decorator/flowers/wildflowers",
-    "snippet/decorator/shrubs/bush"
+      }
+    ]
+  },
+  "decorators": [
+    "snippet/decorator/grass/fern-mix-scatter-c0-45",
+    "snippet/decorator/plants/leaf-litter-cells-c0-28",
+    "snippet/decorator/mushrooms/red-mushroom-mix-patches-c0-076",
+    "snippet/decorator/shrubs/rose-bush-scatter-c0-02"
   ],
   "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448"
 }

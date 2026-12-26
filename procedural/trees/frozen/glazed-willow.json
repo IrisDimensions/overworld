@@ -1,0 +1,280 @@
+{
+  "variants": 10,
+  "seed": 73402,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:dark_oak_wood"
+    },
+    {
+      "role": "glaze",
+      "block": "minecraft:pale_oak_leaves",
+      "rules": [
+        {
+          "block": "minecraft:ice",
+          "chance": 0.42,
+          "pattern": "PATCHES",
+          "scale": 1.5
+        },
+        {
+          "block": "minecraft:packed_ice",
+          "chance": 0.12
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": [
+          8,
+          12
+        ],
+        "radius": [
+          1.1,
+          1.5
+        ],
+        "taper": [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.2,
+            1
+          ],
+          [
+            1,
+            0.8
+          ]
+        ],
+        "lean": [
+          2,
+          10
+        ],
+        "sway": 1
+      },
+      "children": [
+        {
+          "branches": {
+            "count": 6,
+            "along": {
+              "from": 0.02,
+              "to": 0.07
+            },
+            "azimuth": "EVEN",
+            "pitch": [
+              -22,
+              -8
+            ],
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  2.5,
+                  4.5
+                ],
+                "radius": 0.6,
+                "droop": 0.15,
+                "taper": [
+                  [
+                    0,
+                    1.2
+                  ],
+                  [
+                    1,
+                    0.7
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [
+              8,
+              11
+            ],
+            "along": {
+              "from": 0.6,
+              "to": 1
+            },
+            "azimuth": "GOLDEN",
+            "pitch": [
+              35,
+              65
+            ],
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  [
+                    0,
+                    9
+                  ],
+                  [
+                    1,
+                    13
+                  ]
+                ],
+                "radius": [
+                  0.5,
+                  0.7
+                ],
+                "bend": [
+                  95,
+                  135
+                ],
+                "bendCurve": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0.3,
+                    0.15
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "children": [
+                {
+                  "branches": {
+                    "count": [
+                      7,
+                      10
+                    ],
+                    "along": {
+                      "from": 0.3,
+                      "to": 1
+                    },
+                    "azimuth": "ALTERNATE",
+                    "pitch": -90,
+                    "azimuthOffset": [
+                      0,
+                      360
+                    ],
+                    "part": {
+                      "role": "glaze",
+                      "mode": "FILL",
+                      "stem": {
+                        "length": [
+                          2,
+                          6
+                        ],
+                        "radius": 0.5,
+                        "pitch": -90
+                      }
+                    }
+                  }
+                },
+                {
+                  "branches": {
+                    "count": [
+                      2,
+                      3
+                    ],
+                    "along": {
+                      "from": 0.3,
+                      "to": 0.6
+                    },
+                    "azimuth": "ALTERNATE",
+                    "pitch": [
+                      10,
+                      40
+                    ],
+                    "azimuthOffset": [
+                      0,
+                      360
+                    ],
+                    "part": {
+                      "role": "wood",
+                      "stem": {
+                        "length": [
+                          4,
+                          7
+                        ],
+                        "radius": 0.5,
+                        "bend": [
+                          40,
+                          80
+                        ]
+                      },
+                      "children": [
+                        {
+                          "branches": {
+                            "count": [
+                              4,
+                              6
+                            ],
+                            "along": {
+                              "from": 0.3,
+                              "to": 1
+                            },
+                            "azimuth": "ALTERNATE",
+                            "pitch": -90,
+                            "azimuthOffset": [
+                              0,
+                              360
+                            ],
+                            "part": {
+                              "role": "glaze",
+                              "mode": "FILL",
+                              "stem": {
+                                "length": [
+                                  2,
+                                  5
+                                ],
+                                "radius": 0.5,
+                                "pitch": -90
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "rootExtension": 7,
+  "canopyRole": "glaze",
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:icicle[thickness=tip,vertical_direction=down]",
+      "on": [
+        "glaze"
+      ],
+      "at": "BELOW",
+      "chance": 0.45
+    },
+    {
+      "block": "minecraft:snow",
+      "on": [
+        "wood"
+      ],
+      "at": "ABOVE",
+      "chance": 0.8
+    }
+  ]
+}

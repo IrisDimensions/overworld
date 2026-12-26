@@ -2,6 +2,20 @@
   "name": "Prismatic Pink Caves Child",
   "derivative": "minecraft:lush_caves",
   "vanillaDerivative": "minecraft:lush_caves",
+  "customDerivitives": [
+    {
+      "id": "carving_prismatic_pink_child",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#C48C9A",
+      "fogColor": "#996270",
+      "waterColor": "#D38497",
+      "waterFogColor": "#582E39",
+      "grassColor": "#E29AA4",
+      "foliageColor": "#D18093"
+    }
+  ],
   "wall": {
     "style": {
       "style": "IRIS",
@@ -9,7 +23,7 @@
     },
     "palette": [
       {
-        "block": "minecraft:pink_concrete",
+        "block": "minecraft:pink_wool",
         "weight": 4
       },
       {
@@ -50,6 +64,94 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/undergrowth/cave/pink-fiddleheads"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 13
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/pink-shards"
+        ],
+        "chance": 0.4,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/prismatic/pink-rubble"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
   "caveCeilingLayers": [
     {
       "minHeight": 2,
@@ -60,7 +162,7 @@
       },
       "palette": [
         {
-          "block": "minecraft:pink_concrete",
+          "block": "minecraft:pink_wool",
           "weight": 4
         },
         {
@@ -95,26 +197,5 @@
     "noise/biomes/carving/prismatic-pink-child",
     "shapes/prismatic/rose-petals"
   ],
-  "caveMinDepthBelowSurface": 10,
-  "objects": [
-    "snippet/object-placer/clutter/stoneclutt-rock-boulder-carve-c0-18-d4",
-    {
-      "chance": 0.08,
-      "density": 3,
-      "carvingSupport": "CARVING_ONLY",
-      "bottom": true,
-      "place": [
-        "clutter/shrub5",
-        "clutter/shrub6",
-        "clutter/shrub7",
-        "clutter/shrub8"
-      ],
-      "scale": {
-        "size": 0.75
-      }
-    },
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-size0-75",
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-scale0-5-0-75",
-    "snippet/object-placer/clutter/concretelith-carve-c0-1-d3-scale2-4"
-  ]
+  "caveMinDepthBelowSurface": 10
 }

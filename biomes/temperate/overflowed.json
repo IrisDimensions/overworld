@@ -4,6 +4,20 @@
   "rarity": 2,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "temperate_overflowed",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#89B2C2",
+      "fogColor": "#B9CED0",
+      "waterColor": "#4E7F78",
+      "waterFogColor": "#1F3D39",
+      "grassColor": "#89A763",
+      "foliageColor": "#78914B"
+    }
+  ],
   "generators": [
     {
       "min": -5,
@@ -26,9 +40,21 @@
   },
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:grass_block"
+          "block": "minecraft:mud",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 7
         }
       ]
     },
@@ -55,34 +81,103 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/clutter/camp-paint-c0-00975-set1-3-4-5",
-    "snippet/object-placer/clutter/camp-paint-c0-00675",
-    "snippet/object-placer/trees/oak-hoak-shoak-c0-01",
-    "snippet/object-placer/clutter/obelisk-c0-005",
-    "snippet/object-placer/clutter/genericpeak-paint-c0-002",
-    "snippet/object-placer/trees/oak-generic-c0-07",
-    "snippet/object-placer/clutter/pumpkins-statue-paint-c0-008"
-  ],
-  "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-004",
-    {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/pollard-willow"
+        ],
+        "chance": 0.12,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
         }
-      ]
-    },
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/reed-bed"
+        ],
+        "chance": 0.25
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/sallow"
+        ],
+        "chance": 0.12
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/bog-stones"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/remains/broken-cart"
+        ],
+        "chance": 0.004,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  },
+  "decorators": [
     {
       "chance": 0.5,
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:short_grass",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:tall_grass",
+          "weight": 3
         }
       ]
     },
-    "snippet/decorator/shrubs/bush"
+    {
+      "chance": 0.095,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
+      "palette": [
+        {
+          "block": "minecraft:blue_orchid"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.076,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4,
+        "exponent": 2
+      },
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    "snippet/decorator/plants/sugar-cane-shore-c0-18",
+    "snippet/decorator/plants/lily-pad-patches-c0-2"
   ],
   "terrain3D": {
     "enabled": false

@@ -1,0 +1,271 @@
+{
+  "variants": 8,
+  "seed": 75714,
+  "params": [
+    {
+      "name": "leaf",
+      "value": [
+        0.95,
+        1.12
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "heartwood",
+      "block": "minecraft:oak_wood",
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.22,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "height": {
+            "from": 0,
+            "to": 0.4
+          },
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "crown",
+      "block": "minecraft:oak_leaves"
+    },
+    {
+      "role": "dead",
+      "block": "minecraft:stripped_oak_wood",
+      "rules": [
+        {
+          "block": "minecraft:oak_wood",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "heartwood",
+      "stem": {
+        "length": [
+          9,
+          13
+        ],
+        "radius": 1.1,
+        "taper": [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.3,
+            1
+          ],
+          [
+            1,
+            0.6
+          ]
+        ],
+        "lean": [
+          0,
+          10
+        ],
+        "sway": 0.6
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [
+              4,
+              6
+            ],
+            "along": {
+              "from": 0.65,
+              "to": 1
+            },
+            "pitch": [
+              20,
+              50
+            ],
+            "azimuth": "EVEN",
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "dead",
+              "stem": {
+                "length": [
+                  4,
+                  7
+                ],
+                "radius": 0.5,
+                "bend": [
+                  -50,
+                  -20
+                ]
+              },
+              "children": [
+                {
+                  "branches": {
+                    "count": [
+                      1,
+                      2
+                    ],
+                    "along": {
+                      "from": 0.4,
+                      "to": 0.9
+                    },
+                    "pitch": [
+                      40,
+                      70
+                    ],
+                    "azimuth": "ALTERNATE",
+                    "azimuthOffset": [
+                      0,
+                      360
+                    ],
+                    "part": {
+                      "role": "dead",
+                      "stem": {
+                        "length": [
+                          1.8,
+                          3
+                        ],
+                        "radius": 0.5,
+                        "bend": [
+                          -30,
+                          0
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [
+              4,
+              6
+            ],
+            "along": {
+              "from": 0.35,
+              "to": 0.65
+            },
+            "pitch": [
+              10,
+              40
+            ],
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "heartwood",
+              "stem": {
+                "length": [
+                  3,
+                  5
+                ],
+                "radius": 0.5
+              },
+              "children": [
+                {
+                  "role": "crown",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": {
+                      "param": "leaf",
+                      "times": [
+                        1.7,
+                        2.3
+                      ]
+                    },
+                    "height": {
+                      "param": "leaf",
+                      "times": [
+                        1.1,
+                        1.5
+                      ]
+                    },
+                    "depth": {
+                      "param": "leaf",
+                      "times": 0.5
+                    },
+                    "roughness": 0.28
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [
+              4,
+              6
+            ],
+            "along": {
+              "from": 0.02,
+              "to": 0.12
+            },
+            "pitch": [
+              -20,
+              -6
+            ],
+            "azimuth": "EVEN",
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "heartwood",
+              "stem": {
+                "length": [
+                  3,
+                  4.5
+                ],
+                "radius": 0.7,
+                "droop": [
+                  0.3,
+                  0.5
+                ],
+                "sway": 0.3,
+                "taper": [
+                  [
+                    0,
+                    1.1
+                  ],
+                  [
+                    1,
+                    0.75
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "heartwood",
+  "canopyRole": "crown",
+  "rootExtension": 4,
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:shelf_mushroom[age=1,facing=north]",
+      "on": [
+        "heartwood"
+      ],
+      "at": "SIDE",
+      "chance": 0.05
+    }
+  ]
+}

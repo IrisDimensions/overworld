@@ -13,7 +13,11 @@
     },
     {
       "role": "lacquer",
-      "block": "minecraft:red_concrete"
+      "block": "minecraft:polished_cinnabar",
+      "forms": {
+        "fence": "minecraft:mangrove_fence",
+        "wall": "minecraft:cinnabar_brick_wall"
+      }
     },
     {
       "role": "lamp",
@@ -35,7 +39,7 @@
     },
     {
       "role": "glow",
-      "block": "minecraft:ochre_froglight[axis=y]"
+      "block": "minecraft:waxed_copper_bulb[lit=true]"
     },
     {
       "role": "horn",
@@ -51,6 +55,33 @@
     {
       "role": "shelf",
       "block": "minecraft:bamboo_shelf"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "role": "bough",
+      "block": "minecraft:spruce_wood",
+      "forms": {
+        "fence": "minecraft:spruce_fence"
+      }
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:spruce_leaves[persistent=true]"
+    },
+    {
+      "role": "cushion",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "role": "banner",
+      "block": "minecraft:red_wall_banner"
+    },
+    {
+      "role": "lattice",
+      "block": "minecraft:bamboo_trapdoor[open=true]"
     }
   ],
   "parts": [
@@ -559,6 +590,19 @@
           }
         },
         {
+          "role": "upper",
+          "box": {
+            "width": 9,
+            "height": 9,
+            "depth": 7,
+            "walls": 1,
+            "floor": false
+          },
+          "offset": {
+            "y": 12
+          }
+        },
+        {
           "building": {
             "width": 11,
             "depth": 9,
@@ -567,24 +611,21 @@
             ],
             "storeyHeight": 5,
             "frames": [
-              "CORNERS"
+              "TIMBER"
             ],
             "bay": 4,
             "windows": [
               {
                 "width": 2,
                 "height": 2,
-                "sills": false
+                "sills": false,
+                "chance": 0.8
               },
               {
                 "width": 1,
                 "height": 2,
-                "sills": false
-              },
-              {
-                "width": 3,
-                "height": 2,
-                "sills": false
+                "sills": false,
+                "chance": 0.8
               }
             ],
             "doors": [
@@ -599,24 +640,16 @@
                 "parapet": 0
               }
             ],
-            "storeys": 1,
+            "storeys": 2,
             "rooms": [
-              "snippet/procedural-room/pagoda/pagoda-altar"
-            ]
+              "snippet/procedural-room/pagoda/pagoda-altar",
+              "snippet/procedural-room/pagoda/bell-room",
+              "snippet/procedural-room/pagoda/relic-room"
+            ],
+            "taper": 1
           },
           "offset": {
             "y": 7
-          }
-        },
-        {
-          "role": "upper",
-          "box": {
-            "width": 9,
-            "height": 9,
-            "depth": 7
-          },
-          "offset": {
-            "y": 12
           }
         },
         {
@@ -1006,6 +1039,53 @@
           ],
           "offset": {
             "y": 17
+          }
+        },
+        {
+          "role": "frame",
+          "drawing": {
+            "legend": [
+              {
+                "symbol": ".",
+                "clear": true
+              },
+              {
+                "symbol": "#",
+                "role": "lamp"
+              },
+              {
+                "symbol": "+",
+                "role": "frame",
+                "turn": 0
+              },
+              {
+                "symbol": "=",
+                "role": "frame",
+                "turn": 90
+              }
+            ],
+            "layers": [
+              {
+                "rows": [
+                  "",
+                  " .....",
+                  " .#.#.",
+                  " ....."
+                ]
+              },
+              {
+                "rows": [
+                  "...+...",
+                  "...+...",
+                  "=======",
+                  "...+...",
+                  "...+..."
+                ]
+              }
+            ]
+          },
+          "offset": {
+            "y": 15
           }
         }
       ],

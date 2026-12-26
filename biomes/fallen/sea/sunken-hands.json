@@ -1,0 +1,202 @@
+{
+  "name": "Sea of Sunken Hands",
+  "color": "#4C7272",
+  "rarity": 1,
+  "derivative": "minecraft:ocean",
+  "vanillaDerivative": "minecraft:ocean",
+  "customDerivitives": [
+    {
+      "id": "fallen_sunken_hands",
+      "temperature": 0.5,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#A3ADAE",
+      "fogColor": "#AEB7B6",
+      "waterColor": "#55797A",
+      "waterFogColor": "#28464A",
+      "grassColor": "#7C8C70",
+      "foliageColor": "#6F8066",
+      "ambientParticle": {
+        "particle": "minecraft:white_ash",
+        "rarity": 160
+      }
+    }
+  ],
+  "generators": [
+    {
+      "generator": "underwater",
+      "min": -30,
+      "max": -9
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 2,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:gravel",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:sand",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:clay",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:mud",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 8,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/fallen/coast/raised-claw",
+          "procedural/fallen/coast/towering-arm",
+          "procedural/fallen/coast/overhanging-claw",
+          "procedural/fallen/coast/sweeping-arm",
+          "procedural/fallen/coast/closing-claws"
+        ],
+        "chance": 0.07,
+        "separation": 56,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/coast/limp-hand",
+          "procedural/fallen/coast/crooked-arm",
+          "procedural/fallen/coast/maimed-hand",
+          "procedural/fallen/coast/fingertips"
+        ],
+        "chance": 0.08,
+        "separation": 32,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/coast/small-hands"
+        ],
+        "chance": 0.03,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/coast/rib-cage",
+          "procedural/fallen/coast/beast-skull"
+        ],
+        "chance": 0.01,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.2,
+      "partOf": "SEA_FLOOR",
+      "stackMin": 3,
+      "stackMax": 16,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:kelp_plant"
+        }
+      ]
+    },
+    {
+      "chance": 0.16,
+      "partOf": "SEA_FLOOR",
+      "palette": [
+        {
+          "block": "minecraft:seagrass"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "partOf": "SEA_FLOOR",
+      "palette": [
+        {
+          "block": "minecraft:tall_seagrass[half=lower]"
+        }
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "interval": 24000,
+      "sound": "minecraft:ambient.soul_sand_valley.mood",
+      "soundDistance": 8,
+      "volume": 3.0,
+      "minPitch": 0.3,
+      "maxPitch": 0.5,
+      "chance": 4
+    }
+  ]
+}

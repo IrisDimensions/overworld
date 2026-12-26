@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:jungle",
   "vanillaDerivative": "minecraft:jungle",
+  "customDerivitives": [
+    {
+      "id": "tropical_jungle_denmyre",
+      "temperature": 0.95,
+      "humidity": 0.9,
+      "downfallType": "rain",
+      "skyColor": "#7AB3B9",
+      "fogColor": "#B1C9BF",
+      "waterColor": "#3F8771",
+      "waterFogColor": "#275446",
+      "grassColor": "#369744",
+      "foliageColor": "#1E7D3B"
+    }
+  ],
   "generators": [
     {
       "min": 17,
@@ -39,169 +53,72 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.5,
-      "density": 2,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:acacia_planks"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:stripped_jungle_wood"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:acacia_leaves"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:jungle_leaves"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:acacia_fence"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:jungle_fence"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:acacia_wood"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:jungle_wood"
-              }
-            ]
-          }
-        }
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "trees/acacia/denmyre1",
-        "trees/acacia/denmyre2",
-        "trees/acacia/denmyre3",
-        "trees/acacia/denmyre4",
-        "trees/acacia/denmyre5",
-        "trees/acacia/denmyre6",
-        "trees/acacia/denmyre7"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.5,
-      "edit": [
-        "snippet/object-block-replacer/leaves/birch-to-jungle",
-        {
-          "find": [
-            {
-              "block": "minecraft:spruce_leaves"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:jungle_leaves"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:spruce_wood"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:jungle_leaves"
-              }
-            ]
-          }
-        }
-      ],
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/oakdenclutt1",
-        "clutter/oakdenclutt2",
-        "clutter/oakdenclutt3",
-        "clutter/oakdenclutt4",
-        "clutter/oakdenclutt5",
-        "clutter/oakdenclutt6",
-        "clutter/oakdenclutt7",
-        "clutter/oakdenclutt8",
-        "clutter/oakdenclutt9",
-        "clutter/oakdenclutt10"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.4,
+      "chance": 0.42,
       "palette": [
         {
           "block": "minecraft:short_grass"
         }
       ]
     },
-    "snippet/decorator/pebbles/stone-c0-003",
     {
-      "chance": 0.017,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
       "palette": [
         {
+          "block": "minecraft:pink_petals[flower_amount=2,facing=north]",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:pink_petals[flower_amount=4,facing=east]"
+        },
+        {
+          "block": "minecraft:pink_petals[flower_amount=3,facing=south]"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.15,
+      "palette": [
+        {
+          "block": "minecraft:leaf_litter[segment_amount=1,facing=north]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=2,facing=east]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=3,facing=south]"
+        },
+        {
+          "block": "minecraft:leaf_litter[segment_amount=4,facing=west]"
+        }
+      ]
+    },
+    {
+      "chance": 0.04,
+      "palette": [
+        {
+          "block": "minecraft:fern",
+          "weight": 2
+        },
+        {
           "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
+      "palette": [
+        {
+          "block": "minecraft:big_dripleaf"
         }
       ]
     }
@@ -218,5 +135,88 @@
       "particleCount": 0
     }
   ],
-  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
+  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/rain-tree"
+        ],
+        "chance": 0.42,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tropical/young-rain-tree"
+        ],
+        "chance": 0.5,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/root-gripped-boulder"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/taro"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/liana-loops"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/moss-bed"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

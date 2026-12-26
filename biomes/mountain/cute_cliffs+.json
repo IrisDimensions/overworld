@@ -3,6 +3,20 @@
   "color": "#829098",
   "derivative": "minecraft:old_growth_spruce_taiga",
   "vanillaDerivative": "minecraft:old_growth_spruce_taiga",
+  "customDerivitives": [
+    {
+      "id": "mountain_cute_cliffs_plus",
+      "temperature": 0.25,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#9FB4DF",
+      "fogColor": "#C3D2E7",
+      "waterColor": "#78A7B6",
+      "waterFogColor": "#35525C",
+      "grassColor": "#80A875",
+      "foliageColor": "#608E5F"
+    }
+  ],
   "children": [
     "mountain/cute_cliffs+"
   ],
@@ -25,9 +39,36 @@
     "snippet/biome-palette/soil/dirt-3-3-flat3"
   ],
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-trioctave-z0-3",
     {
-      "chance": 0.01,
+      "chance": 0.4,
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.36,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:azure_bluet",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
       "palette": [
         {
           "block": "minecraft:tall_grass"
@@ -35,10 +76,23 @@
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.02,
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
         }
       ]
     }
@@ -73,5 +127,34 @@
     "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/highland/crag"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/outcrop"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/creeping-pine"
+        ],
+        "chance": 0.12
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-bar"
+        ],
+        "chance": 0.08,
+        "mode": "PAINT"
+      }
+    ]
   }
 }

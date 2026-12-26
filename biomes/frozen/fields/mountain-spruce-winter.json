@@ -13,19 +13,40 @@
   "vanillaDerivative": "minecraft:snowy_plains",
   "customDerivitives": [
     {
-      "foliageColor": "#194569",
-      "id": "winter_mountain_forest1",
-      "grassColor": "#FFFAFA"
+      "id": "frozen_fields_mountain_spruce_winter_deep",
+      "temperature": 0.0,
+      "humidity": 0.5,
+      "downfallType": "snow",
+      "skyColor": "#A2BDDE",
+      "fogColor": "#CADAE9",
+      "waterColor": "#5789B1",
+      "waterFogColor": "#24455F",
+      "grassColor": "#C7DBE5",
+      "foliageColor": "#2A5074"
     },
     {
-      "foliageColor": "#5F84A2",
-      "id": "winter_mountain_forest2",
-      "grassColor": "#FFFAFA"
+      "id": "frozen_fields_mountain_spruce_winter_middle",
+      "temperature": 0.0,
+      "humidity": 0.5,
+      "downfallType": "snow",
+      "skyColor": "#A6C1DF",
+      "fogColor": "#CDDDEB",
+      "waterColor": "#598CB2",
+      "waterFogColor": "#264760",
+      "grassColor": "#CADFE8",
+      "foliageColor": "#5E81A0"
     },
     {
-      "foliageColor": "#91AEC4",
-      "id": "winter_mountain_forest3",
-      "grassColor": "#FFFAFA"
+      "id": "frozen_fields_mountain_spruce_winter_pale",
+      "temperature": 0.0,
+      "humidity": 0.5,
+      "downfallType": "snow",
+      "skyColor": "#A9C4E0",
+      "fogColor": "#D0E0EE",
+      "waterColor": "#5C90B3",
+      "waterFogColor": "#274960",
+      "grassColor": "#CEE2EA",
+      "foliageColor": "#8EACC4"
     }
   ],
   "generators": [
@@ -41,112 +62,68 @@
     "snippet/biome-palette/soil/dirt-3-3-flat3",
     "snippet/biome-palette/soil/dirt-stone-3-3-flat3"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/camp-paint-c0-005-d1",
-    {
-      "mode": "PAINT",
-      "chance": 0.1,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ],
-      "snow": 0.5
-    },
-    {
-      "mode": "PAINT",
-      "chance": 0.1,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ],
-      "snow": 0.5
-    },
-    {
-      "mode": "PAINT",
-      "chance": 0.1,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ],
-      "snow": 0.5
-    },
-    "snippet/object-placer/trees/spruce-vgeneric-c1-d2-oak-leaves-snow0-5"
-  ],
   "decorators": [
-    "snippet/decorator/flowers/cool-mix-c0-003",
-    "snippet/decorator/shrubs/sweet-berry-c0-01",
     {
-      "chance": 0.25,
+      "chance": 1,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
       "palette": [
         {
-          "block": "minecraft:snow"
-        }
-      ]
-    },
-    {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:stone_button",
+          "block": "minecraft:snow",
           "data": {
-            "facing": "north",
-            "face": "floor"
+            "layers": 2
           }
-        }
-      ]
-    },
-    {
-      "chance": 0.01,
-      "palette": [
+        },
         {
-          "block": "minecraft:stone_button",
+          "block": "minecraft:snow",
           "data": {
-            "facing": "east",
-            "face": "floor"
+            "layers": 3
           }
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
+        },
         {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.25,
-      "palette": [
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 4
+          }
+        },
         {
-          "block": "minecraft:short_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 5
+          }
+        },
         {
-          "block": "minecraft:fern"
-        }
-      ]
-    },
-    {
-      "chance": 0.1,
-      "palette": [
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 5
+          }
+        },
         {
-          "block": "minecraft:large_fern"
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 4
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 3
+          }
         }
       ]
     },
     {
       "chance": 0.05,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:cobblestone_slab"
+          "block": "minecraft:fern"
         }
       ]
     }
@@ -163,5 +140,78 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/frozen/snow-ghost"
+        ],
+        "chance": 0.95,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/frozen/bowing-snow-ghost"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/frozen/small-snow-ghost"
+        ],
+        "chance": 0.6,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/boulder-nest"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/rime-brush"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/remains/snowbound-camp"
+        ],
+        "chance": 0.005,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

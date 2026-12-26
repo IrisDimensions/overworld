@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:desert",
   "vanillaDerivative": "minecraft:desert",
+  "customDerivitives": [
+    {
+      "id": "hot_mountain_plains",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#9DBCD1",
+      "fogColor": "#E6C7AD",
+      "waterColor": "#4E9395",
+      "waterFogColor": "#204B4C",
+      "grassColor": "#B8A868",
+      "foliageColor": "#999152"
+    }
+  ],
   "generators": [
     {
       "generator": "upland",
@@ -40,16 +54,48 @@
   ],
   "decorators": [
     {
-      "chance": 0.0005,
-      "stackMax": 5,
+      "chance": 0.004,
+      "stackMin": 1,
+      "stackMax": 6,
       "palette": [
         {
           "block": "minecraft:cactus"
         }
       ],
-      "stackMin": 1
+      "topPalette": [
+        {
+          "block": "minecraft:cactus_flower"
+        }
+      ]
     },
-    "snippet/decorator/plants/cactus-flowering-max5-c0-0005"
+    {
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:dead_bush"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 14
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "palette": [
+        {
+          "block": "minecraft:stone_button[face=floor]"
+        }
+      ]
+    }
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp20-nowhere-crack416",
   "structures": [
@@ -165,6 +211,90 @@
       "spacing": 40,
       "separation": 16,
       "salt": 7307
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/desert-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    },
+    {
+      "placementId": "generated-pyramids",
+      "structures": [
+        "generated/pyramid/mud-desert-pyramid",
+        "generated/pyramid/desert-pyramid",
+        "generated/pyramid/white-desert-pyramid",
+        "generated/pyramid/red-desert-pyramid"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 24,
+      "separation": 10,
+      "salt": 7332
+    },
+    {
+      "placementId": "generated-wells",
+      "structures": [
+        "generated/well/desert-well"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 38,
+      "separation": 16,
+      "salt": 7323
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/red-desert/yardang"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": false
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/cactus-garden"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/tumbleweed"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

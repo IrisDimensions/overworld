@@ -1,0 +1,188 @@
+{
+  "variants": 12,
+  "seed": 6421,
+  "materials": [
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:cobblestone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 3
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:snow_block",
+          "face": "UP",
+          "chance": 0.1
+        }
+      ]
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:snow_block",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:spruce_planks"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/grave-cross"
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/grave-slab"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/grave-tomb"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/grave-fenced"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/remains/grave-open"
+              },
+              {
+                "role": "soil",
+                "offset": {
+                  "x": [
+                    4,
+                    5
+                  ]
+                },
+                "blob": {
+                  "radius": [
+                    1.2,
+                    1.8
+                  ],
+                  "height": 0.9,
+                  "depth": 0
+                }
+              },
+              {
+                "offset": {
+                  "y": 0
+                },
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  },
+                  {
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:skeleton_skull[rotation=9]"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "x": -3
+                },
+                "drawing": "snippet/procedural-drawing/remains/grave-cross"
+              },
+              {
+                "offset": {
+                  "x": 3
+                },
+                "drawing": "snippet/procedural-drawing/remains/grave-slab"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": [
+      0,
+      0.25
+    ],
+    "rubble": 0.4,
+    "keep": [
+      "soil"
+    ]
+  },
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:snow[layers=2]",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:snow[layers=1]",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:snow[layers=3]",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "ABOVE",
+      "chance": 0.8
+    },
+    {
+      "block": "minecraft:snow[layers=2]",
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.25
+    }
+  ]
+}

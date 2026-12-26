@@ -1,0 +1,229 @@
+{
+  "variants": 10,
+  "seed": 45021,
+  "rootRole": "bark",
+  "canopyRole": "flame",
+  "params": [
+    {
+      "name": "tall",
+      "value": [6, 10]
+    },
+    {
+      "name": "girth",
+      "value": [0.6, 0.85]
+    }
+  ],
+  "materials": [
+    {
+      "role": "bark",
+      "block": "minecraft:poplar_wood",
+      "rules": [
+        {
+          "block": "minecraft:blackstone",
+          "height": {
+            "from": 0,
+            "to": 0.34
+          },
+          "chance": 0.4,
+          "pattern": "PATCHES",
+          "scale": 2
+        },
+        {
+          "block": "minecraft:dark_oak_wood",
+          "height": {
+            "from": 0,
+            "to": 0.5
+          },
+          "chance": 0.5,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "flame",
+      "block": "minecraft:orange_poplar_leaves",
+      "rules": [
+        {
+          "palette": {
+            "palette": [
+              {
+                "block": "minecraft:red_poplar_leaves"
+              }
+            ]
+          },
+          "along": {
+            "from": 0,
+            "to": 0.34
+          }
+        },
+        {
+          "palette": {
+            "palette": [
+              {
+                "block": "minecraft:orange_poplar_leaves"
+              },
+              {
+                "block": "minecraft:red_poplar_leaves",
+                "weight": 1
+              },
+              {
+                "block": "minecraft:orange_poplar_leaves",
+                "weight": 1
+              }
+            ]
+          },
+          "along": {
+            "from": 0.34,
+            "to": 0.66
+          }
+        },
+        {
+          "block": "minecraft:yellow_poplar_leaves",
+          "along": {
+            "from": 0.86,
+            "to": 1
+          }
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "bark",
+      "stem": {
+        "length": {
+          "param": "tall"
+        },
+        "radius": {
+          "param": "girth"
+        },
+        "lean": [0, 7],
+        "sway": 0.8,
+        "helixRadius": [
+          [0, 0],
+          [0.5, 0.7],
+          [1, 0.2]
+        ],
+        "helixTurns": 1,
+        "taper": [
+          [0, 1.6],
+          [0.12, 1.1],
+          [0.6, 0.8],
+          [1, 0.5]
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [3, 4],
+            "along": {
+              "from": 0.4,
+              "to": 0.8
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [24, 44],
+            "part": {
+              "role": "bark",
+              "stem": {
+                "length": {
+                  "param": "tall",
+                  "times": [0.08, 0.16]
+                },
+                "radius": 0.5,
+                "bend": [-60, -40]
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [3, 4],
+            "along": {
+              "from": 0.36,
+              "to": 0.62
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [58, 74],
+            "part": {
+              "role": "flame",
+              "mode": "FILL",
+              "stem": {
+                "length": {
+                  "param": "tall",
+                  "times": [0.45, 0.66]
+                },
+                "radius": {
+                  "param": "girth",
+                  "times": 1.7
+                },
+                "bend": [-26, 30],
+                "bendCurve": [
+                  [0, 0],
+                  [0.5, 0.3],
+                  [1, 1]
+                ],
+                "taper": [
+                  [0, 0.6],
+                  [0.25, 1.05],
+                  [0.55, 0.85],
+                  [0.85, 0.4],
+                  [1, 0.12]
+                ],
+                "roughness": 0.18,
+                "sway": 0.6
+              }
+            }
+          }
+        },
+        {
+          "role": "flame",
+          "mode": "FILL",
+          "at": 0.5,
+          "stem": {
+            "length": {
+              "param": "tall",
+              "times": [0.62, 0.78]
+            },
+            "radius": {
+              "param": "girth",
+              "times": 2.3
+            },
+            "pitch": 90,
+            "sway": 1.6,
+            "wave": [0.5, 1.2],
+            "taper": [
+              [0, 0.55],
+              [0.22, 1],
+              [0.5, 0.82],
+              [0.8, 0.42],
+              [1, 0.1]
+            ],
+            "roughness": 0.16
+          }
+        },
+        {
+          "branches": {
+            "count": 4,
+            "along": {
+              "from": 0,
+              "to": 0.03
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [-10, 6],
+            "part": {
+              "role": "bark",
+              "stem": {
+                "length": [2, 4],
+                "radius": 0.5,
+                "droop": 0.5
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

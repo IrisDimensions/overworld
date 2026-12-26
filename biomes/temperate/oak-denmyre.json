@@ -4,6 +4,20 @@
   "rarity": 4,
   "derivative": "minecraft:forest",
   "vanillaDerivative": "minecraft:forest",
+  "customDerivitives": [
+    {
+      "id": "temperate_oak_denmyre",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#84B0BB",
+      "fogColor": "#B6CBCA",
+      "waterColor": "#4A7C78",
+      "waterFogColor": "#1C3C39",
+      "grassColor": "#719A52",
+      "foliageColor": "#578643"
+    }
+  ],
   "generators": [
     {
       "min": 7,
@@ -14,12 +28,25 @@
   "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
       "style": {
-        "style": "FLAT"
+        "style": "SIMPLEX",
+        "zoom": 0.6
       },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:grass_block"
+          "block": "minecraft:moss_block",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:podzol",
+          "weight": 4
         }
       ]
     },
@@ -41,193 +68,102 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/camp-paint-c0-00975-set1",
-    {
-      "chance": 0.2,
-      "density": 2,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:acacia_planks"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:stripped_oak_wood"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:acacia_leaves"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:oak_leaves"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:acacia_fence"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:oak_fence"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:acacia_wood"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:oak_wood"
-              }
-            ]
-          }
-        }
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "trees/acacia/denmyre1",
-        "trees/acacia/denmyre2",
-        "trees/acacia/denmyre3",
-        "trees/acacia/denmyre4",
-        "trees/acacia/denmyre5",
-        "trees/acacia/denmyre6",
-        "trees/acacia/denmyre7"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    {
-      "place": [
-        "trees/oak/generic1",
-        "trees/oak/generic2",
-        "trees/oak/generic3",
-        "trees/oak/generic4",
-        "trees/oak/generic5",
-        "trees/oak/generic6"
-      ],
-      "chance": 0.4,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/kneeling-oak"
+        ],
+        "chance": 0.28,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
           "enabled": true,
-          "interval": 90,
-          "min": 0,
-          "max": 360
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/root-gripped-boulder"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/split-boulder"
+        ],
+        "chance": 0.035
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.1
+      },
+      {
+        "place": [
+          "procedural/remains/woodland-lean-to"
+        ],
+        "chance": 0.004,
+        "slopeCondition": {
+          "maximumSlope": 1
         }
       }
-    },
-    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
-  ],
+    ]
+  },
   "decorators": [
     {
-      "chance": 0.07,
+      "chance": 0.4,
       "palette": [
         {
-          "weight": 1,
-          "block": "minecraft:short_grass"
+          "block": "minecraft:fern",
+          "weight": 5
         },
+        {
+          "block": "minecraft:short_grass",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.3,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.45
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    "snippet/decorator/mushrooms/brown-mushroom-mix-patches-c0-08",
+    {
+      "chance": 0.08,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
+      "palette": [
         {
           "block": "minecraft:lily_of_the_valley"
         },
         {
-          "block": "minecraft:allium"
-        },
-        {
-          "block": "minecraft:poppy"
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
-    },
-    {
-      "chance": 0.8,
-      "palette": [
-        {
-          "weight": 1,
-          "block": "minecraft:short_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:oak_leaves"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:rose_bush"
-        }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:red_mushroom"
-        }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:poppy"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:cobblestone_slab"
-        }
-      ]
-    },
-    "snippet/decorator/plants/leaf-litter",
-    "snippet/decorator/shrubs/bush"
+    }
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
 }

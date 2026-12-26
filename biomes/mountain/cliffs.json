@@ -4,6 +4,20 @@
   "rarity": 3,
   "derivative": "minecraft:old_growth_spruce_taiga",
   "vanillaDerivative": "minecraft:old_growth_spruce_taiga",
+  "customDerivitives": [
+    {
+      "id": "mountain_cliffs",
+      "temperature": 0.25,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#91A7D8",
+      "fogColor": "#B5C6DD",
+      "waterColor": "#719FA4",
+      "waterFogColor": "#314E51",
+      "grassColor": "#789A76",
+      "foliageColor": "#5A8361"
+    }
+  ],
   "children": [
     "mountain/cliffs-extended"
   ],
@@ -35,12 +49,8 @@
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
   "decorators": [
-    "snippet/decorator/shrubs/sweet-berry-c0-001",
     {
-      "chance": 0.12,
-      "slopeCondition": {
-        "maximumSlope": 2.6
-      },
+      "chance": 0.14,
       "palette": [
         {
           "block": "minecraft:short_grass",
@@ -49,6 +59,60 @@
         {
           "block": "minecraft:fern",
           "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:stone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "palette": [
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 1
+          }
+        },
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 2
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "palette": [
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
         }
       ]
     }
@@ -85,5 +149,40 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/highland/slate-shelves"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/needles"
+        ],
+        "chance": 0.015
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.25
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/creeping-pine"
+        ],
+        "chance": 0.1
+      }
+    ]
+  }
 }

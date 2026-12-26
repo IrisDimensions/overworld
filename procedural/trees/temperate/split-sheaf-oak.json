@@ -1,0 +1,197 @@
+{
+  "variants": 8,
+  "seed": 76549,
+  "params": [
+    {
+      "name": "leaf",
+      "value": [
+        0.95,
+        1.12
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "heartwood",
+      "block": "minecraft:oak_wood",
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.22,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "height": {
+            "from": 0,
+            "to": 0.4
+          },
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "crown",
+      "block": "minecraft:oak_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": 2,
+        "radius": [
+          2.8,
+          3.8
+        ],
+        "part": {
+          "cluster": {
+            "layout": "GOLDEN",
+            "count": [
+              4,
+              6
+            ],
+            "radius": [
+              0.7,
+              1.1
+            ],
+            "part": {
+              "role": "heartwood",
+              "stem": {
+                "length": [
+                  9,
+                  14
+                ],
+                "radius": 0.55,
+                "pitch": [
+                  80,
+                  87
+                ],
+                "bend": [
+                  42,
+                  72
+                ],
+                "bendCurve": {
+                  "shape": "power",
+                  "exponent": 2
+                },
+                "sway": 0.4,
+                "taper": [
+                  [
+                    0,
+                    1.3
+                  ],
+                  [
+                    1,
+                    0.8
+                  ]
+                ]
+              },
+              "children": [
+                {
+                  "role": "crown",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": {
+                      "param": "leaf",
+                      "times": [
+                        2.2,
+                        2.9
+                      ]
+                    },
+                    "height": {
+                      "param": "leaf",
+                      "times": [
+                        1.5,
+                        2
+                      ]
+                    },
+                    "depth": {
+                      "param": "leaf",
+                      "times": 0.7
+                    },
+                    "roughness": 0.18
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "heartwood",
+      "stem": {
+        "length": 1.4,
+        "radius": 2.6,
+        "lean": 0
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [
+              5,
+              7
+            ],
+            "along": {
+              "from": 0.02,
+              "to": 0.12
+            },
+            "pitch": [
+              -20,
+              -6
+            ],
+            "azimuth": "EVEN",
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "heartwood",
+              "stem": {
+                "length": [
+                  3,
+                  4.5
+                ],
+                "radius": 0.6,
+                "droop": [
+                  0.3,
+                  0.5
+                ],
+                "sway": 0.3,
+                "taper": [
+                  [
+                    0,
+                    1.1
+                  ],
+                  [
+                    1,
+                    0.75
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "heartwood",
+  "canopyRole": "crown",
+  "rootExtension": 4,
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:vine",
+      "on": [
+        "crown"
+      ],
+      "at": "SIDE",
+      "chance": 0.03,
+      "length": [
+        1,
+        3
+      ],
+      "pattern": "PATCHES",
+      "scale": 4
+    }
+  ]
+}

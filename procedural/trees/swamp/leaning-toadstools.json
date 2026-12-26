@@ -1,0 +1,64 @@
+{
+  "variants": 10,
+  "seed": 5585,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:mushroom_stem"
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:red_mushroom_block",
+      "rules": [
+        {
+          "block": "minecraft:mushroom_stem",
+          "chance": 0.1,
+          "face": "UP"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [2, 4],
+        "radius": 1.2,
+        "part": {
+          "role": "stalk",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [3, 8]
+            },
+            "lean": [14, 38],
+            "leanCurve": [
+              [0, 0],
+              [0.5, 0.7],
+              [1, 1]
+            ]
+          },
+          "children": [
+            {
+              "role": "cap",
+              "blob": {
+                "radius": [1.5, 2.8],
+                "height": [1.2, 2.1],
+                "depth": 0,
+                "open": true,
+                "shell": 1.1
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "joined": true
+}

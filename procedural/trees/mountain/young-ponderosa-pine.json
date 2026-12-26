@@ -1,0 +1,151 @@
+{
+  "variants": 10,
+  "seed": 74302,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:jungle_wood",
+      "rules": [
+        {
+          "block": "minecraft:dark_oak_wood",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "needles",
+      "block": "minecraft:oak_leaves",
+      "rules": [
+        {
+          "block": "minecraft:spruce_leaves",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 2.4
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": [
+          10,
+          17
+        ],
+        "radius": 0.6,
+        "taper": [
+          [
+            0,
+            1.4
+          ],
+          [
+            1,
+            0.8
+          ]
+        ],
+        "lean": [
+          0,
+          4
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [
+              9,
+              12
+            ],
+            "along": {
+              "from": 0.4,
+              "to": 0.96
+            },
+            "azimuth": "GOLDEN",
+            "pitch": [
+              -4,
+              14
+            ],
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  [
+                    0,
+                    3.6
+                  ],
+                  [
+                    1,
+                    1.6
+                  ]
+                ],
+                "radius": 0.5,
+                "bend": [
+                  -40,
+                  -20
+                ]
+              },
+              "children": [
+                {
+                  "role": "needles",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": [
+                      [
+                        0,
+                        1.7
+                      ],
+                      [
+                        1,
+                        1.3
+                      ]
+                    ],
+                    "height": [
+                      1.2,
+                      1.7
+                    ],
+                    "depth": [
+                      0.7,
+                      1
+                    ],
+                    "jitter": 0.18,
+                    "roughness": 0.25
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "needles",
+          "mode": "FILL",
+          "blob": {
+            "radius": [
+              1.4,
+              1.8
+            ],
+            "height": [
+              1.2,
+              1.7
+            ],
+            "depth": [
+              0.7,
+              1
+            ],
+            "jitter": 0.18,
+            "roughness": 0.25
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "rootExtension": 6,
+  "canopyRole": "needles",
+  "joined": true
+}

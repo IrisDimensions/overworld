@@ -8,6 +8,20 @@
   "rarity": 1,
   "derivative": "minecraft:windswept_hills",
   "vanillaDerivative": "minecraft:windswept_hills",
+  "customDerivitives": [
+    {
+      "id": "mountain_mountain",
+      "temperature": 0.2,
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "skyColor": "#8AADDD",
+      "fogColor": "#B4CAE1",
+      "waterColor": "#6A9BA7",
+      "waterFogColor": "#2D4C53",
+      "grassColor": "#7EA170",
+      "foliageColor": "#5D8758"
+    }
+  ],
   "children": [
     "mountain/mountain-extended"
   ],
@@ -26,24 +40,50 @@
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-trioctave-z0-3",
     {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.5,
+      "chance": 0.34,
       "palette": [
         {
           "block": "minecraft:short_grass"
         }
       ]
     },
-    "snippet/decorator/plants/leaf-litter"
+    {
+      "chance": 0.07,
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.34,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:blue_orchid"
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    "snippet/decorator/plants/leaf-litter",
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:bush"
+        }
+      ]
+    }
   ],
   "slab": "snippet/biome-palette/slab/stone-cobble-sparse",
   "terrain3D": {
@@ -78,5 +118,34 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/highland/crag"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.3,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/creeping-pine"
+        ],
+        "chance": 0.12
+      },
+      {
+        "place": [
+          "procedural/remains/cairn"
+        ],
+        "chance": 0.003
+      }
+    ]
+  }
 }

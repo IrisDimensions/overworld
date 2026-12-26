@@ -6,13 +6,19 @@
   "vanillaDerivative": "minecraft:mangrove_swamp",
   "customDerivitives": [
     {
-      "id": "mangrove_swamp",
+      "id": "vanilla_mangrove_swamp",
+      "temperature": 0.8,
+      "humidity": 0.9,
+      "downfallType": "rain",
+      "skyColor": "#92BAD7",
+      "fogColor": "#BAD5CE",
       "waterColor": "#3A7A6A",
+      "waterFogColor": "#2A4737",
       "grassColor": "#6A7039",
+      "foliageColor": "#8DB127",
       "tags": [
         "minecraft:allows_surface_slime_spawns"
-      ],
-      "foliageColor": "#8DB127"
+      ]
     }
   ],
   "generators": [
@@ -28,24 +34,25 @@
   "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
       "style": {
-        "style": "NOWHERE"
+        "style": "SIMPLEX",
+        "zoom": 0.6
       },
-      "zoom": 0.5,
+      "zoom": 0.8,
       "palette": [
         {
-          "weight": 3,
-          "block": "minecraft:grass_block"
+          "block": "minecraft:muddy_mangrove_roots",
+          "weight": 4
         },
         {
-          "block": "minecraft:podzol"
+          "block": "minecraft:mud",
+          "weight": 7
         },
         {
-          "block": "minecraft:mud"
-        },
-        {
-          "weight": 4,
-          "block": "minecraft:grass_block"
+          "block": "minecraft:grass_block",
+          "weight": 3
         }
       ]
     },
@@ -59,47 +66,193 @@
     "snippet/biome-palette/soil/dirt-coarse-1-3",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/oak-dead-c0-4-d2",
-    "snippet/object-placer/clutter/shrub-c0-4-d2",
-    "snippet/object-placer/clutter/stone-c0-2"
-  ],
   "decorators": [
     {
-      "chance": 0.005,
+      "chance": 0.25,
       "palette": [
         {
-          "block": "minecraft:brown_mushroom"
+          "block": "minecraft:short_grass",
+          "weight": 5
         },
         {
-          "block": "minecraft:red_mushroom"
-        }
-      ]
-    },
-    {
-      "chance": 0.13,
-      "palette": [
-        {
-          "block": "minecraft:large_fern"
-        },
-        {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.15,
-      "palette": [
-        {
-          "block": "minecraft:dead_bush"
+          "block": "minecraft:tall_grass",
+          "weight": 2
         },
         {
           "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.2,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.067,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4,
+        "exponent": 2
+      },
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:mangrove_propagule"
+        }
+      ]
+    },
+    {
+      "chance": 0.071,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45,
+        "exponent": 2
+      },
+      "palette": [
+        {
+          "block": "minecraft:blue_orchid"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    "snippet/decorator/plants/lily-pad-patches-c0-2",
+    {
+      "chance": 0.114,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
+      "partOf": "SEA_FLOOR",
+      "palette": [
+        {
+          "block": "minecraft:seagrass"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     }
   ],
   "terrain3D": {
     "enabled": false
+  },
+  "structures": [
+    {
+      "placementId": "generated-jungle-pyramids",
+      "structures": [
+        "generated/jungle-pyramid/dark-jungle-pyramid",
+        "generated/jungle-pyramid/jungle-pyramid",
+        "generated/jungle-pyramid/painted-jungle-pyramid"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 28,
+      "separation": 12,
+      "salt": 7333
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/prop-root-mangrove"
+        ],
+        "chance": 0.7,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/tall-mangrove"
+        ],
+        "chance": 0.5,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/young-mangrove"
+        ],
+        "chance": 0.7,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/mangrove-stilts"
+        ],
+        "chance": 0.4
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/cypress-knees"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/reed-bed"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/bog-stones"
+        ],
+        "chance": 0.06
+      }
+    ]
   }
 }

@@ -4,6 +4,43 @@
   "rarity": 1,
   "derivative": "minecraft:savanna",
   "vanillaDerivative": "minecraft:badlands",
+  "customDerivitives": [
+    {
+      "id": "mesa_valleys",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#D0B9A3",
+      "fogColor": "#E7D5B7",
+      "waterColor": "#8A7353",
+      "waterFogColor": "#473925",
+      "grassColor": "#B4AA5D",
+      "foliageColor": "#A39245",
+      "spawns": [
+        {
+          "type": "minecraft:horse",
+          "minCount": 2,
+          "maxCount": 6,
+          "weight": 1,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:donkey",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 1,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:zombie_horse",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 5,
+          "group": "MONSTER"
+        }
+      ]
+    }
+  ],
   "generators": [
     {
       "min": 8,
@@ -71,33 +108,82 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/trees/acacia-vexed-c0-4-acacia-wood",
-    "snippet/object-placer/clutter/camp-c0-00175",
-    "snippet/object-placer/clutter/bincluster-paint-c0-005",
-    "snippet/object-placer/trees/acacia-savannad-c0-07",
-    "snippet/object-placer/trees/acacia-savannaf-c0-2",
-    "snippet/object-placer/trees/acacia-savannas-c0-04"
-  ],
   "decorators": [
-    "snippet/decorator/flowers/tulip-mix-c0-189",
     {
-      "chance": 0.01,
+      "chance": 0.35,
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:short_grass",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:short_dry_grass"
         }
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:orange_tulip"
+        },
+        {
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:wildflowers[flower_amount=2,facing=north]",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:wildflowers[flower_amount=4,facing=east]"
+        },
+        {
+          "block": "minecraft:wildflowers[flower_amount=3,facing=south]"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 8
         }
       ]
     },
-    "snippet/decorator/grass/dry-grass"
+    {
+      "chance": 0.06,
+      "palette": [
+        {
+          "block": "minecraft:tall_dry_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "stackMin": 1,
+      "stackMax": 3,
+      "palette": [
+        {
+          "block": "minecraft:cactus"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:cactus_flower"
+        }
+      ],
+      "forceBlock": {
+        "block": "minecraft:red_sand"
+      }
+    }
   ],
   "terrain3D": {
     "enabled": true,
@@ -132,6 +218,149 @@
       "spacing": 40,
       "separation": 16,
       "salt": 7307
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/desert-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    },
+    {
+      "placementId": "generated-pyramids",
+      "structures": [
+        "generated/pyramid/red-desert-pyramid",
+        "generated/pyramid/mud-desert-pyramid",
+        "generated/pyramid/desert-pyramid",
+        "generated/pyramid/white-desert-pyramid"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 24,
+      "separation": 10,
+      "salt": 7332
+    },
+    {
+      "placementId": "generated-wells",
+      "structures": [
+        "generated/well/red-desert-well"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 38,
+      "separation": 16,
+      "salt": 7323
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mesa/joshua-tree"
+        ],
+        "chance": 0.45,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mesa/young-joshua-tree"
+        ],
+        "chance": 0.3,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/hoodoos"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/cactus-garden"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/balanced-rock"
+        ],
+        "chance": 0.02,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/desert-cache"
+        ],
+        "chance": 0.006,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/prospector-camp"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 {
   "variants": 8,
-  "seed": 71,
+  "seed": 76,
   "params": [
     {
       "name": "width",
@@ -35,13 +35,39 @@
     },
     {
       "role": "upper",
-      "takes": "masonry",
-      "block": "minecraft:stone_bricks"
+      "takes": "brickwork",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:bricks",
+            "weight": 7
+          },
+          {
+            "block": "minecraft:granite"
+          }
+        ]
+      }
     },
     {
       "role": "gable",
-      "takes": "masonry",
-      "block": "minecraft:stone_bricks"
+      "takes": "brickwork",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:bricks",
+            "weight": 7
+          },
+          {
+            "block": "minecraft:granite"
+          }
+        ]
+      }
     },
     {
       "role": "inner",
@@ -62,128 +88,356 @@
       "role": "chimney",
       "takes": "masonry",
       "block": "minecraft:stone_bricks"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:red_carpet"
+    },
+    {
+      "role": "mat",
+      "block": "minecraft:yellow_carpet"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:spruce_shelf"
     }
   ],
   "parts": [
     {
-      "building": {
-        "width": {
-          "param": "width"
+      "choose": [
+        {
+          "weight": 1,
+          "part": {
+            "building": {
+              "width": {
+                "param": "width"
+              },
+              "depth": {
+                "param": "depth"
+              },
+              "footprints": [
+                "RECTANGLE"
+              ],
+              "storeys": [
+                2,
+                3
+              ],
+              "storeyHeight": [
+                5,
+                6
+              ],
+              "raised": [
+                1,
+                2
+              ],
+              "frames": [
+                "PILASTERS",
+                "COURSES",
+                "QUOINS"
+              ],
+              "bay": [
+                3,
+                4
+              ],
+              "turret": 0.4,
+              "attic": 1,
+              "openRoof": true,
+              "basement": 0.3,
+              "oriels": 0.4,
+              "roomSize": [
+                40,
+                70
+              ],
+              "windows": [
+                {
+                  "width": 2,
+                  "height": 4,
+                  "shape": "POINTED"
+                },
+                {
+                  "width": 2,
+                  "height": 4,
+                  "shape": "ARCHED"
+                },
+                {
+                  "width": 1,
+                  "height": 4,
+                  "surrounds": true
+                }
+              ],
+              "doors": [
+                {
+                  "width": 2,
+                  "shape": "POINTED",
+                  "surround": true
+                },
+                {
+                  "width": 2,
+                  "porch": "CANOPY"
+                }
+              ],
+              "roofs": [
+                {
+                  "shape": "MANSARD",
+                  "flare": 1,
+                  "crest": true,
+                  "when": {
+                    "param": "flat",
+                    "max": 0
+                  }
+                },
+                {
+                  "shape": "HIP",
+                  "pitch": [
+                    1.25,
+                    1.75
+                  ],
+                  "flare": [
+                    1,
+                    2
+                  ],
+                  "finial": [
+                    1,
+                    2
+                  ],
+                  "when": {
+                    "param": "flat",
+                    "max": 0
+                  }
+                },
+                {
+                  "shape": "GABLE",
+                  "pitch": [
+                    1.25,
+                    1.75
+                  ],
+                  "ridge": "FRONT_TO_BACK",
+                  "flare": 1,
+                  "finial": 1,
+                  "when": {
+                    "param": "flat",
+                    "max": 0
+                  }
+                },
+                {
+                  "shape": "CONE",
+                  "pitch": [
+                    1.25,
+                    1.75
+                  ],
+                  "flare": [
+                    1,
+                    2
+                  ],
+                  "finial": 2
+                },
+                {
+                  "shape": "FLAT",
+                  "parapet": 1,
+                  "when": {
+                    "param": "flat",
+                    "min": 1
+                  }
+                }
+              ],
+              "wingRoofs": [
+                {
+                  "shape": "CONE",
+                  "pitch": 2.5,
+                  "flare": 1,
+                  "finial": 2
+                },
+                {
+                  "shape": "FLAT",
+                  "parapet": 1,
+                  "when": {
+                    "param": "flat",
+                    "min": 1
+                  }
+                }
+              ],
+              "rooms": [
+                "snippet/procedural-room/library-hall",
+                "snippet/procedural-room/librarian-room",
+                "snippet/procedural-room/reading-room",
+                "snippet/procedural-room/book-stacks",
+                "snippet/procedural-room/archive",
+                "snippet/procedural-room/study",
+                "snippet/procedural-room/scriptorium",
+                "snippet/procedural-room/storeroom",
+                "snippet/procedural-room/hallway"
+              ]
+            }
+          }
         },
-        "depth": {
-          "param": "depth"
-        },
-        "footprints": [
-          "RECTANGLE",
-          "OCTAGON",
-          "T",
-          "COURTYARD"
-        ],
-        "storeys": [
-          2,
-          3
-        ],
-        "storeyHeight": [
-          5,
-          6
-        ],
-        "raised": [
-          1,
-          2
-        ],
-        "frames": [
-          "PILASTERS",
-          "COURSES",
-          "QUOINS"
-        ],
-        "bay": [
-          3,
-          4
-        ],
-        "turret": 0.4,
-        "roomSize": [
-          40,
-          70
-        ],
-        "windows": [
-          {
-            "width": 2,
-            "height": 4,
-            "shape": "ARCHED"
-          },
-          {
-            "width": 1,
-            "height": 4,
-            "surrounds": true
-          }
-        ],
-        "doors": [
-          {
-            "width": 2,
-            "shape": "ARCHED"
-          },
-          {
-            "width": 2,
-            "porch": "CANOPY"
-          }
-        ],
-        "roofs": [
-          {
-            "shape": "DOME",
-            "pitch": [
-              0.8,
-              1.1
-            ],
-            "overhang": 0
-          },
-          {
-            "shape": "HIP",
-            "pitch": 1,
-            "when": {
-              "param": "flat",
-              "max": 0
+        {
+          "weight": 4,
+          "part": {
+            "building": {
+              "width": {
+                "param": "width"
+              },
+              "depth": {
+                "param": "depth"
+              },
+              "footprints": [
+                "OCTAGON",
+                "T",
+                "COURTYARD",
+                "ROUND"
+              ],
+              "storeys": [
+                2,
+                3
+              ],
+              "storeyHeight": [
+                5,
+                6
+              ],
+              "raised": [
+                1,
+                2
+              ],
+              "frames": [
+                "PILASTERS",
+                "COURSES",
+                "QUOINS"
+              ],
+              "bay": [
+                3,
+                4
+              ],
+              "turret": 0.4,
+              "openRoof": true,
+              "basement": 0.3,
+              "oriels": 0.4,
+              "roomSize": [
+                40,
+                70
+              ],
+              "windows": [
+                {
+                  "width": 2,
+                  "height": 4,
+                  "shape": "POINTED"
+                },
+                {
+                  "width": 2,
+                  "height": 4,
+                  "shape": "ARCHED"
+                },
+                {
+                  "width": 1,
+                  "height": 4,
+                  "surrounds": true
+                }
+              ],
+              "doors": [
+                {
+                  "width": 2,
+                  "shape": "POINTED",
+                  "surround": true
+                },
+                {
+                  "width": 2,
+                  "porch": "CANOPY"
+                }
+              ],
+              "roofs": [
+                {
+                  "shape": "MANSARD",
+                  "flare": 1,
+                  "crest": true,
+                  "when": {
+                    "param": "flat",
+                    "max": 0
+                  }
+                },
+                {
+                  "shape": "HIP",
+                  "pitch": [
+                    1.25,
+                    1.75
+                  ],
+                  "flare": [
+                    1,
+                    2
+                  ],
+                  "finial": [
+                    1,
+                    2
+                  ],
+                  "when": {
+                    "param": "flat",
+                    "max": 0
+                  }
+                },
+                {
+                  "shape": "GABLE",
+                  "pitch": [
+                    1.25,
+                    1.75
+                  ],
+                  "ridge": "FRONT_TO_BACK",
+                  "flare": 1,
+                  "finial": 1,
+                  "when": {
+                    "param": "flat",
+                    "max": 0
+                  }
+                },
+                {
+                  "shape": "CONE",
+                  "pitch": [
+                    1.25,
+                    1.75
+                  ],
+                  "flare": [
+                    1,
+                    2
+                  ],
+                  "finial": 2
+                },
+                {
+                  "shape": "FLAT",
+                  "parapet": 1,
+                  "when": {
+                    "param": "flat",
+                    "min": 1
+                  }
+                }
+              ],
+              "wingRoofs": [
+                {
+                  "shape": "CONE",
+                  "pitch": 2.5,
+                  "flare": 1,
+                  "finial": 2
+                },
+                {
+                  "shape": "FLAT",
+                  "parapet": 1,
+                  "when": {
+                    "param": "flat",
+                    "min": 1
+                  }
+                }
+              ],
+              "rooms": [
+                "snippet/procedural-room/library-hall",
+                "snippet/procedural-room/librarian-room",
+                "snippet/procedural-room/reading-room",
+                "snippet/procedural-room/book-stacks",
+                "snippet/procedural-room/archive",
+                "snippet/procedural-room/study",
+                "snippet/procedural-room/scriptorium",
+                "snippet/procedural-room/storeroom",
+                "snippet/procedural-room/hallway"
+              ]
             }
-          },
-          {
-            "shape": "CONE",
-            "pitch": 1.2
-          },
-          {
-            "shape": "FLAT",
-            "parapet": 1,
-            "when": {
-              "param": "flat",
-              "min": 1
-            }
           }
-        ],
-        "wingRoofs": [
-          {
-            "shape": "DOME",
-            "overhang": 0
-          },
-          {
-            "shape": "CONE",
-            "pitch": 2
-          },
-          {
-            "shape": "FLAT",
-            "parapet": 1,
-            "when": {
-              "param": "flat",
-              "min": 1
-            }
-          }
-        ],
-        "rooms": [
-          "snippet/procedural-room/library-hall",
-          "snippet/procedural-room/librarian-room",
-          "snippet/procedural-room/book-stacks",
-          "snippet/procedural-room/reading-room",
-          "snippet/procedural-room/study",
-          "snippet/procedural-room/hallway"
-        ]
-      }
+        }
+      ]
     }
   ],
   "wear": {

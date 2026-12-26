@@ -1,0 +1,179 @@
+{
+  "variants": 12,
+  "seed": 4401,
+  "joined": true,
+  "materials": [
+    {
+      "role": "knee",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:mangrove_wood",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:dark_oak_wood",
+            "weight": 3
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:stripped_spruce_wood",
+          "face": "UP",
+          "along": {
+            "from": 0.75,
+            "to": 1
+          },
+          "chance": 0.45
+        },
+        {
+          "block": "minecraft:moss_block",
+          "height": {
+            "from": 0,
+            "to": 0.35
+          },
+          "chance": 0.25,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "mud",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:mud",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:muddy_mangrove_roots",
+            "weight": 2
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "GOLDEN",
+        "count": [
+          7,
+          12
+        ],
+        "radius": [
+          4,
+          6
+        ],
+        "part": {
+          "children": [
+            {
+              "role": "knee",
+              "stem": {
+                "length": [
+                  1.4,
+                  6.5
+                ],
+                "radius": [
+                  0.65,
+                  1.15
+                ],
+                "taper": [
+                  [
+                    0,
+                    1.3
+                  ],
+                  [
+                    0.35,
+                    0.85
+                  ],
+                  [
+                    1,
+                    0.35
+                  ]
+                ],
+                "lean": [
+                  -6,
+                  14
+                ],
+                "sway": 0.5
+              }
+            },
+            {
+              "role": "knee",
+              "chance": 0.6,
+              "stem": {
+                "length": [
+                  2,
+                  4
+                ],
+                "pitch": 0,
+                "azimuth": [
+                  0,
+                  360
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "role": "mud",
+      "offset": {
+        "y": -1
+      },
+      "blob": {
+        "radius": [
+          3.4,
+          5
+        ],
+        "height": 0,
+        "depth": 0
+      },
+      "density": 0.7,
+      "pattern": "PATCHES"
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:brown_mushroom",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:fern",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:short_grass",
+            "weight": 3
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.12
+    },
+    {
+      "block": "minecraft:moss_carpet",
+      "on": [
+        "knee"
+      ],
+      "at": "ABOVE",
+      "chance": 0.14
+    }
+  ]
+}

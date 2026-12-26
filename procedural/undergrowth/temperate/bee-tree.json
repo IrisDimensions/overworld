@@ -1,0 +1,255 @@
+{
+  "variants": 8,
+  "seed": 4161,
+  "joined": true,
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:oak_wood",
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "height": {
+            "from": 0,
+            "to": 0.2
+          },
+          "chance": 0.25,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:oak_leaves",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:flowering_azalea_leaves",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "comb",
+      "block": "minecraft:honeycomb_block"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": [
+          6,
+          8
+        ],
+        "radius": [
+          1.5,
+          1.8
+        ],
+        "taper": [
+          [
+            0,
+            1.35
+          ],
+          [
+            0.2,
+            1
+          ],
+          [
+            1,
+            0.72
+          ]
+        ],
+        "lean": [
+          4,
+          14
+        ],
+        "sway": 0.9
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [
+              4,
+              6
+            ],
+            "along": {
+              "from": 0,
+              "to": 0.05
+            },
+            "azimuth": "EVEN",
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  2.5,
+                  3.5
+                ],
+                "radius": [
+                  0.7,
+                  0.9
+                ],
+                "pitch": [
+                  -12,
+                  0
+                ]
+              }
+            }
+          }
+        },
+        {
+          "role": "comb",
+          "offset": {
+            "z": 0.3
+          },
+          "blob": {
+            "radius": 1.25,
+            "height": 1.6
+          },
+          "at": 0.42
+        },
+        {
+          "role": "wood",
+          "offset": {
+            "z": 1.6
+          },
+          "blob": {
+            "radius": 1.15,
+            "height": 1.7
+          },
+          "mode": "CARVE",
+          "at": 0.42
+        },
+        {
+          "branches": {
+            "count": [
+              4,
+              5
+            ],
+            "along": {
+              "from": 0.72,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "pitch": [
+              15,
+              50
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  4,
+                  6
+                ],
+                "radius": [
+                  0.6,
+                  0.8
+                ],
+                "bend": [
+                  -20,
+                  25
+                ],
+                "sway": 0.7,
+                "taper": [
+                  [
+                    0,
+                    1.1
+                  ],
+                  [
+                    1,
+                    0.6
+                  ]
+                ]
+              },
+              "children": [
+                {
+                  "role": "leaves",
+                  "blob": {
+                    "radius": [
+                      2,
+                      2.8
+                    ],
+                    "height": [
+                      1.2,
+                      1.7
+                    ],
+                    "depth": 1,
+                    "jitter": 0.35,
+                    "roughness": 0.2
+                  },
+                  "mode": "FILL"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:bee_nest[honey_level=5]",
+      "on": [
+        "wood"
+      ],
+      "at": "SIDE",
+      "chance": 0.12,
+      "max": 3
+    },
+    {
+      "block": "minecraft:honey_block",
+      "on": [
+        "comb"
+      ],
+      "at": "ABOVE",
+      "chance": 0.3,
+      "max": 1
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:allium",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:azure_bluet",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:oxeye_daisy",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:poppy",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:dandelion",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:wildflowers[flower_amount=4]",
+            "weight": 3
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 3,
+      "chance": 0.35
+    }
+  ]
+}

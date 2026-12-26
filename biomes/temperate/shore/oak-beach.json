@@ -8,6 +8,43 @@
     "minecraft:forest",
     "minecraft:plains"
   ],
+  "customDerivitives": [
+    {
+      "id": "temperate_shore_oak_beach",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#98C0E2",
+      "fogColor": "#C6DEE8",
+      "waterColor": "#58A1B8",
+      "waterFogColor": "#224F5D",
+      "grassColor": "#9FB665",
+      "foliageColor": "#83A255",
+      "spawns": [
+        {
+          "type": "minecraft:horse",
+          "minCount": 2,
+          "maxCount": 6,
+          "weight": 5,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:donkey",
+          "minCount": 1,
+          "maxCount": 3,
+          "weight": 1,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:zombie_horse",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 5,
+          "group": "MONSTER"
+        }
+      ]
+    }
+  ],
   "generators": [
     {
       "min": 0,
@@ -21,9 +58,21 @@
   "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:sand"
+          "block": "minecraft:grass_block",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:sand",
+          "weight": 7
         }
       ]
     },
@@ -37,33 +86,137 @@
     "snippet/biome-palette/soil/dirt-coarse-1-3",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/obelisk-c0-001",
-    "snippet/object-placer/clutter/literalgarbage-c0-001"
-  ],
   "decorators": [
     {
-      "chance": 0.01,
+      "chance": 0.4,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:white_tulip"
+          "block": "minecraft:short_grass",
+          "weight": 4
         },
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.1,
+      "whitelist": [
+        {
+          "block": "minecraft:sand"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:tall_dry_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.086,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
         {
           "block": "minecraft:allium"
         },
         {
           "block": "minecraft:lily_of_the_valley"
-        }
-      ]
-    },
-    {
-      "chance": 0.35,
-      "palette": [
+        },
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:air",
+          "weight": 4
         }
       ]
     },
     "snippet/decorator/plants/sugar-cane-shore-c0-18"
-  ]
+  ],
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/mild-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-cog",
+        "generated/shipwreck/stranded-galleon",
+        "generated/shipwreck/stranded-whaler"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/strand-oak"
+        ],
+        "chance": 0.09,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/beach-stones"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/sea-stack"
+        ],
+        "chance": 0.008
+      },
+      {
+        "place": [
+          "procedural/undergrowth/shore/driftwood"
+        ],
+        "chance": 0.1
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/sea-arch"
+        ],
+        "chance": 0.003
+      }
+    ]
+  }
 }

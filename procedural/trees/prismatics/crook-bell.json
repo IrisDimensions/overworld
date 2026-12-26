@@ -1,0 +1,242 @@
+{
+  "variants": 10,
+  "seed": 42121,
+  "rootRole": "stalk",
+  "params": [
+    {
+      "name": "size",
+      "value": [0.9, 1.4]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:blue_wool",
+      "rules": [
+        {
+          "block": "minecraft:blue_glazed_terracotta",
+          "chance": 0.12
+        }
+      ]
+    },
+    {
+      "role": "bell",
+      "block": "minecraft:blue_stained_glass",
+      "rules": [
+        {
+          "block": "minecraft:blue_glazed_terracotta",
+          "along": {
+            "from": 0.8,
+            "to": 1
+          }
+        },
+        {
+          "block": "minecraft:light_blue_stained_glass",
+          "face": "DOWN"
+        }
+      ]
+    },
+    {
+      "role": "clapper",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:light_blue_glazed_terracotta"
+          },
+          {
+            "block": "minecraft:blue_ice"
+          }
+        ]
+      }
+    },
+    {
+      "role": "leaf",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:blue_wool"
+          },
+          {
+            "block": "minecraft:blue_stained_glass"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": 21
+        },
+        "radius": {
+          "param": "size",
+          "times": 0.45,
+          "plus": 0.35
+        },
+        "bend": [168, 186],
+        "bendCurve": [
+          [0, 0],
+          [0.5, 0.02],
+          [0.72, 0.4],
+          [0.9, 0.9],
+          [1, 1]
+        ],
+        "lean": [0, 3],
+        "taper": [
+          [0, 1.5],
+          [0.2, 1],
+          [1, 0.75]
+        ]
+      },
+      "children": [
+        {
+          "children": [
+            {
+              "role": "bell",
+              "offset": {
+                "y": -1
+              },
+              "mode": "FILL",
+              "blob": {
+                "radius": {
+                  "param": "size",
+                  "times": 3
+                },
+                "height": 0.6,
+                "depth": {
+                  "param": "size",
+                  "times": 4.05
+                },
+                "shell": 1,
+                "open": true,
+                "profile": [
+                  [0, 1.2],
+                  [0.15, 0.98],
+                  [0.5, 0.82],
+                  [0.85, 0.7],
+                  [1, 0.35]
+                ]
+              }
+            },
+            {
+              "role": "clapper",
+              "mode": "FILL",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": 4.5
+                },
+                "radius": 0.5,
+                "pitch": -90
+              }
+            }
+          ]
+        },
+        {
+          "branches": {
+            "count": 2,
+            "along": {
+              "from": 0.6,
+              "to": 0.86
+            },
+            "azimuth": "RANDOM",
+            "pitch": -90,
+            "part": {
+              "role": "stalk",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [1, 2.4]
+                },
+                "radius": 0.5,
+                "pitch": -90
+              },
+              "children": [
+                {
+                  "children": [
+                    {
+                      "role": "bell",
+                      "offset": {
+                        "y": -1
+                      },
+                      "mode": "FILL",
+                      "blob": {
+                        "radius": {
+                          "param": "size",
+                          "times": [1.4, 1.9]
+                        },
+                        "height": 0.6,
+                        "depth": {
+                          "param": "size",
+                          "times": [1.89, 2.565]
+                        },
+                        "shell": 1,
+                        "open": true,
+                        "profile": [
+                          [0, 1.2],
+                          [0.15, 0.98],
+                          [0.5, 0.82],
+                          [0.85, 0.7],
+                          [1, 0.35]
+                        ]
+                      }
+                    },
+                    {
+                      "role": "clapper",
+                      "mode": "FILL",
+                      "stem": {
+                        "length": {
+                          "param": "size",
+                          "times": [2.1, 2.85]
+                        },
+                        "radius": 0.5,
+                        "pitch": -90
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [3, 4],
+            "along": {
+              "from": 0,
+              "to": 0.03
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [60, 74],
+            "part": {
+              "role": "leaf",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [6, 9]
+                },
+                "radius": {
+                  "param": "size",
+                  "times": 0.55,
+                  "plus": 0.2
+                },
+                "bend": [50, 90],
+                "taper": [
+                  [0, 0.8],
+                  [0.4, 1.1],
+                  [1, 0.2]
+                ]
+              },
+              "mode": "FILL"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "joined": true
+}

@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "magnetics_noise",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#A1A1C0",
+      "fogColor": "#C1B9CF",
+      "waterColor": "#6A769B",
+      "waterFogColor": "#303750",
+      "grassColor": "#7B9C7C",
+      "foliageColor": "#638B71"
+    }
+  ],
   "generators": [
     {
       "min": -1,
@@ -97,96 +111,13 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "trees/oak/antioch1",
-        "trees/oak/antioch2",
-        "trees/oak/antioch4",
-        "trees/oak/antioch5",
-        "trees/oak/antioch6",
-        "trees/oak/antioch7",
-        "trees/oak/antioch8",
-        "trees/oak/antioch9"
-      ],
-      "chance": 0.45,
-      "mode": "CENTER_STILT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    },
-    {
-      "place": [
-        "clutter/boulder1",
-        "clutter/boulder2",
-        "clutter/boulder3",
-        "clutter/boulder4",
-        "clutter/boulder5",
-        "clutter/boulder6",
-        "clutter/boulder7",
-        "clutter/boulder8",
-        "clutter/stoneboulder1",
-        "clutter/stoneboulder2",
-        "clutter/stoneboulder3",
-        "clutter/stoneboulder4",
-        "clutter/stoneboulder5"
-      ],
-      "chance": 0.12,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    },
-    {
-      "place": [
-        "clutter/shrub1",
-        "clutter/shrub2",
-        "clutter/shrub3",
-        "clutter/shrub4",
-        "clutter/shrub5",
-        "clutter/shrub6",
-        "clutter/oakshrub1",
-        "clutter/oakshrub2",
-        "clutter/oakshrub3"
-      ],
-      "chance": 0.15,
-      "mode": "CENTER_HEIGHT"
-    },
-    {
-      "place": [
-        "clutter/rock1",
-        "clutter/rock2",
-        "clutter/rock3",
-        "clutter/rock4"
-      ],
-      "chance": 0.08,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.5,
+      "chance": 0.42,
+      "style": {
+        "style": "HEXAGON",
+        "zoom": 0.6
+      },
       "palette": [
         {
           "block": "minecraft:short_grass"
@@ -201,6 +132,25 @@
         },
         {
           "block": "minecraft:poppy"
+        }
+      ],
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.2
+      }
+    },
+    {
+      "chance": 0.1,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass"
+        },
+        {
+          "block": "minecraft:bush"
         }
       ]
     }
@@ -289,69 +239,57 @@
       "topObjectOverrides": [
         {
           "place": [
-            "clutter/boulder1",
-            "clutter/boulder2",
-            "clutter/boulder3",
-            "clutter/boulder4",
-            "clutter/boulder5",
-            "clutter/stoneboulder1",
-            "clutter/stoneboulder2",
-            "clutter/stoneboulder3"
+            "procedural/rocks/magnetic/split-boulder"
           ],
-          "chance": 0.45,
+          "chance": 0.6,
+          "density": 1,
           "mode": "CENTER_HEIGHT",
-          "density": 5,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
+              "interval": 90
+            }
           }
         },
         {
           "place": [
-            "clutter/shrub1",
-            "clutter/shrub2",
-            "clutter/shrub3",
-            "clutter/oakshrub1",
-            "clutter/oakshrub2",
-            "clutter/oakshrub3",
-            "clutter/rock1",
-            "clutter/rock2",
-            "clutter/rock3"
+            "procedural/undergrowth/magnetics/filing-bush"
           ],
-          "chance": 0.5,
+          "chance": 0.7,
+          "density": 2,
           "mode": "CENTER_HEIGHT",
-          "density": 5
+          "rotation": {
+            "enabled": true,
+            "yAxis": {
+              "enabled": true,
+              "min": 0,
+              "max": 270,
+              "interval": 90
+            }
+          }
         }
       ],
       "bottomObjectMode": "INHERIT_ONLY",
       "bottomObjectOverrides": [
         {
           "place": [
-            "trees/oak/antioch1",
-            "trees/oak/antioch2",
-            "trees/oak/antioch4",
-            "trees/oak/antioch5",
-            "clutter/stoneboulder4",
-            "clutter/stoneboulder5",
-            "clutter/rock4"
+            "procedural/trees/magnetics/shifted-oak"
           ],
           "chance": 0.38,
-          "mode": "FAST_MIN_HEIGHT",
-          "density": 4,
+          "density": 3,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "FAST_MIN_HEIGHT"
         }
       ]
     }
@@ -375,5 +313,89 @@
     "slopeFade": 0.6,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/magnetics/shifted-oak"
+        ],
+        "chance": 0.45,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/magnetic/split-boulder"
+        ],
+        "chance": 0.07,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/magnetic/tor"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/magnetic/ferro-bloom"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/magnetics/filing-bush"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
   }
 }

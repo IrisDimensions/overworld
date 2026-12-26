@@ -1,0 +1,117 @@
+{
+  "variants": 12,
+  "seed": 3760,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:stripped_spruce_wood",
+      "rules": [
+        {
+          "block": "minecraft:spruce_wood",
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "role": "skirt",
+      "block": "minecraft:packed_mud",
+      "rules": [
+        {
+          "block": "minecraft:mangrove_roots[waterlogged=false]",
+          "chance": 0.45
+        }
+      ]
+    },
+    {
+      "role": "stalk",
+      "block": "minecraft:jungle_leaves"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:jungle_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [11, 17]
+        },
+        "radius": 0.8,
+        "taper": [
+          [0, 1.5],
+          [0.06, 1],
+          [1, 0.8]
+        ],
+        "lean": [0, 7],
+        "sway": 0.4
+      },
+      "children": [
+        {
+          "role": "skirt",
+          "at": 0.9,
+          "blob": {
+            "radius": 1.9,
+            "height": 0.8,
+            "depth": {
+              "param": "size",
+              "times": [3.6, 5.4]
+            },
+            "roughness": 0.35,
+            "profile": [
+              [0, 0.6],
+              [0.5, 0.85],
+              [0.85, 1],
+              [1, 0.8]
+            ]
+          },
+          "mode": "FILL"
+        },
+        {
+          "branches": {
+            "count": [9, 12],
+            "along": {
+              "from": 0.96,
+              "to": 1
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [-5, 80],
+            "part": {
+              "role": "stalk",
+              "mode": "FILL",
+              "stem": {
+                "length": [2, 2.8]
+              },
+              "children": [
+                {
+                  "role": "leaves",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": 1.5,
+                    "height": 1.1,
+                    "depth": 0.9,
+                    "stretchX": 0.9,
+                    "roughness": 0.3
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 5,
+  "joined": true
+}

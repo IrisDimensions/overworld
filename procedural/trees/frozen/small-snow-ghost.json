@@ -1,0 +1,212 @@
+{
+  "variants": 12,
+  "seed": 72303,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:spruce_wood"
+    },
+    {
+      "role": "snowpack",
+      "block": "minecraft:snow_block",
+      "rules": [
+        {
+          "block": "minecraft:spruce_leaves",
+          "face": "DOWN",
+          "chance": 0.6
+        },
+        {
+          "block": "minecraft:oak_leaves",
+          "face": "SIDE",
+          "chance": 0.1,
+          "pattern": "PATCHES",
+          "scale": 1.6
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": [
+          5,
+          8
+        ],
+        "radius": 0.6,
+        "taper": [
+          [
+            0,
+            1.2
+          ],
+          [
+            1,
+            0.6
+          ]
+        ],
+        "bend": [
+          0,
+          50
+        ],
+        "bendCurve": [
+          [
+            0,
+            0
+          ],
+          [
+            0.55,
+            0.1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "sway": 0.8
+      },
+      "children": [
+        {
+          "role": "snowpack",
+          "mode": "FILL",
+          "blob": {
+            "radius": [
+              1.24,
+              1.6
+            ],
+            "height": [
+              1.4,
+              2
+            ],
+            "depth": [
+              1.6,
+              2.4
+            ],
+            "roughness": 0.25
+          }
+        },
+        {
+          "branches": {
+            "count": [
+              5,
+              7
+            ],
+            "along": {
+              "from": 0.24,
+              "to": 0.95
+            },
+            "azimuth": "GOLDEN",
+            "pitch": 0,
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "snowpack",
+              "mode": "FILL",
+              "blob": {
+                "radius": [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0.6,
+                    1.64
+                  ],
+                  [
+                    1,
+                    1.32
+                  ]
+                ],
+                "height": [
+                  1.6,
+                  2.2
+                ],
+                "depth": [
+                  1.4,
+                  2
+                ],
+                "roughness": 0.35,
+                "stretchX": [
+                  0.8,
+                  1.15
+                ]
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [
+              10,
+              14
+            ],
+            "along": {
+              "from": 0.22,
+              "to": 0.9
+            },
+            "azimuth": "GOLDEN",
+            "pitch": [
+              -8,
+              10
+            ],
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  [
+                    0,
+                    2.5
+                  ],
+                  [
+                    1,
+                    1.6
+                  ]
+                ],
+                "radius": 0.6,
+                "droop": [
+                  0.3,
+                  0.6
+                ]
+              },
+              "children": [
+                {
+                  "role": "snowpack",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": [
+                      1,
+                      1.5
+                    ],
+                    "height": 0.9,
+                    "depth": 0.7,
+                    "jitter": 0.2
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "rootExtension": 4,
+  "canopyRole": "snowpack",
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:snow[layers=3]",
+      "on": [
+        "snowpack"
+      ],
+      "at": "ABOVE",
+      "chance": 0.3,
+      "pattern": "PATCHES"
+    }
+  ]
+}

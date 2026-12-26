@@ -1,0 +1,128 @@
+{
+  "variants": 12,
+  "seed": 6482,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:polished_basalt",
+      "rules": [
+        {
+          "block": "minecraft:basalt",
+          "chance": 0.35,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:blackstone",
+          "chance": 0.3,
+          "height": {
+            "from": 0,
+            "to": 0.35
+          },
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:magma_block",
+          "chance": 0.12,
+          "height": {
+            "from": 0,
+            "to": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "role": "stub",
+      "block": "minecraft:mangrove_roots[waterlogged=false]"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:spruce_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [8, 15]
+        },
+        "radius": 0.62,
+        "facing": 90,
+        "lean": [4, 32],
+        "leanCurve": [
+          [0, 0],
+          [0.4, 0.55],
+          [1, 1]
+        ],
+        "taper": [
+          [0, 1.7],
+          [0.1, 1],
+          [1, 0.8]
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [4, 7],
+            "along": {
+              "from": 0.97,
+              "to": 1
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [15, 60],
+            "part": {
+              "role": "stub",
+              "mode": "FILL",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [3, 5.6]
+                },
+                "bend": [110, 165],
+                "bendCurve": [
+                  [0, 0],
+                  [0.3, 0.5],
+                  [1, 1]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "chance": 0.4,
+          "branches": {
+            "count": 2,
+            "along": {
+              "from": 0.97,
+              "to": 1
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [20, 40],
+            "part": {
+              "role": "leaves",
+              "mode": "FILL",
+              "stem": {
+                "length": [3, 5],
+                "radius": 0.6,
+                "bend": 120
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 5,
+  "joined": true
+}

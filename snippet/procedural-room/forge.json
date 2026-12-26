@@ -3,14 +3,13 @@
   "levels": [
     "GROUND"
   ],
+  "weight": 4,
   "hearth": true,
   "least": 1,
   "most": 1,
-  "weight": 4,
   "smallest": 16,
   "furniture": [
     {
-      "at": "WALL",
       "when": {
         "param": "smith",
         "min": 1,
@@ -19,13 +18,12 @@
       "blocks": [
         {
           "fixture": {
-            "block": "minecraft:blast_furnace"
+            "block": "minecraft:blast_furnace[lit=true]"
           }
         }
       ]
     },
     {
-      "at": "WALL",
       "when": {
         "param": "smith",
         "min": 2,
@@ -40,7 +38,6 @@
       ]
     },
     {
-      "at": "WALL",
       "when": {
         "param": "smith",
         "min": 3,
@@ -60,8 +57,20 @@
         {
           "fixture": {
             "block": "minecraft:anvil"
-          },
-          "turn": 90
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:stripped_oak_log[axis=y]"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:heavy_weighted_pressure_plate"
+          }
         }
       ]
     },
@@ -79,11 +88,49 @@
       ]
     },
     {
-      "at": "WALL",
+      "blocks": [
+        {
+          "right": -1,
+          "role": "chimney"
+        },
+        {
+          "fixture": {
+            "block": "minecraft:furnace[lit=true]"
+          }
+        },
+        {
+          "right": 1,
+          "role": "chimney"
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "role": "chimney",
+          "form": "STAIRS",
+          "turn": 90
+        },
+        {
+          "up": 1,
+          "role": "chimney"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "role": "chimney",
+          "form": "STAIRS",
+          "turn": 270
+        },
+        {
+          "up": 2,
+          "role": "chimney"
+        }
+      ]
+    },
+    {
       "blocks": [
         {
           "fixture": {
-            "block": "minecraft:furnace"
+            "block": "minecraft:furnace[lit=true]"
           }
         },
         {
@@ -95,7 +142,6 @@
       ]
     },
     {
-      "at": "WALL",
       "blocks": [
         {
           "fixture": {
@@ -104,17 +150,46 @@
         },
         {
           "right": 1,
-          "form": "SLAB",
+          "form": "STAIRS",
           "upper": true
+        },
+        {
+          "right": 2,
+          "form": "STAIRS",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:heavy_weighted_pressure_plate"
+          }
         }
       ]
     },
     {
-      "at": "WALL",
+      "chance": 0.5,
       "blocks": [
         {
           "fixture": {
-            "block": "minecraft:decorated_pot"
+            "block": "minecraft:water_cauldron[level=3]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "chance": 0.6,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:raw_iron_block"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:raw_iron_block"
           }
         }
       ]
@@ -130,31 +205,9 @@
         }
       ]
     },
-    {
-      "at": "CORNER",
-      "chance": 0.5,
-      "blocks": [
-        {
-          "fixture": {
-            "block": "minecraft:raw_iron_block"
-          }
-        }
-      ]
-    },
-    {
-      "at": "WALL",
-      "row": [
-        1,
-        2
-      ],
-      "blocks": [
-        {},
-        {
-          "up": 1,
-          "form": "TRAPDOOR"
-        }
-      ]
-    },
+    "snippet/procedural-furniture/guard/spears",
+    "snippet/procedural-furniture/store/crates",
+    "snippet/procedural-furniture/walls/hooks",
     {
       "at": "CEILING",
       "count": [
@@ -163,6 +216,18 @@
       ],
       "blocks": [
         {
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "up": 2,
           "role": "light"
         }
       ]

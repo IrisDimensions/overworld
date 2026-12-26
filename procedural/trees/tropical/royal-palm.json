@@ -1,0 +1,117 @@
+{
+  "variants": 10,
+  "seed": 7541,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:stripped_birch_wood"
+    },
+    {
+      "role": "shaft",
+      "block": "minecraft:bamboo_block"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:jungle_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [17, 26]
+        },
+        "radius": 0.8,
+        "taper": [
+          [0, 1.4],
+          [0.06, 1.2],
+          [0.5, 1.2],
+          [0.62, 0.8],
+          [1, 0.65]
+        ],
+        "lean": [0, 2]
+      },
+      "children": [
+        {
+          "role": "shaft",
+          "stem": {
+            "length": 4.4,
+            "radius": 0.8
+          },
+          "children": [
+            {
+              "branches": {
+                "count": [8, 10],
+                "along": {
+                  "from": 0.86,
+                  "to": 1
+                },
+                "azimuth": "GOLDEN",
+                "azimuthOffset": [0, 360],
+                "pitch": [18, 72],
+                "part": {
+                  "role": "leaves",
+                  "mode": "FILL",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [6.4, 7.8]
+                    },
+                    "radius": 0.62,
+                    "bend": [85, 120],
+                    "bendCurve": [
+                      [0, 0],
+                      [0.35, 0.3],
+                      [1, 1]
+                    ]
+                  },
+                  "children": [
+                    {
+                      "branches": {
+                        "count": 6,
+                        "along": {
+                          "from": 0.2,
+                          "to": 0.85
+                        },
+                        "azimuth": "ALTERNATE",
+                        "azimuthOffset": 90,
+                        "pitch": -15,
+                        "part": {
+                          "role": "leaves",
+                          "mode": "FILL",
+                          "stem": {
+                            "length": 1.6,
+                            "droop": 0.5
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "role": "leaves",
+              "mode": "FILL",
+              "stem": {
+                "length": 2
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 4,
+  "joined": true
+}

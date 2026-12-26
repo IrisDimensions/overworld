@@ -1,7 +1,54 @@
 {
-  "variants": 5,
+  "variants": 4,
   "seed": 7123,
+  "themes": [
+    "snippet/procedural-theme/sites/grey"
+  ],
   "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:tuff",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:mossy_cobblestone",
+          "chance": [
+            [
+              0,
+              0.5
+            ],
+            [
+              0.5,
+              0.1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "ANY"
+        }
+      ]
+    },
     {
       "role": "stone",
       "palette": {
@@ -22,11 +69,21 @@
             "weight": 1
           }
         ]
+      },
+      "forms": {
+        "stairs": "minecraft:stone_brick_stairs",
+        "slab": "minecraft:stone_brick_slab",
+        "wall": "minecraft:stone_brick_wall"
       }
     },
     {
       "role": "trim",
-      "block": "minecraft:polished_andesite"
+      "block": "minecraft:polished_andesite",
+      "forms": {
+        "stairs": "minecraft:polished_andesite_stairs",
+        "slab": "minecraft:polished_andesite_slab",
+        "wall": "minecraft:andesite_wall"
+      }
     },
     {
       "role": "pillar",
@@ -37,506 +94,1243 @@
       "block": "minecraft:deepslate_tiles"
     },
     {
-      "role": "slab",
-      "palette": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
+      "role": "altar",
+      "block": "minecraft:gilded_blackstone"
+    }
+  ],
+  "parts": [
+    {
+      "role": "altar",
+      "drawing": {
+        "legend": [
           {
-            "block": "minecraft:stone_brick_slab"
+            "symbol": ".",
+            "clear": true
           },
           {
-            "block": "minecraft:andesite_slab"
+            "symbol": "A",
+            "role": "altar"
+          },
+          {
+            "symbol": "B",
+            "role": "pillar"
+          },
+          {
+            "symbol": "C",
+            "role": "rock"
+          },
+          {
+            "symbol": "D",
+            "role": "roof",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "E",
+            "role": "roof"
+          },
+          {
+            "symbol": "F",
+            "role": "stone",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "G",
+            "role": "stone"
+          },
+          {
+            "symbol": "H",
+            "role": "trim",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "I",
+            "role": "trim",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "J",
+            "role": "trim",
+            "form": "STAIRS",
+            "turn": 180,
+            "upper": true
+          },
+          {
+            "symbol": "K",
+            "role": "trim",
+            "form": "STAIRS",
+            "turn": 270,
+            "upper": true
+          },
+          {
+            "symbol": "L",
+            "role": "trim",
+            "form": "STAIRS",
+            "turn": 90,
+            "upper": true
+          },
+          {
+            "symbol": "M",
+            "role": "trim",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "N",
+            "role": "trim",
+            "form": "STAIRS",
+            "upper": true
+          },
+          {
+            "symbol": "O",
+            "role": "trim"
+          },
+          {
+            "symbol": "P",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]"
+            }
+          },
+          {
+            "symbol": "Q",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]",
+              "loot": [
+                "sites/temple"
+              ]
+            }
+          },
+          {
+            "symbol": "R",
+            "fixture": {
+              "block": "minecraft:bone_block[axis=x]"
+            }
+          },
+          {
+            "symbol": "S",
+            "fixture": {
+              "block": "minecraft:bookshelf"
+            }
+          },
+          {
+            "symbol": "T",
+            "fixture": {
+              "block": "minecraft:campfire"
+            }
+          },
+          {
+            "symbol": "U",
+            "fixture": {
+              "block": "minecraft:candle[candles=2,lit=true]"
+            }
+          },
+          {
+            "symbol": "V",
+            "fixture": {
+              "block": "minecraft:candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "W",
+            "fixture": {
+              "block": "minecraft:candle[candles=4,lit=true]"
+            }
+          },
+          {
+            "symbol": "X",
+            "fixture": {
+              "block": "minecraft:chest[facing=east]",
+              "loot": [
+                "sites/temple"
+              ]
+            }
+          },
+          {
+            "symbol": "Y",
+            "fixture": {
+              "block": "minecraft:chest[facing=east]",
+              "loot": [
+                "sites/temple",
+                "global-treasure"
+              ]
+            }
+          },
+          {
+            "symbol": "Z",
+            "fixture": {
+              "block": "minecraft:chest[facing=west]",
+              "loot": [
+                "sites/temple"
+              ]
+            }
+          },
+          {
+            "symbol": "a",
+            "fixture": {
+              "block": "minecraft:chiseled_bookshelf[facing=south,slot_0_occupied=true,slot_4_occupied=true]"
+            }
+          },
+          {
+            "symbol": "b",
+            "fixture": {
+              "block": "minecraft:cobweb"
+            }
+          },
+          {
+            "symbol": "c",
+            "fixture": {
+              "block": "minecraft:dark_oak_slab[type=bottom]"
+            }
+          },
+          {
+            "symbol": "d",
+            "fixture": {
+              "block": "minecraft:dark_oak_slab[type=top]"
+            }
+          },
+          {
+            "symbol": "e",
+            "fixture": {
+              "block": "minecraft:dark_oak_stairs[facing=east]"
+            }
+          },
+          {
+            "symbol": "f",
+            "fixture": {
+              "block": "minecraft:dark_oak_stairs[facing=west]"
+            }
+          },
+          {
+            "symbol": "g",
+            "fixture": {
+              "block": "minecraft:dark_oak_trapdoor[facing=north,half=bottom,open=false]"
+            }
+          },
+          {
+            "symbol": "h",
+            "fixture": {
+              "block": "minecraft:decorated_pot"
+            }
+          },
+          {
+            "symbol": "i",
+            "fixture": {
+              "block": "minecraft:dispenser[facing=east]",
+              "loot": [
+                "sites/dungeon-traps"
+              ]
+            }
+          },
+          {
+            "symbol": "j",
+            "fixture": {
+              "block": "minecraft:dispenser[facing=west]",
+              "loot": [
+                "sites/dungeon-traps"
+              ]
+            }
+          },
+          {
+            "symbol": "k",
+            "fixture": {
+              "block": "minecraft:ladder[facing=south]"
+            }
+          },
+          {
+            "symbol": "l",
+            "fixture": {
+              "block": "minecraft:lectern[facing=south,has_book=true]"
+            }
+          },
+          {
+            "symbol": "m",
+            "fixture": {
+              "block": "minecraft:red_carpet"
+            }
+          },
+          {
+            "symbol": "n",
+            "fixture": {
+              "block": "minecraft:skeleton_skull[rotation=12]"
+            }
+          },
+          {
+            "symbol": "o",
+            "fixture": {
+              "block": "minecraft:skeleton_skull[rotation=5]"
+            }
+          },
+          {
+            "symbol": "p",
+            "fixture": {
+              "block": "minecraft:spawner",
+              "spawner": "minecraft:skeleton"
+            }
+          },
+          {
+            "symbol": "r",
+            "fixture": {
+              "block": "minecraft:wall_torch[facing=east]"
+            }
+          },
+          {
+            "symbol": "s",
+            "fixture": {
+              "block": "minecraft:wall_torch[facing=north]"
+            }
+          },
+          {
+            "symbol": "t",
+            "fixture": {
+              "block": "minecraft:wall_torch[facing=south]"
+            }
+          },
+          {
+            "symbol": "u",
+            "fixture": {
+              "block": "minecraft:wall_torch[facing=west]"
+            }
+          },
+          {
+            "symbol": "v",
+            "fixture": {
+              "block": "minecraft:waxed_oxidized_chiseled_copper"
+            }
+          },
+          {
+            "symbol": "<",
+            "fixture": {
+              "block": "minecraft:tripwire_hook[attached=true,facing=east]"
+            }
+          },
+          {
+            "symbol": ">",
+            "fixture": {
+              "block": "minecraft:tripwire_hook[attached=true,facing=west]"
+            }
+          },
+          {
+            "symbol": "-",
+            "fixture": {
+              "block": "minecraft:tripwire[attached=true,east=true,west=true]"
+            }
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCOOOCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "   CCCCCCCCCCCCCCC   ",
+              "   CCCCCCCCCCCCCCC   ",
+              "   CCCCCCCCCCCCCCC   ",
+              "   CCCCCCCCCCCCCCC   ",
+              "      CCCCCCCCC      ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCC....kCCCCCCC",
+              "CCCCCCCCC.....CCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCY....C...CU...hCCC",
+              "CCCA...........II.CCC",
+              "CCCh....C...C....hCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCCCCCCC<->CCCCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCb....C...C...PPCCC",
+              "CCC.p............ZCCC",
+              "CCC...R.C...C....hCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCh....C...CCCCCCCCC",
+              "CCCX.......bCCCCCCCCC",
+              "CCCo.b..C.h.CCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "   CCCCCCCCCCCCCCC   ",
+              "   CCCCCCCCCCCCCCC   ",
+              "   CCCCCCCCCCCCCCC   ",
+              "   CCCMMMMMMMMMCCC   ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCC....kCCCCCCC",
+              "CCCCCCCCC.....CCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCC.....C...C.....CCC",
+              "CCCW...........Rn.CCC",
+              "CCC.....C...C.....CCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCCCCCCi...jCCCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCC.....C...C.....CCC",
+              "CCC...............CCC",
+              "CCC.....C...C.....CCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCC.....C...CCCCCCCCC",
+              "CCC.........CCCCCCCCC",
+              "CCC.....C...CCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "   CCCCCCCCCCCCCCC   ",
+              "   CCCCCCCCCCCCCCC   ",
+              "   CCCMMMMMMMMMCCC   ",
+              "   CCC         CCC   ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCC....kCCCCCCC",
+              "CCCCCCCCC.....CCCCCCC",
+              "CCCCCCCCC..uCCCCCCCCC",
+              "CCC.....C...C.....CCC",
+              "CCC.....C...C.....CCC",
+              "CCC.....C...C.....CCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCC.....C...C.....CCC",
+              "CCC.....C...C.....CCC",
+              "CCCb....C...C.....CCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCCCCCCCCr..CCCCCCCCC",
+              "CCCCCCCCC...CCCCCCCCC",
+              "CCC.....C...CCCCCCCCC",
+              "CCC.....C...CCCCCCCCC",
+              "CCC.....C...CCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCC",
+              "   CCCCCCCCCCCCCCC   ",
+              "   CCCMMMMMMMMMCCC   ",
+              "   CCC         CCC   ",
+              "   CCC         CCC   ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGkGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOGGGGGGGGGGGGGGGGGOO",
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "   OOOMMMMMMMMMOOO   ",
+              "   OOO         OOO   ",
+              "   OOO         OOO   ",
+              "   OOO         OOO   ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "                     ",
+              " B   B         B   B ",
+              "                     ",
+              "                     ",
+              "    BGGGGGGGGGGGB    ",
+              " B  GSSS..l..g..G  B ",
+              "    G...........G    ",
+              "    Gd..........G    ",
+              "    Gde........QG    ",
+              " B  G..........hG  B ",
+              "    GGGGGGGGGG.GG    ",
+              "    G..OOOOOOO..G    ",
+              "    G..OOOOOOO..G    ",
+              " B  Gh.OOOOOOO.hG  B ",
+              "    G..OOOOOOO..G    ",
+              "    G...........G    ",
+              "    G...........G    ",
+              " B  Gh...AAA...ZG  B ",
+              "    Gh.........hG    ",
+              "    G....mmm....G    ",
+              "    GB...mmm...BG    ",
+              " B  Gf...mmm...eG  B ",
+              "    Gf...mmm...eG    ",
+              "    GO...mmm....G    ",
+              "    BGGGO.m.OGGGB    ",
+              "          m          ",
+              "                     ",
+              " B   B  B   B  B   B ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "    B           B    ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "                     ",
+              " B   B         B   B ",
+              "                     ",
+              "                     ",
+              "    BGGGGGGGGGGGB    ",
+              " B  GSaS........G  B ",
+              "    G...........G    ",
+              "    Gh..........G    ",
+              "    GV..........G    ",
+              " B  G...........G  B ",
+              "    GGGGGGGGGG.GG    ",
+              "    G...GGGGG...G    ",
+              "    G...GGGGG...G    ",
+              " B  G...GGOGG...G  B ",
+              "    G...GG.GG...G    ",
+              "    G...........G    ",
+              "    G...........G    ",
+              " B  G....WhW....G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    GB.........BG    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    GU..........G    ",
+              "    BGGGO...OGGGB    ",
+              "                     ",
+              "                     ",
+              " B   B  B   B  B   B ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "    B           B    ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "                     ",
+              " B   B         B   B ",
+              "                     ",
+              "                     ",
+              "    BGGGGGGGGGGGB    ",
+              " B  Gccc........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    G...........G    ",
+              " B  G...........G  B ",
+              "    GGGGGGGGGGGGG    ",
+              "    G...GGGGG...G    ",
+              "    G...GGGGG...G    ",
+              " B  G...GGOGG...G  B ",
+              "    G...GG.GG...G    ",
+              "    G...........G    ",
+              "    G...........G    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    GB.........BG    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    BGGGO...OGGGB    ",
+              "                     ",
+              "                     ",
+              " B   B  B   B  B   B ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "    T           T    ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "                     ",
+              " B   B         B   B ",
+              "                     ",
+              "                     ",
+              "    BGGGGGGGGGGGB    ",
+              " B  G........t..G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    G...........G    ",
+              " B  G....s......G  B ",
+              "    GGGGGGGGGGGGG    ",
+              "    G...GGGGG...G    ",
+              "    G...GGGGG...G    ",
+              " B  G...F...F...G  B ",
+              "    G...V...V...G    ",
+              "    G...........G    ",
+              "    Gr.........uG    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    GB.........BG    ",
+              " B  G...........G  B ",
+              "    Gr.........uG    ",
+              "    G...........G    ",
+              "    BGGGO...OGGGB    ",
+              "                     ",
+              "                     ",
+              " B   B  B   B  B   B ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "                     ",
+              " B   B         B   B ",
+              "                     ",
+              "                     ",
+              "    BGGGGGGGGGGGB    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    G...........G    ",
+              " B  G...........G  B ",
+              "    GGGGGGGGGGGGG    ",
+              "    G...FGGGF...G    ",
+              "    G....GGG....G    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    G...........G    ",
+              " B  G...........G  B ",
+              "    .............    ",
+              "    G...........G    ",
+              "    GB.........BG    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    BGGGO...OGGGB    ",
+              "                     ",
+              "                     ",
+              " B   B  B   B  B   B ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "                     ",
+              " B   B         B   B ",
+              "                     ",
+              "                     ",
+              "    BGGGGGGGGGGGB    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    G...........G    ",
+              " B  G...........G  B ",
+              "    GGGGGGGGGGGGG    ",
+              "    G.....G.....G    ",
+              "    G....HGH....G    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    G...........G    ",
+              " B  G...........G  B ",
+              "    .............    ",
+              "    G...........G    ",
+              "    GB.........BG    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    BGGGOOOOOGGGB    ",
+              "                     ",
+              "                     ",
+              " B   B  B   B  B   B ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "                     ",
+              " B   B         B   B ",
+              "                     ",
+              "                     ",
+              "    BGGGGGGGGGGGB    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    G...........G    ",
+              " B  G...........G  B ",
+              "    GGGGGGGGGGGGG    ",
+              "    G...........G    ",
+              "    G.....A.....G    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    G...........G    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    GB.........BG    ",
+              " B  G...........G  B ",
+              "    G...........G    ",
+              "    G...........G    ",
+              "    BGGGGGGGGGGGB    ",
+              "                     ",
+              "                     ",
+              " B   B  B   B  B   B ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              " J   J         J   J ",
+              "LOK LOK       LOK LOK",
+              " N   N         N   N ",
+              "                     ",
+              " J  OOOOOOOOOOOOO  J ",
+              "LOK O...........O LOK",
+              " N  O...........O  N ",
+              "    O...........O    ",
+              " J  O...........O  J ",
+              "LOK O...........O LOK",
+              " N  O...........O  N ",
+              "    O...........O    ",
+              " J  O...........O  J ",
+              "LOK O...........O LOK",
+              " N  O...........O  N ",
+              "    O...........O    ",
+              " J  O...........O  J ",
+              "LOK O...........O LOK",
+              " N  O...........O  N ",
+              "    O...........O    ",
+              " J  O...........O  J ",
+              "LOK O...........O LOK",
+              " N  O...........O  N ",
+              "    O...........O    ",
+              "    OOOOOOOOOOOOO    ",
+              "                     ",
+              " J   J  J   J  J   J ",
+              "LOK LOKLOK LOKLOK LOK",
+              " N   N  N   N  N   N ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOGGGGGGGGGGGOOOOO",
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "OOOOOOOOOOOOOOOOOOOOO",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "DE                 ED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DEGGGGGGGGGGGGGGGGGED",
+              "DE                 ED",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "  DE             ED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGGGGGGGGGGGED  ",
+              "  DEGGGOOvOvOOGGGED  ",
+              "  DE             ED  ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "    DE         ED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGGGGGGGED    ",
+              "    DEGGGOvOGGGED    ",
+              "    DE         ED    ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "      DE     ED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGGGGED      ",
+              "      DEGGOGGED      ",
+              "      DE     ED      ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "        DE ED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DEGED        ",
+              "        DE ED        ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "rows": [
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "          E          ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
+          },
+          {
+            "height": 2,
+            "rows": [
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     ",
+              "                     "
+            ]
           }
         ]
       }
-    },
-    {
-      "role": "altar",
-      "block": "minecraft:gilded_blackstone"
-    },
-    {
-      "role": "light",
-      "block": "minecraft:lantern"
-    }
-  ],
-  "params": [
-    {
-      "name": "height",
-      "whole": true,
-      "value": [
-        5,
-        7
-      ]
     }
   ],
   "wear": {
     "decay": 0,
     "keep": [
-      "altar"
+      "altar",
+      "trim",
+      "rock"
     ],
-    "rubble": 0.4
-  },
-  "parts": [
-    {
-      "choose": [
-        {
-          "weight": 3,
-          "part": {
-            "children": [
-              {
-                "children": [
-                  {
-                    "role": "stone",
-                    "box": {
-                      "width": 15,
-                      "height": 1,
-                      "depth": 15
-                    }
-                  },
-                  {
-                    "role": "stone",
-                    "box": {
-                      "width": 13,
-                      "height": 1,
-                      "depth": 13
-                    },
-                    "offset": {
-                      "y": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "box": {
-                      "width": 11,
-                      "height": 1,
-                      "depth": 11
-                    },
-                    "offset": {
-                      "y": 2
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "pillar",
-                "stem": {
-                  "length": {
-                    "param": "height"
-                  },
-                  "radius": 0.5,
-                  "section": "SQUARE"
-                },
-                "offset": {
-                  "x": -4,
-                  "y": 3,
-                  "z": -4
-                }
-              },
-              {
-                "role": "pillar",
-                "stem": {
-                  "length": {
-                    "param": "height"
-                  },
-                  "radius": 0.5,
-                  "section": "SQUARE"
-                },
-                "offset": {
-                  "x": -4,
-                  "y": 3,
-                  "z": 0
-                }
-              },
-              {
-                "role": "pillar",
-                "stem": {
-                  "length": {
-                    "param": "height"
-                  },
-                  "radius": 0.5,
-                  "section": "SQUARE"
-                },
-                "offset": {
-                  "x": -4,
-                  "y": 3,
-                  "z": 4
-                }
-              },
-              {
-                "role": "pillar",
-                "stem": {
-                  "length": {
-                    "param": "height"
-                  },
-                  "radius": 0.5,
-                  "section": "SQUARE"
-                },
-                "offset": {
-                  "x": 0,
-                  "y": 3,
-                  "z": -4
-                }
-              },
-              {
-                "role": "pillar",
-                "stem": {
-                  "length": {
-                    "param": "height"
-                  },
-                  "radius": 0.5,
-                  "section": "SQUARE"
-                },
-                "offset": {
-                  "x": 0,
-                  "y": 3,
-                  "z": 4
-                }
-              },
-              {
-                "role": "pillar",
-                "stem": {
-                  "length": {
-                    "param": "height"
-                  },
-                  "radius": 0.5,
-                  "section": "SQUARE"
-                },
-                "offset": {
-                  "x": 4,
-                  "y": 3,
-                  "z": -4
-                }
-              },
-              {
-                "role": "pillar",
-                "stem": {
-                  "length": {
-                    "param": "height"
-                  },
-                  "radius": 0.5,
-                  "section": "SQUARE"
-                },
-                "offset": {
-                  "x": 4,
-                  "y": 3,
-                  "z": 0
-                }
-              },
-              {
-                "role": "pillar",
-                "stem": {
-                  "length": {
-                    "param": "height"
-                  },
-                  "radius": 0.5,
-                  "section": "SQUARE"
-                },
-                "offset": {
-                  "x": 4,
-                  "y": 3,
-                  "z": 4
-                }
-              },
-              {
-                "role": "stone",
-                "box": {
-                  "width": 11,
-                  "height": 1,
-                  "depth": 11
-                },
-                "offset": {
-                  "y": {
-                    "param": "height",
-                    "times": 1,
-                    "plus": 3
-                  }
-                },
-                "children": [
-                  {
-                    "role": "roof",
-                    "roof": {
-                      "shape": "HIP",
-                      "pitch": 0.5,
-                      "overhang": 1
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "altar",
-                "stem": {
-                  "length": 1,
-                  "radius": 0.5,
-                  "section": "SQUARE"
-                },
-                "offset": {
-                  "y": 3
-                }
-              }
-            ]
-          }
-        },
-        {
-          "weight": 2,
-          "part": {
-            "children": [
-              {
-                "role": "stone",
-                "box": {
-                  "width": 15,
-                  "height": 1,
-                  "depth": 15,
-                  "round": true
-                }
-              },
-              {
-                "role": "stone",
-                "box": {
-                  "width": 13,
-                  "height": 1,
-                  "depth": 13,
-                  "round": true
-                },
-                "offset": {
-                  "y": 1
-                }
-              },
-              {
-                "role": "trim",
-                "box": {
-                  "width": 11,
-                  "height": 1,
-                  "depth": 11,
-                  "round": true
-                },
-                "offset": {
-                  "y": 2
-                }
-              },
-              {
-                "offset": {
-                  "y": 3
-                },
-                "cluster": {
-                  "count": 8,
-                  "radius": 4.3,
-                  "layout": "RING",
-                  "tilt": 0,
-                  "part": {
-                    "role": "pillar",
-                    "stem": {
-                      "length": {
-                        "param": "height"
-                      },
-                      "radius": 0.5,
-                      "section": "SQUARE",
-                      "pitch": 90
-                    }
-                  }
-                }
-              },
-              {
-                "role": "stone",
-                "box": {
-                  "width": 11,
-                  "height": 1,
-                  "depth": 11,
-                  "round": true
-                },
-                "offset": {
-                  "y": {
-                    "param": "height",
-                    "times": 1,
-                    "plus": 3
-                  }
-                },
-                "children": [
-                  {
-                    "role": "roof",
-                    "roof": {
-                      "shape": "DOME",
-                      "round": true,
-                      "overhang": 0
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "altar",
-                "stem": {
-                  "length": 1,
-                  "radius": 0.5,
-                  "section": "SQUARE"
-                },
-                "offset": {
-                  "y": 3
-                }
-              }
-            ]
-          }
-        },
-        {
-          "weight": 2,
-          "part": {
-            "children": [
-              {
-                "children": [
-                  {
-                    "role": "stone",
-                    "box": {
-                      "width": 15,
-                      "height": 1,
-                      "depth": 15
-                    }
-                  },
-                  {
-                    "role": "stone",
-                    "box": {
-                      "width": 13,
-                      "height": 1,
-                      "depth": 13
-                    },
-                    "offset": {
-                      "y": 1
-                    }
-                  },
-                  {
-                    "role": "trim",
-                    "box": {
-                      "width": 11,
-                      "height": 1,
-                      "depth": 11
-                    },
-                    "offset": {
-                      "y": 2
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "stone",
-                "offset": {
-                  "y": 3
-                },
-                "box": {
-                  "width": 11,
-                  "height": {
-                    "param": "height"
-                  },
-                  "depth": 11,
-                  "walls": 1,
-                  "floor": false
-                }
-              },
-              {
-                "mode": "CARVE",
-                "offset": {
-                  "y": 3,
-                  "z": 4
-                },
-                "role": "stone",
-                "box": {
-                  "width": 3,
-                  "height": 4,
-                  "depth": 5
-                }
-              },
-              {
-                "role": "stone",
-                "box": {
-                  "width": 7,
-                  "height": 1,
-                  "depth": 7
-                },
-                "offset": {
-                  "y": 3
-                }
-              },
-              {
-                "role": "stone",
-                "box": {
-                  "width": 11,
-                  "height": 1,
-                  "depth": 11
-                },
-                "offset": {
-                  "y": {
-                    "param": "height",
-                    "times": 1,
-                    "plus": 3
-                  }
-                },
-                "children": [
-                  {
-                    "role": "roof",
-                    "roof": {
-                      "shape": "GABLE",
-                      "ridge": "FRONT_TO_BACK",
-                      "pitch": 0.5,
-                      "overhang": 1
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "altar",
-                "stem": {
-                  "length": 1,
-                  "radius": 0.5,
-                  "section": "SQUARE"
-                },
-                "offset": {
-                  "y": 4,
-                  "z": -2
-                }
-              },
-              {
-                "role": "light",
-                "stem": {
-                  "length": 1,
-                  "radius": 0.5,
-                  "section": "SQUARE"
-                },
-                "offset": {
-                  "x": -2,
-                  "y": 4,
-                  "z": -3
-                }
-              },
-              {
-                "role": "light",
-                "stem": {
-                  "length": 1,
-                  "radius": 0.5,
-                  "section": "SQUARE"
-                },
-                "offset": {
-                  "x": 2,
-                  "y": 4,
-                  "z": -3
-                }
-              }
-            ]
-          }
-        }
-      ]
-    }
-  ],
-  "decorations": [
-    {
-      "at": "TOP",
-      "on": [
-        "altar"
-      ],
-      "block": "minecraft:chest[facing=south]",
-      "loot": [
-        "sites/temple",
-        "global-treasure"
-      ],
-      "chance": 1,
-      "max": 1
-    }
-  ]
+    "rubble": 0.35
+  }
 }

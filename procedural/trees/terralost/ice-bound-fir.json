@@ -1,0 +1,203 @@
+{
+  "variants": 12,
+  "seed": 43011,
+  "rootRole": "wood",
+  "rootExtension": 4,
+  "canopyRole": "needles",
+  "params": [
+    {
+      "name": "tall",
+      "value": [11, 21]
+    },
+    {
+      "name": "wide",
+      "value": [2.5, 3.9]
+    },
+    {
+      "name": "bow",
+      "value": [0, 15]
+    },
+    {
+      "name": "wind",
+      "value": [0, 360]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:spruce_log"
+    },
+    {
+      "role": "needles",
+      "block": "minecraft:spruce_leaves",
+      "rules": [
+        {
+          "block": "minecraft:snow_block",
+          "face": "UP",
+          "along": {
+            "from": 0.78,
+            "to": 1
+          },
+          "chance": 0.45
+        }
+      ]
+    },
+    {
+      "role": "ice",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:ice",
+            "weight": 14
+          },
+          {
+            "block": "minecraft:packed_ice",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:packed_ice",
+          "along": {
+            "from": 0,
+            "to": 0.14
+          },
+          "chance": 0.7
+        },
+        {
+          "block": "minecraft:snow_block",
+          "face": "UP",
+          "chance": 0.14
+        }
+      ]
+    },
+    {
+      "role": "snow",
+      "block": "minecraft:snow_block"
+    }
+  ],
+  "parts": [
+    {
+      "role": "ice",
+      "stem": {
+        "length": {
+          "param": "tall",
+          "times": 0.68
+        },
+        "radius": {
+          "param": "wide"
+        },
+        "section": "HEX",
+        "lean": {
+          "param": "bow"
+        },
+        "facing": {
+          "param": "wind"
+        },
+        "taper": [
+          [0, 1.2],
+          [0.12, 1],
+          [0.6, 0.86],
+          [0.86, 0.5],
+          [1, 0.12]
+        ]
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [2, 4],
+        "radius": {
+          "param": "wide",
+          "times": 1.05
+        },
+        "tilt": [16, 40],
+        "part": {
+          "role": "ice",
+          "stem": {
+            "length": [4, 9],
+            "radius": [1.1, 1.7],
+            "section": "HEX",
+            "taper": [
+              [0, 1],
+              [0.7, 0.75],
+              [1, 0.1]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "role": "needles",
+      "offset": {
+        "y": 2
+      },
+      "stem": {
+        "length": {
+          "param": "tall",
+          "times": 0.92
+        },
+        "radius": {
+          "param": "wide",
+          "times": 0.72
+        },
+        "lean": {
+          "param": "bow"
+        },
+        "facing": {
+          "param": "wind"
+        },
+        "taper": [
+          [0, 0.5],
+          [0.04, 1],
+          [0.22, 0.55],
+          [0.24, 0.95],
+          [0.42, 0.5],
+          [0.44, 0.85],
+          [0.62, 0.42],
+          [0.64, 0.7],
+          [0.82, 0.3],
+          [0.84, 0.52],
+          [1, 0.1]
+        ]
+      }
+    },
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "tall"
+        },
+        "radius": 0.5,
+        "lean": {
+          "param": "bow"
+        },
+        "facing": {
+          "param": "wind"
+        }
+      }
+    },
+    {
+      "role": "snow",
+      "mode": "FILL",
+      "blob": {
+        "radius": {
+          "param": "wide",
+          "times": 1.5
+        },
+        "height": 0.7,
+        "depth": 1,
+        "roughness": 0.45
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:icicle[vertical_direction=up,thickness=tip]",
+      "at": "GROUND",
+      "radius": 5,
+      "chance": 0.05
+    }
+  ]
+}

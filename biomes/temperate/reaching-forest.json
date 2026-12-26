@@ -10,12 +10,16 @@
   ],
   "customDerivitives": [
     {
-      "grassColor": "#4E83CF",
-      "foliageColor": "#2F99DC",
-      "id": "tunmagforest",
-      "waterColor": "#5C3BEF",
-      "waterFogColor": "#7A768F",
-      "fogColor": "#686090"
+      "id": "temperate_reaching_forest",
+      "temperature": 0.6,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#8E8FC5",
+      "fogColor": "#A8A1CB",
+      "waterColor": "#5E5EAC",
+      "waterFogColor": "#2A2A59",
+      "grassColor": "#5587BA",
+      "foliageColor": "#488CC4"
     }
   ],
   "generators": [
@@ -32,32 +36,96 @@
   "layers": [
     "snippet/biome-palette/stone/andesite-gravel-3-5-steep6-9",
     "snippet/biome-palette/soil/dirt-coarse-gravel-3-5-steep5-3",
+    "snippet/biome-palette/grass/coarse-dirt-patches-b",
+    "snippet/biome-palette/stone/andesite-blend-6-18"
+  ],
+  "decorators": [
     {
-      "palette": [
+      "chance": 0.35,
+      "whitelist": [
         {
           "block": "minecraft:grass_block"
         }
-      ]
-    },
-    "snippet/biome-palette/stone/andesite-blend-6-18"
-  ],
-  "objects": [
-    "snippet/object-placer/clutter/gravelsplotch-paint-c0-35",
-    "snippet/object-placer/trees/mixed-dotree-c0-8",
-    "snippet/object-placer/clutter/obelisk-c0-01-sunk4"
-  ],
-  "decorators": [
-    "snippet/decorator/flowers/tulip-orchid-poppy-c0-01",
-    "snippet/decorator/shrubs/sweet-berry-c0-001",
-    {
-      "chance": 0.2,
+      ],
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:short_grass",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 4
         }
       ]
     },
-    "snippet/decorator/shrubs/bush"
+    {
+      "chance": 0.3,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.45
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:pale_moss_carpet",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.08,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:blue_orchid",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:closed_eyeblossom"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom"
+        }
+      ]
+    },
+    "snippet/decorator/shrubs/sweet-berry-c0-001"
   ],
   "childShrinkFactor": 8,
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
@@ -69,13 +137,58 @@
         "generated/henge/plains-henge",
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
-        "generated/camp/plains-camp",
-        "generated/cottage/gingerbread-house"
+        "generated/camp/plains-camp"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/reaching-hand-tree"
+        ],
+        "chance": 0.62,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-patch"
+        ],
+        "chance": 0.25,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/split-boulder"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/needles"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/menhir"
+        ],
+        "chance": 0.006
+      }
+    ]
+  }
 }

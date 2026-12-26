@@ -1,0 +1,197 @@
+{
+  "variants": 12,
+  "seed": 6411,
+  "materials": [
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:diorite",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:polished_diorite",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:pale_moss_block",
+          "face": "UP",
+          "chance": 0.25,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:pale_moss_block",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:rooted_dirt",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:pale_oak_planks"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/grave-cross"
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/grave-slab"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/grave-tomb"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/grave-fenced"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/remains/grave-open"
+              },
+              {
+                "role": "soil",
+                "offset": {
+                  "x": [
+                    4,
+                    5
+                  ]
+                },
+                "blob": {
+                  "radius": [
+                    1.2,
+                    1.8
+                  ],
+                  "height": 0.9,
+                  "depth": 0
+                }
+              },
+              {
+                "offset": {
+                  "y": 0
+                },
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  },
+                  {
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:skeleton_skull[rotation=9]"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "x": -3
+                },
+                "drawing": "snippet/procedural-drawing/remains/grave-cross"
+              },
+              {
+                "offset": {
+                  "x": 3
+                },
+                "drawing": "snippet/procedural-drawing/remains/grave-slab"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": [
+      0,
+      0.25
+    ],
+    "rubble": 0.4,
+    "keep": [
+      "soil"
+    ]
+  },
+  "decorations": [
+    {
+      "block": "minecraft:pale_hanging_moss",
+      "at": "BELOW",
+      "length": [
+        1,
+        2
+      ],
+      "chance": 0.2
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:closed_eyeblossom",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:open_eyeblossom",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:pale_moss_carpet",
+            "weight": 3
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.16
+    }
+  ]
+}

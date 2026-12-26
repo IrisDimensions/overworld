@@ -4,6 +4,29 @@
   "rarity": 1,
   "derivative": "minecraft:forest",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "temperate_highlands",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#91B5DD",
+      "fogColor": "#BCD4E1",
+      "waterColor": "#508CA7",
+      "waterFogColor": "#1E4454",
+      "grassColor": "#86B06C",
+      "foliageColor": "#659957",
+      "spawns": [
+        {
+          "type": "minecraft:wolf",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 5,
+          "group": "CREATURE"
+        }
+      ]
+    }
+  ],
   "generators": [
     {
       "min": 16,
@@ -42,91 +65,93 @@
     "snippet/biome-palette/soil/dirt-coarse-1-3",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.5,
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/undergrowth/temperate/coppice-stool"
+        ],
+        "chance": 0.25
       },
-      "place": [
-        "clutter/oakclutt1",
-        "clutter/oakclutt2",
-        "clutter/oakclutt3",
-        "clutter/oakclutt4",
-        "clutter/oakclutt5",
-        "clutter/birchclutt1",
-        "clutter/birchclutt2",
-        "clutter/birchclutt3",
-        "clutter/birchclutt4",
-        "clutter/birchclutt5"
-      ]
-    }
-  ],
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/windthrown-oak"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/tor"
+        ],
+        "chance": 0.015
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/outcrop"
+        ],
+        "chance": 0.04
+      }
+    ]
+  },
   "decorators": [
     {
-      "chance": 0.003,
+      "chance": 0.3,
       "palette": [
         {
-          "block": "minecraft:wither_rose"
+          "block": "minecraft:short_grass",
+          "weight": 5
         },
         {
-          "block": "minecraft:oxeye_daisy"
+          "block": "minecraft:fern",
+          "weight": 5
         },
         {
-          "block": "minecraft:pink_tulip"
+          "block": "minecraft:tall_grass",
+          "weight": 2
         },
         {
-          "block": "minecraft:lily_of_the_valley"
+          "block": "minecraft:large_fern",
+          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.098,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
       "palette": [
         {
-          "block": "minecraft:sunflower"
+          "block": "minecraft:allium",
+          "weight": 2
         },
         {
-          "block": "minecraft:dandelion"
+          "block": "minecraft:bush",
+          "weight": 2
         },
         {
-          "block": "minecraft:poppy"
-        },
-        {
-          "block": "minecraft:rose_bush"
+          "block": "minecraft:air",
+          "weight": 6
         }
       ]
     },
+    "snippet/decorator/plants/leaf-litter-veins-c0-25",
     {
-      "chance": 0.122,
+      "chance": 0.004,
       "palette": [
         {
-          "block": "minecraft:large_fern"
-        },
-        {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:brown_mushroom"
         }
       ]
-    },
-    {
-      "chance": 0.142,
-      "palette": [
-        {
-          "block": "minecraft:short_grass"
-        },
-        {
-          "block": "minecraft:fern"
-        }
-      ]
-    },
-    "snippet/decorator/shrubs/bush"
+    }
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
 }

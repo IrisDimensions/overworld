@@ -6,10 +6,16 @@
   "vanillaDerivative": "minecraft:plains",
   "customDerivitives": [
     {
-      "id": "wilds",
-      "foliageColor": "#237031",
-      "waterColor": "#236270",
-      "grassColor": "#28A538"
+      "id": "temperate_wilds_extended",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#8AB6D1",
+      "fogColor": "#BAD2D8",
+      "waterColor": "#2F6F79",
+      "waterFogColor": "#0C353B",
+      "grassColor": "#5A9C4B",
+      "foliageColor": "#447B42"
     }
   ],
   "children": [
@@ -44,60 +50,41 @@
     "snippet/biome-palette/soil/dirt-coarse-1-3",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.125,
-      "place": [
-        "clutter/oakshrub1",
-        "clutter/oakshrub2",
-        "clutter/oakshrub3"
-      ],
-      "translate": {
-        "y": -1
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/undergrowth/mountain/gorse"
+        ],
+        "chance": 0.12
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/balanced-rock"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/rocks/meadow/crag"
+        ],
+        "chance": 0.006
+      },
+      {
+        "place": [
+          "procedural/remains/tent-camp"
+        ],
+        "chance": 0.004,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
       }
-    },
-    "snippet/object-placer/clutter/obelisk-c0-001",
-    "snippet/object-placer/clutter/camp-bincluster-c0-001",
-    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
-  ],
+    ]
+  },
   "decorators": [
-    {
-      "chance": 0.22,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.42,
-      "palette": [
-        {
-          "block": "minecraft:short_grass"
-        },
-        {
-          "block": "minecraft:fern"
-        }
-      ]
-    },
-    "snippet/decorator/flowers/oxeye-tulip-lily-c0-003",
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:dandelion"
-        },
-        {
-          "block": "minecraft:poppy"
-        },
-        {
-          "block": "minecraft:rose_bush"
-        }
-      ]
-    },
-    "snippet/decorator/crops/potatoes-c0-01",
-    "snippet/decorator/crops/carrots-c0-01",
-    "snippet/decorator/crops/beetroots-c0-01",
+    "snippet/decorator/grass/tall-grass-mix-scatter-c0-5",
+    "snippet/decorator/plants/carrots-mix-patches-on-grass-block-c0-042",
+    "snippet/decorator/flowers/dandelion-mix-scatter-c0-02",
     "snippet/decorator/shrubs/bush"
   ],
   "effects": [

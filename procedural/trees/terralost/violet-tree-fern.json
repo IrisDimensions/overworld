@@ -1,0 +1,131 @@
+{
+  "variants": 14,
+  "seed": 43091,
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:mangrove_wood"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:azalea_leaves",
+      "rules": [
+        {
+          "block": "minecraft:flowering_azalea_leaves",
+          "along": {
+            "from": 0.55,
+            "to": 1
+          },
+          "chance": 0.6
+        }
+      ]
+    },
+    {
+      "role": "bud",
+      "block": "minecraft:amethyst_block"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": [3, 9],
+        "radius": 0.5,
+        "lean": [0, 12],
+        "sway": 0.6
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [7, 10],
+            "along": {
+              "from": 0.94,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [24, 44],
+            "part": {
+              "role": "leaves",
+              "stem": {
+                "length": [5, 8],
+                "radius": 0.75,
+                "bend": [58, 96],
+                "taper": [
+                  [0, 0.8],
+                  [0.5, 1.1],
+                  [1, 0.3]
+                ]
+              },
+              "mode": "FILL"
+            }
+          }
+        },
+        {
+          "role": "bud",
+          "stem": {
+            "length": [2, 3],
+            "radius": 0.5,
+            "bend": 60
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.6,
+      "cluster": {
+        "layout": "RING",
+        "count": 1,
+        "radius": [2.4, 4],
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": [1, 4],
+            "radius": 0.5,
+            "lean": [0, 12],
+            "sway": 0.6
+          },
+          "children": [
+            {
+              "branches": {
+                "count": [5, 7],
+                "along": {
+                  "from": 0.94,
+                  "to": 1
+                },
+                "azimuth": "EVEN",
+                "azimuthOffset": [0, 360],
+                "pitch": [24, 44],
+                "part": {
+                  "role": "leaves",
+                  "stem": {
+                    "length": [3, 5],
+                    "radius": 0.75,
+                    "bend": [58, 96],
+                    "taper": [
+                      [0, 0.8],
+                      [0.5, 1.1],
+                      [1, 0.3]
+                    ]
+                  },
+                  "mode": "FILL"
+                }
+              }
+            },
+            {
+              "role": "bud",
+              "stem": {
+                "length": [2, 3],
+                "radius": 0.5,
+                "bend": 60
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "joined": true
+}

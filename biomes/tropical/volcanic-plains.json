@@ -7,10 +7,19 @@
   "customDerivitives": [
     {
       "id": "tropical_volcanic_plains",
-      "grassColor": "#9BC20D",
-      "foliageColor": "#9CD320",
-      "fogColor": "#DD793C",
-      "downfallType": "none"
+      "temperature": 1.2,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#B38B7A",
+      "fogColor": "#CEA07B",
+      "waterColor": "#607E5D",
+      "waterFogColor": "#3C4E39",
+      "grassColor": "#A5A351",
+      "foliageColor": "#939948",
+      "ambientParticle": {
+        "particle": "minecraft:ash",
+        "rarity": 250
+      }
     }
   ],
   "children": [
@@ -88,23 +97,91 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "chance": 0.001,
-      "density": 1,
-      "carvingSupport": "SURFACE_ONLY",
-      "mode": "CENTER_HEIGHT",
-      "slopeCondition": {
-        "maximumSlope": 0.75
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/volcanic/basalt-columns"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       },
-      "translate": {
-        "y": -2
+      {
+        "place": [
+          "procedural/rocks/volcanic/spatter-cone"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       },
-      "place": [
-        "clutter/lava-basin-1"
-      ]
-    }
-  ],
+      {
+        "place": [
+          "procedural/rocks/volcanic/lava-pool"
+        ],
+        "chance": 0.01,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/lava-crust"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/volcanic/vent-chimneys"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
   "childStyle": {
     "style": "SIMPLEX",
     "zoom": 1.3,
@@ -189,6 +266,44 @@
       "spacing": 18,
       "separation": 7,
       "salt": 7311
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.012,
+      "stackMin": 1,
+      "stackMax": 3,
+      "palette": [
+        {
+          "block": "minecraft:basalt"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "stackMin": 1,
+      "stackMax": 3,
+      "palette": [
+        {
+          "block": "minecraft:sulfur_spike[vertical_direction=up]"
+        }
+      ]
+    },
+    {
+      "chance": 0.2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:sulfur_spike[vertical_direction=up]"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
+        }
+      ]
     }
   ]
 }

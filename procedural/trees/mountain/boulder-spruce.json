@@ -1,0 +1,256 @@
+{
+  "variants": 10,
+  "seed": 74103,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:spruce_wood"
+    },
+    {
+      "role": "needles",
+      "block": "minecraft:spruce_leaves"
+    },
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone"
+          },
+          {
+            "block": "minecraft:andesite"
+          },
+          {
+            "block": "minecraft:cobblestone"
+          },
+          {
+            "block": "minecraft:mossy_cobblestone"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "face": "UP",
+          "chance": 0.4,
+          "pattern": "PATCHES",
+          "scale": 3
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "rock",
+      "field": {
+        "radius": [
+          3.4,
+          5
+        ],
+        "height": [
+          4,
+          7
+        ],
+        "erosion": 0.5,
+        "scale": 4,
+        "facets": 7
+      }
+    },
+    {
+      "role": "wood",
+      "offset": {
+        "y": 4
+      },
+      "stem": {
+        "length": [
+          15,
+          22
+        ],
+        "radius": [
+          0.7,
+          0.9
+        ],
+        "taper": [
+          [
+            0,
+            1.4
+          ],
+          [
+            0.2,
+            1
+          ],
+          [
+            1,
+            0.4
+          ]
+        ],
+        "lean": [
+          0,
+          4
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [
+              26,
+              34
+            ],
+            "along": {
+              "from": 0.22,
+              "to": 0.96
+            },
+            "azimuth": "GOLDEN",
+            "pitch": [
+              -4,
+              14
+            ],
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  [
+                    0,
+                    4.6
+                  ],
+                  [
+                    0.6,
+                    3
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "radius": 0.5,
+                "bend": [
+                  24,
+                  46
+                ]
+              },
+              "children": [
+                {
+                  "role": "needles",
+                  "mode": "FILL",
+                  "at": 0.5,
+                  "blob": {
+                    "radius": [
+                      [
+                        0,
+                        1.5
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "height": 1.1,
+                    "depth": 0.4,
+                    "jitter": 0.3
+                  }
+                },
+                {
+                  "role": "needles",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": [
+                      [
+                        0,
+                        1.5
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "height": 0.7,
+                    "depth": 0.5,
+                    "jitter": 0.3
+                  }
+                },
+                {
+                  "branches": {
+                    "count": [
+                      1,
+                      3
+                    ],
+                    "along": {
+                      "from": 0.5,
+                      "to": 1
+                    },
+                    "azimuth": "ALTERNATE",
+                    "pitch": -90,
+                    "azimuthOffset": [
+                      0,
+                      360
+                    ],
+                    "part": {
+                      "role": "needles",
+                      "mode": "FILL",
+                      "stem": {
+                        "length": [
+                          1,
+                          2
+                        ],
+                        "radius": 0.5,
+                        "pitch": -90
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "needles",
+          "mode": "FILL",
+          "blob": {
+            "radius": 0.8,
+            "height": 2.4,
+            "depth": 1
+          }
+        }
+      ]
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [
+          4,
+          6
+        ],
+        "radius": 1,
+        "part": {
+          "role": "wood",
+          "offset": {
+            "y": 5.4
+          },
+          "stem": {
+            "length": [
+              5,
+              8
+            ],
+            "radius": 0.5,
+            "pitch": [
+              -66,
+              -52
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "rootRole": "rock",
+  "rootExtension": 8,
+  "canopyRole": "needles",
+  "joined": true,
+  "sink": 0.06
+}

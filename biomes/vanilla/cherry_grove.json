@@ -1,5 +1,117 @@
 {
-  "proceduralObjects": "snippet/procedural-objects/glass/glass-spikes",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/grove-cherry"
+        ],
+        "chance": 0.8,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/glass/glass-needle"
+        ],
+        "chance": 0.24,
+        "density": 3,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/glass/leaning-glass-lance"
+        ],
+        "chance": 0.16,
+        "density": 3,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/glass/glass-shard-fan"
+        ],
+        "chance": 0.13,
+        "density": 2,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/geode"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/rose-quartz-seam"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/amethyst-shards"
+        ],
+        "chance": 0.1,
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/chalk/needles"
+        ],
+        "chance": 0.012
+      }
+    ]
+  },
   "name": "Cherry Grove",
   "color": "#FFC0CB",
   "rarity": 1,
@@ -31,12 +143,24 @@
   "layers": [
     {
       "maxHeight": 1,
+      "minHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:calcite"
+          "block": "minecraft:grass_block",
+          "weight": 8
         },
         {
-          "block": "minecraft:smooth_quartz"
+          "block": "minecraft:calcite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:smooth_quartz",
+          "weight": 3
         }
       ]
     },
@@ -89,13 +213,160 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/clutter/amethyst-cluster-center-c0-12",
-    "snippet/object-placer/clutter/stoneboulder-center-c0-05"
-  ],
   "decorators": [
     {
-      "chance": 0.02,
+      "chance": 0.5,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.6
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 1,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 1,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 1,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 1,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 3,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 3,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 3,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 3,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 8
+        }
+      ]
+    },
+    {
+      "chance": 0.35,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "whitelist": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:smooth_quartz"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:amethyst_cluster"
@@ -182,7 +453,19 @@
       "objectShrinkFactor": 1.0,
       "topObjectMode": "REPLACE",
       "topObjectOverrides": [
-        "snippet/object-placer/clutter/amethyst-cluster-center-c0-8-d10-glass"
+        {
+          "place": [
+            "procedural/crystals/surface/amethyst-cluster"
+          ],
+          "chance": 0.8,
+          "density": 6
+        },
+        {
+          "place": [
+            "procedural/crystals/geodes/amethyst-shards"
+          ],
+          "chance": 0.2
+        }
       ],
       "bottomObjectMode": "REPLACE",
       "bottomObjectOverrides": []
@@ -190,11 +473,16 @@
   ],
   "customDerivitives": [
     {
-      "id": "cherry_grove",
-      "grassColor": "#B6DB61",
-      "foliageColor": "#B6DB61",
+      "id": "vanilla_cherry_grove",
+      "temperature": 0.5,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#A8C1F2",
+      "fogColor": "#EFDAE7",
       "waterColor": "#5DB7EF",
-      "downfallType": "none"
+      "waterFogColor": "#2C7096",
+      "grassColor": "#B6DB61",
+      "foliageColor": "#A6CC5A"
     }
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
@@ -273,8 +561,7 @@
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
         "generated/camp/plains-camp",
-        "generated/temple/pagoda-shrine",
-        "generated/cottage/gingerbread-house"
+        "generated/temple/pagoda-shrine"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,

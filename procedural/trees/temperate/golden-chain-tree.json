@@ -1,0 +1,271 @@
+{
+  "variants": 8,
+  "seed": 83026,
+  "params": [
+    {
+      "name": "leaf",
+      "value": [
+        0.95,
+        1.12
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "heartwood",
+      "block": "minecraft:oak_wood"
+    },
+    {
+      "role": "crown",
+      "block": "minecraft:yellow_poplar_leaves",
+      "rules": [
+        {
+          "block": "minecraft:oak_leaves",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [
+          4,
+          6
+        ],
+        "radius": [
+          0.5,
+          0.9
+        ],
+        "part": {
+          "role": "heartwood",
+          "stem": {
+            "length": [
+              8,
+              11
+            ],
+            "radius": 0.5,
+            "pitch": [
+              74,
+              84
+            ],
+            "bend": [
+              55,
+              95
+            ],
+            "bendCurve": {
+              "shape": "power",
+              "exponent": 1.6
+            },
+            "taper": [
+              [
+                0,
+                1.5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "children": [
+            {
+              "role": "crown",
+              "mode": "FILL",
+              "blob": {
+                "radius": {
+                  "param": "leaf",
+                  "times": [
+                    1.4,
+                    1.8
+                  ]
+                },
+                "height": {
+                  "param": "leaf",
+                  "times": [
+                    0.8,
+                    1.1
+                  ]
+                },
+                "depth": {
+                  "param": "leaf",
+                  "times": 0.3
+                },
+                "roughness": 0.3
+              },
+              "children": [
+                {
+                  "at": 0.1,
+                  "cluster": {
+                    "layout": "RANDOM",
+                    "count": [
+                      2,
+                      4
+                    ],
+                    "radius": [
+                      0.8,
+                      1.6
+                    ],
+                    "part": {
+                      "role": "crown",
+                      "mode": "FILL",
+                      "stem": {
+                        "length": {
+                          "param": "leaf",
+                          "times": [
+                            1.5,
+                            4.5
+                          ]
+                        },
+                        "radius": 0.5,
+                        "pitch": -90
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "branches": {
+                "count": [
+                  3,
+                  4
+                ],
+                "along": {
+                  "from": 0.45,
+                  "to": 0.92
+                },
+                "pitch": 0,
+                "azimuth": "GOLDEN",
+                "azimuthOffset": [
+                  0,
+                  360
+                ],
+                "part": {
+                  "role": "crown",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": {
+                      "param": "leaf",
+                      "times": [
+                        1.4,
+                        1.9
+                      ]
+                    },
+                    "height": {
+                      "param": "leaf",
+                      "times": [
+                        0.9,
+                        1.2
+                      ]
+                    },
+                    "depth": {
+                      "param": "leaf",
+                      "times": 0.3
+                    },
+                    "roughness": 0.3
+                  },
+                  "children": [
+                    {
+                      "at": 0.1,
+                      "cluster": {
+                        "layout": "RANDOM",
+                        "count": [
+                          2,
+                          4
+                        ],
+                        "radius": [
+                          0.8,
+                          1.6
+                        ],
+                        "part": {
+                          "role": "crown",
+                          "mode": "FILL",
+                          "stem": {
+                            "length": {
+                              "param": "leaf",
+                              "times": [
+                                1.5,
+                                4.5
+                              ]
+                            },
+                            "radius": 0.5,
+                            "pitch": -90
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "role": "heartwood",
+      "stem": {
+        "length": 1.2,
+        "radius": 1,
+        "lean": 0
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [
+              3,
+              4
+            ],
+            "along": {
+              "from": 0.02,
+              "to": 0.12
+            },
+            "pitch": [
+              -20,
+              -6
+            ],
+            "azimuth": "EVEN",
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "heartwood",
+              "stem": {
+                "length": [
+                  2,
+                  3
+                ],
+                "radius": 0.5,
+                "droop": [
+                  0.3,
+                  0.5
+                ],
+                "sway": 0.3,
+                "taper": [
+                  [
+                    0,
+                    1.1
+                  ],
+                  [
+                    1,
+                    0.75
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "heartwood",
+  "canopyRole": "crown",
+  "rootExtension": 4,
+  "joined": true
+}

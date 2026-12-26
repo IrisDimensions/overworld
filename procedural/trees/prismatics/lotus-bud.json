@@ -1,0 +1,297 @@
+{
+  "variants": 8,
+  "seed": 42076,
+  "rootRole": "stalk",
+  "params": [
+    {
+      "name": "size",
+      "value": [0.34, 0.55]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:pink_terracotta"
+    },
+    {
+      "role": "petal",
+      "block": "minecraft:pink_wool",
+      "rules": [
+        {
+          "block": "minecraft:pink_stained_glass",
+          "along": {
+            "from": 0.62,
+            "to": 1
+          }
+        },
+        {
+          "block": "minecraft:pink_glazed_terracotta",
+          "along": {
+            "from": 0,
+            "to": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "role": "heart",
+      "block": "minecraft:pink_glazed_terracotta"
+    },
+    {
+      "role": "pollen",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:pearlescent_froglight"
+          },
+          {
+            "block": "minecraft:honeycomb_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "pad",
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:pink_terracotta"
+          },
+          {
+            "block": "minecraft:pink_stained_glass"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": 2,
+          "plus": 0.4
+        },
+        "radius": {
+          "param": "size",
+          "times": 1.2
+        },
+        "lean": 0
+      },
+      "children": [
+        {
+          "branches": {
+            "count": 5,
+            "along": {
+              "from": 0.9,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": 0,
+            "pitch": [-4, 2],
+            "part": {
+              "role": "petal",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": 9.4
+                },
+                "radius": {
+                  "param": "size",
+                  "times": 1,
+                  "plus": 0.3
+                },
+                "bend": [-50, -40],
+                "taper": [
+                  [0, 0.55],
+                  [0.5, 1.15],
+                  [0.8, 0.9],
+                  [1, 0.2]
+                ]
+              },
+              "mode": "FILL"
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": 4,
+            "along": {
+              "from": 0.9,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": 25,
+            "pitch": [26, 32],
+            "part": {
+              "role": "petal",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": 8
+                },
+                "radius": {
+                  "param": "size",
+                  "times": 0.95,
+                  "plus": 0.3
+                },
+                "bend": [-46, -36],
+                "taper": [
+                  [0, 0.55],
+                  [0.5, 1.15],
+                  [0.8, 0.9],
+                  [1, 0.2]
+                ]
+              },
+              "mode": "FILL"
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": 3,
+            "along": {
+              "from": 0.9,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": 8,
+            "pitch": [54, 60],
+            "part": {
+              "role": "petal",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": 6.6
+                },
+                "radius": {
+                  "param": "size",
+                  "times": 0.8,
+                  "plus": 0.3
+                },
+                "bend": [-34, -24],
+                "taper": [
+                  [0, 0.55],
+                  [0.5, 1.15],
+                  [0.8, 0.9],
+                  [1, 0.2]
+                ]
+              },
+              "mode": "FILL"
+            }
+          }
+        },
+        {
+          "role": "heart",
+          "offset": {
+            "y": 1
+          },
+          "mode": "FILL",
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": 1.5
+            },
+            "height": {
+              "param": "size",
+              "times": 1.6
+            },
+            "depth": 0,
+            "profile": [
+              [0, 0.8],
+              [0.8, 1],
+              [1, 1]
+            ]
+          }
+        },
+        {
+          "role": "pollen",
+          "offset": {
+            "y": 3
+          },
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": 1.2
+            },
+            "height": 0,
+            "depth": 0
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.75,
+      "cluster": {
+        "layout": "RING",
+        "count": 1,
+        "radius": {
+          "param": "size",
+          "times": 8
+        },
+        "part": {
+          "role": "stalk",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [6, 12]
+            },
+            "radius": 0.6,
+            "lean": [2, 12],
+            "sway": 0.5
+          },
+          "children": [
+            {
+              "role": "petal",
+              "blob": {
+                "radius": {
+                  "param": "size",
+                  "times": 1.9
+                },
+                "height": {
+                  "param": "size",
+                  "times": 3.6
+                },
+                "depth": {
+                  "param": "size",
+                  "times": 1.2
+                },
+                "profile": [
+                  [0, 0.4],
+                  [0.3, 1],
+                  [0.6, 0.8],
+                  [1, 0.12]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "role": "pad",
+      "cluster": {
+        "layout": "RING",
+        "count": [2, 4],
+        "radius": {
+          "param": "size",
+          "times": 10
+        },
+        "part": {
+          "role": "pad",
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": [2, 3.2]
+            },
+            "height": 0,
+            "depth": 0
+          },
+          "mode": "FILL"
+        }
+      }
+    }
+  ],
+  "joined": true
+}

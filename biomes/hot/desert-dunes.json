@@ -7,6 +7,20 @@
   "rarity": 1,
   "derivative": "minecraft:desert",
   "vanillaDerivative": "minecraft:desert",
+  "customDerivitives": [
+    {
+      "id": "hot_desert_dunes",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#9EC4D8",
+      "fogColor": "#E7D9BD",
+      "waterColor": "#59ABAE",
+      "waterFogColor": "#25585A",
+      "grassColor": "#BDB372",
+      "foliageColor": "#9F9C58"
+    }
+  ],
   "generators": [
     {
       "generator": "dunes",
@@ -40,60 +54,50 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "chance": 0.001,
-      "density": 3,
-      "place": [
-        "clutter/desertpost1",
-        "clutter/desertpost2",
-        "clutter/desertpost3"
-      ]
-    },
-    {
-      "chance": 0.0018,
-      "mode": "MIN_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "clutter/sphinx1",
-        "clutter/brksphinx1"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.0005,
+      "chance": 0.001,
+      "stackMin": 1,
       "stackMax": 5,
       "palette": [
         {
           "block": "minecraft:cactus"
         }
       ],
-      "stackMin": 1
+      "topPalette": [
+        {
+          "block": "minecraft:cactus_flower"
+        }
+      ]
     },
-    "snippet/decorator/plants/cactus-flowering-max5-c0-0005",
     {
-      "chance": 0.005,
+      "chance": 0.004,
       "palette": [
         {
           "block": "minecraft:dead_bush"
         }
       ]
     },
-    "snippet/decorator/grass/dry-grass"
+    {
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:tall_dry_grass"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 20
+        }
+      ]
+    }
   ],
   "terrain3D": {
     "enabled": false
@@ -201,6 +205,127 @@
       "spacing": 80,
       "separation": 34,
       "salt": 7310
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/desert-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    },
+    {
+      "placementId": "generated-pyramids",
+      "structures": [
+        "generated/pyramid/desert-pyramid",
+        "generated/pyramid/white-desert-pyramid",
+        "generated/pyramid/mud-desert-pyramid",
+        "generated/pyramid/red-desert-pyramid"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 24,
+      "separation": 10,
+      "salt": 7332
+    },
+    {
+      "placementId": "generated-wells",
+      "structures": [
+        "generated/well/desert-well"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 38,
+      "separation": 16,
+      "salt": 7323
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/desert/yardang"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": false
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/desert/desert-stones"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/desert/window-arch"
+        ],
+        "chance": 0.008,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/saurian-skull"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/sphinx"
+        ],
+        "chance": 0.0007,
+        "density": 1,
+        "mode": "CENTER_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 0.7
+        }
+      }
+    ]
+  }
 }

@@ -7,6 +7,20 @@
   "biomeScatter": [
     "minecraft:badlands"
   ],
+  "customDerivitives": [
+    {
+      "id": "mesa_plateau_dirt",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#CFB5A2",
+      "fogColor": "#E7D0B5",
+      "waterColor": "#8C7258",
+      "waterFogColor": "#483828",
+      "grassColor": "#B1A25A",
+      "foliageColor": "#A08B43"
+    }
+  ],
   "generators": [
     {
       "min": 12,
@@ -95,15 +109,52 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/trees/acacia-vexed-c0-2-acacia-wood"
-  ],
   "decorators": [
+    {
+      "chance": 0.4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:tall_dry_grass",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
     {
       "chance": 0.05,
       "palette": [
         {
           "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.015,
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "palette": [
+        {
+          "block": "minecraft:bush"
         }
       ]
     }
@@ -130,5 +181,76 @@
     "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mesa/boojum-tree"
+        ],
+        "chance": 0.12,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mesa/elephant-tree"
+        ],
+        "chance": 0.1,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/cactus-garden"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/hoodoos"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/cracked-clay"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
   }
 }

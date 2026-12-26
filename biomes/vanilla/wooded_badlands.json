@@ -71,41 +71,86 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/trees/acacia-vexed-c0-4-acacia-wood",
-    "snippet/object-placer/clutter/camp-c0-00175",
-    "snippet/object-placer/clutter/bincluster-paint-c0-005",
-    "snippet/object-placer/trees/acacia-savannad-c0-07",
-    "snippet/object-placer/trees/acacia-savannaf-c0-2",
-    "snippet/object-placer/trees/acacia-savannas-c0-04"
-  ],
   "decorators": [
-    "snippet/decorator/flowers/tulip-mix-c0-189",
     {
-      "chance": 0.01,
+      "chance": 0.32,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:short_grass",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:tall_dry_grass",
+          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.05,
+      "whitelist": [
+        {
+          "block": "minecraft:red_sand"
+        },
+        {
+          "block": "minecraft:terracotta"
+        },
+        {
+          "block": "minecraft:orange_terracotta"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:dead_bush",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:short_dry_grass"
         }
       ]
     },
-    "snippet/decorator/grass/dry-grass"
+    {
+      "chance": 0.006,
+      "whitelist": [
+        {
+          "block": "minecraft:red_sand"
+        }
+      ],
+      "stackMin": 1,
+      "stackMax": 3,
+      "topPalette": [
+        {
+          "block": "minecraft:cactus_flower"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:cactus"
+        }
+      ]
+    },
+    "snippet/decorator/plants/leaf-litter-veins-on-grass-block-c0-3"
   ],
   "customDerivitives": [
     {
-      "id": "wooded_badlands",
-      "grassColor": "#90814D",
-      "foliageColor": "#9E814D",
+      "id": "vanilla_wooded_badlands",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#98BED2",
+      "fogColor": "#E9CFB6",
       "waterColor": "#4E7F81",
-      "downfallType": "none"
+      "waterFogColor": "#143638",
+      "grassColor": "#90814D",
+      "foliageColor": "#9E814D"
     }
   ],
   "terrain3D": {
@@ -139,6 +184,88 @@
       "spacing": 40,
       "separation": 16,
       "salt": 7307
+    },
+    {
+      "placementId": "generated-wells",
+      "structures": [
+        "generated/well/red-desert-well"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 38,
+      "separation": 16,
+      "salt": 7323
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/badlands-juniper"
+        ],
+        "chance": 0.75,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/juniper-snag"
+        ],
+        "chance": 0.18,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/hoodoos"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/mesa-fin"
+        ],
+        "chance": 0.015
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/window-arch"
+        ],
+        "chance": 0.005
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/cactus-garden"
+        ],
+        "chance": 0.08,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/prospector-camp"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

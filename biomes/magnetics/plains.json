@@ -4,6 +4,20 @@
   "rarity": 1,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "magnetics_plains",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#9FA7D7",
+      "fogColor": "#C5BFE2",
+      "waterColor": "#6985C0",
+      "waterFogColor": "#2D3F66",
+      "grassColor": "#6AB08B",
+      "foliageColor": "#4D9E83"
+    }
+  ],
   "generators": [
     {
       "min": -1,
@@ -91,43 +105,13 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "trees/oak/antioch1",
-        "trees/oak/antioch2",
-        "trees/oak/antioch4",
-        "trees/oak/antioch5",
-        "trees/oak/antioch6",
-        "trees/oak/antioch7",
-        "trees/oak/antioch8",
-        "trees/oak/antioch9",
-        "trees/oak/antioch10",
-        "trees/oak/antioch11",
-        "trees/oak/antioch12",
-        "trees/oak/antioch13"
-      ],
-      "carvingSupport": "SURFACE_ONLY",
-      "chance": 0.5,
-      "mode": "CENTER_STILT",
-      "stiltSettings": {
-        "yMax": 4,
-        "yRand": 1
-      },
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.2,
+      "chance": 0.32,
+      "style": {
+        "style": "WOOD",
+        "zoom": 0.5
+      },
       "palette": [
         {
           "block": "minecraft:dandelion"
@@ -150,13 +134,40 @@
         {
           "block": "minecraft:lily_of_the_valley"
         }
-      ]
+      ],
+      "variance": {
+        "style": "WOOD",
+        "zoom": 0.5
+      }
     },
     {
-      "chance": 0.75,
+      "chance": 0.62,
       "palette": [
         {
           "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.04,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass",
+          "data": {
+            "half": "lower"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:pointed_dripstone",
+          "data": {
+            "thickness": "tip",
+            "vertical_direction": "up"
+          }
         }
       ]
     }
@@ -258,148 +269,74 @@
       "topObjectOverrides": [
         {
           "place": [
-            "trees/mushroom/mushclut1",
-            "trees/mushroom/mushclut2",
-            "trees/mushroom/mushclut3",
-            "trees/mushroom/mushclut4",
-            "trees/mushroom/mushclut5",
-            "trees/mushroom/mushclut6",
-            "trees/mushroom/mushclut7",
-            "trees/mushroom/mushclut8",
-            "trees/mushroom/mushclut9",
-            "trees/mushroom/mushclut10"
+            "procedural/trees/mushroom/fly-agaric"
           ],
-          "chance": 0.82,
-          "mode": "CENTER_HEIGHT",
-          "density": 7,
-          "scale": {
-            "size": 0.85
-          },
-          "warp": {
-            "style": "SIMPLEX",
-            "zoom": 0.28,
-            "multiplier": 1.1
-          },
+          "chance": 0.7,
+          "density": 2,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "CENTER_HEIGHT"
         },
         {
           "place": [
-            "trees/mushroom/browngeneric1",
-            "trees/mushroom/browngeneric2",
-            "trees/mushroom/redgeneric3",
-            "trees/mushroom/redgeneric4",
-            "trees/mushroom/redgeneric5",
-            "trees/mushroom/redgeneric6",
-            "trees/mushroom/redgeneric7",
-            "trees/mushroom/redgeneric8",
-            "trees/mushroom/redgeneric9",
-            "trees/mushroom/redgeneric10",
-            "trees/mushroom/redgeneric11",
-            "trees/mushroom/redlumotall1",
-            "trees/mushroom/redlumotall2",
-            "trees/mushroom/redlumotall3",
-            "trees/mushroom/redlumotall4",
-            "trees/mushroom/redlumotall5"
+            "procedural/trees/mushroom/bonnet-tuft"
           ],
           "chance": 0.62,
-          "mode": "CENTER_STILT",
-          "density": 5,
-          "scale": {
-            "size": 0.8
-          },
-          "warp": {
-            "style": "SIMPLEX_VASCULAR",
-            "zoom": 0.32,
-            "multiplier": 1.0
-          },
+          "density": 2,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "CENTER_HEIGHT"
         },
         {
           "place": [
-            "trees/mushroom/smolshroom1",
-            "trees/mushroom/smolshroom2",
-            "trees/mushroom/smolshroom3",
-            "trees/mushroom/smolshroom4",
-            "trees/mushroom/smolshroom5"
+            "procedural/trees/mushroom/puffball"
           ],
-          "chance": 0.85,
-          "mode": "CENTER_HEIGHT",
-          "density": 8,
-          "scale": {
-            "size": 0.9
-          },
-          "warp": {
-            "style": "SIMPLEX",
-            "zoom": 0.2,
-            "multiplier": 0.7
-          },
+          "chance": 0.4,
+          "density": 1,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "CENTER_HEIGHT"
         }
       ],
       "bottomObjectMode": "REPLACE",
       "bottomObjectOverrides": [
         {
           "place": [
-            "trees/mushroom/mushclut1",
-            "trees/mushroom/mushclut2",
-            "trees/mushroom/mushclut3",
-            "trees/mushroom/mushclut4",
-            "trees/mushroom/mushclut5",
-            "trees/mushroom/mushclut6",
-            "trees/mushroom/mushclut7",
-            "trees/mushroom/mushclut8",
-            "trees/mushroom/mushclut9",
-            "trees/mushroom/mushclut10",
-            "trees/mushroom/smolshroom1",
-            "trees/mushroom/smolshroom2",
-            "trees/mushroom/smolshroom3",
-            "trees/mushroom/smolshroom4",
-            "trees/mushroom/smolshroom5"
+            "procedural/trees/mushroom/sea-bell"
           ],
           "chance": 0.5,
-          "mode": "FAST_MIN_HEIGHT",
-          "density": 5,
-          "scale": {
-            "size": 0.7
-          },
-          "warp": {
-            "style": "SIMPLEX",
-            "zoom": 0.25,
-            "multiplier": 0.8
-          },
+          "density": 3,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "FAST_MIN_HEIGHT"
         }
       ]
     },
@@ -486,37 +423,36 @@
       "topObjectOverrides": [
         {
           "place": [
-            "clutter/shrub4",
-            "clutter/shrub5",
-            "clutter/shrub6",
-            "clutter/oakshrub1",
-            "clutter/oakshrub2",
-            "clutter/oakshrub3"
+            "procedural/trees/magnetics/parted-oak"
           ],
-          "chance": 0.75,
-          "mode": "CENTER_HEIGHT",
-          "density": 8
+          "chance": 0.6,
+          "density": 3,
+          "rotation": {
+            "enabled": true,
+            "yAxis": {
+              "enabled": true,
+              "min": 0,
+              "max": 270,
+              "interval": 90
+            }
+          },
+          "mode": "CENTER_HEIGHT"
         },
         {
           "place": [
-            "trees/oak/antioch7",
-            "trees/oak/antioch8",
-            "trees/oak/antioch9",
-            "trees/oak/antioch10",
-            "trees/oak/antioch11",
-            "trees/oak/antioch12"
+            "procedural/undergrowth/magnetics/filing-bush"
           ],
-          "chance": 0.5,
-          "mode": "CENTER_STILT",
-          "density": 5,
+          "chance": 0.75,
+          "density": 3,
+          "mode": "CENTER_HEIGHT",
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
+              "interval": 90
+            }
           }
         }
       ],
@@ -524,29 +460,107 @@
       "bottomObjectOverrides": [
         {
           "place": [
-            "trees/oak/antioch7",
-            "trees/oak/antioch8",
-            "trees/oak/antioch9",
-            "trees/oak/antioch10",
-            "clutter/boulder1",
-            "clutter/boulder2",
-            "clutter/boulder3"
+            "procedural/trees/magnetics/parted-oak"
           ],
           "chance": 0.5,
-          "mode": "FAST_MIN_HEIGHT",
-          "density": 6,
+          "density": 3,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "FAST_MIN_HEIGHT"
         }
       ]
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp18-hexagon-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp18-hexagon-crack416",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/magnetics/arc-oak"
+        ],
+        "chance": 0.24,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/magnetics/parted-oak"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/magnetics/filing-bush"
+        ],
+        "chance": 0.45,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/magnetic/ferro-bloom"
+        ],
+        "chance": 0.02,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

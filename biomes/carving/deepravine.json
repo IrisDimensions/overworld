@@ -2,6 +2,20 @@
   "name": "Deepened Ravine",
   "derivative": "minecraft:deep_dark",
   "vanillaDerivative": "minecraft:deep_dark",
+  "customDerivitives": [
+    {
+      "id": "carving_deepravine",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#5D6F76",
+      "fogColor": "#2E4146",
+      "waterColor": "#3A6876",
+      "waterFogColor": "#05252D",
+      "grassColor": "#708D63",
+      "foliageColor": "#547650"
+    }
+  ],
   "wall": {
     "style": {
       "style": "NOWHERE"
@@ -19,6 +33,67 @@
   "layers": [
     "snippet/biome-palette/stone/stone3-andesite3-2-2"
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/cavern/stone-slab"
+        ],
+        "chance": 0.3,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/stone-rubble"
+        ],
+        "chance": 0.45,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
   "decorators": [
     {
       "partOf": "CEILING",
@@ -56,11 +131,6 @@
     }
   ],
   "childStyle": "snippet/style/cave-rooms",
-  "objects": [
-    "snippet/object-placer/clutter/stoneclutt-carve-c0-21-d4",
-    "snippet/object-placer/clutter/stoneclutt-rock-boulder-carve-c0-165-d4",
-    "snippet/object-placer/clutter/stoneclutt-rock-boulder-carve-c0-0972-d4-set1-3"
-  ],
   "caves": [
     "noise/shared/stone/ravine-chambers",
     "shapes/stone/rift"

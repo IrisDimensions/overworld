@@ -1,0 +1,153 @@
+{
+  "variants": 10,
+  "seed": 73102,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:spruce_wood"
+    },
+    {
+      "role": "needles",
+      "block": "minecraft:spruce_leaves",
+      "rules": [
+        {
+          "block": "minecraft:dark_oak_leaves",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 2.4
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": [
+          9,
+          16
+        ],
+        "radius": [
+          0.5,
+          0.7
+        ],
+        "lean": [
+          0,
+          3
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [
+              26,
+              34
+            ],
+            "along": {
+              "from": 0.05,
+              "to": 0.96
+            },
+            "azimuth": "GOLDEN",
+            "pitch": [
+              -14,
+              -2
+            ],
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  [
+                    0,
+                    4.6
+                  ],
+                  [
+                    0.4,
+                    2.8
+                  ],
+                  [
+                    1,
+                    0.8
+                  ]
+                ],
+                "radius": 0.5,
+                "droop": [
+                  0.2,
+                  0.4
+                ]
+              },
+              "children": [
+                {
+                  "role": "needles",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": [
+                      [
+                        0,
+                        1.8
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "height": 1,
+                    "depth": 0.5,
+                    "jitter": 0.15
+                  }
+                },
+                {
+                  "role": "needles",
+                  "mode": "FILL",
+                  "at": 0.5,
+                  "blob": {
+                    "radius": [
+                      [
+                        0,
+                        1.8
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "height": 1,
+                    "depth": 0.5,
+                    "jitter": 0.15
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "needles",
+          "mode": "FILL",
+          "blob": {
+            "radius": 0.7,
+            "height": 2,
+            "depth": 1
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "rootExtension": 4,
+  "canopyRole": "needles",
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:snow",
+      "on": [
+        "needles"
+      ],
+      "at": "TOP",
+      "chance": 0.6,
+      "pattern": "PATCHES"
+    }
+  ]
+}

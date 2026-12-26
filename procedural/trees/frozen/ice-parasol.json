@@ -1,0 +1,202 @@
+{
+  "variants": 14,
+  "seed": 73401,
+  "materials": [
+    {
+      "role": "stalk",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:packed_ice",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:snow_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:ice",
+      "rules": [
+        {
+          "block": "minecraft:snow_block",
+          "face": "UP",
+          "chance": 0.4,
+          "pattern": "PATCHES",
+          "scale": 2.5
+        }
+      ]
+    },
+    {
+      "role": "gills",
+      "block": "minecraft:blue_ice"
+    }
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "stem": {
+        "length": [
+          7,
+          17
+        ],
+        "radius": [
+          0.7,
+          1
+        ],
+        "taper": [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.2,
+            1
+          ],
+          [
+            1,
+            0.8
+          ]
+        ],
+        "lean": [
+          0,
+          6
+        ],
+        "sway": 0.6
+      },
+      "children": [
+        {
+          "role": "cap",
+          "blob": {
+            "radius": [
+              4,
+              6.4
+            ],
+            "height": [
+              2.4,
+              3.4
+            ],
+            "depth": 0.2,
+            "shell": 1,
+            "open": true,
+            "profile": [
+              [
+                0,
+                1
+              ],
+              [
+                0.4,
+                0.86
+              ],
+              [
+                1,
+                0.25
+              ]
+            ],
+            "roughness": 0.1
+          }
+        },
+        {
+          "role": "gills",
+          "mode": "FILL",
+          "at": 0.97,
+          "branches": {
+            "count": [
+              7,
+              9
+            ],
+            "along": {
+              "from": 0.9,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "pitch": 4,
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "gills",
+              "mode": "FILL",
+              "stem": {
+                "length": [
+                  3.4,
+                  5
+                ],
+                "radius": 0.5
+              }
+            }
+          }
+        },
+        {
+          "role": "stalk",
+          "at": 0.5,
+          "chance": 0.4,
+          "stem": {
+            "length": [
+              3,
+              5
+            ],
+            "radius": 0.5,
+            "pitch": 45
+          },
+          "children": [
+            {
+              "role": "cap",
+              "blob": {
+                "radius": [
+                  1.8,
+                  2.6
+                ],
+                "height": 1.6,
+                "depth": 0.2,
+                "shell": 1,
+                "open": true,
+                "profile": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0.4,
+                    0.86
+                  ],
+                  [
+                    1,
+                    0.25
+                  ]
+                ],
+                "roughness": 0.1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:icicle[thickness=tip,vertical_direction=down]",
+      "on": [
+        "cap"
+      ],
+      "at": "BELOW",
+      "chance": 0.35
+    },
+    {
+      "block": "minecraft:snow",
+      "on": [
+        "cap"
+      ],
+      "at": "ABOVE",
+      "chance": 0.5,
+      "pattern": "PATCHES"
+    }
+  ]
+}

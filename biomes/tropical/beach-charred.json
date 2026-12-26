@@ -4,6 +4,55 @@
   "rarity": 1,
   "derivative": "minecraft:desert",
   "vanillaDerivative": "minecraft:beach",
+  "customDerivitives": [
+    {
+      "id": "tropical_beach_charred",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#8BAAB6",
+      "fogColor": "#CABAAF",
+      "waterColor": "#599291",
+      "waterFogColor": "#375C5B",
+      "grassColor": "#838C5B",
+      "foliageColor": "#68794B",
+      "spawns": [
+        {
+          "type": "minecraft:rabbit",
+          "minCount": 2,
+          "maxCount": 3,
+          "weight": 12,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:camel",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 1,
+          "group": "CREATURE"
+        },
+        {
+          "type": "minecraft:husk",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 80,
+          "group": "MONSTER"
+        },
+        {
+          "type": "minecraft:parched",
+          "minCount": 4,
+          "maxCount": 4,
+          "weight": 50,
+          "group": "MONSTER"
+        }
+      ],
+      "tags": [
+        "minecraft:spawns_gold_rabbits",
+        "minecraft:spawns_warm_variant_farm_animals",
+        "minecraft:spawns_warm_variant_frogs"
+      ]
+    }
+  ],
   "generators": [
     {
       "min": -3,
@@ -38,48 +87,55 @@
       ]
     }
   ],
-  "objects": [
+  "decorators": [
     {
-      "chance": 0.66,
-      "density": 2,
-      "edit": [
+      "chance": 0.02,
+      "palette": [
         {
-          "find": [
-            {
-              "block": "minecraft:player_wall_head"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:air"
-              }
-            ]
-          }
+          "block": "minecraft:dark_oak_button[face=floor]"
         }
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+      ]
+    },
+    {
+      "chance": 0.012,
+      "stackMin": 1,
+      "stackMax": 2,
+      "palette": [
+        {
+          "block": "minecraft:basalt"
+        }
+      ]
+    },
+    {
+      "chance": 0.25,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
       },
-      "place": [
-        "trees/jungle/palm1",
-        "trees/jungle/palm2",
-        "trees/jungle/palm3",
-        "trees/jungle/palm12",
-        "trees/jungle/palm11",
-        "trees/jungle/palm10",
-        "trees/jungle/palm9"
+      "palette": [
+        {
+          "block": "minecraft:dead_brain_coral_fan[waterlogged=false]"
+        },
+        {
+          "block": "minecraft:dead_horn_coral_fan[waterlogged=false]"
+        },
+        {
+          "block": "minecraft:dead_tube_coral_fan[waterlogged=false]"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 20
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
+      "palette": [
+        {
+          "block": "minecraft:magma_block"
+        }
       ]
     }
-  ],
-  "decorators": [
-    "snippet/decorator/twigs/jungle-c0-01"
   ],
   "effects": [
     {
@@ -105,6 +161,93 @@
       {
         "weight": 1,
         "block": "minecraft:air"
+      }
+    ]
+  },
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/warm-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-junk",
+        "generated/shipwreck/stranded-galleon",
+        "generated/shipwreck/stranded-cog"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/charred-palm"
+        ],
+        "chance": 0.66,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/volcanic/cinder-boulders"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/volcanic/basalt-columns"
+        ],
+        "chance": 0.015,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/ash-bed"
+        ],
+        "chance": 0.18,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   }

@@ -13,10 +13,16 @@
   },
   "customDerivitives": [
     {
-      "foliageColor": "#60A17B",
-      "id": "ice_spikes",
+      "id": "vanilla_ice_spikes",
+      "temperature": 0.0,
+      "humidity": 0.5,
+      "downfallType": "snow",
+      "skyColor": "#A7C7EE",
+      "fogColor": "#CEE5F5",
+      "waterColor": "#689BC7",
+      "waterFogColor": "#20425F",
       "grassColor": "#80B497",
-      "waterColor": "#3938C9"
+      "foliageColor": "#60A17B"
     }
   ],
   "generators": [
@@ -32,37 +38,64 @@
     "snippet/biome-palette/soil/dirt-3-3-flat3",
     "snippet/biome-palette/soil/dirt-stone-3-3-flat3"
   ],
-  "objects": [
-    {
-      "mode": "PAINT",
-      "chance": 0.025,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ]
-    },
-    "snippet/object-placer/clutter/stone-stoneboulder-paint-c0-055"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/formations/ice/ice-needle"
+        ],
+        "chance": 0.3,
+        "density": 2,
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/pressure-ridge"
+        ],
+        "chance": 0.1
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/rime-brush"
+        ],
+        "chance": 0.08
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-simplex-z0-2",
     {
-      "chance": 0.01,
+      "chance": 0.199,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6,
+        "exponent": 2
+      },
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:snow",
+          "weight": 3,
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "weight": 3,
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 3
+          }
         }
       ]
     },
-    {
-      "chance": 0.5,
-      "palette": [
-        {
-          "block": "minecraft:short_grass"
-        }
-      ]
-    },
-    "snippet/decorator/shrubs/sweet-berry-young-c0-02"
+    "snippet/decorator/ice/ice-crystal-surface-c0-002"
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416"
 }

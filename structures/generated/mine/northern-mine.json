@@ -6,12 +6,12 @@
     ],
     "decay": [
       0,
-      0.4
+      0.2
     ],
     "dungeon": {
       "count": [
-        9,
-        12
+        11,
+        14
       ],
       "levels": 2,
       "branches": 0.45,
@@ -37,14 +37,34 @@
       "corridors": [
         {
           "style": "TUNNEL",
+          "weight": 4,
           "width": 3,
           "height": 4,
           "supports": 5,
           "rails": 0.8
+        },
+        {
+          "style": "TUNNEL",
+          "weight": 2,
+          "width": [
+            2,
+            3
+          ],
+          "height": 3,
+          "supports": 4,
+          "wander": 0.6
+        },
+        {
+          "style": "CHASM",
+          "weight": 1,
+          "width": 3,
+          "height": 5,
+          "supports": 5
         }
       ],
       "chambers": [
         {
+          "weight": 3,
           "rough": true,
           "width": [
             7,
@@ -58,52 +78,142 @@
             4,
             5
           ],
+          "max": 3,
           "furniture": [
+            "snippet/procedural-furniture/sites/ore-face",
+            "snippet/procedural-furniture/sites/timber-props",
+            "snippet/procedural-furniture/sites/spoil-heap",
+            "snippet/procedural-furniture/sites/mine-chest",
+            "snippet/procedural-furniture/sites/pit-lamps",
+            "snippet/procedural-furniture/sites/ore-tub"
+          ]
+        },
+        {
+          "weight": 2,
+          "rough": true,
+          "width": [
+            7,
+            9
+          ],
+          "length": [
+            9,
+            13
+          ],
+          "height": 5,
+          "max": 2,
+          "furniture": [
+            "snippet/procedural-furniture/sites/copper-face",
+            "snippet/procedural-furniture/sites/timber-props",
+            "snippet/procedural-furniture/sites/spoil-heap",
+            "snippet/procedural-furniture/sites/tool-rack",
+            "snippet/procedural-furniture/sites/pit-lamps"
+          ]
+        },
+        {
+          "weight": 2,
+          "rough": true,
+          "width": [
+            9,
+            11
+          ],
+          "length": [
+            9,
+            11
+          ],
+          "height": 4,
+          "min": 1,
+          "max": 1,
+          "furniture": [
+            "snippet/procedural-furniture/sites/miners-bunk",
+            "snippet/procedural-furniture/sites/miners-table",
+            "snippet/procedural-furniture/sites/hearth",
+            "snippet/procedural-furniture/sites/tool-rack",
+            "snippet/procedural-furniture/sites/torches",
             "snippet/procedural-furniture/sites/crates",
-            "snippet/procedural-furniture/sites/cut-rock",
-            {
-              "at": "WALL",
-              "chance": 0.4,
-              "blocks": [
-                {
-                  "fixture": {
-                    "block": "minecraft:raw_iron_block"
-                  }
-                }
-              ]
-            }
+            "snippet/procedural-furniture/sites/pit-lamps"
+          ]
+        },
+        {
+          "weight": 2,
+          "rough": true,
+          "width": 7,
+          "length": [
+            7,
+            9
+          ],
+          "height": 4,
+          "max": 1,
+          "furniture": [
+            "snippet/procedural-furniture/sites/powder-kegs",
+            "snippet/procedural-furniture/sites/pit-props-store",
+            "snippet/procedural-furniture/sites/barrel-stack",
+            "snippet/procedural-furniture/sites/timber-props",
+            "snippet/procedural-furniture/sites/pit-lamps"
+          ]
+        },
+        {
+          "weight": 2,
+          "rough": true,
+          "width": [
+            9,
+            11
+          ],
+          "length": 9,
+          "height": 5,
+          "max": 1,
+          "furniture": [
+            "snippet/procedural-furniture/sites/smelter",
+            "snippet/procedural-furniture/sites/ore-tub",
+            "snippet/procedural-furniture/sites/tool-rack",
+            "snippet/procedural-furniture/sites/spoil-heap",
+            "snippet/procedural-furniture/sites/pit-lamps",
+            "snippet/procedural-furniture/sites/torches"
+          ]
+        },
+        {
+          "shape": "CAVERN",
+          "rough": true,
+          "weight": 2,
+          "width": [
+            9,
+            13
+          ],
+          "length": [
+            9,
+            13
+          ],
+          "height": [
+            5,
+            7
+          ],
+          "max": 2,
+          "furniture": [
+            "snippet/procedural-furniture/sites/robbers-dig",
+            "snippet/procedural-furniture/sites/spoil-heap",
+            "snippet/procedural-furniture/sites/fallen-one",
+            "snippet/procedural-furniture/sites/webs",
+            "snippet/procedural-furniture/sites/mushrooms",
+            "snippet/procedural-furniture/sites/ore-face",
+            "snippet/procedural-furniture/sites/explorer-camp"
           ]
         }
       ],
-      "endChamber": {
-        "rough": true,
-        "width": 13,
-        "length": 15,
-        "height": 7
-      },
       "contents": [
         {
           "area": "ROOMS",
+          "zone": [
+            0.4,
+            1
+          ],
           "furniture": [
             {
-              "at": "WALL",
-              "count": [
-                [
-                  0,
-                  0
-                ],
-                [
-                  1,
-                  2
-                ]
-              ],
+              "at": "CORNER",
+              "chance": 0.25,
               "blocks": [
                 {
                   "fixture": {
-                    "block": "minecraft:chest",
-                    "loot": [
-                      "buildings/mine"
-                    ]
+                    "block": "minecraft:spawner",
+                    "spawner": "minecraft:cave_spider"
                   }
                 }
               ]
@@ -114,6 +224,17 @@
           "area": "CORRIDORS",
           "furniture": [
             {
+              "at": "HIGH_ON_WALL",
+              "chance": 0.4,
+              "blocks": [
+                {
+                  "fixture": {
+                    "block": "minecraft:wall_torch[facing=south]"
+                  }
+                }
+              ]
+            },
+            {
               "at": "WALL",
               "chance": 0.2,
               "blocks": [
@@ -123,45 +244,24 @@
                   }
                 }
               ]
-            }
-          ]
-        },
-        {
-          "area": "END",
-          "furniture": [
+            },
             {
               "at": "WALL",
-              "count": 2,
+              "chance": 0.12,
               "blocks": [
                 {
                   "fixture": {
-                    "block": "minecraft:chest",
-                    "loot": [
-                      "sites/mine-hoard"
-                    ]
+                    "block": "minecraft:barrel[facing=up]"
                   }
                 }
               ]
             },
             {
-              "at": "WALL",
-              "count": 3,
+              "at": "CORNER",
+              "chance": 0.4,
               "blocks": [
                 {
-                  "fixture": {
-                    "block": "minecraft:raw_gold_block"
-                  }
-                }
-              ]
-            },
-            {
-              "at": "MIDDLE",
-              "blocks": [
-                {
-                  "fixture": {
-                    "block": "minecraft:spawner",
-                    "spawner": "minecraft:cave_spider"
-                  }
+                  "role": "rubble"
                 }
               ]
             }
@@ -175,7 +275,47 @@
           "chance": 0.08
         }
       ],
-      "lights": 0.5
+      "lights": 0.5,
+      "rooms": [
+        {
+          "place": [
+            "procedural/sites/mine/cart-station"
+          ],
+          "weight": 4,
+          "min": 1,
+          "max": 1,
+          "zone": [
+            0,
+            0.6
+          ]
+        },
+        {
+          "place": [
+            "procedural/sites/mine/flooded-shaft"
+          ],
+          "weight": 3,
+          "max": 1
+        },
+        {
+          "place": [
+            "procedural/sites/mine/gem-pocket"
+          ],
+          "weight": 3,
+          "min": 1,
+          "max": 1,
+          "zone": [
+            0.4,
+            1
+          ]
+        }
+      ],
+      "end": [
+        {
+          "place": [
+            "procedural/sites/mine/mother-lode"
+          ]
+        }
+      ]
     }
   }
 }

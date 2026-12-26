@@ -1,0 +1,252 @@
+{
+  "variants": 12,
+  "seed": 4611,
+  "params": [
+    {
+      "name": "low",
+      "whole": true,
+      "value": [
+        2,
+        3
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "hay",
+      "block": "minecraft:hay_block"
+    },
+    {
+      "role": "pole",
+      "block": "minecraft:oak_fence"
+    },
+    {
+      "role": "board",
+      "block": "minecraft:oak_planks"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "cluster": {
+              "layout": "LINE",
+              "count": [
+                2,
+                4
+              ],
+              "radius": [
+                4,
+                8
+              ],
+              "facing": 90,
+              "part": {
+                "role": "hay",
+                "children": [
+                  {
+                    "role": "hay",
+                    "stem": {
+                      "length": {
+                        "param": "low"
+                      },
+                      "radius": 1.45,
+                      "lean": 0
+                    },
+                    "children": [
+                      {
+                        "role": "hay",
+                        "stem": {
+                          "length": 2,
+                          "radius": 1,
+                          "lean": 0
+                        },
+                        "children": [
+                          {
+                            "role": "hay",
+                            "chance": 0.8,
+                            "stem": {
+                              "length": 2,
+                              "lean": 0
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "role": "hay",
+                "stem": {
+                  "length": [
+                    3,
+                    4
+                  ],
+                  "radius": [
+                    2.1,
+                    2.8
+                  ],
+                  "lean": 0,
+                  "taper": [
+                    [
+                      0,
+                      0.9
+                    ],
+                    [
+                      0.5,
+                      1.08
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "children": [
+                  {
+                    "role": "hay",
+                    "blob": {
+                      "radius": [
+                        2.4,
+                        3
+                      ],
+                      "height": [
+                        2.4,
+                        3.4
+                      ],
+                      "depth": 0,
+                      "profile": [
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          0.5,
+                          0.55
+                        ],
+                        [
+                          1,
+                          0.1
+                        ]
+                      ]
+                    },
+                    "children": [
+                      {
+                        "role": "pole",
+                        "stem": {
+                          "length": 2,
+                          "lean": 0
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "role": "pole",
+                "offset": {
+                  "x": [
+                    3.4,
+                    4
+                  ]
+                },
+                "blocks": [
+                  {
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "form": "FENCE"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "role": "hay",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 4
+                },
+                "children": [
+                  {
+                    "role": "hay",
+                    "box": {
+                      "width": 4,
+                      "height": 1,
+                      "depth": 2
+                    },
+                    "children": [
+                      {
+                        "role": "hay",
+                        "offset": {
+                          "x": -1
+                        },
+                        "stem": {
+                          "length": 2,
+                          "pitch": 0,
+                          "azimuth": 90
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "role": "hay",
+                "offset": {
+                  "x": 4,
+                  "z": 1
+                },
+                "stem": {
+                  "length": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:short_dry_grass",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:tall_dry_grass",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.34
+    }
+  ]
+}

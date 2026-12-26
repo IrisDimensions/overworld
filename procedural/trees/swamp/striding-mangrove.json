@@ -1,0 +1,266 @@
+{
+  "variants": 12,
+  "seed": 324,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:mangrove_wood",
+      "rules": [
+        {
+          "block": "minecraft:stripped_mangrove_wood",
+          "chance": 0.08,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:muddy_mangrove_roots",
+          "chance": 0.4,
+          "height": {
+            "from": 0,
+            "to": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:mangrove_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "offset": {
+        "x": -7,
+        "y": 7
+      },
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [14, 19]
+        },
+        "radius": 0.95,
+        "pitch": [2, 10],
+        "azimuth": 90,
+        "wave": [1.4, 2.6],
+        "wavePeriods": [0.7, 1.2],
+        "droop": 0.12,
+        "taper": [
+          [0, 1.1],
+          [1, 0.75]
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [9, 12],
+            "along": {
+              "from": 0,
+              "to": 1
+            },
+            "azimuth": "ALTERNATE",
+            "azimuthOffset": [-25, 25],
+            "pitch": [-46, -24],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [8, 11],
+                "bend": [-52, -30],
+                "taper": [
+                  [0, 1.3],
+                  [1, 0.9]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": 2,
+            "along": {
+              "from": 0,
+              "to": 0.02
+            },
+            "azimuth": "FAN",
+            "azimuthOffset": [160, 200],
+            "pitch": [-34, -18],
+            "fan": 50,
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [8, 11],
+                "bend": [-52, -30],
+                "taper": [
+                  [0, 1.3],
+                  [1, 0.9]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [3, 4],
+            "along": {
+              "from": 0.05,
+              "to": 0.97
+            },
+            "azimuth": "RANDOM",
+            "azimuthOffset": [0, 360],
+            "pitch": [64, 88],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [5, 10]
+                },
+                "radius": 0.62,
+                "bend": [-10, 14],
+                "sway": 0.6
+              },
+              "children": [
+                {
+                  "branches": {
+                    "count": [3, 5],
+                    "along": {
+                      "from": 0.6,
+                      "to": 1
+                    },
+                    "azimuth": "GOLDEN",
+                    "azimuthOffset": [0, 360],
+                    "pitch": [14, 44],
+                    "part": {
+                      "role": "wood",
+                      "stem": {
+                        "length": {
+                          "param": "size",
+                          "times": [2.4, 4]
+                        }
+                      },
+                      "children": [
+                        {
+                          "role": "leaves",
+                          "mode": "FILL",
+                          "blob": {
+                            "radius": [2, 2.7],
+                            "height": [0.8, 1.2],
+                            "depth": 0.3,
+                            "roughness": 0.22
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "role": "leaves",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": [2.3, 3],
+                    "height": [1, 1.4],
+                    "depth": 0.3,
+                    "roughness": 0.22
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "wood",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [4, 6]
+            },
+            "radius": 0.62,
+            "bend": [-10, 14],
+            "sway": 0.6
+          },
+          "children": [
+            {
+              "branches": {
+                "count": [3, 5],
+                "along": {
+                  "from": 0.6,
+                  "to": 1
+                },
+                "azimuth": "GOLDEN",
+                "azimuthOffset": [0, 360],
+                "pitch": [14, 44],
+                "part": {
+                  "role": "wood",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [2.4, 4]
+                    }
+                  },
+                  "children": [
+                    {
+                      "role": "leaves",
+                      "mode": "FILL",
+                      "blob": {
+                        "radius": [2, 2.7],
+                        "height": [0.8, 1.2],
+                        "depth": 0.3,
+                        "roughness": 0.22
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "role": "leaves",
+              "mode": "FILL",
+              "blob": {
+                "radius": [2.3, 3],
+                "height": [1, 1.4],
+                "depth": 0.3,
+                "roughness": 0.22
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 12,
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:mangrove_propagule[hanging=true,age=4]",
+      "on": [
+        "leaves"
+      ],
+      "at": "BELOW",
+      "chance": 0.05
+    },
+    {
+      "block": "minecraft:moss_carpet",
+      "on": [
+        "wood"
+      ],
+      "at": "ABOVE",
+      "chance": 0.08
+    },
+    {
+      "block": "minecraft:vine",
+      "on": [
+        "leaves"
+      ],
+      "at": "BELOW",
+      "chance": 0.02,
+      "length": [2, 8]
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "variants": 16,
+  "seed": 41011,
+  "rootRole": "stalk",
+  "params": [
+    {
+      "name": "tall",
+      "value": [8, 27]
+    },
+    {
+      "name": "cap",
+      "value": [3.4, 8]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:mushroom_stem"
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:red_mushroom_block",
+      "rules": [
+        {
+          "block": "minecraft:mushroom_stem",
+          "face": "UP",
+          "chance": 0.2,
+          "pattern": "PATCHES",
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "role": "gills",
+      "block": "minecraft:mushroom_stem"
+    },
+    {
+      "role": "skirt",
+      "block": "minecraft:mushroom_stem"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 4,
+          "part": {
+            "role": "stalk",
+            "stem": {
+              "length": {
+                "param": "tall"
+              },
+              "radius": {
+                "param": "cap",
+                "times": 0.2,
+                "plus": 0.25
+              },
+              "lean": [0, 7],
+              "sway": 0.5,
+              "taper": [
+                [0, 1.9],
+                [0.12, 1.5],
+                [0.25, 1.05],
+                [1, 0.85]
+              ]
+            },
+            "children": [
+              {
+                "role": "skirt",
+                "at": 0.74,
+                "mode": "FILL",
+                "blob": {
+                  "radius": {
+                    "param": "cap",
+                    "times": 0.42,
+                    "plus": 0.3
+                  },
+                  "height": 0,
+                  "depth": 1,
+                  "shell": 1,
+                  "open": true,
+                  "profile": [
+                    [0, 1],
+                    [1, 0.75]
+                  ]
+                }
+              },
+              {
+                "role": "cap",
+                "blob": {
+                  "radius": {
+                    "param": "cap"
+                  },
+                  "height": {
+                    "param": "cap",
+                    "times": 0.62
+                  },
+                  "depth": 0,
+                  "shell": 1.3,
+                  "open": true,
+                  "profile": [
+                    [0, 1],
+                    [0.35, 0.93],
+                    [0.7, 0.68],
+                    [1, 0.22]
+                  ],
+                  "roughness": 0.05
+                },
+                "children": [
+                  {
+                    "role": "gills",
+                    "at": 0,
+                    "mode": "FILL",
+                    "blob": {
+                      "radius": {
+                        "param": "cap",
+                        "times": 0.78
+                      },
+                      "height": 0,
+                      "depth": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "stalk",
+            "stem": {
+              "length": {
+                "param": "tall",
+                "times": 1.1
+              },
+              "radius": {
+                "param": "cap",
+                "times": 0.18,
+                "plus": 0.2
+              },
+              "lean": [0, 9],
+              "sway": 0.7,
+              "taper": [
+                [0, 1.8],
+                [0.2, 1.1],
+                [1, 0.9]
+              ]
+            },
+            "children": [
+              {
+                "role": "skirt",
+                "at": 0.68,
+                "mode": "FILL",
+                "blob": {
+                  "radius": {
+                    "param": "cap",
+                    "times": 0.36,
+                    "plus": 0.3
+                  },
+                  "height": 0,
+                  "depth": 1,
+                  "shell": 1,
+                  "open": true,
+                  "profile": [
+                    [0, 1],
+                    [1, 0.75]
+                  ]
+                }
+              },
+              {
+                "role": "gills",
+                "blob": {
+                  "radius": {
+                    "param": "cap",
+                    "times": 0.75
+                  },
+                  "height": 1.4,
+                  "depth": 0,
+                  "profile": [
+                    [0, 0.35],
+                    [1, 1]
+                  ]
+                }
+              },
+              {
+                "role": "cap",
+                "offset": {
+                  "y": 1
+                },
+                "blob": {
+                  "radius": {
+                    "param": "cap",
+                    "times": 1.25
+                  },
+                  "height": 1,
+                  "depth": 0,
+                  "shell": 1,
+                  "open": true,
+                  "profile": [
+                    [0, 0.74],
+                    [1, 1]
+                  ],
+                  "roughness": 0.05
+                }
+              },
+              {
+                "role": "cap",
+                "offset": {
+                  "y": 2
+                },
+                "blob": {
+                  "radius": {
+                    "param": "cap",
+                    "times": 0.8
+                  },
+                  "height": 0,
+                  "depth": 0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "stalk",
+            "stem": {
+              "length": {
+                "param": "tall",
+                "times": 0.42
+              },
+              "radius": {
+                "param": "cap",
+                "times": 0.3,
+                "plus": 0.2
+              },
+              "lean": [0, 5],
+              "taper": [
+                [0, 1.5],
+                [1, 1]
+              ]
+            },
+            "children": [
+              {
+                "role": "cap",
+                "blob": {
+                  "radius": {
+                    "param": "cap",
+                    "times": 0.72
+                  },
+                  "height": {
+                    "param": "cap",
+                    "times": 0.95
+                  },
+                  "depth": {
+                    "param": "cap",
+                    "times": 0.35
+                  },
+                  "roughness": 0.05
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              {
+                "role": "stalk",
+                "stem": {
+                  "length": {
+                    "param": "tall",
+                    "times": [0.8, 1]
+                  },
+                  "radius": 0.75,
+                  "lean": [2, 8],
+                  "taper": [
+                    [0, 1.5],
+                    [0.3, 1],
+                    [1, 0.9]
+                  ]
+                },
+                "children": [
+                  {
+                    "role": "gills",
+                    "blob": {
+                      "radius": 1.8,
+                      "height": 0,
+                      "depth": 0
+                    }
+                  },
+                  {
+                    "role": "cap",
+                    "blob": {
+                      "radius": [3.4, 4.2],
+                      "height": [1.8, 2.6],
+                      "depth": 0,
+                      "profile": [
+                        [0, 1],
+                        [0.4, 0.92],
+                        [0.75, 0.6],
+                        [1, 0.2]
+                      ],
+                      "roughness": 0.05
+                    }
+                  }
+                ]
+              },
+              {
+                "cluster": {
+                  "layout": "RING",
+                  "count": 1,
+                  "radius": 3.2,
+                  "facing": [90, 150],
+                  "part": {
+                    "role": "stalk",
+                    "stem": {
+                      "length": {
+                        "param": "tall",
+                        "times": [0.5, 0.66]
+                      },
+                      "radius": 0.75,
+                      "lean": [6, 14],
+                      "taper": [
+                        [0, 1.5],
+                        [0.3, 1],
+                        [1, 0.9]
+                      ]
+                    },
+                    "children": [
+                      {
+                        "role": "gills",
+                        "blob": {
+                          "radius": 1.8,
+                          "height": 0,
+                          "depth": 0
+                        }
+                      },
+                      {
+                        "role": "cap",
+                        "blob": {
+                          "radius": [2.6, 3.4],
+                          "height": [1.8, 2.6],
+                          "depth": 0,
+                          "profile": [
+                            [0, 1],
+                            [0.4, 0.92],
+                            [0.75, 0.6],
+                            [1, 0.2]
+                          ],
+                          "roughness": 0.05
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "cluster": {
+                  "layout": "RING",
+                  "count": 1,
+                  "radius": 3.4,
+                  "facing": [210, 270],
+                  "part": {
+                    "role": "stalk",
+                    "stem": {
+                      "length": {
+                        "param": "tall",
+                        "times": [0.28, 0.4]
+                      },
+                      "radius": 0.75,
+                      "lean": [8, 18],
+                      "taper": [
+                        [0, 1.5],
+                        [0.3, 1],
+                        [1, 0.9]
+                      ]
+                    },
+                    "children": [
+                      {
+                        "role": "gills",
+                        "blob": {
+                          "radius": 1.8,
+                          "height": 0,
+                          "depth": 0
+                        }
+                      },
+                      {
+                        "role": "cap",
+                        "blob": {
+                          "radius": [2, 2.6],
+                          "height": [1.8, 2.6],
+                          "depth": 0,
+                          "profile": [
+                            [0, 1],
+                            [0.4, 0.92],
+                            [0.75, 0.6],
+                            [1, 0.2]
+                          ],
+                          "roughness": 0.05
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:red_mushroom",
+      "at": "GROUND",
+      "radius": 3,
+      "chance": 0.05
+    }
+  ]
+}

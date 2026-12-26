@@ -7,12 +7,15 @@
   "customDerivitives": [
     {
       "id": "frozen_spruce_plains",
-      "waterFogColor": "#216FC4",
-      "foliageColor": "#B8D0E1",
-      "downfallType": "snow",
       "temperature": -3,
-      "fogColor": "#A6D1FF",
-      "grassColor": "#D0E1FF"
+      "humidity": 0.4,
+      "downfallType": "snow",
+      "skyColor": "#B1C6E1",
+      "fogColor": "#D6E3F0",
+      "waterColor": "#6590BB",
+      "waterFogColor": "#2D4965",
+      "grassColor": "#CDD8EC",
+      "foliageColor": "#93AECA"
     }
   ],
   "children": [
@@ -65,40 +68,181 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/spruce-l-m-evergreen-c0-8-oak-dark-oak-leaves"
-  ],
   "decorators": [
     {
       "chance": 1,
       "variance": {
-        "style": "NOWHERE",
-        "zoom": 0.5
+        "style": "SIMPLEX",
+        "zoom": 0.45
       },
       "palette": [
-        {
-          "data": {
-            "layers": 1
-          },
-          "block": "minecraft:snow"
-        },
         {
           "block": "minecraft:air"
         },
         {
+          "block": "minecraft:snow",
           "data": {
-            "layers": 2
-          },
-          "block": "minecraft:snow"
+            "layers": 1
+          }
         },
         {
+          "block": "minecraft:snow",
           "data": {
-            "layers": 3
-          },
-          "block": "minecraft:snow"
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 2
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 1
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.12,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:pale_moss_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:pale_moss_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:spruce_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:spruce_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
         }
       ]
     }
   ],
-  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
+  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/frozen/harp-spruce"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/frozen/candelabra-spruce"
+        ],
+        "chance": 0.4,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/erratic"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/stone-rings"
+        ],
+        "chance": 0.08,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/snowed-cairn"
+        ],
+        "chance": 0.003
+      }
+    ]
+  }
 }

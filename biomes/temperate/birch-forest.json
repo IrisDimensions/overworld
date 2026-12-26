@@ -4,6 +4,20 @@
   "rarity": 6,
   "derivative": "minecraft:birch_forest",
   "vanillaDerivative": "minecraft:birch_forest",
+  "customDerivitives": [
+    {
+      "id": "temperate_birch_forest",
+      "temperature": 0.6,
+      "humidity": 0.6,
+      "downfallType": "rain",
+      "skyColor": "#95C1E1",
+      "fogColor": "#C5DEE7",
+      "waterColor": "#5C99AD",
+      "waterFogColor": "#254B57",
+      "grassColor": "#99B769",
+      "foliageColor": "#92AA59"
+    }
+  ],
   "children": [
     "temperate/birch-thin",
     "temperate/birch-forest-extended",
@@ -38,8 +52,6 @@
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
   "objects": [
-    "snippet/object-placer/clutter/bincluster-paint-c0-0025",
-    "snippet/object-placer/clutter/camp-paint-c0-00375",
     {
       "chance": 0.29,
       "density": 3,
@@ -67,8 +79,7 @@
       ]
     },
     "snippet/object-placer/trees/birch-forest-c0-08-d4",
-    "snippet/object-placer/trees/birch-antioch-b-c0-08-d2",
-    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
+    "snippet/object-placer/trees/birch-antioch-b-c0-08-d2"
   ],
   "decorators": [
     "snippet/decorator/flowers/allium-mix-c0-03",
@@ -109,13 +120,59 @@
         "generated/henge/plains-henge",
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
-        "generated/camp/plains-camp",
-        "generated/cottage/gingerbread-house"
+        "generated/camp/plains-camp"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/woodland/boulder-nest"
+        ],
+        "chance": 0.035
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/fungi/surface/fairy-ring"
+        ],
+        "chance": 0.01,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/forest-floor"
+        ],
+        "chance": 0.15,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/broken-cart"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

@@ -1,0 +1,155 @@
+{
+  "variants": 12,
+  "seed": 41091,
+  "rootRole": "stalk",
+  "rootExtension": 7,
+  "params": [
+    {
+      "name": "tall",
+      "value": [4, 9]
+    },
+    {
+      "name": "cap",
+      "value": [5, 8.5]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:nether_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:crimson_hyphae",
+          "height": {
+            "from": 0.9,
+            "to": 1
+          },
+          "face": "UP",
+          "chance": 0.5,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "gills",
+      "block": "minecraft:shroomlight",
+      "rules": [
+        {
+          "block": "minecraft:crimson_hyphae",
+          "chance": 0.65
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "offset": {
+        "y": 5
+      },
+      "stem": {
+        "length": {
+          "param": "tall"
+        },
+        "radius": 1.1,
+        "lean": [0, 8],
+        "sway": 0.6,
+        "taper": [
+          [0, 1.1],
+          [1, 0.9]
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [4, 6],
+            "along": {
+              "from": 0,
+              "to": 0.12
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [12, 34],
+            "part": {
+              "role": "stalk",
+              "stem": {
+                "length": [6, 8],
+                "radius": 0.75,
+                "bend": [70, 95],
+                "taper": [
+                  [0, 1.1],
+                  [1, 0.7]
+                ]
+              },
+              "children": [
+                {
+                  "role": "stalk",
+                  "stem": {
+                    "length": [4, 6],
+                    "radius": 0.5,
+                    "pitch": -88
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "gills",
+          "blob": {
+            "radius": {
+              "param": "cap",
+              "times": 0.72
+            },
+            "height": 0,
+            "depth": 0
+          }
+        },
+        {
+          "role": "cap",
+          "blob": {
+            "radius": {
+              "param": "cap"
+            },
+            "height": {
+              "param": "cap",
+              "times": 0.4
+            },
+            "depth": 1,
+            "shell": 1.5,
+            "open": true,
+            "profile": [
+              [0, 0.93],
+              [0.2, 1],
+              [0.55, 0.86],
+              [0.85, 0.5],
+              [1, 0.2]
+            ],
+            "roughness": 0.18
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "cap"
+      ],
+      "at": "BELOW",
+      "length": [1, 5],
+      "chance": 0.16
+    },
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 4,
+      "chance": 0.1
+    }
+  ]
+}

@@ -3,6 +3,20 @@
   "color": "#416DFF",
   "derivative": "minecraft:deep_ocean",
   "vanillaDerivative": "minecraft:deep_ocean",
+  "customDerivitives": [
+    {
+      "id": "temperate_sea_ocean_deep",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#89B2DC",
+      "fogColor": "#B6D1DE",
+      "waterColor": "#275985",
+      "waterFogColor": "#062747",
+      "grassColor": "#86AC66",
+      "foliageColor": "#6C9856"
+    }
+  ],
   "generators": [
     {
       "min": -72,
@@ -54,39 +68,182 @@
   ],
   "objects": [
     {
-      "chance": 0.01,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "underwater": true,
       "place": [
-        "clutter/substat1",
-        "clutter/substat2",
-        "clutter/substat3",
-        "clutter/substat4",
-        "clutter/substat5"
+        "procedural/shipwrecks/sunken-cog",
+        "procedural/shipwrecks/sunken-galleon",
+        "procedural/shipwrecks/sunken-whaler"
+      ],
+      "chance": 0.0018,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/cold-town"
+      ],
+      "chance": 0.0009,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/cold-hamlet"
+      ],
+      "chance": 0.0017,
+      "separation": 128,
+      "underwater": true,
+      "forcePlace": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
       ]
     }
   ],
   "decorators": [
     "snippet/decorator/sea/soul-sand-magma-c0-0006",
     {
-      "chance": 0.07,
+      "chance": 0.13,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "exponent": 2
+      },
+      "partOf": "SEA_FLOOR",
+      "stackMin": 4,
+      "stackMax": 18,
+      "heightVariance": {
+        "style": "STATIC"
+      },
+      "palette": [
+        {
+          "block": "minecraft:kelp_plant"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.086,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
+      "partOf": "SEA_FLOOR",
       "palette": [
         {
           "block": "minecraft:seagrass"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
         }
-      ],
-      "partOf": "SEA_FLOOR"
+      ]
     },
-    "snippet/decorator/sea/kelp-seafloor-c0-013",
     "snippet/decorator/sea/sea-pickle-c0-001"
   ],
-  "slab": "snippet/biome-palette/slab/sandstone-sparse"
+  "slab": "snippet/biome-palette/slab/sandstone-sparse",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/seabed/seabed-stones"
+        ],
+        "chance": 0.1,
+        "underwater": true
+      },
+      {
+        "place": [
+          "procedural/rocks/seabed/black-smoker"
+        ],
+        "chance": 0.03,
+        "underwater": true
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/sunken-circle"
+        ],
+        "chance": 0.003,
+        "underwater": true
+      }
+    ]
+  }
 }

@@ -4,6 +4,20 @@
   "rarity": 2,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
+  "customDerivitives": [
+    {
+      "id": "temperate_plains",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#8EB9E2",
+      "fogColor": "#BDD8E4",
+      "waterColor": "#4F8FAD",
+      "waterFogColor": "#1D4658",
+      "grassColor": "#95B964",
+      "foliageColor": "#79A54B"
+    }
+  ],
   "generators": [
     {
       "min": 7,
@@ -55,34 +69,116 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/clutter/camp-paint-c0-00975-set1-3-4-5",
-    "snippet/object-placer/clutter/camp-paint-c0-00675",
-    "snippet/object-placer/trees/oak-hoak-shoak-c0-01",
-    "snippet/object-placer/clutter/obelisk-c0-005",
-    "snippet/object-placer/clutter/genericpeak-paint-c0-002",
-    "snippet/object-placer/trees/oak-generic-c0-07",
-    "snippet/object-placer/clutter/pumpkins-statue-paint-c0-008"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/field-oak"
+        ],
+        "chance": 0.035,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/meadow/boulder-nest"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/bare-rock"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/pumpkin-patch"
+        ],
+        "chance": 0.006,
+        "mode": "PAINT",
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/broken-cart"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/tent-camp"
+        ],
+        "chance": 0.005,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-004",
     {
-      "chance": 0.01,
+      "chance": 0.5,
       "palette": [
+        {
+          "block": "minecraft:short_grass",
+          "weight": 14
+        },
         {
           "block": "minecraft:tall_grass"
         }
       ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.092,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6,
+        "exponent": 2
+      },
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:oxeye_daisy",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:azure_bluet",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:dandelion",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:poppy",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air"
         }
       ]
     },
-    "snippet/decorator/plants/leaf-litter",
+    "snippet/decorator/plants/leaf-litter-veins-c0-25",
     "snippet/decorator/shrubs/bush"
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"

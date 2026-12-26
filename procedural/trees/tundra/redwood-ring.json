@@ -1,0 +1,255 @@
+{
+  "variants": 8,
+  "seed": 71603,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:mangrove_wood"
+    },
+    {
+      "role": "needles",
+      "block": "minecraft:spruce_leaves"
+    },
+    {
+      "role": "stump",
+      "block": "minecraft:stripped_spruce_wood",
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "face": "UP",
+          "chance": 0.5,
+          "pattern": "PATCHES",
+          "scale": 2
+        },
+        {
+          "block": "minecraft:mangrove_wood",
+          "chance": 0.7,
+          "pattern": "PATCHES",
+          "scale": 2.5
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "stump",
+      "stem": {
+        "length": [
+          2.5,
+          4
+        ],
+        "radius": [
+          2.6,
+          3.2
+        ],
+        "taper": [
+          [
+            0,
+            1.2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "lean": 0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "mode": "CARVE",
+      "offset": {
+        "y": 2.4
+      },
+      "blob": {
+        "radius": [
+          1.7,
+          2.1
+        ],
+        "height": 4,
+        "depth": 1
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [
+          5,
+          7
+        ],
+        "radius": [
+          5.5,
+          6.5
+        ],
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": [
+              26,
+              42
+            ],
+            "radius": [
+              0.8,
+              1.1
+            ],
+            "taper": [
+              [
+                0,
+                1.35
+              ],
+              [
+                0.1,
+                1
+              ],
+              [
+                1,
+                0.35
+              ]
+            ],
+            "lean": [
+              0,
+              3
+            ],
+            "sway": 0.6
+          },
+          "children": [
+            {
+              "branches": {
+                "count": 4,
+                "along": {
+                  "from": 0.02,
+                  "to": 0.07
+                },
+                "azimuth": "EVEN",
+                "pitch": [
+                  -22,
+                  -8
+                ],
+                "azimuthOffset": [
+                  0,
+                  360
+                ],
+                "part": {
+                  "role": "wood",
+                  "stem": {
+                    "length": [
+                      2,
+                      3
+                    ],
+                    "radius": 0.5,
+                    "droop": 0.15,
+                    "taper": [
+                      [
+                        0,
+                        1.2
+                      ],
+                      [
+                        1,
+                        0.7
+                      ]
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "branches": {
+                "count": [
+                  18,
+                  24
+                ],
+                "along": {
+                  "from": 0.4,
+                  "to": 0.97
+                },
+                "azimuth": "GOLDEN",
+                "pitch": [
+                  -18,
+                  4
+                ],
+                "azimuthOffset": [
+                  0,
+                  360
+                ],
+                "part": {
+                  "role": "wood",
+                  "stem": {
+                    "length": [
+                      [
+                        0,
+                        4.4
+                      ],
+                      [
+                        1,
+                        1.2
+                      ]
+                    ],
+                    "radius": 0.5,
+                    "droop": [
+                      0.15,
+                      0.35
+                    ]
+                  },
+                  "children": [
+                    {
+                      "role": "needles",
+                      "mode": "FILL",
+                      "at": 0.5,
+                      "blob": {
+                        "radius": [
+                          [
+                            0,
+                            1.7
+                          ],
+                          [
+                            1,
+                            1.1
+                          ]
+                        ],
+                        "height": 1.1,
+                        "depth": 0.5,
+                        "jitter": 0.3
+                      }
+                    },
+                    {
+                      "role": "needles",
+                      "mode": "FILL",
+                      "blob": {
+                        "radius": [
+                          [
+                            0,
+                            1.7
+                          ],
+                          [
+                            1,
+                            1.1
+                          ]
+                        ],
+                        "height": 0.7,
+                        "depth": 0.5,
+                        "jitter": 0.3
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "role": "needles",
+              "mode": "FILL",
+              "blob": {
+                "radius": 0.9,
+                "height": 2.4,
+                "depth": 1
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "rootRole": "wood",
+  "rootExtension": 10,
+  "canopyRole": "needles",
+  "joined": true
+}

@@ -13,10 +13,16 @@
   },
   "customDerivitives": [
     {
-      "foliageColor": "#60A17B",
-      "id": "snowy_slopes",
+      "id": "vanilla_snowy_slopes",
+      "temperature": -0.3,
+      "humidity": 0.9,
+      "downfallType": "snow",
+      "skyColor": "#A8C2EF",
+      "fogColor": "#CCE1F4",
+      "waterColor": "#658FC2",
+      "waterFogColor": "#203C5D",
       "grassColor": "#80B497",
-      "waterColor": "#3938C9"
+      "foliageColor": "#60A17B"
     }
   ],
   "generators": [
@@ -37,37 +43,60 @@
     "snippet/biome-palette/soil/dirt-3-3-flat3",
     "snippet/biome-palette/soil/dirt-stone-3-3-flat3"
   ],
-  "objects": [
-    {
-      "mode": "PAINT",
-      "chance": 0.025,
-      "place": [
-        "clutter/sbush1",
-        "clutter/sbush2",
-        "clutter/sbush3"
-      ]
-    },
-    "snippet/object-placer/clutter/stone-stoneboulder-paint-c0-055"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/frost/outcrop"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/creeping-pine"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/stone-man"
+        ],
+        "chance": 0.004
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/flowers/meadow-mix-c0-2-simplex-z0-2",
+    "snippet/decorator/snow/patchy-layer-c1",
     {
-      "chance": 0.01,
+      "chance": 0.114,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.65,
+        "exponent": 2
+      },
       "palette": [
         {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.5,
-      "palette": [
+          "block": "minecraft:snow",
+          "weight": 2,
+          "data": {
+            "layers": 2
+          }
+        },
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:snow",
+          "weight": 2,
+          "data": {
+            "layers": 3
+          }
+        },
+        {
+          "block": "minecraft:snow",
+          "data": {
+            "layers": 4
+          }
         }
       ]
-    },
-    "snippet/decorator/shrubs/sweet-berry-young-c0-02"
+    }
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
   "structures": [

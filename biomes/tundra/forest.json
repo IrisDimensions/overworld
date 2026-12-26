@@ -11,10 +11,15 @@
   "customDerivitives": [
     {
       "id": "tundra_forest",
-      "grassColor": "#56B16F",
-      "waterColor": "#80B4C6",
-      "waterFogColor": "#80B4C6",
-      "fogColor": "#8091C6"
+      "temperature": 0.3,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#85AECA",
+      "fogColor": "#AEC7D4",
+      "waterColor": "#4C7E85",
+      "waterFogColor": "#1A3D42",
+      "grassColor": "#639C6F",
+      "foliageColor": "#45805B"
     }
   ],
   "children": [
@@ -48,74 +53,94 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/gravelsplotch-paint-c0-75",
+  "decorators": [
     {
-      "chance": 0.8,
-      "density": 1,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+      "chance": 0.42,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
       },
-      "place": [
-        "trees/spruce/levergreen1",
-        "trees/spruce/levergreen2",
-        "trees/spruce/levergreen1",
-        "trees/spruce/levergreen2",
-        "trees/spruce/levergreen1",
-        "trees/spruce/levergreen2",
-        "trees/spruce/levergreen3",
-        "trees/spruce/levergreen4",
-        "trees/spruce/levergreen5",
-        "trees/spruce/levergreen6",
-        "trees/spruce/mevergreen1",
-        "trees/spruce/mevergreen2",
-        "trees/spruce/mevergreen3"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
-    },
-    "snippet/object-placer/clutter/obelisk-c0-01",
-    {
-      "chance": 0.35,
-      "place": [
-        "trees/spruce/pine1",
-        "trees/spruce/pine2",
-        "trees/spruce/pine3",
-        "trees/spruce/pine4",
-        "trees/spruce/pine5",
-        "trees/spruce/pine6",
-        "trees/spruce/pine7",
-        "trees/spruce/pine8",
-        "trees/spruce/pine9",
-        "trees/spruce/pine10",
-        "trees/spruce/pine11",
-        "trees/spruce/pine12"
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
       ]
     },
-    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
-  ],
-  "decorators": [
-    "snippet/decorator/flowers/tulip-orchid-poppy-c0-01",
-    "snippet/decorator/shrubs/sweet-berry-c0-001",
     {
-      "chance": 0.2,
+      "chance": 0.1,
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.12,
       "palette": [
         {
           "block": "minecraft:short_grass"
         }
       ]
     },
-    "snippet/decorator/plants/leaf-litter",
-    "snippet/decorator/shrubs/bush"
+    {
+      "chance": 0.022,
+      "palette": [
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 1
+          }
+        },
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 2
+          }
+        },
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 3
+          }
+        },
+        {
+          "block": "minecraft:sweet_berry_bush",
+          "data": {
+            "age": 3
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:large_fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 6
+        }
+      ]
+    },
+    "snippet/decorator/plants/leaf-litter"
   ],
   "childShrinkFactor": 2.4,
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
@@ -176,13 +201,116 @@
         "generated/stone-circle/northern-stone-circle",
         "generated/henge/northern-henge",
         "generated/graveyard/northern-graveyard",
-        "generated/temple/mountain-temple",
-        "generated/cottage/gingerbread-house"
+        "generated/temple/mountain-temple"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/plains-outpost",
+        "generated/outpost/taiga-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    },
+    {
+      "placementId": "generated-mansions",
+      "structures": [
+        "generated/mansion/moss-mansion",
+        "generated/mansion/ash-mansion",
+        "generated/mansion/wine-mansion"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7334
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/black-spruce"
+        ],
+        "chance": 0.95,
+        "density": 3,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/leaning-black-spruce"
+        ],
+        "chance": 0.7,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/black-spruce-clump"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.3,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/outcrop"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/spruce-thicket"
+        ],
+        "chance": 0.12
+      },
+      {
+        "place": [
+          "procedural/remains/supply-cache"
+        ],
+        "chance": 0.0025,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

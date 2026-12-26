@@ -6,12 +6,16 @@
   "vanillaDerivative": "minecraft:mushroom_fields",
   "customDerivitives": [
     {
-      "id": "mushroom_beach",
-      "waterColor": "#B4B2FF",
-      "foliageColor": "#C9A9FF",
-      "waterFogColor": "#BD94DF",
-      "grassColor": "#A2A2FF",
-      "fogColor": "#CACDFF"
+      "id": "mushroom_shore_beach",
+      "temperature": 0.9,
+      "humidity": 1.0,
+      "downfallType": "rain",
+      "skyColor": "#C1BFE7",
+      "fogColor": "#DCD4F1",
+      "waterColor": "#A8ADDD",
+      "waterFogColor": "#595C7D",
+      "grassColor": "#B1AAD8",
+      "foliageColor": "#C7B7E8"
     }
   ],
   "generators": [
@@ -65,5 +69,105 @@
         "block": "minecraft:air"
       }
     ]
-  }
+  },
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/mild-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-cog",
+        "generated/shipwreck/stranded-galleon",
+        "generated/shipwreck/stranded-whaler"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mushroom/puffball"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mushroom/boulder-nest"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/shore/driftwood"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
+  "decorators": [
+    "snippet/decorator/pebbles/stone-c0-009",
+    {
+      "chance": 0.02,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:red_mushroom"
+        }
+      ]
+    }
+  ]
 }

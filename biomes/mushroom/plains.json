@@ -7,11 +7,15 @@
   "customDerivitives": [
     {
       "id": "mushroom_plains",
-      "waterColor": "#B4B2FF",
-      "foliageColor": "#CAB2DC",
-      "waterFogColor": "#BD94DF",
-      "grassColor": "#B39EC2",
-      "fogColor": "#CACDFF"
+      "temperature": 0.9,
+      "humidity": 1.0,
+      "downfallType": "rain",
+      "skyColor": "#BFB7E5",
+      "fogColor": "#DACBED",
+      "waterColor": "#A29DD4",
+      "waterFogColor": "#575378",
+      "grassColor": "#B79FCD",
+      "foliageColor": "#CDB2DC"
     }
   ],
   "generators": [
@@ -42,16 +46,10 @@
     "snippet/biome-palette/soil/dirt-coarse-2-4",
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/mushroom-mushclut-c0-08-d2",
-    "snippet/object-placer/trees/mushroom-mushclut-c0-08-d2-brown-caps",
-    "snippet/object-placer/trees/mushroom-smolshroom-c0-025-d1-brown-caps",
-    "snippet/object-placer/trees/mushroom-smolshroom-c0-1-d1"
-  ],
   "decorators": [
     "snippet/decorator/pebbles/stone-c0-005",
     {
-      "chance": 0.007,
+      "chance": 0.012,
       "palette": [
         {
           "block": "minecraft:red_mushroom"
@@ -60,6 +58,25 @@
           "block": "minecraft:brown_mushroom"
         }
       ]
+    },
+    {
+      "chance": 0.035,
+      "style": {
+        "style": "WOOD",
+        "zoom": 0.6
+      },
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom"
+        },
+        {
+          "block": "minecraft:red_mushroom"
+        }
+      ],
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.3
+      }
     }
   ],
   "slab": {
@@ -94,5 +111,95 @@
       "separation": 7,
       "salt": 7311
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mushroom/puffball"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "maximumSlope": 3
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/mushroom/fairy-ring"
+        ],
+        "chance": 0.09,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/mushroom/giant-parasol"
+        ],
+        "chance": 0.07,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mushroom/mushroom-rock"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mushroom/boulder-nest"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

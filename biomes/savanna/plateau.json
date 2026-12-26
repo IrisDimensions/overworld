@@ -11,10 +11,15 @@
   "customDerivitives": [
     {
       "id": "savanna_plateau",
-      "grassColor": "#FFCB31",
-      "foliageColor": "#D6A513",
-      "waterColor": "#33CB99",
-      "downfallType": "none"
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#9CBBDA",
+      "fogColor": "#E5D1B4",
+      "waterColor": "#5B9499",
+      "waterFogColor": "#294C4F",
+      "grassColor": "#DCBA56",
+      "foliageColor": "#BB963D"
     }
   ],
   "generators": [
@@ -57,10 +62,25 @@
       ]
     },
     {
-      "zoom": 0.75,
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:grass_block"
+          "block": "minecraft:gravel",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:coarse_dirt",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 5
         }
       ]
     },
@@ -75,55 +95,157 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/clutter/camp-c0-00175",
-    "snippet/object-placer/clutter/bincluster-paint-c0-005",
-    "snippet/object-placer/trees/acacia-savannad-c0-07",
-    "snippet/object-placer/trees/acacia-savannaf-c0-2",
-    "snippet/object-placer/trees/acacia-savannas-c0-04",
-    "snippet/object-placer/clutter/savrock-c0-1"
-  ],
   "decorators": [
     {
-      "chance": 0.001,
-      "palette": [
+      "chance": 0.4,
+      "whitelist": [
         {
-          "block": "minecraft:dead_bush"
-        }
-      ]
-    },
-    {
-      "chance": 0.0005,
-      "stackMax": 2,
-      "palette": [
+          "block": "minecraft:grass_block"
+        },
         {
-          "block": "minecraft:cactus"
+          "block": "minecraft:coarse_dirt"
         }
       ],
-      "stackMin": 1
-    },
-    "snippet/decorator/plants/cactus-flowering-max2-c0-0005",
-    {
-      "chance": 0.3,
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:short_dry_grass",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:tall_dry_grass",
+          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.01,
+      "chance": 0.12,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:cactus_flower"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
         }
       ]
     },
-    "snippet/decorator/grass/dry-grass"
+    {
+      "chance": 0.071,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:torchflower"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    "snippet/decorator/pebbles/stone-c0-009"
   ],
   "biomeSkyScatter": [
     "minecraft:desert",
     "minecraft:savanna"
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
+  "structures": [
+    {
+      "placementId": "generated-wells",
+      "structures": [
+        "generated/well/savanna-well"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 38,
+      "separation": 16,
+      "salt": 7323
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/savanna/quiver-tree"
+        ],
+        "chance": 0.15,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/savanna/young-quiver-tree"
+        ],
+        "chance": 0.25,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/savanna/balanced-rock"
+        ],
+        "chance": 0.025
+      },
+      {
+        "place": [
+          "procedural/rocks/savanna/boulder-nest"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/agave"
+        ],
+        "chance": 0.08
+      },
+      {
+        "place": [
+          "procedural/remains/prospector-camp"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

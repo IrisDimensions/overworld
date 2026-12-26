@@ -3,6 +3,20 @@
   "color": "#4639C0",
   "derivative": "minecraft:warm_ocean",
   "vanillaDerivative": "minecraft:warm_ocean",
+  "customDerivitives": [
+    {
+      "id": "ocean_warm_bottom",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#88C9E2",
+      "fogColor": "#C2E1E7",
+      "waterColor": "#31B6B8",
+      "waterFogColor": "#036364",
+      "grassColor": "#A0B664",
+      "foliageColor": "#89A455"
+    }
+  ],
   "generators": [
     {
       "generator": "underwater",
@@ -21,64 +35,78 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "clutter/coralpink1",
-        "clutter/coralpink2",
-        "clutter/coralpink3",
-        "clutter/coralpink4",
-        "clutter/coralpurp1",
-        "clutter/coralpurp2",
-        "clutter/coralpurp3",
-        "clutter/coralred1",
-        "clutter/coralby1",
-        "clutter/coralby2",
-        "clutter/coralby3",
-        "clutter/coralby4"
-      ],
-      "chance": 0.3,
-      "density": 3,
-      "underwater": true,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/reef/coral-ridge"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
           "enabled": true,
-          "interval": 90,
-          "max": 360,
-          "min": -360
-        }
-      }
-    },
-    {
-      "place": [
-        "clutter/stonedirtsetter1",
-        "clutter/stonedirtsetter2",
-        "clutter/stonedirtsetter3",
-        "clutter/stonedirtsetter4",
-        "clutter/stonedirtsetter5",
-        "clutter/stonedirtsetter6",
-        "clutter/stonedirtsetter7"
-      ],
-      "chance": 0.24,
-      "density": 4,
-      "underwater": true,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "max": 360,
-          "min": -360
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
         }
       },
-      "edit": [
-        "snippet/object-block-replacer/coral/stone-dirt-to-coral-mix-cellular"
-      ]
-    }
-  ],
+      {
+        "place": [
+          "procedural/reef/coral-head"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/reef/tube-sponge"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/coral/large-branch-coral"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "underwater": true
+      }
+    ]
+  },
   "decorators": [
     {
       "chance": 0.05,

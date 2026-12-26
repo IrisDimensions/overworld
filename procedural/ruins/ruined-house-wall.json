@@ -11,9 +11,18 @@
           "pattern": "PATCHES",
           "scale": 3,
           "chance": [
-            [0, 0.7],
-            [0.3, 0.45],
-            [0.6, 0]
+            [
+              0,
+              0.7
+            ],
+            [
+              0.3,
+              0.45
+            ],
+            [
+              0.6,
+              0
+            ]
           ]
         },
         {
@@ -128,10 +137,171 @@
     }
   ],
   "parts": [
-    "snippet/procedural-part/buildings/ruin-wall"
+    {
+      "role": "foundation",
+      "offset": {
+        "x": 0,
+        "y": -1,
+        "z": -3
+      },
+      "box": {
+        "width": 11,
+        "depth": 7,
+        "height": 1
+      }
+    },
+    {
+      "role": "floor",
+      "offset": {
+        "x": 0,
+        "y": -1,
+        "z": -3
+      },
+      "box": {
+        "width": 9,
+        "depth": 6,
+        "height": 1
+      }
+    },
+    "snippet/procedural-part/buildings/ruin-wall",
+    {
+      "offset": {
+        "z": -1
+      },
+      "turn": 180,
+      "children": [
+        "snippet/procedural-part/sites/ruin-hearth"
+      ]
+    },
+    {
+      "offset": {
+        "x": -3,
+        "z": -2
+      },
+      "turn": 180,
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-table"
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-stores"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bones"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-dig"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bed"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-shelves"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 3,
+        "z": -3
+      },
+      "turn": 180,
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-table"
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-stores"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bones"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-dig"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bed"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-shelves"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "z": -4
+      },
+      "chance": 0.6,
+      "children": [
+        "snippet/procedural-part/sites/ruin-cellar"
+      ]
+    }
   ],
   "wear": {
-    "decay": [0.2, 0.5],
+    "decay": [
+      0.2,
+      0.5
+    ],
     "keep": [
       "foundation",
       "water"

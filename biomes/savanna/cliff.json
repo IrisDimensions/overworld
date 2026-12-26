@@ -10,11 +10,16 @@
   ],
   "customDerivitives": [
     {
-      "id": "savanna_cliffs",
-      "grassColor": "#DFD545",
-      "foliageColor": "#D6A513",
-      "waterColor": "#33CB99",
-      "downfallType": "none"
+      "id": "savanna_cliff",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#93BAD8",
+      "fogColor": "#E0D3B7",
+      "waterColor": "#518F91",
+      "waterFogColor": "#22494A",
+      "grassColor": "#C9B866",
+      "foliageColor": "#B59843"
     }
   ],
   "children": [
@@ -85,49 +90,75 @@
     },
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/trees/acacia-savannad-c0-07",
-    "snippet/object-placer/trees/acacia-savannaf-c0-2",
-    "snippet/object-placer/trees/acacia-savannas-c0-04",
-    "snippet/object-placer/clutter/savrock-c0-1"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/savanna/cliff-fig"
+        ],
+        "chance": 0.12,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/savanna/leaning-cliff-fig"
+        ],
+        "chance": 0.16,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/desert/hoodoos"
+        ],
+        "chance": 0.02
+      },
+      {
+        "place": [
+          "procedural/rocks/desert/desert-stones"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/agave"
+        ],
+        "chance": 0.08
+      },
+      {
+        "place": [
+          "procedural/remains/desert-cache"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  },
   "decorators": [
-    {
-      "chance": 0.001,
-      "palette": [
-        {
-          "block": "minecraft:dead_bush"
-        }
-      ]
-    },
-    {
-      "chance": 0.0005,
-      "stackMax": 2,
-      "palette": [
-        {
-          "block": "minecraft:cactus"
-        }
-      ],
-      "stackMin": 1
-    },
-    "snippet/decorator/plants/cactus-flowering-max2-c0-0005",
-    {
-      "chance": 0.3,
-      "palette": [
-        {
-          "block": "minecraft:short_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    "snippet/decorator/grass/dry-grass"
+    "snippet/decorator/grass/short-dry-grass-mix-scatter-on-grass-block-c0-36",
+    "snippet/decorator/shrubs/bush-cells-on-grass-block-c0-1",
+    "snippet/decorator/plants/leaf-litter-veins-on-grass-block-c0-3",
+    "snippet/decorator/shrubs/dead-bush-scatter-on-sand-c0-05",
+    "snippet/decorator/plants/cactus-scatter-on-sand-c0-01"
   ],
   "biomeSkyScatter": [
     "minecraft:desert",

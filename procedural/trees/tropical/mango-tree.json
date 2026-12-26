@@ -1,0 +1,101 @@
+{
+  "variants": 12,
+  "seed": 7055,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:oak_wood"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:oak_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [5, 6.6]
+        },
+        "radius": 1.1,
+        "taper": [
+          [0, 1.35],
+          [1, 0.9]
+        ],
+        "lean": [0, 8]
+      },
+      "children": [
+        {
+          "at": 0.08,
+          "cluster": {
+            "layout": "RING",
+            "count": 5,
+            "radius": 1,
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [2, 3.4],
+                "radius": 0.6,
+                "pitch": 4,
+                "droop": 0.3
+              }
+            }
+          }
+        },
+        {
+          "role": "wood",
+          "colony": {
+            "crown": "DOME",
+            "radius": {
+              "param": "size",
+              "times": [6, 7.6]
+            },
+            "height": {
+              "param": "size",
+              "times": [7, 8.6]
+            },
+            "trunk": 0,
+            "trunkRadius": 1,
+            "taper": 2.6,
+            "points": [70, 95],
+            "hollow": 0.45,
+            "gnarl": 0.3,
+            "part": {
+              "role": "leaves",
+              "mode": "FILL",
+              "blob": {
+                "radius": [2.2, 2.8],
+                "height": [1.5, 2],
+                "depth": 1.1,
+                "roughness": 0.22
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 4,
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:cocoa[age=2]",
+      "on": [
+        "wood"
+      ],
+      "at": "SIDE",
+      "chance": 0.02,
+      "max": 4
+    }
+  ]
+}

@@ -2,6 +2,20 @@
   "name": "Polarity Grotto",
   "derivative": "minecraft:lush_caves",
   "vanillaDerivative": "minecraft:lush_caves",
+  "customDerivitives": [
+    {
+      "id": "carving_polarity_grotto",
+      "temperature": 0.5,
+      "humidity": 0.5,
+      "downfallType": "rain",
+      "skyColor": "#578082",
+      "fogColor": "#255050",
+      "waterColor": "#337D8A",
+      "waterFogColor": "#022D34",
+      "grassColor": "#63946C",
+      "foliageColor": "#497F5D"
+    }
+  ],
   "caveMinDepthBelowSurface": 9,
   "caves": [
     "noise/biomes/carving/polarity-grotto",
@@ -51,6 +65,94 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/magnetic/ferro-bloom"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -2
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/cave/green-fiddleheads"
+        ],
+        "chance": 0.25,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 13
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/cave/moss-pillows"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 5
+        }
+      }
+    ]
+  },
   "caveCeilingLayers": [
     {
       "minHeight": 1,
@@ -69,50 +171,6 @@
           "weight": 3
         }
       ]
-    }
-  ],
-  "objects": [
-    {
-      "chance": 0.15,
-      "density": 2,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/shrub1",
-        "clutter/shrub2",
-        "clutter/shrub3",
-        "clutter/oakshrub1",
-        "clutter/oakshrub2",
-        "clutter/oakshrub3"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 0.6
-      }
-    },
-    {
-      "chance": 0.1,
-      "density": 2,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "clutter/rock1",
-        "clutter/rock2",
-        "clutter/rock3",
-        "clutter/stoneclutt1",
-        "clutter/stoneclutt2",
-        "clutter/stoneclutt3"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 0.6
-      }
     }
   ],
   "children": [

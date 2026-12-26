@@ -1,0 +1,185 @@
+{
+  "variants": 12,
+  "seed": 4713,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.88, 1.14]
+    },
+    {
+      "name": "arms",
+      "whole": true,
+      "value": [3, 5]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:spruce_wood"
+    },
+    {
+      "role": "skirt",
+      "block": "minecraft:packed_mud",
+      "rules": [
+        {
+          "block": "minecraft:coarse_dirt",
+          "chance": 0.35
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:azalea_leaves",
+      "rules": [
+        {
+          "block": "minecraft:flowering_azalea_leaves",
+          "chance": 0.12,
+          "face": "UP"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [5.5, 8.5]
+        },
+        "radius": 1.05,
+        "taper": [
+          [0, 1.2],
+          [1, 0.9]
+        ],
+        "roughness": 0.2
+      },
+      "children": [
+        {
+          "branches": {
+            "count": {
+              "param": "arms"
+            },
+            "along": {
+              "from": 0.55,
+              "to": 0.98
+            },
+            "azimuth": "EVEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [14, 30],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [6, 9]
+                },
+                "radius": 0.75,
+                "bend": [-72, -54]
+              },
+              "children": [
+                {
+                  "role": "leaves",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": 1.9,
+                    "height": 1.5,
+                    "depth": 0.7,
+                    "roughness": 0.25
+                  }
+                },
+                {
+                  "role": "skirt",
+                  "at": 0.93,
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": 1.25,
+                    "height": 0.2,
+                    "depth": 2.6
+                  }
+                },
+                {
+                  "chance": 0.45,
+                  "branches": {
+                    "count": 1,
+                    "along": {
+                      "from": 0.35,
+                      "to": 0.5
+                    },
+                    "azimuth": "ALTERNATE",
+                    "azimuthOffset": [0, 360],
+                    "pitch": 14,
+                    "part": {
+                      "role": "wood",
+                      "stem": {
+                        "length": [3, 4],
+                        "radius": 0.6,
+                        "bend": -60
+                      },
+                      "children": [
+                        {
+                          "role": "leaves",
+                          "mode": "FILL",
+                          "blob": {
+                            "radius": 1.9,
+                            "height": 1.5,
+                            "depth": 0.7,
+                            "roughness": 0.25
+                          }
+                        },
+                        {
+                          "role": "skirt",
+                          "at": 0.93,
+                          "mode": "FILL",
+                          "blob": {
+                            "radius": 1.25,
+                            "height": 0.2,
+                            "depth": 2.6
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "chance": 0.7,
+          "role": "wood",
+          "stem": {
+            "length": [5, 7.5],
+            "radius": 0.75
+          },
+          "children": [
+            {
+              "role": "leaves",
+              "mode": "FILL",
+              "blob": {
+                "radius": 1.9,
+                "height": 1.5,
+                "depth": 0.7,
+                "roughness": 0.25
+              }
+            },
+            {
+              "role": "skirt",
+              "at": 0.93,
+              "mode": "FILL",
+              "blob": {
+                "radius": 1.25,
+                "height": 0.2,
+                "depth": 2.6
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "rootExtension": 4,
+  "joined": true
+}

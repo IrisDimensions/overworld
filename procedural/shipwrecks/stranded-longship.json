@@ -1,0 +1,479 @@
+{
+  "variants": 6,
+  "seed": 4131,
+  "joined": true,
+  "themes": [
+    "snippet/procedural-theme/shipwreck/tarred",
+    "snippet/procedural-theme/shipwreck/weathered",
+    "snippet/procedural-theme/shipwreck/pirate",
+    "snippet/procedural-theme/shipwreck/ghostly"
+  ],
+  "materials": [
+    {
+      "role": "hull",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:spruce_planks",
+            "weight": 6
+          },
+          {
+            "block": "minecraft:stripped_spruce_wood"
+          },
+          {
+            "block": "minecraft:dark_oak_planks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "keelside",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:dark_oak_wood"
+    },
+    {
+      "role": "deck",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:oak_planks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:spruce_planks",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "mast",
+      "block": "minecraft:spruce_log"
+    },
+    {
+      "role": "yard",
+      "block": "minecraft:spruce_wood"
+    },
+    {
+      "role": "rail",
+      "block": "minecraft:dark_oak_fence"
+    },
+    {
+      "role": "sail",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:brown_wool",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:gray_wool"
+          }
+        ]
+      }
+    },
+    {
+      "role": "sail2",
+      "block": "minecraft:white_wool"
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:spruce_planks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:stripped_spruce_wood"
+          }
+        ]
+      }
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "role": "glass",
+      "block": "minecraft:yellow_stained_glass_pane"
+    },
+    {
+      "role": "dark",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "gold",
+      "block": "minecraft:chiseled_copper"
+    },
+    {
+      "role": "boat",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "role": "shield",
+      "block": "minecraft:light_gray_terracotta"
+    },
+    {
+      "role": "shield2",
+      "block": "minecraft:blue_terracotta"
+    },
+    {
+      "role": "brick",
+      "block": "minecraft:mud_bricks"
+    },
+    {
+      "role": "cargo",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:barrel",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:hay_block",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:spruce_log"
+          },
+          {
+            "block": "minecraft:brown_wool"
+          },
+          {
+            "block": "minecraft:white_wool"
+          }
+        ]
+      }
+    },
+    {
+      "role": "silt",
+      "block": "minecraft:gravel",
+      "rules": [
+        {
+          "block": "minecraft:sand",
+          "pattern": "PATCHES",
+          "scale": 6,
+          "chance": 0.5
+        },
+        {
+          "block": "minecraft:clay",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.1
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "silt",
+      "offset": {
+        "y": -1
+      },
+      "blob": {
+        "radius": [
+          10.75,
+          12.9
+        ],
+        "stretchX": 1.5,
+        "height": [
+          0.4,
+          1.2
+        ],
+        "depth": 2,
+        "roughness": 0.55
+      }
+    },
+    {
+      "offset": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "drawing": "snippet/procedural-drawing/shipwreck/longship-stranded"
+    },
+    {
+      "mode": "FILL",
+      "cluster": {
+        "count": [
+          8,
+          14
+        ],
+        "radius": 18,
+        "part": {
+          "choose": [
+            {
+              "weight": 4,
+              "part": {
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:barrel"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:barrel",
+                      "loot": [
+                        "shipwreck/stores"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "hull",
+                "box": {
+                  "width": [
+                    1,
+                    3
+                  ],
+                  "height": 1,
+                  "depth": 1
+                }
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "deck",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": [
+                    1,
+                    3
+                  ]
+                }
+              }
+            },
+            {
+              "weight": 1,
+              "part": {
+                "role": "trim",
+                "stem": {
+                  "length": [
+                    2,
+                    4
+                  ],
+                  "pitch": [
+                    10,
+                    60
+                  ],
+                  "section": "SQUARE"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "cluster": {
+        "count": [
+          1,
+          2
+        ],
+        "radius": [
+          12,
+          17
+        ],
+        "layout": "RING",
+        "part": {
+          "mode": "FILL",
+          "role": "mast",
+          "joined": true,
+          "stem": {
+            "length": [
+              7,
+              13
+            ],
+            "pitch": [
+              0,
+              5
+            ],
+            "azimuth": [
+              0,
+              360
+            ]
+          },
+          "children": [
+            {
+              "at": [
+                0.6,
+                0.85
+              ],
+              "role": "yard",
+              "mode": "FILL",
+              "joined": true,
+              "offset": {
+                "y": 0
+              },
+              "chance": 0.8,
+              "stem": {
+                "length": [
+                  3,
+                  6
+                ],
+                "pitch": 0,
+                "azimuth": [
+                  0,
+                  360
+                ]
+              }
+            },
+            {
+              "at": 0.7,
+              "role": "sail",
+              "mode": "FILL",
+              "density": 0.62,
+              "pattern": "PATCHES",
+              "offset": {
+                "y": 0
+              },
+              "blob": {
+                "radius": [
+                  2.5,
+                  4
+                ],
+                "height": 0,
+                "depth": 0,
+                "roughness": 0.6
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "offset": {
+        "x": [
+          -6,
+          6
+        ],
+        "z": 12
+      },
+      "chance": 0.75,
+      "children": [
+        {
+          "blocks": [
+            {
+              "right": 0,
+              "out": 0,
+              "fixture": {
+                "block": "minecraft:campfire"
+              }
+            },
+            {
+              "right": 2,
+              "out": 1,
+              "fixture": {
+                "block": "minecraft:barrel",
+                "loot": [
+                  "shipwreck/stores"
+                ]
+              }
+            },
+            {
+              "right": -3,
+              "out": 1,
+              "fixture": {
+                "block": "minecraft:chest",
+                "loot": [
+                  "shipwreck/castaway"
+                ]
+              }
+            },
+            {
+              "right": 3,
+              "out": 0,
+              "fixture": {
+                "block": "minecraft:crafting_table"
+              }
+            },
+            {
+              "right": -2,
+              "out": -2,
+              "fixture": {
+                "block": "minecraft:brown_bed"
+              }
+            }
+          ]
+        },
+        {
+          "role": "sail",
+          "offset": {
+            "x": -2,
+            "z": 2,
+            "y": 0
+          },
+          "mode": "FILL",
+          "roof": {
+            "width": 5,
+            "depth": 3,
+            "shape": "GABLE",
+            "pitch": 1,
+            "overhang": 0
+          },
+          "chance": 0
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:moss_carpet",
+      "takes": "moss",
+      "on": [
+        "trim",
+        "hull",
+        "keelside"
+      ],
+      "at": "ABOVE",
+      "chance": 0.12,
+      "pattern": "PATCHES",
+      "scale": 4
+    }
+  ]
+}
