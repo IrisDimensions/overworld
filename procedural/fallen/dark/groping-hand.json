@@ -1,0 +1,90 @@
+{
+  "variants": 16,
+  "seed": 5261,
+  "params": [
+    {
+      "name": "size",
+      "value": [10, 24]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/roots/rock",
+    "snippet/procedural-material/fallen/roots/palm",
+    "snippet/procedural-material/fallen/roots/finger",
+    "snippet/procedural-material/fallen/roots/joint",
+    "snippet/procedural-material/fallen/roots/nail",
+    "snippet/procedural-material/fallen/roots/sinew"
+  ],
+  "parts": [
+    {
+      "role": "rock",
+      "hand": {
+        "pose": "OPEN",
+        "size": {
+          "param": "size"
+        },
+        "arm": {
+          "length": [0.6, 1.1],
+          "thickness": 1,
+          "winding": [0.3, 0.8],
+          "sway": 0.5
+        },
+        "thumb": {
+          "spread": [38, 56]
+        },
+        "pitch": [72, 90],
+        "lean": 8,
+        "elbow": [-6, 14],
+        "wrist": [-10, 16],
+        "spread": [15, 22],
+        "bend": [4, 32],
+        "curl": [0, 0.34],
+        "length": 1.2,
+        "broken": 0.12,
+        "missing": 0.08,
+        "gnarl": 0.55,
+        "roughness": 0.6,
+        "sinews": 0.8,
+        "thickness": 1.05,
+        "flesh": 0.7,
+        "fingerRole": "finger",
+        "palmRole": "palm",
+        "jointRole": "joint",
+        "sinewRole": "sinew",
+        "nailRole": "nail"
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [3, 6],
+        "radius": {
+          "param": "size",
+          "times": 0.12
+        },
+        "part": {
+          "role": "sinew",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [0.4, 1]
+            },
+            "radius": {
+              "param": "size",
+              "times": 0.02,
+              "plus": 0.4
+            },
+            "taper": [
+              [0, 1.3],
+              [1, 0.5]
+            ],
+            "pitch": [58, 84],
+            "sway": 1.4
+          }
+        }
+      }
+    }
+  ],
+  "joined": true,
+  "leafDecay": false
+}

@@ -1,0 +1,87 @@
+{
+  "variants": 8,
+  "seed": 5347,
+  "params": [
+    {
+      "name": "size",
+      "value": [1.3, 2.6]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.3,
+        "palette": [
+          {
+            "block": "minecraft:jungle_wood"
+          },
+          {
+            "block": "minecraft:dark_oak_wood"
+          }
+        ]
+      }
+    },
+    {
+      "role": "leaves",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.3,
+        "palette": [
+          {
+            "block": "minecraft:oak_leaves",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:jungle_leaves",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:azalea_leaves"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "offset": {
+        "y": -1
+      },
+      "stem": {
+        "length": 2,
+        "radius": 0.5
+      },
+      "children": [
+        {
+          "role": "leaves",
+          "mode": "FILL",
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": 1
+            },
+            "height": {
+              "param": "size",
+              "times": 0.7
+            },
+            "depth": {
+              "param": "size",
+              "times": 0.5
+            },
+            "roughness": 0.45
+          }
+        }
+      ]
+    }
+  ],
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "joined": true
+}

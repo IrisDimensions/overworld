@@ -1,0 +1,420 @@
+{
+  "variants": 12,
+  "seed": 8880,
+  "themes": [
+    "snippet/procedural-theme/temple/plains",
+    "snippet/procedural-theme/temple/mountain",
+    "snippet/procedural-theme/temple/bare",
+    "snippet/procedural-theme/temple/desert",
+    "snippet/procedural-theme/temple/jungle"
+  ],
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:mossy_cobblestone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cobblestone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:stone",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:mossy_cobblestone_stairs",
+        "slab": "minecraft:mossy_cobblestone_slab",
+        "wall": "minecraft:mossy_cobblestone_wall"
+      },
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "pave",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:mossy_cobblestone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cobblestone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:cobblestone_stairs",
+        "slab": "minecraft:cobblestone_slab",
+        "wall": "minecraft:cobblestone_wall"
+      }
+    },
+    {
+      "role": "beam",
+      "block": "minecraft:oak_log"
+    },
+    {
+      "role": "plank",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "role": "earth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:rooted_dirt",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "trail",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:dirt_path",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gravel",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": 1,
+              "y": -1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "trail"
+                },
+                {
+                  "symbol": "%",
+                  "role": "earth"
+                },
+                {
+                  "symbol": "&",
+                  "role": "pave"
+                },
+                {
+                  "symbol": "@",
+                  "role": "beam",
+                  "turn": 90
+                },
+                {
+                  "symbol": "=",
+                  "role": "rock",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:campfire[facing=north,lit=false]"
+                  }
+                },
+                {
+                  "symbol": "*",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]"
+                  }
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:hay_block"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "out": 1,
+                  "rows": [
+                    "##%%#",
+                    "&",
+                    "  %",
+                    "    &",
+                    "    &"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "@@@",
+                    "",
+                    " =",
+                    "=+  *",
+                    "    o"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "earth"
+                },
+                {
+                  "symbol": "%",
+                  "role": "trail"
+                },
+                {
+                  "symbol": "&",
+                  "role": "pave"
+                },
+                {
+                  "symbol": "@",
+                  "fixture": {
+                    "block": "minecraft:hay_block[axis=x]"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "role": "beam",
+                  "turn": 0
+                },
+                {
+                  "symbol": "+",
+                  "role": "rock",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "*",
+                  "fixture": {
+                    "block": "minecraft:campfire[facing=north,lit=true]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "right": 1,
+                  "rows": [
+                    "   #%",
+                    "   %&",
+                    "  #&&",
+                    "&%%&&",
+                    "&%#&&"
+                  ]
+                },
+                {
+                  "rows": [
+                    "     @@",
+                    "=  +",
+                    "= +*+",
+                    "=  +"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": 2,
+              "y": -1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "trail"
+                },
+                {
+                  "symbol": "%",
+                  "role": "earth"
+                },
+                {
+                  "symbol": "&",
+                  "role": "pave"
+                },
+                {
+                  "symbol": "@",
+                  "role": "plank",
+                  "form": "FENCE"
+                },
+                {
+                  "symbol": "=",
+                  "role": "rock"
+                },
+                {
+                  "symbol": "+",
+                  "role": "rock",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "*",
+                  "fixture": {
+                    "block": "minecraft:campfire[facing=north,lit=false]"
+                  }
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:hay_block"
+                  }
+                },
+                {
+                  "symbol": "x",
+                  "role": "plank"
+                },
+                {
+                  "symbol": "$",
+                  "role": "plank",
+                  "form": "SLAB"
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "##%%#",
+                    "&###&",
+                    "&&%&&",
+                    "&##&&",
+                    "&#%&&"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "    @ =",
+                    " +     +",
+                    "+*+  o=",
+                    "     o +",
+                    "    @ ="
+                  ]
+                },
+                {
+                  "right": 5,
+                  "rows": [
+                    "@ x",
+                    "  x",
+                    "  x",
+                    "",
+                    "@ x"
+                  ]
+                },
+                {
+                  "right": 5,
+                  "rows": [
+                    "@x",
+                    " x",
+                    " x",
+                    " x",
+                    "@x"
+                  ]
+                },
+                {
+                  "right": 5,
+                  "rows": [
+                    "$",
+                    "$",
+                    "$",
+                    "$",
+                    "$"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "earth",
+      "trail",
+      "pave"
+    ],
+    "rubble": 0.4
+  },
+  "decorations": [
+    {
+      "block": "minecraft:vine",
+      "on": [
+        "rock"
+      ],
+      "at": "SIDE",
+      "chance": 0.16,
+      "pattern": "PATCHES",
+      "scale": 3,
+      "takes": "climber",
+      "length": [
+        1,
+        3
+      ]
+    },
+    {
+      "block": "minecraft:moss_carpet",
+      "on": [
+        "earth"
+      ],
+      "at": "ABOVE",
+      "chance": 0.25,
+      "pattern": "PATCHES",
+      "scale": 3,
+      "takes": "moss"
+    }
+  ]
+}

@@ -17,8 +17,50 @@
           "trial_spawner_state": "waiting_for_players"
         },
         "tileData": {
-          "normal_config": "minecraft:trial_chamber/small_melee/baby_zombie/normal",
-          "ominous_config": "minecraft:trial_chamber/small_melee/baby_zombie/ominous"
+          "normal_config": {
+            "simultaneous_mobs_added_per_player": 0.5,
+            "spawn_potentials": [
+              {
+                "data": {
+                  "entity": {
+                    "IsBaby": 1,
+                    "id": "minecraft:zombie"
+                  }
+                },
+                "weight": 1
+              }
+            ],
+            "ticks_between_spawn": 20
+          },
+          "ominous_config": {
+            "loot_tables_to_eject": [
+              {
+                "data": "minecraft:spawners/ominous/trial_chamber/key",
+                "weight": 3
+              },
+              {
+                "data": "minecraft:spawners/ominous/trial_chamber/consumables",
+                "weight": 7
+              }
+            ],
+            "simultaneous_mobs_added_per_player": 0.5,
+            "spawn_potentials": [
+              {
+                "data": {
+                  "entity": {
+                    "IsBaby": 1,
+                    "id": "minecraft:zombie"
+                  },
+                  "equipment": {
+                    "loot_table": "minecraft:equipment/trial_chamber_melee",
+                    "slot_drop_chances": 0.0
+                  }
+                },
+                "weight": 1
+              }
+            ],
+            "ticks_between_spawn": 20
+          }
         }
       },
       {
@@ -28,8 +70,47 @@
           "trial_spawner_state": "waiting_for_players"
         },
         "tileData": {
-          "normal_config": "minecraft:trial_chamber/small_melee/silverfish/normal",
-          "ominous_config": "minecraft:trial_chamber/small_melee/silverfish/ominous"
+          "normal_config": {
+            "simultaneous_mobs": 3.0,
+            "simultaneous_mobs_added_per_player": 0.5,
+            "spawn_potentials": [
+              {
+                "data": {
+                  "entity": {
+                    "id": "minecraft:silverfish"
+                  }
+                },
+                "weight": 1
+              }
+            ],
+            "ticks_between_spawn": 20
+          },
+          "ominous_config": {
+            "loot_tables_to_eject": [
+              {
+                "data": "minecraft:spawners/ominous/trial_chamber/key",
+                "weight": 3
+              },
+              {
+                "data": "minecraft:spawners/ominous/trial_chamber/consumables",
+                "weight": 7
+              }
+            ],
+            "simultaneous_mobs": 4.0,
+            "simultaneous_mobs_added_per_player": 0.5,
+            "spawn_potentials": [
+              {
+                "data": {
+                  "entity": {
+                    "id": "minecraft:silverfish"
+                  }
+                },
+                "weight": 1
+              }
+            ],
+            "ticks_between_spawn": 20,
+            "total_mobs": 12.0
+          }
         }
       }
     ]

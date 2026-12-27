@@ -6,7 +6,7 @@
   "vanillaDerivative": "minecraft:dark_forest",
   "customDerivitives": [
     {
-      "id": "tundra_redwood_forest",
+      "id": "tundra_redwood_forest_red",
       "temperature": 0.45,
       "humidity": 0.8,
       "downfallType": "rain",
@@ -14,10 +14,62 @@
       "fogColor": "#B3CBD1",
       "waterColor": "#467977",
       "waterFogColor": "#173B39",
-      "grassColor": "#A38943",
-      "foliageColor": "#727F3F"
+      "grassColor": "#C8923F",
+      "foliageColor": "#E42C18"
+    },
+    {
+      "id": "tundra_redwood_forest_scarlet",
+      "temperature": 0.45,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#89B2C3",
+      "fogColor": "#B3CBD1",
+      "waterColor": "#467977",
+      "waterFogColor": "#173B39",
+      "grassColor": "#C8923F",
+      "foliageColor": "#F83E18"
+    },
+    {
+      "id": "tundra_redwood_forest_vermilion",
+      "temperature": 0.45,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#89B2C3",
+      "fogColor": "#B3CBD1",
+      "waterColor": "#467977",
+      "waterFogColor": "#173B39",
+      "grassColor": "#C8923F",
+      "foliageColor": "#FF581A"
+    },
+    {
+      "id": "tundra_redwood_forest_orange",
+      "temperature": 0.45,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#89B2C3",
+      "fogColor": "#B3CBD1",
+      "waterColor": "#467977",
+      "waterFogColor": "#173B39",
+      "grassColor": "#C8923F",
+      "foliageColor": "#FF7E1C"
+    },
+    {
+      "id": "tundra_redwood_forest_gold",
+      "temperature": 0.45,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#89B2C3",
+      "fogColor": "#B3CBD1",
+      "waterColor": "#467977",
+      "waterFogColor": "#173B39",
+      "grassColor": "#C8923F",
+      "foliageColor": "#FFA41E"
     }
   ],
+  "biomeStyle": {
+    "style": "CELLULAR",
+    "zoom": 0.45
+  },
   "children": [
     "tundra/redwood-extended-cliffs"
   ],
@@ -70,7 +122,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.15,
+      "chance": 0.299,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.05
+      },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:large_fern",
@@ -82,7 +139,12 @@
       ]
     },
     {
-      "chance": 0.17,
+      "chance": 0.312,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.15
+      },
+      "patchFill": 0.25,
       "palette": [
         {
           "block": "minecraft:fern"
@@ -90,40 +152,33 @@
       ]
     },
     {
-      "chance": 0.34,
+      "chance": 0.3,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.45
+        "zoom": 0.8
       },
+      "patchFill": 0.45,
       "palette": [
         {
-          "block": "minecraft:moss_carpet",
+          "block": "minecraft:leaf_litter[segment_amount=3]",
           "weight": 4
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.24,
+      "chance": 0.192,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.25
+        "zoom": 0.65
       },
       "palette": [
         {
           "block": "minecraft:lily_of_the_valley"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.014,
+      "chance": 0.0071,
       "palette": [
         {
           "block": "minecraft:brown_mushroom",
@@ -135,7 +190,12 @@
       ]
     },
     {
-      "chance": 0.14,
+      "chance": 0.296,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.65
+      },
+      "patchFill": 0.4,
       "palette": [
         {
           "block": "minecraft:leaf_litter",
@@ -258,34 +318,29 @@
     {
       "placementId": "generated-hamlets",
       "structures": [
-        "generated/hamlet/plains-hamlet",
-        "generated/hamlet/storybook-hamlet",
         "generated/hamlet/northern-hamlet",
-        "generated/hamlet/crooked-hamlet"
+        "generated/hamlet/lodge-hamlet"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 56,
-      "separation": 24,
+      "spacing": 87,
+      "separation": 37,
       "salt": 7302
     },
     {
       "placementId": "generated-sites",
       "structures": [
-        "generated/stone-circle/plains-stone-circle",
-        "generated/henge/plains-henge",
-        "generated/graveyard/plains-graveyard",
-        "generated/temple/plains-temple",
-        "generated/camp/plains-camp",
         "generated/stone-circle/northern-stone-circle",
         "generated/henge/northern-henge",
         "generated/graveyard/northern-graveyard",
         "generated/temple/mountain-temple",
-        "generated/manor/haunted-manor",
-        "generated/graveyard/crooked-graveyard"
+        "generated/camp/plains-camp",
+        "generated/lodge/hunting-lodge",
+        "generated/lodge/lone-cabin",
+        "generated/hamlet/abandoned-lodge-hamlet"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 26,
-      "separation": 11,
+      "spacing": 42,
+      "separation": 18,
       "salt": 7301
     },
     {
@@ -295,12 +350,11 @@
         "generated/dungeon/goblin-den",
         "generated/dungeon/old-prison",
         "generated/dungeon/spider-nest",
-        "generated/dungeon/dwarven-hall",
-        "generated/dungeon/haunted-catacombs"
+        "generated/dungeon/dwarven-hall"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 80,
-      "separation": 34,
+      "spacing": 141,
+      "separation": 61,
       "salt": 7310
     },
     {
@@ -309,8 +363,8 @@
         "generated/outpost/taiga-outpost"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 44,
-      "separation": 18,
+      "spacing": 107,
+      "separation": 46,
       "salt": 7331
     },
     {
@@ -321,8 +375,8 @@
         "generated/mansion/wine-mansion"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 56,
-      "separation": 24,
+      "spacing": 119,
+      "separation": 51,
       "salt": 7334
     },
     {
@@ -332,8 +386,8 @@
         "generated/proving-halls/overgrown-proving-halls"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 36,
-      "separation": 15,
+      "spacing": 69,
+      "separation": 30,
       "salt": 7351
     },
     {
@@ -342,8 +396,8 @@
         "generated/lost-mine/lost-mine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 28,
-      "separation": 12,
+      "spacing": 47,
+      "separation": 20,
       "salt": 7352
     },
     {
@@ -353,9 +407,30 @@
         "generated/buried-keep/mossy-buried-keep"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 84,
-      "separation": 37,
+      "spacing": 192,
+      "separation": 83,
       "salt": 7353
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/northern-town",
+        "generated/town/lodge-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-oddities",
+      "structures": [
+        "generated/town/gourd-hollow"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 96,
+      "separation": 41,
+      "salt": 7381
     }
   ],
   "proceduralObjects": {
@@ -364,8 +439,8 @@
         "place": [
           "procedural/trees/tundra/coast-redwood"
         ],
-        "chance": 0.34,
-        "separation": 25,
+        "chance": 0.7,
+        "separation": 16,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -397,8 +472,8 @@
         "place": [
           "procedural/trees/tundra/hollow-redwood"
         ],
-        "chance": 0.07,
-        "separation": 48,
+        "chance": 0.08,
+        "separation": 40,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -414,8 +489,8 @@
         "place": [
           "procedural/trees/tundra/redwood-ring"
         ],
-        "chance": 0.05,
-        "separation": 52,
+        "chance": 0.06,
+        "separation": 40,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -431,8 +506,8 @@
         "place": [
           "procedural/trees/tundra/fallen-redwood"
         ],
-        "chance": 0.08,
-        "separation": 48,
+        "chance": 0.1,
+        "separation": 32,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -446,7 +521,7 @@
       },
       {
         "place": [
-          "procedural/undergrowth/tundra/sword-fern"
+          "procedural/undergrowth/tundra/bracken"
         ],
         "chance": 0.6,
         "density": 2

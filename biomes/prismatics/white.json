@@ -17,7 +17,7 @@
       "fogColor": "#EEF2F4",
       "waterColor": "#C1D5DC",
       "waterFogColor": "#556064",
-      "grassColor": "#CDDBDB",
+      "grassColor": "#F4FAFA",
       "foliageColor": "#F2FAFB"
     }
   ],
@@ -29,19 +29,32 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
       {
-        "block": "minecraft:calcite"
+        "block": "minecraft:snow_block",
+        "weight": 2
       },
       {
-        "block": "minecraft:snow_block"
+        "block": "minecraft:calcite",
+        "weight": 4
       },
       {
-        "block": "minecraft:white_stained_glass"
+        "block": "minecraft:diorite",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:calcite",
+        "weight": 2
       }
     ]
   },
@@ -49,62 +62,122 @@
     {
       "minHeight": 2,
       "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:white_concrete_powder"
+          "block": "minecraft:calcite",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:snow_block",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:diorite"
         }
       ]
     },
     {
       "minHeight": 1,
-      "maxHeight": 1,
+      "maxHeight": 2,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:white_stained_glass"
+          "block": "minecraft:diorite",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:calcite",
+          "weight": 3
         }
       ]
     },
     {
       "minHeight": 2,
       "maxHeight": 4,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
       "palette": [
         {
-          "block": "minecraft:calcite"
+          "block": "minecraft:snow_block",
+          "weight": 3
         },
         {
-          "block": "minecraft:snow_block",
-          "weight": 2
+          "block": "minecraft:calcite",
+          "weight": 3
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 2,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:bone_block"
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite",
+          "weight": 3
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 3,
-      "palette": [
-        {
-          "block": "minecraft:calcite"
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
         }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 2,
+      },
       "palette": [
         {
-          "block": "minecraft:white_stained_glass"
+          "block": "minecraft:calcite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:snow_block",
+          "weight": 2
         }
       ]
     }
@@ -211,7 +284,8 @@
           "block": "minecraft:air",
           "weight": 2
         }
-      ]
+      ],
+      "patchFill": 1.0
     },
     {
       "chance": 0.015,
@@ -221,32 +295,6 @@
           "data": {
             "vertical_direction": "up",
             "thickness": "tip"
-          }
-        }
-      ]
-    },
-    {
-      "chance": 0.004,
-      "palette": [
-        {
-          "block": "minecraft:white_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:white_candle",
-          "data": {
-            "candles": 2,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:white_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
           }
         }
       ]

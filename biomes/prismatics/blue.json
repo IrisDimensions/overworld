@@ -14,8 +14,8 @@
       "fogColor": "#ADBBE6",
       "waterColor": "#405EAD",
       "waterFogColor": "#162650",
-      "grassColor": "#5E8BC8",
-      "foliageColor": "#6B97F0"
+      "grassColor": "#2A5CFF",
+      "foliageColor": "#4F7DFF"
     }
   ],
   "generators": [
@@ -26,90 +26,140 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
       {
-        "block": "minecraft:blue_wool"
+        "block": "minecraft:sculk",
+        "weight": 2
       },
       {
-        "block": "minecraft:blue_terracotta"
+        "block": "minecraft:blue_terracotta",
+        "weight": 7
       },
       {
-        "block": "minecraft:blue_stained_glass"
+        "block": "minecraft:light_blue_terracotta"
+      },
+      {
+        "block": "minecraft:blue_terracotta",
+        "weight": 2
       }
     ]
   },
   "layers": [
     {
-      "minHeight": 2,
-      "maxHeight": 4,
-      "palette": [
-        {
-          "block": "minecraft:blue_concrete_powder"
-        }
-      ]
-    },
-    {
       "minHeight": 1,
       "maxHeight": 1,
-      "palette": [
-        {
-          "block": "minecraft:blue_stained_glass"
-        }
-      ]
-    },
-    {
-      "minHeight": 2,
-      "maxHeight": 4,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.6,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
       "palette": [
         {
-          "block": "minecraft:blue_wool"
+          "block": "minecraft:sculk",
+          "weight": 3
         },
         {
           "block": "minecraft:blue_terracotta",
-          "weight": 1
-        }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 2,
-      "palette": [
+          "weight": 2
+        },
         {
-          "block": "minecraft:blue_glazed_terracotta",
-          "data": {
-            "facing": "north"
-          }
+          "block": "minecraft:grass_block",
+          "weight": 9
+        },
+        {
+          "block": "minecraft:blue_terracotta",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:light_blue_terracotta"
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 3,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:blue_wool"
+          "block": "minecraft:blue_terracotta",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:sculk"
         }
       ]
     },
     {
-      "minHeight": 1,
-      "maxHeight": 2,
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:blue_stained_glass"
+          "block": "minecraft:blue_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:light_blue_terracotta"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:blue_terracotta",
+          "weight": 3
         }
       ]
     }
   ],
-  "lockLayers": true,
   "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392",
   "proceduralObjects": {
     "recipes": [
@@ -187,14 +237,67 @@
   },
   "decorators": [
     {
-      "chance": 0.06,
-      "style": {
-        "style": "VASCULAR",
-        "zoom": 0.4
+      "chance": 0.3,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
+        }
       },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:blue_carpet"
+          "block": "minecraft:short_grass",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
+        }
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:cornflower",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:blue_orchid"
         }
       ]
     },
@@ -209,32 +312,6 @@
           "block": "minecraft:sculk_vein",
           "data": {
             "down": true
-          }
-        }
-      ]
-    },
-    {
-      "chance": 0.004,
-      "palette": [
-        {
-          "block": "minecraft:blue_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:blue_candle",
-          "data": {
-            "candles": 2,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:blue_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
           }
         }
       ]

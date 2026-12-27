@@ -14,8 +14,8 @@
       "fogColor": "#5A5A60",
       "waterColor": "#2A2A33",
       "waterFogColor": "#0D0D12",
-      "grassColor": "#414248",
-      "foliageColor": "#3C434A"
+      "grassColor": "#2C2C36",
+      "foliageColor": "#32343C"
     }
   ],
   "generators": [
@@ -26,95 +26,144 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
-      {
-        "block": "minecraft:blackstone"
-      },
-      {
-        "block": "minecraft:black_wool"
-      },
       {
         "block": "minecraft:obsidian"
       },
       {
-        "block": "minecraft:black_stained_glass"
+        "block": "minecraft:blackstone",
+        "weight": 6
+      },
+      {
+        "block": "minecraft:black_terracotta",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:smooth_basalt"
+      },
+      {
+        "block": "minecraft:blackstone",
+        "weight": 2
       }
     ]
   },
   "layers": [
     {
-      "minHeight": 2,
-      "maxHeight": 4,
-      "palette": [
-        {
-          "block": "minecraft:black_concrete_powder"
-        }
-      ]
-    },
-    {
       "minHeight": 1,
       "maxHeight": 1,
-      "palette": [
-        {
-          "block": "minecraft:black_stained_glass"
-        }
-      ]
-    },
-    {
-      "minHeight": 2,
-      "maxHeight": 4,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.6,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
-      "palette": [
-        {
-          "block": "minecraft:blackstone"
-        },
-        {
-          "block": "minecraft:black_wool"
-        }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 2,
-      "palette": [
-        {
-          "block": "minecraft:black_glazed_terracotta",
-          "data": {
-            "facing": "north"
-          }
-        }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 3,
       "palette": [
         {
           "block": "minecraft:obsidian"
         },
         {
-          "block": "minecraft:blackstone"
+          "block": "minecraft:blackstone",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:sculk",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:blackstone",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:blackstone",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:smooth_basalt"
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 2,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:black_stained_glass"
+          "block": "minecraft:obsidian"
+        },
+        {
+          "block": "minecraft:blackstone",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:blackstone",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:black_terracotta",
+          "weight": 2
         }
       ]
     }
   ],
-  "lockLayers": true,
   "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392",
   "proceduralObjects": {
     "recipes": [
@@ -192,6 +241,40 @@
   },
   "decorators": [
     {
+      "chance": 0.2,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
+        }
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:short_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
       "chance": 0.05,
       "style": {
         "style": "CELLULAR",
@@ -211,32 +294,6 @@
       "palette": [
         {
           "block": "minecraft:cobweb"
-        }
-      ]
-    },
-    {
-      "chance": 0.004,
-      "palette": [
-        {
-          "block": "minecraft:black_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:black_candle",
-          "data": {
-            "candles": 2,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:black_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
         }
       ]
     }

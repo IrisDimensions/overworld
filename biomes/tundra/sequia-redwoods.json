@@ -6,7 +6,7 @@
   "vanillaDerivative": "minecraft:windswept_hills",
   "customDerivitives": [
     {
-      "id": "tundra_sequia_redwoods",
+      "id": "tundra_sequia_redwoods_red",
       "temperature": 0.45,
       "humidity": 0.6,
       "downfallType": "rain",
@@ -14,10 +14,62 @@
       "fogColor": "#EEDCB9",
       "waterColor": "#538580",
       "waterFogColor": "#1E413E",
-      "grassColor": "#999F53",
-      "foliageColor": "#778941"
+      "grassColor": "#AC9C50",
+      "foliageColor": "#EA361A"
+    },
+    {
+      "id": "tundra_sequia_redwoods_scarlet",
+      "temperature": 0.45,
+      "humidity": 0.6,
+      "downfallType": "rain",
+      "skyColor": "#CEBB9E",
+      "fogColor": "#EEDCB9",
+      "waterColor": "#538580",
+      "waterFogColor": "#1E413E",
+      "grassColor": "#AC9C50",
+      "foliageColor": "#FA481A"
+    },
+    {
+      "id": "tundra_sequia_redwoods_vermilion",
+      "temperature": 0.45,
+      "humidity": 0.6,
+      "downfallType": "rain",
+      "skyColor": "#CEBB9E",
+      "fogColor": "#EEDCB9",
+      "waterColor": "#538580",
+      "waterFogColor": "#1E413E",
+      "grassColor": "#AC9C50",
+      "foliageColor": "#FF641C"
+    },
+    {
+      "id": "tundra_sequia_redwoods_orange",
+      "temperature": 0.45,
+      "humidity": 0.6,
+      "downfallType": "rain",
+      "skyColor": "#CEBB9E",
+      "fogColor": "#EEDCB9",
+      "waterColor": "#538580",
+      "waterFogColor": "#1E413E",
+      "grassColor": "#AC9C50",
+      "foliageColor": "#FF8C1E"
+    },
+    {
+      "id": "tundra_sequia_redwoods_gold",
+      "temperature": 0.45,
+      "humidity": 0.6,
+      "downfallType": "rain",
+      "skyColor": "#CEBB9E",
+      "fogColor": "#EEDCB9",
+      "waterColor": "#538580",
+      "waterFogColor": "#1E413E",
+      "grassColor": "#AC9C50",
+      "foliageColor": "#FFAE24"
     }
   ],
+  "biomeStyle": {
+    "style": "CELLULAR",
+    "zoom": 0.5
+  },
   "children": [
     "tundra/sequia-redwoods-extended"
   ],
@@ -61,7 +113,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.17,
+      "chance": 0.316,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.65
+      },
+      "patchFill": 0.4,
       "palette": [
         {
           "block": "minecraft:leaf_litter",
@@ -186,11 +243,12 @@
       ]
     },
     {
-      "chance": 0.28,
+      "chance": 0.248,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55
+        "zoom": 0.65
       },
+      "patchFill": 0.35,
       "palette": [
         {
           "block": "minecraft:wildflowers",
@@ -212,10 +270,6 @@
             "flower_amount": 1,
             "facing": "west"
           }
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
@@ -261,41 +315,24 @@
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
   "structures": [
     {
-      "placementId": "generated-hamlets",
-      "structures": [
-        "generated/hamlet/northern-hamlet",
-        "generated/hamlet/crooked-hamlet"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 56,
-      "separation": 24,
-      "salt": 7302
-    },
-    {
-      "placementId": "generated-sites",
-      "structures": [
-        "generated/stone-circle/northern-stone-circle",
-        "generated/henge/northern-henge",
-        "generated/graveyard/northern-graveyard",
-        "generated/temple/mountain-temple",
-        "generated/camp/plains-camp",
-        "generated/manor/haunted-manor",
-        "generated/graveyard/crooked-graveyard"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 26,
-      "separation": 11,
-      "salt": 7301
-    },
-    {
       "placementId": "generated-outposts",
       "structures": [
         "generated/outpost/taiga-outpost"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 44,
-      "separation": 18,
+      "spacing": 107,
+      "separation": 46,
       "salt": 7331
+    },
+    {
+      "placementId": "generated-oddities",
+      "structures": [
+        "generated/town/gourd-hollow"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 96,
+      "separation": 41,
+      "salt": 7381
     }
   ],
   "proceduralObjects": {
@@ -304,8 +341,8 @@
         "place": [
           "procedural/trees/tundra/giant-sequoia"
         ],
-        "chance": 0.34,
-        "separation": 22,
+        "chance": 0.9,
+        "separation": 16,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -337,8 +374,8 @@
         "place": [
           "procedural/trees/tundra/broken-sequoia"
         ],
-        "chance": 0.08,
-        "separation": 40,
+        "chance": 0.1,
+        "separation": 34,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -352,7 +389,7 @@
       },
       {
         "place": [
-          "procedural/undergrowth/tundra/sword-fern"
+          "procedural/undergrowth/tundra/bracken"
         ],
         "chance": 0.35
       },
@@ -377,15 +414,6 @@
         ],
         "chance": 0.2,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/remains/supply-cache"
-        ],
-        "chance": 0.003,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
       }
     ]
   }

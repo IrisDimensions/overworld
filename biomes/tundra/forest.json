@@ -55,24 +55,26 @@
   ],
   "decorators": [
     {
-      "chance": 0.42,
+      "chance": 0.361,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55
+        "zoom": 0.8
       },
+      "patchFill": 0.45,
       "palette": [
         {
           "block": "minecraft:moss_carpet",
           "weight": 5
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.1,
+      "chance": 0.235,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.15
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:fern"
@@ -80,7 +82,12 @@
       ]
     },
     {
-      "chance": 0.12,
+      "chance": 0.254,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.25
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:short_grass"
@@ -88,7 +95,7 @@
       ]
     },
     {
-      "chance": 0.022,
+      "chance": 0.0185,
       "palette": [
         {
           "block": "minecraft:sweet_berry_bush",
@@ -117,7 +124,7 @@
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.0074,
       "palette": [
         {
           "block": "minecraft:large_fern"
@@ -125,18 +132,15 @@
       ]
     },
     {
-      "chance": 0.2,
+      "chance": 0.172,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.35
+        "zoom": 0.55
       },
+      "patchFill": 0.25,
       "palette": [
         {
           "block": "minecraft:brown_mushroom"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 6
         }
       ]
     },
@@ -148,64 +152,57 @@
     {
       "placementId": "generated-hamlets",
       "structures": [
-        "generated/hamlet/plains-hamlet",
-        "generated/hamlet/storybook-hamlet",
-        "generated/hamlet/northern-hamlet"
+        "generated/hamlet/northern-hamlet",
+        "generated/hamlet/lodge-hamlet"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 56,
-      "separation": 24,
+      "spacing": 87,
+      "separation": 37,
       "salt": 7302
     },
     {
       "placementId": "generated-towns",
       "structures": [
-        "generated/town/plains-town",
-        "generated/town/grand-town",
-        "generated/town/crooked-town",
-        "generated/town/storybook-town",
-        "generated/town/northern-town"
+        "generated/town/northern-town",
+        "generated/town/lodge-town"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 96,
-      "separation": 42,
+      "spacing": 240,
+      "separation": 103,
       "salt": 7303
     },
     {
       "placementId": "generated-castles",
       "structures": [
         "generated/castle/plains-castle",
-        "generated/worn-castle/worn-plains-castle",
         "generated/monastery/plains-monastery",
-        "generated/monastery/ruined-monastery",
         "generated/great-castle/great-castle",
-        "generated/castle/crooked-castle",
-        "generated/castle/storybook-castle",
+        "generated/worn-castle/worn-plains-castle",
+        "generated/monastery/ruined-monastery",
         "generated/castle/northern-castle",
         "generated/worn-castle/worn-northern-castle",
         "generated/monastery/northern-monastery"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 78,
-      "separation": 34,
+      "spacing": 135,
+      "separation": 58,
       "salt": 7309
     },
     {
       "placementId": "generated-sites",
       "structures": [
-        "generated/stone-circle/plains-stone-circle",
-        "generated/henge/plains-henge",
-        "generated/graveyard/plains-graveyard",
-        "generated/temple/plains-temple",
-        "generated/camp/plains-camp",
         "generated/stone-circle/northern-stone-circle",
         "generated/henge/northern-henge",
         "generated/graveyard/northern-graveyard",
-        "generated/temple/mountain-temple"
+        "generated/temple/mountain-temple",
+        "generated/camp/plains-camp",
+        "generated/lodge/hunting-lodge",
+        "generated/lodge/lone-cabin",
+        "generated/hamlet/abandoned-lodge-hamlet"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 26,
-      "separation": 11,
+      "spacing": 42,
+      "separation": 18,
       "salt": 7301
     },
     {
@@ -215,8 +212,8 @@
         "generated/outpost/taiga-outpost"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 44,
-      "separation": 18,
+      "spacing": 107,
+      "separation": 46,
       "salt": 7331
     },
     {
@@ -227,9 +224,19 @@
         "generated/mansion/wine-mansion"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 56,
-      "separation": 24,
+      "spacing": 119,
+      "separation": 51,
       "salt": 7334
+    },
+    {
+      "placementId": "generated-oddities",
+      "structures": [
+        "generated/town/gourd-hollow"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 96,
+      "separation": 41,
+      "salt": 7381
     }
   ],
   "proceduralObjects": {
@@ -301,15 +308,6 @@
           "procedural/undergrowth/tundra/spruce-thicket"
         ],
         "chance": 0.12
-      },
-      {
-        "place": [
-          "procedural/remains/supply-cache"
-        ],
-        "chance": 0.0025,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
       }
     ]
   }

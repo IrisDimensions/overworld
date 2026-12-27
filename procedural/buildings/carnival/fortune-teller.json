@@ -1,0 +1,194 @@
+{
+  "variants": 8,
+  "seed": 42100,
+  "themes": [
+    "snippet/procedural-theme/carnival/madder",
+    "snippet/procedural-theme/carnival/slate",
+    "snippet/procedural-theme/carnival/olive"
+  ],
+  "materials": [
+    {
+      "role": "beam",
+      "block": "minecraft:stripped_dark_oak_wood",
+      "rules": [
+        {"block": "minecraft:stripped_spruce_wood", "chance": 0.15, "pattern": "PATCHES", "scale": 3}
+      ]
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {"style": "STATIC"},
+        "palette": [
+          {"block": "minecraft:spruce_planks", "weight": 6},
+          {"block": "minecraft:dark_oak_planks"}
+        ]
+      }
+    },
+    {
+      "role": "earth",
+      "palette": {
+        "style": {"style": "STATIC"},
+        "palette": [
+          {"block": "minecraft:coarse_dirt", "weight": 5},
+          {"block": "minecraft:rooted_dirt", "weight": 2},
+          {"block": "minecraft:podzol", "weight": 3}
+        ]
+      }
+    },
+    {
+      "role": "frame",
+      "palette": {
+        "style": {"style": "STATIC"},
+        "palette": [
+          {"block": "minecraft:stripped_spruce_wood"}
+        ]
+      }
+    },
+    {
+      "role": "window",
+      "block": "minecraft:yellow_stained_glass",
+      "rules": [
+        {"block": "minecraft:orange_stained_glass", "chance": 0.2, "pattern": "PATCHES", "scale": 4},
+        {"block": "minecraft:light_gray_stained_glass", "chance": 0.1, "pattern": "PATCHES", "scale": 3}
+      ]
+    },
+    {
+      "role": "mirror",
+      "palette": {
+        "style": {"style": "STATIC"},
+        "palette": [
+          {"block": "minecraft:light_gray_stained_glass", "weight": 3},
+          {"block": "minecraft:glass"}
+        ]
+      }
+    },
+    {"role": "furniture", "block": "minecraft:spruce_planks"},
+    {
+      "role": "canvas",
+      "block": "minecraft:mushroom_stem",
+      "rules": [
+        {"block": "minecraft:light_gray_wool", "chance": 0.13, "pattern": "PATCHES", "scale": 6},
+        {"block": "minecraft:white_wool", "chance": 0.09, "pattern": "PATCHES", "scale": 5}
+      ]
+    },
+    {
+      "role": "stripe",
+      "block": "minecraft:pink_terracotta",
+      "rules": [
+        {"block": "minecraft:red_terracotta", "chance": 0.12, "pattern": "PATCHES", "scale": 6},
+        {"block": "minecraft:light_gray_terracotta", "chance": 0.16, "pattern": "PATCHES", "scale": 5},
+        {"block": "minecraft:terracotta", "chance": 0.1, "pattern": "PATCHES", "scale": 3}
+      ]
+    },
+    {
+      "role": "stripe2",
+      "block": "minecraft:light_gray_terracotta",
+      "rules": [
+        {"block": "minecraft:brown_wool", "chance": 0.2, "pattern": "PATCHES", "scale": 5}
+      ]
+    },
+    {
+      "role": "paint",
+      "block": "minecraft:mangrove_planks",
+      "rules": [
+        {"block": "minecraft:spruce_planks", "chance": 0.28, "pattern": "PATCHES", "scale": 4}
+      ]
+    },
+    {
+      "role": "paint2",
+      "block": "minecraft:spruce_planks",
+      "rules": [
+        {"block": "minecraft:dark_oak_planks", "chance": 0.2, "pattern": "PATCHES", "scale": 3}
+      ]
+    },
+    {
+      "role": "paint3",
+      "block": "minecraft:birch_planks",
+      "rules": [
+        {"block": "minecraft:oak_planks", "chance": 0.3, "pattern": "PATCHES", "scale": 4}
+      ]
+    },
+    {
+      "role": "gilt",
+      "block": "minecraft:oak_planks",
+      "rules": [
+        {"block": "minecraft:spruce_planks", "chance": 0.12, "pattern": "PATCHES", "scale": 3}
+      ]
+    },
+    {"role": "climber", "block": "minecraft:vine"},
+    {"role": "moss", "block": "minecraft:moss_carpet"},
+    {"role": "web", "block": "minecraft:cobweb"}
+  ],
+  "parts": [
+    {
+      "choose": [
+        {"part": "snippet/procedural-part/carnival/fortune-teller-1"},
+        {"part": "snippet/procedural-part/carnival/fortune-teller-2"}
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "at": "SIDE",
+      "chance": 0.09,
+      "block": "minecraft:vine",
+      "length": 2,
+      "on": [
+        "canvas",
+        "stripe",
+        "paint",
+        "paint2",
+        "beam"
+      ],
+      "takes": "climber",
+      "pattern": "PATCHES",
+      "scale": 4
+    },
+    {
+      "at": "ABOVE",
+      "chance": 0.07,
+      "block": "minecraft:moss_carpet",
+      "on": [
+        "canvas",
+        "beam",
+        "floor"
+      ],
+      "takes": "moss",
+      "pattern": "PATCHES",
+      "scale": 3
+    },
+    {
+      "at": "BELOW",
+      "chance": 0.02,
+      "block": "minecraft:cobweb",
+      "on": [
+        "canvas",
+        "stripe",
+        "floor"
+      ],
+      "takes": "web",
+      "max": 5
+    }
+  ],
+  "wear": {
+    "keep": [
+      "beam",
+      "floor",
+      "earth",
+      "frame",
+      "window",
+      "mirror",
+      "furniture",
+      "canvas",
+      "stripe",
+      "stripe2",
+      "paint",
+      "paint2",
+      "paint3",
+      "gilt",
+      "climber",
+      "moss",
+      "web"
+    ]
+  }
+}

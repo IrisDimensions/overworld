@@ -14,8 +14,8 @@
       "fogColor": "#D0B7E3",
       "waterColor": "#7D54AD",
       "waterFogColor": "#362050",
-      "grassColor": "#A67EC8",
-      "foliageColor": "#8C63BB"
+      "grassColor": "#A03CFF",
+      "foliageColor": "#9A5CE0"
     }
   ],
   "generators": [
@@ -26,83 +26,145 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
       {
-        "block": "minecraft:amethyst_block"
+        "block": "minecraft:smooth_basalt"
       },
       {
-        "block": "minecraft:purple_stained_glass"
+        "block": "minecraft:purple_terracotta",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:amethyst_block",
+        "weight": 6
+      },
+      {
+        "block": "minecraft:purple_terracotta",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:calcite"
       }
     ]
   },
   "layers": [
     {
-      "minHeight": 2,
-      "maxHeight": 4,
-      "palette": [
-        {
-          "block": "minecraft:purple_concrete_powder"
-        }
-      ]
-    },
-    {
       "minHeight": 1,
       "maxHeight": 1,
-      "palette": [
-        {
-          "block": "minecraft:purple_stained_glass"
-        }
-      ]
-    },
-    {
-      "minHeight": 2,
-      "maxHeight": 4,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.6,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
       "palette": [
         {
-          "block": "minecraft:amethyst_block"
-        }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 2,
-      "palette": [
+          "block": "minecraft:amethyst_block",
+          "weight": 5
+        },
         {
-          "block": "minecraft:purple_glazed_terracotta",
-          "data": {
-            "facing": "north"
-          }
+          "block": "minecraft:purple_terracotta",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:mycelium",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:amethyst_block",
+          "weight": 2
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 3,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:amethyst_block"
+          "block": "minecraft:amethyst_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:purple_terracotta",
+          "weight": 2
         }
       ]
     },
     {
-      "minHeight": 1,
-      "maxHeight": 2,
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:purple_stained_glass"
+          "block": "minecraft:purple_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:amethyst_block",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:purple_terracotta"
         }
       ]
     }
   ],
-  "lockLayers": true,
   "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392",
   "proceduralObjects": {
     "recipes": [
@@ -180,11 +242,77 @@
   },
   "decorators": [
     {
-      "chance": 0.07,
+      "chance": 0.22,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
+        }
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:short_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
+        }
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:allium",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
       "style": {
         "style": "VEINS",
         "zoom": 0.5
       },
+      "whitelist": [
+        {
+          "block": "minecraft:amethyst_block"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:amethyst_cluster",
@@ -208,32 +336,6 @@
           "block": "minecraft:small_amethyst_bud",
           "data": {
             "facing": "up"
-          }
-        }
-      ]
-    },
-    {
-      "chance": 0.004,
-      "palette": [
-        {
-          "block": "minecraft:purple_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:purple_candle",
-          "data": {
-            "candles": 2,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:purple_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
           }
         }
       ]

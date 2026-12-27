@@ -1,0 +1,784 @@
+{
+  "variants": 12,
+  "seed": 9303,
+  "themes": [
+    "snippet/procedural-theme/carnival/madder",
+    "snippet/procedural-theme/carnival/slate",
+    "snippet/procedural-theme/carnival/olive"
+  ],
+  "materials": [
+    {
+      "role": "beam",
+      "block": "minecraft:stripped_dark_oak_wood",
+      "rules": [
+        {
+          "block": "minecraft:stripped_spruce_wood",
+          "chance": 0.15,
+          "pattern": "PATCHES",
+          "scale": 3
+        }
+      ]
+    },
+    {
+      "role": "board",
+      "block": "minecraft:spruce_planks",
+      "rules": [
+        {
+          "block": "minecraft:oak_planks",
+          "chance": 0.22,
+          "pattern": "PATCHES",
+          "scale": 3
+        },
+        {
+          "block": "minecraft:dark_oak_planks",
+          "chance": 0.12,
+          "pattern": "PATCHES",
+          "scale": 3
+        }
+      ]
+    },
+    {
+      "role": "earth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:rooted_dirt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:podzol",
+            "weight": 3
+          }
+        ]
+      }
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:cobblestone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:mossy_cobblestone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:andesite"
+          }
+        ]
+      }
+    },
+    {
+      "role": "paint",
+      "block": "minecraft:mangrove_planks",
+      "rules": [
+        {
+          "block": "minecraft:spruce_planks",
+          "chance": 0.28,
+          "pattern": "PATCHES",
+          "scale": 4
+        }
+      ]
+    },
+    {
+      "role": "paint3",
+      "block": "minecraft:birch_planks",
+      "rules": [
+        {
+          "block": "minecraft:oak_planks",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 4
+        }
+      ]
+    },
+    {
+      "role": "gilt",
+      "block": "minecraft:oak_planks",
+      "rules": [
+        {
+          "block": "minecraft:spruce_planks",
+          "chance": 0.12,
+          "pattern": "PATCHES",
+          "scale": 3
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "y": -2
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "#",
+                      "role": "stone"
+                    },
+                    {
+                      "symbol": "%",
+                      "role": "earth"
+                    },
+                    {
+                      "symbol": "&",
+                      "role": "board",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "@",
+                      "role": "paint"
+                    },
+                    {
+                      "symbol": "=",
+                      "role": "paint3"
+                    },
+                    {
+                      "symbol": "+",
+                      "role": "board",
+                      "form": "STAIRS",
+                      "turn": 90,
+                      "upper": true
+                    },
+                    {
+                      "symbol": "*",
+                      "fixture": {
+                        "block": "minecraft:bell[attachment=ceiling,facing=south]"
+                      }
+                    },
+                    {
+                      "symbol": "o",
+                      "role": "board",
+                      "form": "STAIRS",
+                      "turn": 270,
+                      "upper": true
+                    },
+                    {
+                      "symbol": "x",
+                      "role": "beam",
+                      "turn": 90
+                    },
+                    {
+                      "symbol": "$",
+                      "role": "gilt",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "A",
+                      "role": "gilt"
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "#   #"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "rows": [
+                        " %%%",
+                        "#%%%#",
+                        " %%%"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "#&&&#"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "@   @"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "=   ="
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "@   @"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "=+*o="
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "xxxxx"
+                      ]
+                    },
+                    {
+                      "out": 1,
+                      "rows": [
+                        "$=@=@=$"
+                      ]
+                    },
+                    {
+                      "right": 2,
+                      "out": 1,
+                      "rows": [
+                        "$A$"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "out": 1,
+                      "rows": [
+                        "$"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "anchor": "entrance",
+                "offset": {
+                  "z": 3
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "y": -2
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "#",
+                      "role": "stone"
+                    },
+                    {
+                      "symbol": "%",
+                      "role": "earth"
+                    },
+                    {
+                      "symbol": "&",
+                      "role": "board",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "@",
+                      "role": "paint"
+                    },
+                    {
+                      "symbol": "=",
+                      "role": "paint3"
+                    },
+                    {
+                      "symbol": "+",
+                      "role": "board",
+                      "form": "STAIRS",
+                      "turn": 90,
+                      "upper": true
+                    },
+                    {
+                      "symbol": "*",
+                      "fixture": {
+                        "block": "minecraft:bell[attachment=ceiling,facing=south]"
+                      }
+                    },
+                    {
+                      "symbol": "o",
+                      "role": "board",
+                      "form": "STAIRS",
+                      "turn": 270,
+                      "upper": true
+                    },
+                    {
+                      "symbol": "x",
+                      "role": "beam",
+                      "turn": 90
+                    },
+                    {
+                      "symbol": "$",
+                      "role": "gilt",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "A",
+                      "role": "gilt"
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "#   #"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "rows": [
+                        " %%%",
+                        "#%%%#",
+                        " %%%"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "#&&&#"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "@   @"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "=   ="
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "@   @"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "=+*o="
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "xxxxx"
+                      ]
+                    },
+                    {
+                      "out": 1,
+                      "rows": [
+                        "$=@=@=$"
+                      ]
+                    },
+                    {
+                      "right": 2,
+                      "out": 1,
+                      "rows": [
+                        "$A$"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "out": 1,
+                      "rows": [
+                        "$"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "anchor": "entrance",
+                "offset": {
+                  "z": 3
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "y": -2
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "#",
+                      "role": "stone"
+                    },
+                    {
+                      "symbol": "%",
+                      "role": "earth"
+                    },
+                    {
+                      "symbol": "&",
+                      "role": "board"
+                    },
+                    {
+                      "symbol": "@",
+                      "role": "board",
+                      "form": "STAIRS",
+                      "turn": 270
+                    },
+                    {
+                      "symbol": "=",
+                      "role": "paint"
+                    },
+                    {
+                      "symbol": "+",
+                      "role": "paint3"
+                    },
+                    {
+                      "symbol": "*",
+                      "role": "board",
+                      "form": "STAIRS",
+                      "turn": 270,
+                      "upper": true
+                    },
+                    {
+                      "symbol": "o",
+                      "fixture": {
+                        "block": "minecraft:bell[attachment=ceiling,facing=south]"
+                      }
+                    },
+                    {
+                      "symbol": "x",
+                      "role": "beam",
+                      "turn": 90
+                    },
+                    {
+                      "symbol": "$",
+                      "role": "paint3",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "A",
+                      "role": "paint",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "B",
+                      "role": "beam"
+                    },
+                    {
+                      "symbol": "D",
+                      "role": "gilt",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "E",
+                      "role": "gilt"
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "#"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        " %%%",
+                        "%#%%%",
+                        " %%%"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "rows": [
+                        "&&@",
+                        "#&@",
+                        "&&@"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "="
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "+"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "="
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "+*o"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "=xx"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "rows": [
+                        " $A$",
+                        "B+=A",
+                        " $A$"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "D E"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "out": 1,
+                      "rows": [
+                        "D"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "anchor": "entrance",
+                "offset": {
+                  "z": 3
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "y": -2
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "#",
+                      "role": "stone"
+                    },
+                    {
+                      "symbol": "%",
+                      "role": "earth"
+                    },
+                    {
+                      "symbol": "&",
+                      "role": "board",
+                      "form": "STAIRS",
+                      "turn": 90
+                    },
+                    {
+                      "symbol": "@",
+                      "role": "board"
+                    },
+                    {
+                      "symbol": "=",
+                      "role": "paint"
+                    },
+                    {
+                      "symbol": "+",
+                      "role": "paint3"
+                    },
+                    {
+                      "symbol": "*",
+                      "fixture": {
+                        "block": "minecraft:bell[attachment=ceiling,facing=south]"
+                      }
+                    },
+                    {
+                      "symbol": "o",
+                      "role": "board",
+                      "form": "STAIRS",
+                      "turn": 90,
+                      "upper": true
+                    },
+                    {
+                      "symbol": "x",
+                      "role": "beam",
+                      "turn": 90
+                    },
+                    {
+                      "symbol": "$",
+                      "role": "paint3",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "A",
+                      "role": "paint",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "B",
+                      "role": "beam"
+                    },
+                    {
+                      "symbol": "D",
+                      "role": "gilt"
+                    },
+                    {
+                      "symbol": "E",
+                      "role": "gilt",
+                      "form": "SLAB"
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "right": 3,
+                      "out": 1,
+                      "rows": [
+                        "#"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        " %%%",
+                        "%%%#%",
+                        " %%%"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "rows": [
+                        "&@@",
+                        "&@#",
+                        "&@@"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "out": 1,
+                      "rows": [
+                        "="
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "out": 1,
+                      "rows": [
+                        "+"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "out": 1,
+                      "rows": [
+                        "="
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "*o+"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "xx="
+                      ]
+                    },
+                    {
+                      "rows": [
+                        "$A$",
+                        "A=+B",
+                        "$A$"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "D E"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "E"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "anchor": "entrance",
+                "offset": {
+                  "z": 3
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "keep": [
+      "beam",
+      "board",
+      "earth",
+      "stone",
+      "paint",
+      "paint3",
+      "gilt"
+    ]
+  }
+}

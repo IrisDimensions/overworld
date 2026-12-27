@@ -14,7 +14,7 @@
       "fogColor": "#B4DFE2",
       "waterColor": "#329E9F",
       "waterFogColor": "#054647",
-      "grassColor": "#5EBAB0",
+      "grassColor": "#18E6DC",
       "foliageColor": "#54D8D0"
     }
   ],
@@ -26,89 +26,141 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
       {
-        "block": "minecraft:prismarine"
+        "block": "minecraft:prismarine",
+        "weight": 4
       },
       {
-        "block": "minecraft:warped_wart_block"
+        "block": "minecraft:warped_wart_block",
+        "weight": 5
       },
       {
-        "block": "minecraft:cyan_stained_glass"
+        "block": "minecraft:prismarine",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:cyan_terracotta"
       }
     ]
   },
   "layers": [
     {
-      "minHeight": 2,
-      "maxHeight": 4,
-      "palette": [
-        {
-          "block": "minecraft:cyan_concrete_powder"
-        }
-      ]
-    },
-    {
       "minHeight": 1,
       "maxHeight": 1,
-      "palette": [
-        {
-          "block": "minecraft:cyan_stained_glass"
-        }
-      ]
-    },
-    {
-      "minHeight": 2,
-      "maxHeight": 4,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.6,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
       "palette": [
         {
-          "block": "minecraft:prismarine"
+          "block": "minecraft:prismarine",
+          "weight": 4
         },
         {
-          "block": "minecraft:warped_wart_block"
-        }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 2,
-      "palette": [
+          "block": "minecraft:warped_wart_block",
+          "weight": 3
+        },
         {
-          "block": "minecraft:cyan_glazed_terracotta",
-          "data": {
-            "facing": "north"
-          }
+          "block": "minecraft:grass_block",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:warped_nylium",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:prismarine",
+          "weight": 2
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 3,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:warped_wart_block"
+          "block": "minecraft:warped_wart_block",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:prismarine"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:prismarine",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:warped_wart_block",
+          "weight": 2
         }
       ]
     },
     {
       "minHeight": 1,
-      "maxHeight": 2,
+      "maxHeight": 3,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:cyan_stained_glass"
+          "block": "minecraft:cyan_terracotta"
+        },
+        {
+          "block": "minecraft:warped_wart_block"
         }
       ]
     }
   ],
-  "lockLayers": true,
   "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392",
   "proceduralObjects": {
     "recipes": [
@@ -186,55 +238,37 @@
   },
   "decorators": [
     {
-      "chance": 0.05,
-      "style": {
-        "style": "VASCULAR",
-        "zoom": 0.4
-      },
-      "palette": [
-        {
-          "block": "minecraft:cyan_carpet"
+      "chance": 0.25,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
         }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
       },
-      "palette": [
+      "whitelist": [
         {
-          "block": "minecraft:glow_lichen",
-          "data": {
-            "down": true
-          }
+          "block": "minecraft:grass_block"
         }
-      ]
-    },
-    {
-      "chance": 0.004,
+      ],
       "palette": [
         {
-          "block": "minecraft:cyan_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
+          "block": "minecraft:short_grass",
+          "weight": 3
         },
         {
-          "block": "minecraft:cyan_candle",
-          "data": {
-            "candles": 2,
-            "lit": true
-          }
+          "block": "minecraft:air",
+          "weight": 2
         },
         {
-          "block": "minecraft:cyan_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
+          "block": "minecraft:fern",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
         }
       ]
     }

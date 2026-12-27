@@ -14,7 +14,7 @@
       "fogColor": "#DBEECC",
       "waterColor": "#95BA5B",
       "waterFogColor": "#40531F",
-      "grassColor": "#A5CE6F",
+      "grassColor": "#B6FF1E",
       "foliageColor": "#B2EE5C"
     }
   ],
@@ -26,90 +26,137 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
       {
-        "block": "minecraft:moss_block"
+        "block": "minecraft:moss_block",
+        "weight": 3
       },
       {
-        "block": "minecraft:lime_wool"
+        "block": "minecraft:lime_terracotta",
+        "weight": 6
       },
       {
-        "block": "minecraft:lime_stained_glass"
+        "block": "minecraft:moss_block",
+        "weight": 2
       }
     ]
   },
   "layers": [
     {
-      "minHeight": 2,
-      "maxHeight": 4,
-      "palette": [
-        {
-          "block": "minecraft:lime_concrete_powder"
-        }
-      ]
-    },
-    {
       "minHeight": 1,
       "maxHeight": 1,
-      "palette": [
-        {
-          "block": "minecraft:lime_stained_glass"
-        }
-      ]
-    },
-    {
-      "minHeight": 2,
-      "maxHeight": 4,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.6,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
       "palette": [
         {
-          "block": "minecraft:moss_block"
+          "block": "minecraft:lime_terracotta",
+          "weight": 2
         },
         {
-          "block": "minecraft:lime_wool",
-          "weight": 2
-        }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 2,
-      "palette": [
+          "block": "minecraft:moss_block",
+          "weight": 3
+        },
         {
-          "block": "minecraft:lime_glazed_terracotta",
-          "data": {
-            "facing": "north"
-          }
+          "block": "minecraft:grass_block",
+          "weight": 9
+        },
+        {
+          "block": "minecraft:moss_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:lime_terracotta"
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 3,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:lime_wool"
+          "block": "minecraft:lime_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:rooted_dirt"
         }
       ]
     },
     {
       "minHeight": 1,
-      "maxHeight": 2,
+      "maxHeight": 3,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:lime_stained_glass"
+          "block": "minecraft:lime_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:lime_terracotta",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:green_terracotta"
         }
       ]
     }
   ],
-  "lockLayers": true,
   "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392",
   "proceduralObjects": {
     "recipes": [
@@ -187,47 +234,98 @@
   },
   "decorators": [
     {
-      "chance": 0.12,
-      "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
+      "chance": 0.35,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
+        }
       },
-      "palette": [
+      "whitelist": [
         {
-          "block": "minecraft:moss_carpet"
-        },
-        {
-          "block": "minecraft:lime_carpet"
+          "block": "minecraft:grass_block"
         }
       ],
-      "variance": {
-        "style": "CELLULAR",
-        "zoom": 0.4
-      }
-    },
-    {
-      "chance": 0.004,
       "palette": [
         {
-          "block": "minecraft:lime_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
+          "block": "minecraft:short_grass",
+          "weight": 5
         },
         {
-          "block": "minecraft:lime_candle",
-          "data": {
-            "candles": 2,
-            "lit": true
-          }
+          "block": "minecraft:air",
+          "weight": 2
         },
         {
-          "block": "minecraft:lime_candle",
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:tall_grass",
           "data": {
-            "candles": 3,
-            "lit": true
+            "half": "lower"
           }
+        }
+      ]
+    },
+    {
+      "chance": 0.025,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
+        }
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:dandelion",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        }
+      ]
+    },
+    {
+      "chance": 0.15,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
+        }
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air"
         }
       ]
     }

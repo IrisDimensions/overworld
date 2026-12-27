@@ -1,0 +1,1059 @@
+{
+  "variants": 12,
+  "seed": 6301,
+  "themes": [
+    {
+      "name": "stone",
+      "weight": 2,
+      "materials": [
+        {
+          "role": "stone",
+          "palette": {
+            "style": {
+              "style": "STATIC"
+            },
+            "palette": [
+              {
+                "block": "minecraft:stone_bricks",
+                "weight": 4
+              },
+              {
+                "block": "minecraft:cracked_stone_bricks",
+                "weight": 2
+              },
+              {
+                "block": "minecraft:andesite",
+                "weight": 1
+              }
+            ]
+          },
+          "rules": [
+            {
+              "block": "minecraft:mossy_stone_bricks",
+              "chance": 0.28,
+              "pattern": "PATCHES"
+            }
+          ],
+          "forms": {
+            "stairs": "minecraft:stone_brick_stairs",
+            "slab": "minecraft:stone_brick_slab",
+            "wall": "minecraft:stone_brick_wall"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cobble",
+      "materials": [
+        {
+          "role": "stone",
+          "palette": {
+            "style": {
+              "style": "STATIC"
+            },
+            "palette": [
+              {
+                "block": "minecraft:cobblestone",
+                "weight": 4
+              },
+              {
+                "block": "minecraft:andesite",
+                "weight": 1
+              },
+              {
+                "block": "minecraft:stone",
+                "weight": 1
+              }
+            ]
+          },
+          "rules": [
+            {
+              "block": "minecraft:mossy_cobblestone",
+              "chance": 0.35,
+              "pattern": "PATCHES"
+            }
+          ],
+          "forms": {
+            "stairs": "minecraft:cobblestone_stairs",
+            "slab": "minecraft:cobblestone_slab",
+            "wall": "minecraft:cobblestone_wall"
+          }
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_stone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:mossy_stone_bricks",
+          "chance": 0.28,
+          "pattern": "PATCHES"
+        }
+      ],
+      "forms": {
+        "stairs": "minecraft:stone_brick_stairs",
+        "slab": "minecraft:stone_brick_slab",
+        "wall": "minecraft:stone_brick_wall"
+      }
+    },
+    {
+      "role": "base",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "log",
+      "block": "minecraft:spruce_log"
+    },
+    {
+      "role": "plank",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:spruce_planks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:oak_planks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:spruce_stairs",
+        "slab": "minecraft:spruce_slab",
+        "fence": "minecraft:spruce_fence"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": 1,
+              "y": -3
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "base"
+                },
+                {
+                  "symbol": "%",
+                  "role": "stone"
+                },
+                {
+                  "symbol": "&",
+                  "fixture": {
+                    "block": "minecraft:short_grass"
+                  }
+                },
+                {
+                  "symbol": "@",
+                  "role": "stone",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:moss_carpet"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "role": "log"
+                },
+                {
+                  "symbol": "*",
+                  "role": "plank",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "o",
+                  "role": "plank",
+                  "form": "STAIRS",
+                  "turn": 90
+                },
+                {
+                  "symbol": "x",
+                  "role": "plank"
+                },
+                {
+                  "symbol": "$",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]"
+                  }
+                },
+                {
+                  "symbol": "A",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=west]"
+                  }
+                },
+                {
+                  "symbol": "B",
+                  "role": "log",
+                  "turn": 90
+                }
+              ],
+              "layers": [
+                {
+                  "height": 2,
+                  "right": 2,
+                  "out": 4,
+                  "rows": [
+                    "#####",
+                    "#   #",
+                    "#   #",
+                    "#   #",
+                    "#####"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 4,
+                  "rows": [
+                    "#####  %%%%#%%%",
+                    "#####  %%%%%%%",
+                    "# ###   #%%%%%",
+                    "# ###   %%#%%#",
+                    "#####   %%%%%#"
+                  ]
+                },
+                {
+                  "rows": [
+                    "  &   @                &",
+                    "&= =   =  %  =    & %",
+                    " @         @   @ # @   &",
+                    "                 #+@* +o",
+                    " @#####@@%%%%%%%%%#@  x",
+                    " &#=  ##% = x @ @@  * xo",
+                    "  # $ #%@@  @@ @     @x",
+                    "  #   #%#@  x=@@    A xo",
+                    " @#####%%#%#%%%%#@    xo",
+                    "    & @@@         + *%+",
+                    "      =@     &   &",
+                    "     &                 &",
+                    "     @              &"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    "               #+ BBBB",
+                    "#%%%% % %%%%  %@@",
+                    "%   %@              x",
+                    "%   %%",
+                    "%   %#              x",
+                    "%%%%%%%%%%%  %      x",
+                    "                +   +",
+                    "                  BBBB"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    "               BBBB +",
+                    "#%%%% #%%%%%%%%%",
+                    "%   %     x",
+                    "%    @    x",
+                    "%    @              x",
+                    "%%%#  %%%%%  %",
+                    "               BBBB +",
+                    "                  B"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    "                    +",
+                    "%@  %  %%%%%%%%",
+                    "%      %%%%%#%%",
+                    "%      #% %  %%",
+                    "#      %%%%  %%",
+                    "%#%@   %%% %%#%",
+                    "                +   +"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    "                    +",
+                    "",
+                    "%",
+                    "%",
+                    "%",
+                    "#%@",
+                    "                    x"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": 2,
+              "y": -3
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "base"
+                },
+                {
+                  "symbol": "%",
+                  "role": "stone"
+                },
+                {
+                  "symbol": "&",
+                  "role": "stone",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "@",
+                  "fixture": {
+                    "block": "minecraft:short_grass"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:moss_carpet"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot[facing=east]"
+                  }
+                },
+                {
+                  "symbol": "*",
+                  "role": "plank"
+                },
+                {
+                  "symbol": "o",
+                  "role": "log"
+                },
+                {
+                  "symbol": "x",
+                  "role": "log",
+                  "turn": 90
+                },
+                {
+                  "symbol": "$",
+                  "role": "plank",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "A",
+                  "role": "plank",
+                  "form": "STAIRS",
+                  "turn": 90
+                }
+              ],
+              "layers": [
+                {
+                  "right": 3,
+                  "out": 2,
+                  "rows": [
+                    "#####",
+                    "#   #",
+                    "#   #",
+                    "#   #",
+                    "#####"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 2,
+                  "rows": [
+                    "#####",
+                    "#   #",
+                    "#   #",
+                    "#   #",
+                    "#####        %%%%",
+                    "              %%",
+                    "",
+                    "              %%",
+                    "              %%%%"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 2,
+                  "rows": [
+                    "#####",
+                    "#####  %%%%",
+                    "#   #  %%%%",
+                    "## ##  %%%%",
+                    "#####  %%%    %%%",
+                    "       %%%%   &&",
+                    "",
+                    "",
+                    "              %%"
+                  ]
+                },
+                {
+                  "rows": [
+                    "           &",
+                    "@@ @   @=&   @",
+                    "   #####       =",
+                    "   #  =#%% %%%%",
+                    "   # + ##%@ & &@  @  ==",
+                    "@  #  ##%%&& &%&&@",
+                    "   #####&&& @*& = %%=",
+                    "         %%%#%%%& & oxxxxx",
+                    "@&  &&       %%#&     $ *A",
+                    "        %    %%%      $  A",
+                    "      @      %#&        *",
+                    "    & &       &     oxx o",
+                    " @     &    &      @  xxxx"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 2,
+                  "rows": [
+                    "%%#%%",
+                    "%   %#  #%%",
+                    "%   %%&",
+                    "%   %%    *",
+                    "%%%#%          %%",
+                    "       %%% %    xxx  o",
+                    "           #&        *",
+                    "           &",
+                    "           &  %%     *",
+                    "                xxx  o"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 2,
+                  "rows": [
+                    "#%%%%",
+                    "%   %& %%%",
+                    "%   %",
+                    "%   #&",
+                    "%%%%%         %%%%",
+                    "        %%    %%%o   o",
+                    "           &  % %",
+                    "              %%%",
+                    "             %%%#%   *",
+                    "                 o   o"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 2,
+                  "rows": [
+                    "%%%%%",
+                    "%   &   %%",
+                    "%   &   %#",
+                    "%   &   %%",
+                    "##%%&  %%%%",
+                    "        %%%          o"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 2,
+                  "rows": [
+                    "%%%%&",
+                    "#",
+                    "%",
+                    "%",
+                    "%%%",
+                    "                     o"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 2,
+                  "rows": [
+                    "%&&&",
+                    "%",
+                    "%",
+                    "%",
+                    "%&"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 2,
+                  "rows": [
+                    "%",
+                    "&",
+                    "&",
+                    "&"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": 1,
+              "y": -3
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "base"
+                },
+                {
+                  "symbol": "%",
+                  "role": "stone"
+                },
+                {
+                  "symbol": "&",
+                  "fixture": {
+                    "block": "minecraft:short_grass"
+                  }
+                },
+                {
+                  "symbol": "@",
+                  "role": "stone",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:moss_carpet"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot[facing=north]"
+                  }
+                },
+                {
+                  "symbol": "*",
+                  "role": "log"
+                },
+                {
+                  "symbol": "o",
+                  "role": "plank",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "x",
+                  "role": "plank"
+                },
+                {
+                  "symbol": "$",
+                  "role": "plank",
+                  "form": "STAIRS",
+                  "turn": 90
+                },
+                {
+                  "symbol": "A",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=east]"
+                  }
+                },
+                {
+                  "symbol": "B",
+                  "role": "log",
+                  "turn": 90
+                }
+              ],
+              "layers": [
+                {
+                  "height": 2,
+                  "out": 3,
+                  "rows": [
+                    "  ###",
+                    " #   #",
+                    "#     #",
+                    "#     #",
+                    "#     #",
+                    " #   #",
+                    "  ###"
+                  ]
+                },
+                {
+                  "out": 3,
+                  "rows": [
+                    "  ###",
+                    " #####",
+                    "##  ###",
+                    "# ### # %%%%%%%%",
+                    "###   # %##%%%%%",
+                    " # ###  %%%%%%%",
+                    "  ###"
+                  ]
+                },
+                {
+                  "rows": [
+                    "                   &",
+                    "    @= & %",
+                    " =    @@@     &   @",
+                    "= ####%#%#      =",
+                    " #  @#%%%@@==       &&",
+                    "#= +@##%#%%%%%%%%* o *",
+                    "# @   #   @x  @&   o x$",
+                    "# A   #    x@%     o x",
+                    " #   #   @@@       o x$",
+                    "% ###   %%#%%%%%=*   *$",
+                    " =",
+                    "   @         =     ==",
+                    "  @ @     @          @&"
+                  ]
+                },
+                {
+                  "out": 3,
+                  "rows": [
+                    "  %%%@ @ @",
+                    " #   %#%%%#%%%#%",
+                    "%    @%@         * BBBB",
+                    "%     %              x",
+                    "#     %",
+                    " %   %     x         x",
+                    "  %%%            *   *",
+                    "        #%%%%%%%   BBBB"
+                  ]
+                },
+                {
+                  "out": 3,
+                  "rows": [
+                    "  %%%",
+                    " %    @@%%%%%%%%",
+                    "%     @    x    BBBB *",
+                    "%     %    x",
+                    "%     %    x",
+                    " %   %     x",
+                    "  #%#           BBBB *",
+                    "        %%%#%%%    B"
+                  ]
+                },
+                {
+                  "out": 3,
+                  "rows": [
+                    "  %@",
+                    " %      %%%%%%%",
+                    "@                    *",
+                    "@",
+                    "@",
+                    " %         x",
+                    "  %%%      x     *   *",
+                    "         %#%%%"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 4,
+                  "rows": [
+                    "@",
+                    "                    *",
+                    "          x",
+                    "          x",
+                    "          x",
+                    " @      %%%%%%      *"
+                  ]
+                },
+                {
+                  "right": 8,
+                  "out": 6,
+                  "rows": [
+                    "%%#%%%%%",
+                    "%% %%% %",
+                    "%%%%%#%"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -3
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "base"
+                },
+                {
+                  "symbol": "%",
+                  "role": "stone"
+                },
+                {
+                  "symbol": "&",
+                  "role": "stone",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "@",
+                  "fixture": {
+                    "block": "minecraft:short_grass"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:moss_carpet"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "role": "log"
+                },
+                {
+                  "symbol": "*",
+                  "role": "log",
+                  "turn": 90
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:ladder[facing=east]"
+                  }
+                },
+                {
+                  "symbol": "x",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=north]"
+                  }
+                },
+                {
+                  "symbol": "$",
+                  "role": "plank"
+                },
+                {
+                  "symbol": "A",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]"
+                  }
+                },
+                {
+                  "symbol": "B",
+                  "role": "plank",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "D",
+                  "role": "plank",
+                  "form": "STAIRS",
+                  "turn": 90
+                }
+              ],
+              "layers": [
+                {
+                  "right": 4,
+                  "out": 3,
+                  "rows": [
+                    "  ###",
+                    " #   #   %%%#%",
+                    "#     #   %%#",
+                    "#     #   %%%",
+                    "#     #",
+                    " #   #",
+                    "  ###"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 3,
+                  "rows": [
+                    "  ###    %%%#",
+                    " #   #      &",
+                    "#     #    &&",
+                    "#     #    &&",
+                    "#     #   %#%%",
+                    " #   #",
+                    "  ###"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 2,
+                  "rows": [
+                    "          %",
+                    "  ###",
+                    " # ###",
+                    "#######",
+                    "#    ##",
+                    "### ###",
+                    " #   #     %%%",
+                    "  ###"
+                  ]
+                },
+                {
+                  "rows": [
+                    "     &      &@     @",
+                    "      @     &",
+                    "@ & =  %&  & &        &",
+                    " @   &###&%&%#%  @",
+                    "     #   #%%%%#& +*****",
+                    "  @%#   &%##%%%#  =  &",
+                    "    #o  &#####%%&= x $",
+                    "    #=A  %##%%% &  B $@",
+                    "@    #   ####%%%%  B $D",
+                    "  =   ### &%%#&  @   =D",
+                    " &@        % &   +***+D",
+                    "             =&     ***",
+                    "     @            &"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 2,
+                  "rows": [
+                    "          %%",
+                    "  %%#     &",
+                    " #   % %%&& ***  +",
+                    "%    &%##%&",
+                    "%o   &%##%&",
+                    "%     %%##       $",
+                    " %   % # ##%%%   $",
+                    "  %%%  & &",
+                    "            ***  +"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 3,
+                  "rows": [
+                    "  #%%    %%%%",
+                    " %   % &&    +   +",
+                    "%     %&&",
+                    "%o    % %#",
+                    "%     %&#%%%#",
+                    " #   %   &       $",
+                    "  %%%",
+                    "             +   +"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 3,
+                  "rows": [
+                    "  #%%",
+                    " %   %       +   $",
+                    "%     %",
+                    "%o    %  &",
+                    "#     %",
+                    " %   %",
+                    "  %%%",
+                    "                 +"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 3,
+                  "rows": [
+                    "  %%%",
+                    " %   %       +",
+                    "%***  %",
+                    "%     %",
+                    "%***  %",
+                    " #   %",
+                    "  %#%"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 3,
+                  "rows": [
+                    "  %%#",
+                    " %   #",
+                    "%     %",
+                    "%     %",
+                    "%     %",
+                    " %   %",
+                    "  %%#"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 3,
+                  "rows": [
+                    "  %%%",
+                    " %   &",
+                    "#     %",
+                    "%     #",
+                    "%     &",
+                    " %   %",
+                    "  %%#"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 3,
+                  "rows": [
+                    "  %%",
+                    " %",
+                    "%     &",
+                    "%     &",
+                    "%",
+                    " %",
+                    "  %%&"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 3,
+                  "rows": [
+                    "  #&",
+                    " %",
+                    "#",
+                    "%",
+                    "%",
+                    " %",
+                    "  #&"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 3,
+                  "rows": [
+                    "  &",
+                    " %",
+                    "%",
+                    "%",
+                    "%",
+                    " %"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    " %",
+                    "%",
+                    "%",
+                    "%",
+                    " &"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 5,
+                  "rows": [
+                    "&"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:vine",
+      "on": [
+        "stone",
+        "base"
+      ],
+      "at": "SIDE",
+      "length": [
+        1,
+        3
+      ],
+      "chance": 0.08
+    },
+    {
+      "block": "minecraft:moss_carpet",
+      "on": [
+        "base"
+      ],
+      "at": "ABOVE",
+      "chance": 0.15
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:fern",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:oxeye_daisy",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:short_grass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:poppy",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.14
+    }
+  ],
+  "wear": {
+    "decay": [
+      0,
+      0.25
+    ],
+    "rubble": 0.5,
+    "keep": [
+      "base",
+      "log"
+    ]
+  }
+}

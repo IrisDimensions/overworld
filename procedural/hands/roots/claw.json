@@ -1,0 +1,134 @@
+{
+  "variants": 8,
+  "seed": 9107,
+  "joined": true,
+  "leafDecay": false,
+  "params": [
+    {
+      "name": "size",
+      "value": [32, 46]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/hands/roots/skin",
+    "snippet/procedural-material/hands/roots/palm",
+    "snippet/procedural-material/hands/roots/finger",
+    "snippet/procedural-material/hands/roots/joint",
+    "snippet/procedural-material/hands/roots/nail",
+    "snippet/procedural-material/hands/roots/sinew",
+    "snippet/procedural-material/hands/roots/soil",
+    "snippet/procedural-material/hands/roots/trunk",
+    "snippet/procedural-material/hands/roots/leaf",
+    "snippet/procedural-material/hands/roots/growth"
+  ],
+  "parts": [
+    "snippet/procedural-part/hands/foot",
+    "snippet/procedural-part/hands/roots",
+    {
+      "role": "skin",
+      "hand": {
+        "pose": "CLAW",
+        "size": {
+          "param": "size"
+        },
+        "claws": [0.5, 1.2],
+        "missing": 0.1,
+        "broken": 0.1,
+        "gnarl": 0.55,
+        "roughness": 0.6,
+        "sinews": 0.9,
+        "thickness": 1.15,
+        "joints": 1.2,
+        "fingerRole": "finger",
+        "palmRole": "palm",
+        "jointRole": "joint",
+        "sinewRole": "sinew",
+        "nailRole": "nail"
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "finger",
+        "face": "UP",
+        "count": [1, 4],
+        "spacing": 7,
+        "part": "snippet/procedural-part/hands/tree"
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "palm",
+        "face": "UP",
+        "count": [1, 3],
+        "spacing": 7,
+        "part": "snippet/procedural-part/hands/tree"
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "soil",
+        "face": "UP",
+        "count": [2, 5],
+        "spacing": 7,
+        "part": "snippet/procedural-part/hands/bush"
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "skin",
+        "face": "ANY",
+        "count": [4, 9],
+        "spacing": 6,
+        "part": "snippet/procedural-part/hands/bush"
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "on": ["skin", "palm", "finger", "joint", "soil"],
+      "at": "ABOVE",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.3,
+        "palette": [
+          {
+            "block": "minecraft:short_grass",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:fern",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:moss_carpet",
+            "weight": 2
+          }
+        ]
+      },
+      "chance": 0.24,
+      "pattern": "PATCHES",
+      "scale": 5
+    },
+    {
+      "on": ["skin", "palm", "finger"],
+      "at": "SIDE",
+      "block": "minecraft:vine",
+      "chance": 0.03,
+      "length": [3, 16]
+    },
+    {
+      "on": ["skin", "finger", "joint"],
+      "at": "BELOW",
+      "block": "minecraft:hanging_roots",
+      "chance": 0.06,
+      "pattern": "PATCHES",
+      "scale": 4
+    }
+  ]
+}

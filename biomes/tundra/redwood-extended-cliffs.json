@@ -1,4 +1,55 @@
 {
+  "structures": [
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/northern-hamlet",
+        "generated/hamlet/lodge-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/northern-town",
+        "generated/town/lodge-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/northern-stone-circle",
+        "generated/henge/northern-henge",
+        "generated/graveyard/northern-graveyard",
+        "generated/temple/mountain-temple",
+        "generated/camp/plains-camp",
+        "generated/lodge/hunting-lodge",
+        "generated/lodge/lone-cabin",
+        "generated/hamlet/abandoned-lodge-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 42,
+      "separation": 18,
+      "salt": 7301
+    },
+    {
+      "placementId": "generated-oddities",
+      "structures": [
+        "generated/town/gourd-hollow"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 96,
+      "separation": 41,
+      "salt": 7381
+    }
+  ],
   "name": "Tundra Redwood Cliffs",
   "color": "#32B9C8",
   "rarity": 3,
@@ -6,7 +57,7 @@
   "vanillaDerivative": "minecraft:dark_forest",
   "customDerivitives": [
     {
-      "id": "tundra_redwood_extended_cliffs",
+      "id": "tundra_redwood_extended_cliffs_red",
       "temperature": 0.45,
       "humidity": 0.7,
       "downfallType": "rain",
@@ -14,10 +65,62 @@
       "fogColor": "#B8CDD4",
       "waterColor": "#507E7F",
       "waterFogColor": "#1D3D3E",
-      "grassColor": "#A19353",
-      "foliageColor": "#73864C"
+      "grassColor": "#C4944A",
+      "foliageColor": "#E43420"
+    },
+    {
+      "id": "tundra_redwood_extended_cliffs_scarlet",
+      "temperature": 0.45,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#92B4C6",
+      "fogColor": "#B8CDD4",
+      "waterColor": "#507E7F",
+      "waterFogColor": "#1D3D3E",
+      "grassColor": "#C4944A",
+      "foliageColor": "#F84620"
+    },
+    {
+      "id": "tundra_redwood_extended_cliffs_vermilion",
+      "temperature": 0.45,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#92B4C6",
+      "fogColor": "#B8CDD4",
+      "waterColor": "#507E7F",
+      "waterFogColor": "#1D3D3E",
+      "grassColor": "#C4944A",
+      "foliageColor": "#FF6022"
+    },
+    {
+      "id": "tundra_redwood_extended_cliffs_orange",
+      "temperature": 0.45,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#92B4C6",
+      "fogColor": "#B8CDD4",
+      "waterColor": "#507E7F",
+      "waterFogColor": "#1D3D3E",
+      "grassColor": "#C4944A",
+      "foliageColor": "#FF8624"
+    },
+    {
+      "id": "tundra_redwood_extended_cliffs_gold",
+      "temperature": 0.45,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#92B4C6",
+      "fogColor": "#B8CDD4",
+      "waterColor": "#507E7F",
+      "waterFogColor": "#1D3D3E",
+      "grassColor": "#C4944A",
+      "foliageColor": "#FFAA2A"
     }
   ],
+  "biomeStyle": {
+    "style": "CELLULAR",
+    "zoom": 0.45
+  },
   "generators": [
     {
       "generator": "faults",
@@ -97,7 +200,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.1,
+      "chance": 0.23,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:fern"
@@ -105,7 +213,7 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.0182,
       "palette": [
         {
           "block": "minecraft:large_fern"
@@ -113,7 +221,12 @@
       ]
     },
     {
-      "chance": 0.14,
+      "chance": 0.267,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:short_grass"
@@ -121,24 +234,21 @@
       ]
     },
     {
-      "chance": 0.34,
+      "chance": 0.289,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.45
+        "zoom": 0.65
       },
+      "patchFill": 0.45,
       "palette": [
         {
-          "block": "minecraft:moss_carpet",
+          "block": "minecraft:leaf_litter[segment_amount=3]",
           "weight": 4
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.015,
+      "chance": 0.0128,
       "palette": [
         {
           "block": "minecraft:sweet_berry_bush",
@@ -167,7 +277,12 @@
       ]
     },
     {
-      "chance": 0.08,
+      "chance": 0.261,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.35,
       "palette": [
         {
           "block": "minecraft:leaf_litter",
@@ -310,8 +425,8 @@
         "place": [
           "procedural/trees/tundra/coast-redwood"
         ],
-        "chance": 0.24,
-        "separation": 24,
+        "chance": 0.4,
+        "separation": 17,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -343,8 +458,8 @@
         "place": [
           "procedural/trees/tundra/redwood-ring"
         ],
-        "chance": 0.09,
-        "separation": 44,
+        "chance": 0.1,
+        "separation": 36,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -358,7 +473,7 @@
       },
       {
         "place": [
-          "procedural/undergrowth/tundra/sword-fern"
+          "procedural/undergrowth/tundra/bracken"
         ],
         "chance": 0.45,
         "density": 2

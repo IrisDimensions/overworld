@@ -1,0 +1,189 @@
+{
+  "variants": 10,
+  "seed": 5237,
+  "params": [
+    {
+      "name": "size",
+      "value": [26, 40]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/wood/rock",
+    "snippet/procedural-material/fallen/wood/palm",
+    "snippet/procedural-material/fallen/wood/finger",
+    "snippet/procedural-material/fallen/wood/joint",
+    "snippet/procedural-material/fallen/wood/nail",
+    "snippet/procedural-material/fallen/wood/sinew",
+    "snippet/procedural-material/fallen/wood/growth",
+    "snippet/procedural-material/fallen/wood/soil"
+  ],
+  "parts": [
+    {
+      "role": "soil",
+      "offset": {
+        "y": {
+          "param": "size",
+          "times": -0.12
+        }
+      },
+      "field": {
+        "radius": {
+          "param": "size",
+          "times": 0.3
+        },
+        "height": {
+          "param": "size",
+          "times": 0.2
+        },
+        "stretch": [1, 1.5],
+        "erosion": 0.55,
+        "scale": 5
+      }
+    },
+    {
+      "role": "rock",
+      "hand": {
+        "pose": "FIST",
+        "size": {
+          "param": "size"
+        },
+        "arm": {
+          "length": 0.4
+        },
+        "into": "GRASPING",
+        "blend": [0, 0.4],
+        "buried": [1.2, 1.55],
+        "claws": 0.2,
+        "gnarl": 0.55,
+        "roughness": 0.6,
+        "sinews": 0.8,
+        "thickness": 1.15,
+        "flesh": 0.7,
+        "fingerRole": "finger",
+        "palmRole": "palm",
+        "jointRole": "joint",
+        "sinewRole": "sinew",
+        "nailRole": "nail"
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "joint",
+        "face": "UP",
+        "count": [1, 2],
+        "spacing": 7,
+        "part": {
+          "object": {
+            "place": [
+              "procedural/fallen/trees/crooked-sapling",
+              "procedural/fallen/trees/ledge-bush"
+            ],
+            "mirror": "RANDOM"
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "finger",
+        "count": [5, 9],
+        "spacing": 4,
+        "part": {
+          "role": "growth",
+          "mode": "FILL",
+          "blob": {
+            "radius": [1, 2],
+            "height": [0.6, 1.4],
+            "depth": [0.4, 1],
+            "roughness": 0.5
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "soil",
+        "count": [2, 5],
+        "spacing": 4,
+        "part": {
+          "role": "growth",
+          "mode": "FILL",
+          "blob": {
+            "radius": [1, 2],
+            "height": [0.6, 1.4],
+            "depth": [0.4, 1],
+            "roughness": 0.5
+          }
+        }
+      }
+    }
+  ],
+  "joined": true,
+  "leafDecay": false,
+  "decorations": [
+    {
+      "on": [
+        "soil"
+      ],
+      "at": "ABOVE",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.3,
+        "palette": [
+          {
+            "block": "minecraft:short_grass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:fern",
+            "weight": 2
+          }
+        ]
+      },
+      "chance": 0.54,
+      "pattern": "PATCHES",
+      "scale": 5
+    },
+    {
+      "on": [
+        "rock",
+        "palm",
+        "finger",
+        "joint"
+      ],
+      "at": "ABOVE",
+      "block": "minecraft:moss_carpet",
+      "chance": 0.18,
+      "pattern": "PATCHES",
+      "scale": 5
+    },
+    {
+      "on": [
+        "rock",
+        "finger",
+        "joint"
+      ],
+      "at": "BELOW",
+      "block": "minecraft:hanging_roots",
+      "chance": 0.06,
+      "pattern": "PATCHES",
+      "scale": 4
+    },
+    {
+      "on": [
+        "rock",
+        "palm",
+        "finger"
+      ],
+      "at": "SIDE",
+      "block": "minecraft:vine",
+      "chance": 0.022,
+      "length": [3, 18]
+    }
+  ]
+}

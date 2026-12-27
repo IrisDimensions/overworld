@@ -6,7 +6,7 @@
     "snippet/procedural-theme/sunken-ruins/sandstone",
     "snippet/procedural-theme/sunken-ruins/red-sandstone",
     "snippet/procedural-theme/sunken-ruins/coral",
-    "snippet/procedural-theme/sunken-ruins/marble"
+    "snippet/procedural-theme/sunken-ruins/fieldstone"
   ],
   "materials": [
     {
@@ -139,7 +139,7 @@
         },
         "palette": [
           {
-            "block": "minecraft:smooth_quartz",
+            "block": "minecraft:smooth_sandstone",
             "weight": 2
           },
           {
@@ -214,41 +214,6 @@
     {
       "role": "bars",
       "block": "minecraft:waxed_weathered_copper_bars"
-    },
-    {
-      "role": "statue",
-      "palette": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
-          {
-            "block": "minecraft:smooth_sandstone",
-            "weight": 4
-          },
-          {
-            "block": "minecraft:sandstone",
-            "weight": 2
-          }
-        ]
-      }
-    },
-    {
-      "role": "metal",
-      "palette": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
-          {
-            "block": "minecraft:oxidized_cut_copper",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:weathered_cut_copper"
-          }
-        ]
-      }
     },
     {
       "role": "cloth",
@@ -381,7 +346,7 @@
                       "offset": {
                         "y": -4
                       },
-                      "drawing": "snippet/procedural-drawing/sunken-ruins/temple-leaning",
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/hall-leaning",
                       "turn": 90
                     }
                   }
@@ -396,7 +361,7 @@
                       "offset": {
                         "y": -4
                       },
-                      "drawing": "snippet/procedural-drawing/sunken-ruins/temple-broken",
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/hall-broken",
                       "turn": 90
                     }
                   }
@@ -563,7 +528,7 @@
                       "offset": {
                         "y": -4
                       },
-                      "drawing": "snippet/procedural-drawing/sunken-ruins/hand-leaning"
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/bell-frame-leaning"
                     }
                   }
                 }
@@ -577,7 +542,7 @@
                       "offset": {
                         "y": -4
                       },
-                      "drawing": "snippet/procedural-drawing/sunken-ruins/hand-broken"
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/bell-frame-broken"
                     }
                   }
                 }
@@ -741,19 +706,27 @@
         "radius": 12.0,
         "facing": 90,
         "part": {
-          "chance": 0.8,
+          "chance": 0.35,
           "role": "column",
           "offset": {
-            "y": -1
+            "y": -1,
+            "x": [
+              -2,
+              2
+            ],
+            "z": [
+              -2,
+              2
+            ]
           },
           "mode": "FILL",
           "stem": {
             "length": [
-              3,
-              10
+              1,
+              6
             ],
             "pitch": [
-              82,
+              70,
               90
             ],
             "azimuth": [
@@ -894,8 +867,7 @@
       "on": [
         "wall",
         "base",
-        "column",
-        "statue"
+        "column"
       ],
       "at": "SIDE",
       "chance": 0.1,

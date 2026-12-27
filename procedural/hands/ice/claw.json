@@ -1,0 +1,57 @@
+{
+  "variants": 8,
+  "seed": 9300,
+  "joined": true,
+  "leafDecay": false,
+  "params": [
+    {
+      "name": "size",
+      "value": [32, 46]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/hands/ice/skin",
+    "snippet/procedural-material/hands/ice/palm",
+    "snippet/procedural-material/hands/ice/finger",
+    "snippet/procedural-material/hands/ice/joint",
+    "snippet/procedural-material/hands/ice/nail",
+    "snippet/procedural-material/hands/ice/sinew",
+    "snippet/procedural-material/hands/ice/soil"
+  ],
+  "parts": [
+    "snippet/procedural-part/hands/foot",
+    "snippet/procedural-part/hands/roots",
+    {
+      "role": "skin",
+      "hand": {
+        "pose": "CLAW",
+        "size": {
+          "param": "size"
+        },
+        "claws": [0.5, 1.2],
+        "missing": 0.1,
+        "broken": 0.1,
+        "gnarl": 0.55,
+        "roughness": 0.6,
+        "sinews": 0.9,
+        "thickness": 1.15,
+        "joints": 1.2,
+        "fingerRole": "finger",
+        "palmRole": "palm",
+        "jointRole": "joint",
+        "sinewRole": "sinew",
+        "nailRole": "nail"
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "on": ["skin", "palm", "finger", "joint", "soil"],
+      "at": "ABOVE",
+      "block": "minecraft:snow",
+      "chance": 0.35,
+      "pattern": "PATCHES",
+      "scale": 5
+    }
+  ]
+}

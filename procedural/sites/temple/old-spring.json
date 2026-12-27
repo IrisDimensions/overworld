@@ -1,0 +1,386 @@
+{
+  "variants": 12,
+  "seed": 9023,
+  "themes": [
+    "snippet/procedural-theme/temple/plains",
+    "snippet/procedural-theme/temple/mountain",
+    "snippet/procedural-theme/temple/bare",
+    "snippet/procedural-theme/temple/desert",
+    "snippet/procedural-theme/temple/jungle"
+  ],
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:mossy_cobblestone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cobblestone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:stone",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:mossy_cobblestone_stairs",
+        "slab": "minecraft:mossy_cobblestone_slab",
+        "wall": "minecraft:mossy_cobblestone_wall"
+      },
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:cracked_stone_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:mossy_stone_brick_stairs",
+        "slab": "minecraft:mossy_stone_brick_slab",
+        "wall": "minecraft:mossy_stone_brick_wall"
+      }
+    },
+    {
+      "role": "earth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:rooted_dirt",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:fern"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": -2
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "rock"
+                },
+                {
+                  "symbol": "%",
+                  "role": "stone"
+                },
+                {
+                  "symbol": "&",
+                  "fixture": {
+                    "block": "minecraft:water"
+                  }
+                },
+                {
+                  "symbol": "@",
+                  "role": "stone",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot[facing=east]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "right": 1,
+                  "rows": [
+                    " ##%",
+                    "#####",
+                    "#####",
+                    "###%%"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    " #%#",
+                    "%#&##",
+                    "#&&&%",
+                    "#####"
+                  ]
+                },
+                {
+                  "rows": [
+                    "  @#@",
+                    " @   #",
+                    "=    #",
+                    "  @ ##"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -2
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "stone"
+                },
+                {
+                  "symbol": "%",
+                  "role": "rock"
+                },
+                {
+                  "symbol": "&",
+                  "fixture": {
+                    "block": "minecraft:water"
+                  }
+                },
+                {
+                  "symbol": "@",
+                  "role": "stone",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot[facing=east]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "right": 1,
+                  "rows": [
+                    " #%%",
+                    "%%%#%",
+                    "%%%%%%",
+                    "%%%%%#",
+                    "%%%%##",
+                    "#%#%%"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    " #%%",
+                    "%%&%%",
+                    "#&&&%%",
+                    "%&&&&%",
+                    "%&&&%%",
+                    "%%%#%"
+                  ]
+                },
+                {
+                  "rows": [
+                    "  @ @",
+                    " %  %%",
+                    " @   @@",
+                    "=@",
+                    " @   @",
+                    " @  @@"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "y": -1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 4,
+                  "walls": 1,
+                  "floor": false
+                }
+              },
+              {
+                "offset": {
+                  "y": -1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 4,
+                  "height": 1,
+                  "depth": 5,
+                  "walls": 1,
+                  "floor": false
+                }
+              },
+              {
+                "offset": {
+                  "y": -3
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "#",
+                      "role": "rock"
+                    },
+                    {
+                      "symbol": "%",
+                      "role": "stone"
+                    },
+                    {
+                      "symbol": "&",
+                      "role": "earth"
+                    },
+                    {
+                      "symbol": "@",
+                      "role": "sprig"
+                    },
+                    {
+                      "symbol": "=",
+                      "role": "stone",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "+",
+                      "fixture": {
+                        "block": "minecraft:decorated_pot[facing=east]"
+                      }
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "right": 2,
+                      "out": 1,
+                      "rows": [
+                        "###",
+                        "###",
+                        "##"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "rows": [
+                        "###%#",
+                        "#&&&#",
+                        "#&&&#",
+                        "#&&%%",
+                        "%#%#"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "rows": [
+                        "##%##",
+                        "%   #",
+                        "# @ %",
+                        "#  ##",
+                        "###%"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        " #=#==",
+                        " #",
+                        "+=   =",
+                        " #  ##",
+                        " ===#"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "earth"
+    ],
+    "rubble": 0.4
+  },
+  "decorations": [
+    {
+      "block": "minecraft:vine",
+      "on": [
+        "rock",
+        "stone"
+      ],
+      "at": "SIDE",
+      "chance": 0.16,
+      "pattern": "PATCHES",
+      "scale": 3,
+      "takes": "climber",
+      "length": [
+        1,
+        3
+      ]
+    },
+    {
+      "block": "minecraft:moss_carpet",
+      "on": [
+        "earth"
+      ],
+      "at": "ABOVE",
+      "chance": 0.25,
+      "pattern": "PATCHES",
+      "scale": 3,
+      "takes": "moss"
+    }
+  ]
+}

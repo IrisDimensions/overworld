@@ -73,10 +73,6 @@
       "block": "minecraft:orange_terracotta"
     },
     {
-      "role": "dark",
-      "block": "minecraft:black_terracotta"
-    },
-    {
       "role": "gold",
       "palette": {
         "style": {
@@ -98,11 +94,38 @@
     },
     {
       "role": "cloth",
-      "block": "minecraft:blue_wool"
+      "block": "minecraft:blue_terracotta"
     },
     {
       "role": "stone",
       "block": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "role": "casket",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:cut_sandstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_sandstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:sandstone",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:sandstone_stairs",
+        "slab": "minecraft:sandstone_slab",
+        "wall": "minecraft:sandstone_wall"
+      }
     }
   ],
   "parts": [
@@ -949,1326 +972,563 @@
         "x": -11,
         "z": -1
       },
-      "turn": 270,
-      "blocks": [
-        {
-          "right": -1,
-          "role": "trim"
-        },
-        {
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "out": 2,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "out": 2,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 4,
-          "role": "stone"
-        },
-        {
-          "up": 4,
-          "role": "ochre"
-        },
-        {
-          "up": 5,
-          "role": "ochre"
-        },
-        {
-          "right": 1,
-          "up": 4,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 5,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 5,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 4,
-          "out": 1,
-          "role": "stone",
-          "form": "SLAB"
-        },
-        {
-          "right": 1,
-          "up": 4,
-          "out": 1,
-          "role": "stone",
-          "form": "SLAB"
-        },
-        {
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "up": 6,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 6,
-          "role": "painted"
-        },
-        {
-          "right": 1,
-          "up": 6,
-          "role": "painted"
-        },
-        {
-          "up": 7,
-          "role": "painted"
-        },
-        {
-          "up": 6,
-          "out": 1,
-          "role": "gold",
-          "form": "SLAB"
-        },
-        {
-          "up": 8,
-          "fixture": {
-            "block": "minecraft:gold_block"
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "trim"
+          },
+          {
+            "symbol": "%",
+            "role": "casket"
+          },
+          {
+            "symbol": "&",
+            "fixture": {
+              "block": "minecraft:decorated_pot"
+            }
+          },
+          {
+            "symbol": "@",
+            "role": "painted"
+          },
+          {
+            "symbol": "=",
+            "role": "pillar"
+          },
+          {
+            "symbol": "+",
+            "role": "ochre"
+          },
+          {
+            "symbol": "*",
+            "role": "casket",
+            "form": "STAIRS",
+            "turn": 180
+          },
+          {
+            "symbol": "o",
+            "role": "casket",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "x",
+            "role": "casket",
+            "form": "SLAB"
           }
-        },
-        {
-          "right": -1,
-          "up": 7,
-          "role": "painted",
-          "form": "SLAB"
-        },
-        {
-          "right": 1,
-          "up": 7,
-          "role": "painted",
-          "form": "SLAB"
-        },
-        {
-          "up": 5,
-          "out": 1,
-          "role": "trim",
-          "form": "WALL"
-        }
-      ]
+        ],
+        "layers": [
+          {
+            "rows": [
+              "##",
+              "%#",
+              "##"
+            ]
+          },
+          {
+            "rows": [
+              "%",
+              "%&",
+              "%"
+            ]
+          },
+          {
+            "rows": [
+              "@",
+              "%",
+              "@"
+            ]
+          },
+          {
+            "rows": [
+              "%",
+              "=",
+              "%"
+            ]
+          },
+          {
+            "rows": [
+              "+",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "rows": [
+              "%",
+              "=",
+              "%"
+            ]
+          },
+          {
+            "rows": [
+              "%",
+              "%",
+              "%"
+            ]
+          },
+          {
+            "rows": [
+              "*",
+              "%",
+              "o"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "x"
+            ]
+          }
+        ]
+      }
     },
     {
       "offset": {
         "x": 11,
         "z": -1
       },
-      "turn": 90,
-      "blocks": [
-        {
-          "right": -1,
-          "role": "trim"
-        },
-        {
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "out": 2,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "out": 2,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 4,
-          "role": "stone"
-        },
-        {
-          "up": 4,
-          "role": "ochre"
-        },
-        {
-          "up": 5,
-          "role": "ochre"
-        },
-        {
-          "right": 1,
-          "up": 4,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 5,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 5,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 4,
-          "out": 1,
-          "role": "stone",
-          "form": "SLAB"
-        },
-        {
-          "right": 1,
-          "up": 4,
-          "out": 1,
-          "role": "stone",
-          "form": "SLAB"
-        },
-        {
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "up": 6,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 6,
-          "role": "painted"
-        },
-        {
-          "right": 1,
-          "up": 6,
-          "role": "painted"
-        },
-        {
-          "up": 7,
-          "role": "painted"
-        },
-        {
-          "up": 6,
-          "out": 1,
-          "role": "gold",
-          "form": "SLAB"
-        },
-        {
-          "up": 8,
-          "fixture": {
-            "block": "minecraft:gold_block"
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "casket"
+          },
+          {
+            "symbol": "%",
+            "role": "trim"
+          },
+          {
+            "symbol": "&",
+            "role": "casket",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "@",
+            "fixture": {
+              "block": "minecraft:candle[candles=2,lit=true]"
+            }
+          },
+          {
+            "symbol": "=",
+            "role": "painted"
+          },
+          {
+            "symbol": "+",
+            "role": "pillar"
           }
-        },
-        {
-          "right": -1,
-          "up": 7,
-          "role": "painted",
-          "form": "SLAB"
-        },
-        {
-          "right": 1,
-          "up": 7,
-          "role": "painted",
-          "form": "SLAB"
-        },
-        {
-          "up": 5,
-          "out": 1,
-          "role": "trim",
-          "form": "WALL"
-        }
-      ]
+        ],
+        "layers": [
+          {
+            "rows": [
+              "#%%",
+              "&%#",
+              " %%"
+            ]
+          },
+          {
+            "rows": [
+              "&&#",
+              "  #",
+              " @#"
+            ]
+          },
+          {
+            "right": 2,
+            "rows": [
+              "=",
+              "#",
+              "="
+            ]
+          },
+          {
+            "right": 2,
+            "rows": [
+              "#",
+              "+",
+              "#"
+            ]
+          },
+          {
+            "right": 2,
+            "rows": [
+              "#",
+              "#",
+              "#"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 2,
+            "rows": [
+              "#"
+            ]
+          }
+        ]
+      }
     },
     {
       "offset": {
-        "x": -11,
+        "x": -10,
         "z": 5
       },
-      "turn": 270,
-      "blocks": [
-        {
-          "right": -1,
-          "role": "trim"
-        },
-        {
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "out": 2,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "out": 2,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 4,
-          "role": "stone"
-        },
-        {
-          "up": 4,
-          "role": "ochre"
-        },
-        {
-          "up": 5,
-          "role": "ochre"
-        },
-        {
-          "right": 1,
-          "up": 4,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 5,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 5,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 4,
-          "out": 1,
-          "role": "stone",
-          "form": "SLAB"
-        },
-        {
-          "right": 1,
-          "up": 4,
-          "out": 1,
-          "role": "stone",
-          "form": "SLAB"
-        },
-        {
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "up": 6,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 6,
-          "role": "painted"
-        },
-        {
-          "right": 1,
-          "up": 6,
-          "role": "painted"
-        },
-        {
-          "up": 7,
-          "role": "painted"
-        },
-        {
-          "up": 6,
-          "out": 1,
-          "role": "gold",
-          "form": "SLAB"
-        },
-        {
-          "up": 8,
-          "fixture": {
-            "block": "minecraft:gold_block"
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "trim"
+          },
+          {
+            "symbol": "%",
+            "role": "pillar",
+            "turn": 0
+          },
+          {
+            "symbol": "&",
+            "role": "casket"
+          },
+          {
+            "symbol": "@",
+            "role": "casket",
+            "form": "STAIRS",
+            "turn": 180
+          },
+          {
+            "symbol": "=",
+            "fixture": {
+              "block": "minecraft:sand"
+            }
+          },
+          {
+            "symbol": "+",
+            "role": "casket",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "*",
+            "role": "casket",
+            "form": "STAIRS",
+            "turn": 270
+          },
+          {
+            "symbol": "o",
+            "role": "painted"
           }
-        },
-        {
-          "right": -1,
-          "up": 7,
-          "role": "painted",
-          "form": "SLAB"
-        },
-        {
-          "right": 1,
-          "up": 7,
-          "role": "painted",
-          "form": "SLAB"
-        },
-        {
-          "up": 5,
-          "out": 1,
-          "role": "trim",
-          "form": "WALL"
-        }
-      ]
+        ],
+        "layers": [
+          {
+            "rows": [
+              "##%",
+              "&#&@",
+              "##=+"
+            ]
+          },
+          {
+            "rows": [
+              "& +",
+              "&*",
+              "&+"
+            ]
+          },
+          {
+            "rows": [
+              "o",
+              "&",
+              "o"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "+",
+              "&"
+            ]
+          }
+        ]
+      }
     },
     {
       "offset": {
-        "x": 11,
+        "x": 12,
         "z": 5
       },
-      "turn": 90,
-      "blocks": [
-        {
-          "right": -1,
-          "role": "trim"
-        },
-        {
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "out": 2,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "out": 2,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 4,
-          "role": "stone"
-        },
-        {
-          "up": 4,
-          "role": "ochre"
-        },
-        {
-          "up": 5,
-          "role": "ochre"
-        },
-        {
-          "right": 1,
-          "up": 4,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 5,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 5,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 4,
-          "out": 1,
-          "role": "stone",
-          "form": "SLAB"
-        },
-        {
-          "right": 1,
-          "up": 4,
-          "out": 1,
-          "role": "stone",
-          "form": "SLAB"
-        },
-        {
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "up": 6,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 6,
-          "role": "painted"
-        },
-        {
-          "right": 1,
-          "up": 6,
-          "role": "painted"
-        },
-        {
-          "up": 7,
-          "role": "painted"
-        },
-        {
-          "up": 6,
-          "out": 1,
-          "role": "gold",
-          "form": "SLAB"
-        },
-        {
-          "up": 8,
-          "fixture": {
-            "block": "minecraft:gold_block"
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "trim"
+          },
+          {
+            "symbol": "%",
+            "role": "casket"
+          },
+          {
+            "symbol": "&",
+            "fixture": {
+              "block": "minecraft:decorated_pot"
+            }
+          },
+          {
+            "symbol": "@",
+            "role": "painted"
+          },
+          {
+            "symbol": "=",
+            "role": "pillar"
+          },
+          {
+            "symbol": "+",
+            "role": "ochre"
+          },
+          {
+            "symbol": "*",
+            "role": "casket",
+            "form": "STAIRS",
+            "turn": 180
+          },
+          {
+            "symbol": "o",
+            "role": "casket",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "x",
+            "role": "casket",
+            "form": "SLAB"
           }
-        },
-        {
-          "right": -1,
-          "up": 7,
-          "role": "painted",
-          "form": "SLAB"
-        },
-        {
-          "right": 1,
-          "up": 7,
-          "role": "painted",
-          "form": "SLAB"
-        },
-        {
-          "up": 5,
-          "out": 1,
-          "role": "trim",
-          "form": "WALL"
-        }
-      ]
+        ],
+        "layers": [
+          {
+            "rows": [
+              "##",
+              "#%",
+              "##"
+            ]
+          },
+          {
+            "rows": [
+              " %",
+              "&%",
+              " %"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "@",
+              "%",
+              "@"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "%",
+              "=",
+              "%"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "+",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "%",
+              "=",
+              "%"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "%",
+              "%",
+              "%"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "*",
+              "%",
+              "o"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "x"
+            ]
+          }
+        ]
+      }
     },
     {
       "offset": {
         "x": -11,
         "z": 11
       },
-      "turn": 270,
-      "blocks": [
-        {
-          "right": -1,
-          "role": "trim"
-        },
-        {
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "out": 2,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "out": 2,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 4,
-          "role": "stone"
-        },
-        {
-          "up": 4,
-          "role": "ochre"
-        },
-        {
-          "up": 5,
-          "role": "ochre"
-        },
-        {
-          "right": 1,
-          "up": 4,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 5,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 5,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 4,
-          "out": 1,
-          "role": "stone",
-          "form": "SLAB"
-        },
-        {
-          "right": 1,
-          "up": 4,
-          "out": 1,
-          "role": "stone",
-          "form": "SLAB"
-        },
-        {
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "up": 6,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 6,
-          "role": "painted"
-        },
-        {
-          "right": 1,
-          "up": 6,
-          "role": "painted"
-        },
-        {
-          "up": 7,
-          "role": "painted"
-        },
-        {
-          "up": 6,
-          "out": 1,
-          "role": "gold",
-          "form": "SLAB"
-        },
-        {
-          "up": 8,
-          "fixture": {
-            "block": "minecraft:gold_block"
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "trim"
+          },
+          {
+            "symbol": "%",
+            "role": "casket"
+          },
+          {
+            "symbol": "&",
+            "role": "casket",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "@",
+            "fixture": {
+              "block": "minecraft:candle[candles=2,lit=true]"
+            }
+          },
+          {
+            "symbol": "=",
+            "role": "painted"
+          },
+          {
+            "symbol": "+",
+            "role": "pillar"
           }
-        },
-        {
-          "right": -1,
-          "up": 7,
-          "role": "painted",
-          "form": "SLAB"
-        },
-        {
-          "right": 1,
-          "up": 7,
-          "role": "painted",
-          "form": "SLAB"
-        },
-        {
-          "up": 5,
-          "out": 1,
-          "role": "trim",
-          "form": "WALL"
-        }
-      ]
+        ],
+        "layers": [
+          {
+            "rows": [
+              "##",
+              "%#&",
+              "##%"
+            ]
+          },
+          {
+            "rows": [
+              "%@",
+              "%",
+              "%&&"
+            ]
+          },
+          {
+            "rows": [
+              "=",
+              "%",
+              "="
+            ]
+          },
+          {
+            "rows": [
+              "%",
+              "+",
+              "%"
+            ]
+          },
+          {
+            "rows": [
+              "%",
+              "%",
+              "%"
+            ]
+          },
+          {
+            "rows": [
+              "%"
+            ]
+          }
+        ]
+      }
     },
     {
       "offset": {
         "x": 11,
         "z": 11
       },
-      "turn": 90,
-      "blocks": [
-        {
-          "right": -1,
-          "role": "trim"
-        },
-        {
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "out": 1,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "right": 1,
-          "out": 2,
-          "role": "trim"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 1,
-          "out": 2,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 1,
-          "out": 2,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 3,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 3,
-          "out": 1,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 4,
-          "role": "stone"
-        },
-        {
-          "up": 4,
-          "role": "ochre"
-        },
-        {
-          "up": 5,
-          "role": "ochre"
-        },
-        {
-          "right": 1,
-          "up": 4,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 5,
-          "role": "stone"
-        },
-        {
-          "right": 1,
-          "up": 5,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 4,
-          "out": 1,
-          "role": "stone",
-          "form": "SLAB"
-        },
-        {
-          "right": 1,
-          "up": 4,
-          "out": 1,
-          "role": "stone",
-          "form": "SLAB"
-        },
-        {
-          "up": 2,
-          "role": "stone"
-        },
-        {
-          "up": 1,
-          "role": "stone"
-        },
-        {
-          "up": 6,
-          "role": "stone"
-        },
-        {
-          "right": -1,
-          "up": 6,
-          "role": "painted"
-        },
-        {
-          "right": 1,
-          "up": 6,
-          "role": "painted"
-        },
-        {
-          "up": 7,
-          "role": "painted"
-        },
-        {
-          "up": 6,
-          "out": 1,
-          "role": "gold",
-          "form": "SLAB"
-        },
-        {
-          "up": 8,
-          "fixture": {
-            "block": "minecraft:gold_block"
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "casket",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "%",
+            "fixture": {
+              "block": "minecraft:sand"
+            }
+          },
+          {
+            "symbol": "&",
+            "role": "trim"
+          },
+          {
+            "symbol": "@",
+            "role": "casket",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "=",
+            "role": "casket"
+          },
+          {
+            "symbol": "+",
+            "role": "pillar",
+            "turn": 180
+          },
+          {
+            "symbol": "*",
+            "role": "casket",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "o",
+            "role": "painted"
           }
-        },
-        {
-          "right": -1,
-          "up": 7,
-          "role": "painted",
-          "form": "SLAB"
-        },
-        {
-          "right": 1,
-          "up": 7,
-          "role": "painted",
-          "form": "SLAB"
-        },
-        {
-          "up": 5,
-          "out": 1,
-          "role": "trim",
-          "form": "WALL"
-        }
-      ]
+        ],
+        "layers": [
+          {
+            "rows": [
+              "#%&&",
+              "@=&=",
+              " +&&"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              " #=",
+              " *=",
+              "# ="
+            ]
+          },
+          {
+            "right": 3,
+            "rows": [
+              "o",
+              "=",
+              "o"
+            ]
+          },
+          {
+            "right": 3,
+            "rows": [
+              "=",
+              "#"
+            ]
+          }
+        ]
+      }
     },
     {
       "offset": {

@@ -14,7 +14,7 @@
       "fogColor": "#EFC3E2",
       "waterColor": "#B360A8",
       "waterFogColor": "#51254C",
-      "grassColor": "#D084BE",
+      "grassColor": "#FF44DE",
       "foliageColor": "#EC84DE"
     }
   ],
@@ -26,90 +26,141 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
       {
-        "block": "minecraft:purpur_block"
+        "block": "minecraft:amethyst_block"
       },
       {
-        "block": "minecraft:magenta_terracotta"
+        "block": "minecraft:magenta_terracotta",
+        "weight": 6
       },
       {
-        "block": "minecraft:magenta_stained_glass"
+        "block": "minecraft:purple_terracotta",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:magenta_terracotta",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:pink_terracotta"
       }
     ]
   },
   "layers": [
     {
-      "minHeight": 2,
-      "maxHeight": 4,
-      "palette": [
-        {
-          "block": "minecraft:magenta_concrete_powder"
-        }
-      ]
-    },
-    {
       "minHeight": 1,
       "maxHeight": 1,
-      "palette": [
-        {
-          "block": "minecraft:magenta_stained_glass"
-        }
-      ]
-    },
-    {
-      "minHeight": 2,
-      "maxHeight": 4,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.6,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
       "palette": [
         {
-          "block": "minecraft:purpur_block"
+          "block": "minecraft:purple_terracotta"
         },
         {
           "block": "minecraft:magenta_terracotta",
-          "weight": 1
+          "weight": 4
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:mycelium"
+        },
+        {
+          "block": "minecraft:magenta_terracotta",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:magenta_terracotta",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:purple_terracotta"
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 2,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:magenta_glazed_terracotta",
-          "data": {
-            "facing": "north"
-          }
+          "block": "minecraft:purple_terracotta"
+        },
+        {
+          "block": "minecraft:amethyst_block"
         }
       ]
     },
     {
-      "minHeight": 1,
-      "maxHeight": 3,
-      "palette": [
-        {
-          "block": "minecraft:purpur_block"
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
         }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 2,
+      },
       "palette": [
         {
-          "block": "minecraft:magenta_stained_glass"
+          "block": "minecraft:magenta_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:pink_terracotta"
         }
       ]
     }
   ],
-  "lockLayers": true,
   "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392",
   "proceduralObjects": {
     "recipes": [
@@ -184,50 +235,187 @@
   },
   "decorators": [
     {
-      "chance": 0.05,
-      "style": {
-        "style": "VASCULAR",
-        "zoom": 0.4
+      "chance": 0.25,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
+        }
       },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:magenta_carpet"
+          "block": "minecraft:short_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.01,
+      "chance": 0.03,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
+        }
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:medium_amethyst_bud",
-          "data": {
-            "facing": "up"
-          }
+          "block": "minecraft:allium",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:pink_tulip"
         }
       ]
     },
     {
-      "chance": 0.004,
+      "chance": 0.05,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:magenta_candle",
+          "block": "minecraft:pink_petals",
           "data": {
-            "candles": 1,
-            "lit": true
+            "flower_amount": 1,
+            "facing": "north"
           }
         },
         {
-          "block": "minecraft:magenta_candle",
+          "block": "minecraft:pink_petals",
           "data": {
-            "candles": 2,
-            "lit": true
+            "flower_amount": 1,
+            "facing": "east"
           }
         },
         {
-          "block": "minecraft:magenta_candle",
+          "block": "minecraft:pink_petals",
           "data": {
-            "candles": 3,
-            "lit": true
+            "flower_amount": 1,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 1,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 3,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 3,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 3,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 3,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "west"
           }
         }
       ]

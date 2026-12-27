@@ -50,7 +50,12 @@
     },
     {
       "role": "trim",
-      "block": "minecraft:smooth_quartz"
+      "block": "minecraft:smooth_sandstone",
+      "forms": {
+        "stairs": "minecraft:smooth_sandstone_stairs",
+        "slab": "minecraft:smooth_sandstone_slab",
+        "wall": "minecraft:sandstone_wall"
+      }
     },
     {
       "role": "stripe",
@@ -58,7 +63,21 @@
     },
     {
       "role": "pillar",
-      "block": "minecraft:quartz_pillar"
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:cut_sandstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:mud_bricks",
+            "weight": 2
+          }
+        ]
+      }
     },
     {
       "role": "steps",
@@ -101,16 +120,8 @@
       "block": "minecraft:acacia_planks"
     },
     {
-      "role": "cloth",
-      "block": "minecraft:red_wool"
-    },
-    {
       "role": "rug",
       "block": "minecraft:red_carpet"
-    },
-    {
-      "role": "turban",
-      "block": "minecraft:white_wool"
     },
     {
       "role": "gold",
@@ -169,9 +180,7 @@
       "foundation",
       "furniture",
       "fence",
-      "cloth",
       "rug",
-      "turban",
       "gold",
       "brass",
       "jar",
@@ -2467,7 +2476,7 @@
       },
       "object": {
         "place": [
-          "procedural/deep/sunken-cistern/wishing-lamp"
+          "procedural/deep/sunken-cistern/jar-bench"
         ],
         "facing": 0
       }
@@ -2480,7 +2489,7 @@
       },
       "object": {
         "place": [
-          "procedural/deep/sunken-cistern/wishing-lamp"
+          "procedural/deep/sunken-cistern/jar-bench"
         ],
         "facing": 180
       }
@@ -2556,37 +2565,56 @@
       }
     },
     {
-      "role": "cloth",
       "offset": {
-        "y": 12,
-        "z": -18
+        "y": 5,
+        "z": -17
       },
-      "box": {
-        "width": 11,
-        "height": 1,
-        "depth": 9
-      }
-    },
-    {
-      "role": "turban",
-      "offset": {
-        "y": 13,
-        "z": -18
-      },
-      "box": {
-        "width": 7,
-        "height": 1,
-        "depth": 5
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "furniture",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "%",
+            "role": "furniture"
+          }
+        ],
+        "layers": [
+          {
+            "right": 8,
+            "out": 9,
+            "rows": [
+              "   #",
+              " #",
+              "%"
+            ]
+          },
+          {
+            "height": 6
+          },
+          {
+            "rows": [
+              "###%%#%%%%###",
+              "###%%%#%%%###",
+              "###%#%%%%%###",
+              "####%%%%%%###",
+              "####%%#%%%# #",
+              "###%%% % %###",
+              " # %% %%   ##",
+              "###%%#%%",
+              "###%%%#%",
+              " ##%%%%%    #",
+              " ##%%%%%    #"
+            ]
+          }
+        ]
       }
     },
     {
       "role": "trim",
       "blocks": [
-        {
-          "up": 14,
-          "out": -18,
-          "role": "gold"
-        },
         {
           "right": -3,
           "up": 10,
@@ -2655,164 +2683,93 @@
       }
     },
     {
-      "role": "cloth",
-      "blocks": [
-        {
-          "right": -1,
-          "up": 8,
-          "out": -18,
-          "role": "cloth"
-        },
-        {
-          "right": -1,
-          "up": 8,
-          "out": -17,
-          "role": "cloth"
-        },
-        {
-          "right": -1,
-          "up": 8,
-          "out": -16,
-          "role": "cloth"
-        },
-        {
-          "right": -1,
-          "up": 8,
-          "out": -15,
-          "role": "cloth"
-        },
-        {
-          "up": 8,
-          "out": -18,
-          "role": "cloth"
-        },
-        {
-          "up": 8,
-          "out": -17,
-          "role": "cloth"
-        },
-        {
-          "up": 8,
-          "out": -16,
-          "role": "cloth"
-        },
-        {
-          "up": 8,
-          "out": -15,
-          "role": "cloth"
-        },
-        {
-          "right": 1,
-          "up": 8,
-          "out": -18,
-          "role": "cloth"
-        },
-        {
-          "right": 1,
-          "up": 8,
-          "out": -17,
-          "role": "cloth"
-        },
-        {
-          "right": 1,
-          "up": 8,
-          "out": -16,
-          "role": "cloth"
-        },
-        {
-          "right": 1,
-          "up": 8,
-          "out": -15,
-          "role": "cloth"
-        },
-        {
-          "right": -1,
-          "up": 6,
-          "out": -15,
-          "role": "tile"
-        },
-        {
-          "right": 1,
-          "up": 6,
-          "out": -15,
-          "role": "tile"
-        },
-        {
-          "up": 6,
-          "out": -15,
-          "role": "gold"
-        },
-        {
-          "up": 7,
-          "out": -15,
-          "role": "tile"
-        }
-      ]
-    },
-    {
-      "role": "turban",
       "offset": {
-        "y": 8,
-        "z": -20
+        "x": 1,
+        "y": 5,
+        "z": -19
       },
-      "box": {
-        "width": 3,
-        "height": 1,
-        "depth": 3
-      }
-    },
-    {
-      "role": "turban",
-      "offset": {
-        "y": 9,
-        "z": -20
-      },
-      "box": {
-        "width": 5,
-        "height": 1,
-        "depth": 5,
-        "round": true
-      }
-    },
-    {
-      "role": "cloth",
-      "offset": {
-        "y": 10,
-        "z": -20
-      },
-      "box": {
-        "width": 3,
-        "height": 1,
-        "depth": 3
-      }
-    },
-    {
-      "role": "turban",
-      "blocks": [
-        {
-          "up": 11,
-          "out": -20,
-          "role": "turban"
-        },
-        {
-          "up": 10,
-          "out": -19,
-          "fixture": {
-            "block": "minecraft:emerald_block"
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "trim"
+          },
+          {
+            "symbol": "%",
+            "role": "steps",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "&",
+            "role": "steps",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "@",
+            "role": "gold"
+          },
+          {
+            "symbol": "=",
+            "role": "rubble"
+          },
+          {
+            "symbol": "+",
+            "fixture": {
+              "block": "minecraft:emerald_block"
+            }
+          },
+          {
+            "symbol": "*",
+            "role": "trim",
+            "form": "WALL"
           }
-        },
-        {
-          "up": 11,
-          "out": -19,
-          "role": "gold"
-        },
-        {
-          "up": 12,
-          "out": -20,
-          "role": "turban",
-          "form": "SLAB"
-        }
-      ]
+        ],
+        "layers": [
+          {
+            "rows": [
+              "##%",
+              "",
+              "",
+              "    %",
+              "    &"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "#",
+              "",
+              "",
+              "",
+              "  %"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "#",
+              "",
+              "",
+              "@=",
+              "+"
+            ]
+          },
+          {
+            "rows": [
+              " *",
+              "",
+              "%",
+              "%",
+              "",
+              "%%%",
+              "%%%",
+              "%%",
+              "  %"
+            ]
+          }
+        ]
+      }
     },
     {
       "role": "trim",
@@ -2860,7 +2817,7 @@
           "up": 4,
           "out": -13,
           "fixture": {
-            "block": "minecraft:smooth_quartz",
+            "block": "minecraft:smooth_sandstone",
             "marker": "deep/sultan"
           }
         },

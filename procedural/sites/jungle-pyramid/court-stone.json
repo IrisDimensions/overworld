@@ -1,0 +1,170 @@
+{
+  "variants": 6,
+  "seed": 8510,
+  "themes": [
+    "snippet/procedural-theme/jungle-pyramids/mossy",
+    "snippet/procedural-theme/jungle-pyramids/painted",
+    "snippet/procedural-theme/jungle-pyramids/dark"
+  ],
+  "materials": [
+    {
+      "role": "casing",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:mossy_cobblestone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cobblestone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:moss_block"
+          },
+          {
+            "block": "minecraft:mossy_stone_bricks"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:mossy_cobblestone_stairs",
+        "slab": "minecraft:mossy_cobblestone_slab",
+        "wall": "minecraft:mossy_cobblestone_wall"
+      }
+    },
+    {
+      "role": "band",
+      "block": "minecraft:stone_bricks",
+      "forms": {
+        "stairs": "minecraft:stone_brick_stairs",
+        "slab": "minecraft:stone_brick_slab",
+        "wall": "minecraft:stone_brick_wall"
+      }
+    },
+    {
+      "role": "carved",
+      "block": "minecraft:chiseled_stone_bricks"
+    },
+    {
+      "role": "pave",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:andesite"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:mossy_stone_brick_stairs",
+        "slab": "minecraft:mossy_stone_brick_slab",
+        "wall": "minecraft:mossy_stone_brick_wall"
+      }
+    },
+    {
+      "role": "statue",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_andesite",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_andesite_stairs",
+        "slab": "minecraft:polished_andesite_slab"
+      }
+    },
+    {
+      "role": "leaf",
+      "block": "minecraft:jungle_leaves[persistent=true]"
+    },
+    {
+      "role": "climber",
+      "block": "minecraft:vine"
+    },
+    {
+      "role": "moss",
+      "block": "minecraft:moss_carpet"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": "snippet/procedural-part/jungle-pyramids/court-stone-1"
+        },
+        {
+          "part": "snippet/procedural-part/jungle-pyramids/court-stone-2"
+        },
+        {
+          "part": "snippet/procedural-part/jungle-pyramids/court-stone-3"
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "at": "SIDE",
+      "chance": 0.35,
+      "block": "minecraft:vine",
+      "on": [
+        "casing",
+        "band"
+      ],
+      "takes": "climber",
+      "pattern": "PATCHES",
+      "scale": 4,
+      "length": [
+        1,
+        5
+      ]
+    },
+    {
+      "at": "ABOVE",
+      "chance": 0.4,
+      "block": "minecraft:moss_carpet",
+      "on": [
+        "casing",
+        "band",
+        "pave"
+      ],
+      "takes": "moss",
+      "pattern": "PATCHES",
+      "scale": 4
+    },
+    {
+      "at": "ABOVE",
+      "chance": 0.09,
+      "block": "minecraft:jungle_leaves[persistent=true]",
+      "on": [
+        "casing"
+      ],
+      "takes": "leaf",
+      "pattern": "PATCHES",
+      "scale": 3
+    }
+  ]
+}

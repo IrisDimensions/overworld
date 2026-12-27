@@ -1,4 +1,68 @@
 {
+  "structures": [
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/northern-hamlet",
+        "generated/hamlet/lodge-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/northern-town",
+        "generated/town/lodge-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/northern-stone-circle",
+        "generated/henge/northern-henge",
+        "generated/graveyard/northern-graveyard",
+        "generated/temple/mountain-temple",
+        "generated/camp/plains-camp",
+        "generated/lodge/hunting-lodge",
+        "generated/lodge/lone-cabin",
+        "generated/hamlet/abandoned-lodge-hamlet",
+        "generated/ruin/gourd-homestead"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 42,
+      "separation": 18,
+      "salt": 7301
+    },
+    {
+      "placementId": "generated-oddities",
+      "structures": [
+        "generated/town/gourd-hollow"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 96,
+      "separation": 41,
+      "salt": 7381
+    },
+    {
+      "placementId": "generated-dungeons",
+      "structures": [
+        "generated/dungeon/stone-dungeon",
+        "generated/dungeon/dwarven-hall",
+        "generated/dungeon/gourd-cellar"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 141,
+      "separation": 61,
+      "salt": 7310
+    }
+  ],
   "name": "Tundra Autumn",
   "color": "#8EDEE7",
   "rarity": 1,
@@ -15,7 +79,31 @@
       "waterColor": "#638695",
       "waterFogColor": "#29414B",
       "grassColor": "#B3764E",
-      "foliageColor": "#B24F35"
+      "foliageColor": "#E63424"
+    },
+    {
+      "id": "tundra_autumn_extended_scarlet",
+      "temperature": 0.6,
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "skyColor": "#A7BDD4",
+      "fogColor": "#E6D4C5",
+      "waterColor": "#658A96",
+      "waterFogColor": "#2A434B",
+      "grassColor": "#B57D50",
+      "foliageColor": "#F84020"
+    },
+    {
+      "id": "tundra_autumn_extended_vermilion",
+      "temperature": 0.6,
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "skyColor": "#A7BDD4",
+      "fogColor": "#E6D4C5",
+      "waterColor": "#658A96",
+      "waterFogColor": "#2A434B",
+      "grassColor": "#B78551",
+      "foliageColor": "#FF5220"
     },
     {
       "id": "tundra_autumn_extended_orange",
@@ -27,7 +115,7 @@
       "waterColor": "#658A96",
       "waterFogColor": "#2A434B",
       "grassColor": "#BB9454",
-      "foliageColor": "#D17F31"
+      "foliageColor": "#FF7424"
     },
     {
       "id": "tundra_autumn_extended_yellow",
@@ -39,7 +127,7 @@
       "waterColor": "#678E97",
       "waterFogColor": "#2B454B",
       "grassColor": "#BF9161",
-      "foliageColor": "#D4B953"
+      "foliageColor": "#FFA62A"
     }
   ],
   "children": [
@@ -53,8 +141,8 @@
     }
   ],
   "biomeStyle": {
-    "style": "STATIC",
-    "zoom": 1
+    "style": "CELLULAR",
+    "zoom": 0.4
   },
   "wall": "snippet/biome-palette/wall/diorite-stone",
   "layers": [
@@ -83,7 +171,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.2,
+      "chance": 0.331,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.85
+      },
+      "patchFill": 0.4,
       "palette": [
         {
           "block": "minecraft:leaf_litter",
@@ -200,7 +293,12 @@
       ]
     },
     {
-      "chance": 0.09,
+      "chance": 0.225,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:red_shrub"
@@ -208,7 +306,12 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.23,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:sweet_berry_bush",
@@ -231,7 +334,12 @@
       ]
     },
     {
-      "chance": 0.2,
+      "chance": 0.309,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.25
+      },
+      "patchFill": 0.25,
       "palette": [
         {
           "block": "minecraft:short_grass"
@@ -239,7 +347,7 @@
       ]
     },
     {
-      "chance": 0.04,
+      "chance": 0.0155,
       "palette": [
         {
           "block": "minecraft:large_fern"
@@ -247,10 +355,10 @@
       ]
     },
     {
-      "chance": 0.2,
+      "chance": 0.175,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55
+        "zoom": 0.7
       },
       "palette": [
         {
@@ -258,10 +366,6 @@
         },
         {
           "block": "minecraft:lily_of_the_valley"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 8
         }
       ]
     }

@@ -1,0 +1,66 @@
+{
+  "variants": 10,
+  "seed": 5167,
+  "params": [
+    {
+      "name": "size",
+      "value": [18, 30]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/sea/rock",
+    "snippet/procedural-material/fallen/sea/palm",
+    "snippet/procedural-material/fallen/sea/finger",
+    "snippet/procedural-material/fallen/sea/joint",
+    "snippet/procedural-material/fallen/sea/nail",
+    "snippet/procedural-material/fallen/sea/sinew",
+    "snippet/procedural-material/fallen/sea/growth"
+  ],
+  "parts": [
+    {
+      "role": "rock",
+      "hand": {
+        "pose": "BURIED",
+        "size": {
+          "param": "size"
+        },
+        "arm": {
+          "length": 0.3
+        },
+        "buried": [1.6, 1.95],
+        "broken": 0.25,
+        "missing": 0.2,
+        "gnarl": 0.8,
+        "roughness": 0.7,
+        "sinews": 0,
+        "thickness": 1.1,
+        "claws": 0.2,
+        "fingerRole": "finger",
+        "palmRole": "palm",
+        "jointRole": "joint",
+        "sinewRole": "sinew",
+        "nailRole": "nail"
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "finger",
+        "count": [2, 5],
+        "spacing": 5,
+        "part": {
+          "role": "growth",
+          "mode": "FILL",
+          "blob": {
+            "radius": [1, 2],
+            "height": [0.6, 1.4],
+            "depth": [0.4, 1],
+            "roughness": 0.5
+          }
+        }
+      }
+    }
+  ],
+  "joined": true,
+  "leafDecay": false
+}

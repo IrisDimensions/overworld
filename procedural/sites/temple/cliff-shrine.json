@@ -1,0 +1,690 @@
+{
+  "variants": 3,
+  "seed": 9210,
+  "themes": [
+    "snippet/procedural-theme/temple/desert"
+  ],
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:granite",
+      "forms": {
+        "stairs": "minecraft:granite_stairs",
+        "slab": "minecraft:granite_slab",
+        "wall": "minecraft:granite_wall"
+      },
+      "rules": [
+        {
+          "block": "minecraft:terracotta",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 4
+        },
+        {
+          "block": "minecraft:packed_mud",
+          "chance": 0.2,
+          "pattern": "PATCHES",
+          "scale": 3
+        }
+      ]
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:mud_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:packed_mud",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:mud_brick_stairs",
+        "slab": "minecraft:mud_brick_slab",
+        "wall": "minecraft:mud_brick_wall"
+      }
+    },
+    {
+      "role": "pave",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:packed_mud",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:mud_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:mud_brick_stairs",
+        "slab": "minecraft:mud_brick_slab",
+        "wall": "minecraft:mud_brick_wall"
+      }
+    },
+    {
+      "role": "beam",
+      "block": "minecraft:stripped_jungle_log"
+    },
+    {
+      "role": "plank",
+      "block": "minecraft:jungle_planks"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:packed_mud",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:jungle_planks",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "earth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:rooted_dirt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:dirt",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "trail",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:packed_mud",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "boulder",
+      "block": "minecraft:granite",
+      "rules": [
+        {
+          "block": "minecraft:terracotta",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 4
+        },
+        {
+          "block": "minecraft:packed_mud",
+          "chance": 0.2,
+          "pattern": "PATCHES",
+          "scale": 3
+        }
+      ]
+    },
+    {
+      "role": "boulder2",
+      "block": "minecraft:granite",
+      "rules": [
+        {
+          "block": "minecraft:terracotta",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 4
+        },
+        {
+          "block": "minecraft:packed_mud",
+          "chance": 0.2,
+          "pattern": "PATCHES",
+          "scale": 3
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "offset": {
+        "x": -1,
+        "y": -6,
+        "z": -5
+      },
+      "mode": "CARVE",
+      "box": {
+        "width": 8,
+        "height": 3,
+        "depth": 7,
+        "walls": 1,
+        "floor": false
+      }
+    },
+    {
+      "offset": {
+        "x": 1,
+        "y": -6,
+        "z": -5
+      },
+      "mode": "CARVE",
+      "box": {
+        "width": 3,
+        "height": 6,
+        "depth": 3,
+        "walls": 1,
+        "floor": false
+      }
+    },
+    {
+      "offset": {
+        "y": -7,
+        "z": -1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "pave"
+          },
+          {
+            "symbol": "%",
+            "role": "trail"
+          },
+          {
+            "symbol": "&",
+            "role": "earth"
+          },
+          {
+            "symbol": "@",
+            "role": "rock"
+          },
+          {
+            "symbol": "=",
+            "role": "boulder"
+          },
+          {
+            "symbol": "+",
+            "fixture": {
+              "block": "minecraft:chest[facing=south]",
+              "loot": [
+                "sites/temple",
+                "global-treasure"
+              ]
+            }
+          },
+          {
+            "symbol": "*",
+            "fixture": {
+              "block": "minecraft:decorated_pot[facing=south]"
+            }
+          },
+          {
+            "symbol": "o",
+            "role": "stone"
+          },
+          {
+            "symbol": "x",
+            "fixture": {
+              "block": "minecraft:dispenser[facing=east]",
+              "loot": [
+                "sites/dungeon-traps"
+              ]
+            }
+          },
+          {
+            "symbol": "$",
+            "fixture": {
+              "block": "minecraft:stone_pressure_plate"
+            }
+          },
+          {
+            "symbol": "A",
+            "fixture": {
+              "block": "minecraft:ladder[facing=west]"
+            }
+          },
+          {
+            "symbol": "B",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]"
+            }
+          },
+          {
+            "symbol": "D",
+            "fixture": {
+              "block": "minecraft:skeleton_skull[rotation=8]"
+            }
+          },
+          {
+            "symbol": "E",
+            "fixture": {
+              "block": "minecraft:candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "G",
+            "role": "boulder2"
+          },
+          {
+            "symbol": "H",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]",
+              "loot": [
+                "sites/temple"
+              ]
+            }
+          },
+          {
+            "symbol": "I",
+            "fixture": {
+              "block": "minecraft:decorated_pot[facing=west]"
+            }
+          },
+          {
+            "symbol": "J",
+            "role": "pave",
+            "form": "STAIRS",
+            "turn": 270
+          },
+          {
+            "symbol": "K",
+            "fixture": {
+              "block": "minecraft:campfire[facing=north,lit=true]"
+            }
+          },
+          {
+            "symbol": "L",
+            "role": "rock",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "M",
+            "role": "beam"
+          },
+          {
+            "symbol": "N",
+            "fixture": {
+              "block": "minecraft:candle[candles=2,lit=true]"
+            }
+          },
+          {
+            "symbol": "P",
+            "fixture": {
+              "block": "minecraft:candle[candles=4,lit=true]"
+            }
+          },
+          {
+            "symbol": "Q",
+            "fixture": {
+              "block": "minecraft:candle[candles=1,lit=true]"
+            }
+          },
+          {
+            "symbol": "R",
+            "role": "plank",
+            "form": "FENCE"
+          },
+          {
+            "symbol": "S",
+            "role": "plank",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "T",
+            "role": "roof",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "U",
+            "role": "beam",
+            "turn": 90
+          },
+          {
+            "symbol": "V",
+            "role": "plank",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "W",
+            "role": "roof",
+            "form": "SLAB"
+          }
+        ],
+        "layers": [
+          {
+            "right": 8,
+            "out": 2,
+            "rows": [
+              "#%##&&#%",
+              "%%#&&&#%",
+              "%%#&&&#%",
+              "#&#&&###",
+              "#&&#%%#&",
+              "%&#####&",
+              "#%###&&#"
+            ]
+          },
+          {
+            "right": 8,
+            "out": 2,
+            "rows": [
+              "@=====@=",
+              "@+* o  =",
+              "x$     =",
+              "=     A@",
+              "=      =",
+              "=B   &&=",
+              "@==@@==="
+            ]
+          },
+          {
+            "right": 8,
+            "out": 2,
+            "rows": [
+              "========",
+              "=   D  =",
+              "=      =",
+              "=     Ao",
+              "@      =",
+              "=E    &=",
+              "========"
+            ]
+          },
+          {
+            "right": 8,
+            "out": 2,
+            "rows": [
+              "=@@=====",
+              "=      =",
+              "=      @",
+              "=     A@",
+              "=      =",
+              "=      @",
+              "========"
+            ]
+          },
+          {
+            "right": 8,
+            "out": 2,
+            "rows": [
+              "@@==@===",
+              "==@=====",
+              "@@====@=",
+              "@@===@A@",
+              "======@=",
+              "@======@",
+              "=@@====="
+            ]
+          },
+          {
+            "right": 14,
+            "out": 5,
+            "rows": [
+              "A@"
+            ]
+          },
+          {
+            "rows": [
+              "      =============",
+              "      ================G",
+              " GG  =================G",
+              " GGG======#&&&========G",
+              " GGG=====%#&&&#=======G",
+              "GGGG=====&####A@======G",
+              "GGGG====#&&#%%#&#=====GG",
+              "GGGG====%#####&&#=====GG",
+              "GGGG====%%%##&&##=====GG",
+              "  GG=====##%####======G",
+              "    ======#%#%%%======G",
+              "        oo@oooooo",
+              "        %%%%#&#%#",
+              "        ##%#&&###",
+              "        #&##&&&&&",
+              "        ###%#&&&&",
+              "        #%%###&&&",
+              "        #  ####&&",
+              "            #####"
+            ]
+          },
+          {
+            "rows": [
+              "      =======GGGGGG",
+              "      =======GGGGGGGGG",
+              " =   ========GGGGGGGGG=",
+              " =========    GGGGGGGG=",
+              " ========  o@o GGGGGGG=",
+              "=========       GGGGGG=",
+              "======== H     I GGGGG==",
+              "========       I GGGGG==",
+              "======== J       GGGGG=&",
+              "&&=======     K GGGGGG=&&",
+              "&&&&======      GGGGGG=&&&",
+              "&&&&&&&&oo@o  oooLL&&&&&&&",
+              "&&&&&&&&&&      L==&&&&&&&",
+              "&&&&&&&&&       L==&&&&&&",
+              "&&&&&&&&&M    M  L=L&&&&",
+              "  &&&&&&           L"
+            ]
+          },
+          {
+            "rows": [
+              "      =======GGGGG",
+              "      =======GGGGGGGGG",
+              " =   ========GGGGGGGGG=",
+              " ==========   GGGGGGGG=",
+              " ========= NP* GGGGGGG=",
+              " ========       GGGGGG=",
+              "======== Q       GGGGG=",
+              "========         GGGGG==",
+              " =======         GGGGG=",
+              "  =======       GGGGGG=",
+              "  &&======     GGGGGGG&&",
+              " &&&&&&&oo@o  oR    &&&&",
+              " &&&&&&&         L  &&&&",
+              "  &&&&&& SSS     L=L &&",
+              "  &&&&&  MSST M"
+            ]
+          },
+          {
+            "rows": [
+              "      GGGGGGG=== =",
+              "      GGGGGGG========",
+              "     GGGGGGGG=========",
+              "    GGGGGGGGG=========",
+              " ===GGGGGG     =======",
+              " ===GGGGG       =======",
+              "====GGGGG        ======",
+              " ===GGGG         ======",
+              " ===GGGGG       =======",
+              "  ==GGGGG       =======",
+              "    GGGGGG     =======",
+              "   &&&  oo@UUUUo      &",
+              "   &&&   SSSSSS",
+              "   &&&   VVVVSS   L",
+              "            VW"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "      GGGGGG===",
+              "     GGGGGGG========",
+              "    GGGGGGGG=========",
+              "   GGGGGGGGG=========",
+              " ==GGGGGGGGG=========",
+              " ==GGGGGG     =======",
+              "===GGGGG      ========",
+              "===GGGGG       =======",
+              " ==GGGGGG     ========",
+              "  =GGGGGGG   =========",
+              "   GGGGGG     =======",
+              "       oo@ o o",
+              "             VV"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "      =======",
+              "     ===============",
+              "     ==============",
+              "    ================",
+              "  G=================",
+              " GG==================",
+              " GG=======   ========G",
+              "GGG=======   ========G",
+              "  G=======   ========G",
+              "   ==================",
+              "       ========",
+              "         ="
+            ]
+          },
+          {
+            "right": 2,
+            "rows": [
+              "     =======",
+              "    ============",
+              "    ==============",
+              "   ================",
+              "  =================",
+              " G=================",
+              " G==================",
+              "GG==================G",
+              " G==================G",
+              "  ==================",
+              "       ===="
+            ]
+          },
+          {
+            "right": 3,
+            "rows": [
+              "     =====",
+              "    ======GGG G",
+              "   ======    GGG",
+              "   ======    GGG",
+              "   ======",
+              "   ======  GG",
+              "=  ======= GGG G  G",
+              " ========= GGGGGGGG",
+              " =========GGGGGGGGG",
+              "  ========GGG   GGG",
+              "         ="
+            ]
+          },
+          {
+            "right": 4,
+            "rows": [
+              "    ====",
+              "   ======GGG",
+              "  ======",
+              "  ======",
+              "  =====",
+              "  =====",
+              "  ======",
+              "=========       GG",
+              "=========GG     GG",
+              " ========GG"
+            ]
+          },
+          {
+            "right": 7,
+            "out": 1,
+            "rows": [
+              "GGGGGG",
+              "GGG",
+              "GGG",
+              " GGG",
+              " GGG",
+              " GGG",
+              " GGGG",
+              " GG  G==",
+              " G   G=="
+            ]
+          },
+          {
+            "right": 8,
+            "out": 1,
+            "rows": [
+              "GG",
+              "GG",
+              "GG",
+              "GG",
+              "GG"
+            ]
+          },
+          {
+            "right": 8,
+            "out": 4,
+            "rows": [
+              "==",
+              "=="
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "earth",
+      "trail",
+      "pave",
+      "boulder"
+    ],
+    "rubble": 0.4
+  },
+  "decorations": [
+    {
+      "block": "minecraft:dead_bush",
+      "on": [
+        "earth"
+      ],
+      "at": "ABOVE",
+      "chance": 0.035,
+      "takes": "dry"
+    },
+    {
+      "block": "minecraft:short_dry_grass",
+      "on": [
+        "earth"
+      ],
+      "at": "ABOVE",
+      "chance": 0.05,
+      "pattern": "PATCHES",
+      "scale": 3,
+      "takes": "tuft"
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "variants": 5,
+  "seed": 5009,
+  "params": [
+    {
+      "name": "size",
+      "value": [64, 78]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/ridge/rock",
+    "snippet/procedural-material/fallen/ridge/palm",
+    "snippet/procedural-material/fallen/ridge/finger",
+    "snippet/procedural-material/fallen/ridge/joint",
+    "snippet/procedural-material/fallen/ridge/nail",
+    "snippet/procedural-material/fallen/ridge/sinew",
+    "snippet/procedural-material/fallen/ridge/growth",
+    "snippet/procedural-material/fallen/ridge/turf"
+  ],
+  "parts": [
+    {
+      "role": "rock",
+      "offset": {
+        "y": {
+          "param": "size",
+          "times": -0.3
+        }
+      },
+      "field": {
+        "radius": {
+          "param": "size",
+          "times": 0.29
+        },
+        "height": {
+          "param": "size",
+          "times": [0.56, 0.66]
+        },
+        "profile": [
+          [0, 1.4],
+          [0.42, 1.1],
+          [0.6, 0.86],
+          [0.8, 0.55],
+          [1, 0.2]
+        ],
+        "stretch": [1.5, 2.1],
+        "erosion": 0.65,
+        "scale": 11,
+        "ledges": 0.4,
+        "layer": [4, 7]
+      }
+    },
+    {
+      "role": "rock",
+      "offset": {
+        "y": {
+          "param": "size",
+          "times": 0.02
+        }
+      },
+      "hand": {
+        "pose": "OPEN",
+        "size": {
+          "param": "size"
+        },
+        "arm": {
+          "length": 0.3,
+          "thickness": 1.2
+        },
+        "palm": {
+          "width": 1.15
+        },
+        "thumb": {
+          "spread": [38, 54],
+          "length": 1.35,
+          "curl": [0, 0.2]
+        },
+        "pitch": [66, 82],
+        "buried": 0,
+        "elbow": 0,
+        "lean": 0,
+        "wrist": [-14, 6],
+        "tilt": [-10, 10],
+        "twist": 0,
+        "length": 1.5,
+        "bend": [4, 26],
+        "curl": [0.02, 0.22],
+        "spread": [15, 21],
+        "claws": 0,
+        "broken": 0.1,
+        "missing": 0,
+        "gnarl": 0.6,
+        "roughness": 0.6,
+        "sinews": 1.1,
+        "thickness": 1.3,
+        "flesh": 0.7,
+        "joints": 1.25,
+        "fingerRole": "finger",
+        "palmRole": "palm",
+        "jointRole": "joint",
+        "sinewRole": "sinew",
+        "nailRole": "nail"
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "palm",
+        "count": [9, 14],
+        "spacing": 5,
+        "part": {
+          "role": "sinew",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [0.25, 0.6]
+            },
+            "radius": {
+              "param": "size",
+              "times": [0.014, 0.026],
+              "plus": 0.5
+            },
+            "taper": [
+              [0, 1.4],
+              [1, 0.5]
+            ],
+            "pitch": [-75, -30],
+            "sway": {
+              "param": "size",
+              "times": 0.05
+            },
+            "droop": 0.1,
+            "roughness": 0.3
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "rock",
+        "face": "SIDE",
+        "count": [9, 15],
+        "spacing": 6,
+        "part": {
+          "role": "rock",
+          "mode": "CARVE",
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": [0.022, 0.055],
+              "plus": 0.4
+            },
+            "height": {
+              "param": "size",
+              "times": [0.03, 0.09],
+              "plus": 0.4
+            },
+            "roughness": 0.6
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "rock",
+        "face": "SIDE",
+        "count": [5, 9],
+        "spacing": 7,
+        "part": {
+          "role": "rock",
+          "mode": "FILL",
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": [0.03, 0.06],
+              "plus": 0.6
+            },
+            "height": {
+              "param": "size",
+              "times": [0.012, 0.03],
+              "plus": 0.4
+            },
+            "depth": {
+              "param": "size",
+              "times": [0.03, 0.08],
+              "plus": 0.5
+            },
+            "roughness": 0.7
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "finger",
+        "face": "UP",
+        "count": [7, 12],
+        "spacing": 7,
+        "part": {
+          "object": {
+            "place": [
+              "procedural/fallen/trees/ledge-pine",
+              "procedural/fallen/trees/ledge-bush"
+            ],
+            "mirror": "RANDOM"
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "palm",
+        "face": "UP",
+        "count": [8, 13],
+        "spacing": 5,
+        "part": {
+          "object": {
+            "place": [
+              "procedural/fallen/trees/knuckle-pine",
+              "procedural/fallen/trees/ledge-pine"
+            ],
+            "mirror": "RANDOM"
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "rock",
+        "face": "UP",
+        "count": [18, 28],
+        "spacing": 6,
+        "part": {
+          "object": {
+            "place": [
+              "procedural/fallen/trees/knuckle-pine",
+              "procedural/fallen/trees/knuckle-pine",
+              "procedural/fallen/trees/ledge-pine",
+              "procedural/fallen/trees/ledge-bush"
+            ],
+            "mirror": "RANDOM"
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "rock",
+        "face": "UP",
+        "count": [18, 29],
+        "spacing": 6,
+        "part": {
+          "role": "turf",
+          "mode": "FILL",
+          "blob": {
+            "radius": [2, 4.5],
+            "height": [1, 2.6],
+            "depth": [1, 2],
+            "roughness": 0.6
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "palm",
+        "face": "UP",
+        "count": [6, 12],
+        "spacing": 6,
+        "part": {
+          "role": "turf",
+          "mode": "FILL",
+          "blob": {
+            "radius": [2, 4.5],
+            "height": [1, 2.6],
+            "depth": [1, 2],
+            "roughness": 0.6
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "finger",
+        "count": [8, 14],
+        "spacing": 5,
+        "part": {
+          "role": "growth",
+          "mode": "FILL",
+          "blob": {
+            "radius": [1, 2],
+            "height": [0.6, 1.4],
+            "depth": [0.4, 1],
+            "roughness": 0.5
+          }
+        }
+      }
+    }
+  ],
+  "joined": true,
+  "leafDecay": false,
+  "decorations": [
+    {
+      "on": [
+        "turf"
+      ],
+      "at": "ABOVE",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.3,
+        "palette": [
+          {
+            "block": "minecraft:short_grass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:fern",
+            "weight": 2
+          }
+        ]
+      },
+      "chance": 0.36,
+      "pattern": "PATCHES",
+      "scale": 5
+    },
+    {
+      "on": [
+        "rock",
+        "palm",
+        "finger",
+        "joint"
+      ],
+      "at": "ABOVE",
+      "block": "minecraft:moss_carpet",
+      "chance": 0.12,
+      "pattern": "PATCHES",
+      "scale": 5
+    },
+    {
+      "on": [
+        "rock",
+        "finger",
+        "joint"
+      ],
+      "at": "BELOW",
+      "block": "minecraft:hanging_roots",
+      "chance": 0.06,
+      "pattern": "PATCHES",
+      "scale": 4
+    },
+    {
+      "on": [
+        "rock",
+        "palm",
+        "finger"
+      ],
+      "at": "SIDE",
+      "block": "minecraft:vine",
+      "chance": 0.022,
+      "length": [3, 18]
+    }
+  ]
+}

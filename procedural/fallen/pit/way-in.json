@@ -1,0 +1,190 @@
+{
+  "variants": 4,
+  "seed": 8101,
+  "params": [
+    {
+      "name": "size",
+      "value": [10, 12]
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/fallen/bone-pit"
+  ],
+  "materials": [
+    {
+      "role": "floor",
+      "block": "minecraft:packed_mud"
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:packed_mud"
+    },
+    {
+      "role": "nail",
+      "block": "minecraft:tuff"
+    },
+    {
+      "role": "bone",
+      "block": "minecraft:andesite"
+    },
+    {
+      "role": "joint",
+      "block": "minecraft:andesite"
+    },
+    {
+      "role": "rock",
+      "block": "minecraft:stone"
+    },
+    {
+      "role": "palm",
+      "block": "minecraft:stone"
+    },
+    {
+      "role": "finger",
+      "block": "minecraft:stone"
+    },
+    {
+      "role": "sinew",
+      "block": "minecraft:mangrove_wood"
+    }
+  ],
+  "parts": [
+    {
+      "box": {
+        "width": 5,
+        "height": 1,
+        "depth": 17
+      },
+      "role": "floor",
+      "offset": {
+        "z": 5
+      }
+    },
+    {
+      "offset": {
+        "z": 6
+      },
+      "children": [
+        "snippet/procedural-part/fallen/bones/rib-gate"
+      ]
+    },
+    {
+      "role": "rock",
+      "offset": {
+        "y": 1,
+        "z": -9
+      },
+      "hand": {
+        "pose": "FIST",
+        "size": {
+          "param": "size"
+        },
+        "arm": {
+          "length": 0.1,
+          "thickness": 1.2
+        },
+        "into": "GRASPING",
+        "blend": [0, 0.4],
+        "buried": 0,
+        "pitch": [82, 90],
+        "elbow": 0,
+        "wrist": [-6, 10],
+        "facing": 0,
+        "claws": 0.2,
+        "gnarl": 0.55,
+        "roughness": 0.6,
+        "sinews": 0.8,
+        "thickness": 1.3,
+        "flesh": 0.7,
+        "fingerRole": "finger",
+        "palmRole": "palm",
+        "jointRole": "joint",
+        "sinewRole": "sinew",
+        "nailRole": "nail"
+      }
+    },
+    {
+      "offset": {
+        "y": 1,
+        "z": -9
+      },
+      "cluster": {
+        "layout": "RING",
+        "count": [5, 8],
+        "radius": 5,
+        "part": {
+          "role": "foundation",
+          "blob": {
+            "radius": [2, 3.5],
+            "height": [1, 3],
+            "depth": 0,
+            "roughness": 0.6
+          }
+        }
+      }
+    },
+    {
+      "box": {
+        "width": 3,
+        "height": 4,
+        "depth": 7
+      },
+      "mode": "CARVE",
+      "offset": {
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "blocks": [
+        {
+          "right": 3,
+          "up": 1,
+          "out": 13,
+          "role": "bone",
+          "form": "WALL"
+        },
+        {
+          "right": -3,
+          "up": 1,
+          "out": 13,
+          "role": "bone",
+          "form": "WALL"
+        },
+        {
+          "right": 3,
+          "up": 2,
+          "out": 13,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        },
+        {
+          "right": -3,
+          "up": 2,
+          "out": 13,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0
+  },
+  "decorations": [
+    {
+      "on": [
+        "rock",
+        "finger",
+        "bone"
+      ],
+      "at": "BELOW",
+      "block": "minecraft:hanging_roots",
+      "chance": 0.05,
+      "pattern": "PATCHES",
+      "scale": 4
+    }
+  ]
+}

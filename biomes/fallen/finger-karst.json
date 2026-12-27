@@ -1,0 +1,559 @@
+{
+  "name": "Finger Karst",
+  "color": "#5E8F78",
+  "rarity": 1,
+  "derivative": "minecraft:pale_garden",
+  "vanillaDerivative": "minecraft:pale_garden",
+  "customDerivitives": [
+    {
+      "id": "fallen_finger_karst",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#A7C1C6",
+      "fogColor": "#C9D8D2",
+      "waterColor": "#4F9C98",
+      "waterFogColor": "#245552",
+      "grassColor": "#62904F",
+      "foliageColor": "#4F8349",
+      "ambientParticle": {
+        "particle": "minecraft:white_ash",
+        "rarity": 200
+      },
+      "spawnRarity": 2,
+      "spawns": [
+        {
+          "type": "minecraft:zombie",
+          "minCount": 2,
+          "maxCount": 4,
+          "weight": 60,
+          "group": "MONSTER"
+        },
+        {
+          "type": "minecraft:skeleton",
+          "minCount": 1,
+          "maxCount": 3,
+          "weight": 50,
+          "group": "MONSTER"
+        },
+        {
+          "type": "minecraft:spider",
+          "minCount": 1,
+          "maxCount": 3,
+          "weight": 50,
+          "group": "MONSTER"
+        },
+        {
+          "type": "minecraft:witch",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 14,
+          "group": "MONSTER"
+        }
+      ]
+    }
+  ],
+  "generators": [
+    {
+      "generator": "woodland",
+      "min": 3,
+      "max": 16
+    },
+    {
+      "generator": "fallen-karst",
+      "min": 0,
+      "max": 104
+    }
+  ],
+  "hydrologyPolicy": {
+    "rainfall": 5,
+    "ponds": "BLOCK",
+    "climateZones": false
+  },
+  "wall": {
+    "style": {
+      "style": "SIMPLEX"
+    },
+    "zoom": 0.8,
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:tuff",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 1
+      },
+      {
+        "block": "minecraft:mossy_cobblestone",
+        "weight": 2
+      }
+    ]
+  },
+  "layers": [
+    {
+      "slopeCondition": {
+        "minimumSlope": 0,
+        "maximumSlope": 4
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_block",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 11
+        },
+        {
+          "block": "minecraft:moss_block",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:podzol"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 3,
+      "slopeCondition": {
+        "minimumSlope": 0,
+        "maximumSlope": 4
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:dirt",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ]
+    },
+    {
+      "minHeight": 8,
+      "maxHeight": 20,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:mossy_cobblestone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/fallen/karst/lone-finger"
+        ],
+        "chance": 0.012,
+        "separation": 72,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/forest-oak"
+        ],
+        "chance": 0.8,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/fallen/trees/ledge-fig"
+        ],
+        "chance": 0.7,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/honey-linden"
+        ],
+        "chance": 0.25,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/young-beech"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/curtain-willow"
+        ],
+        "chance": 0.2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/young-curtain-willow"
+        ],
+        "chance": 0.2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/tree-fern"
+        ],
+        "chance": 0.35,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/sword-fern"
+        ],
+        "chance": 0.7,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.14,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/fallen/bones/lone-rib",
+          "procedural/fallen/bones/finger-bones"
+        ],
+        "chance": 0.012,
+        "separation": 96,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM",
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.5,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.1
+      },
+      "patchFill": 0.45,
+      "palette": [
+        {
+          "block": "minecraft:short_grass",
+          "weight": 10
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "chance": 0.277,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "patchFill": 0.15,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:large_fern",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.22,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.8
+      },
+      "palette": [
+        {
+          "block": "minecraft:bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.22,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.75
+      },
+      "patchFill": 0.35,
+      "palette": [
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 4,
+            "facing": "west"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.236,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.35,
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet"
+        }
+      ]
+    },
+    {
+      "chance": 0.204,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.75
+      },
+      "patchFill": 0.25,
+      "palette": [
+        {
+          "block": "minecraft:azalea",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:flowering_azalea"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:blue_orchid",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "interval": 24000,
+      "sound": "minecraft:ambient.soul_sand_valley.mood",
+      "soundDistance": 8,
+      "volume": 3,
+      "minPitch": 0.5,
+      "maxPitch": 0.8,
+      "chance": 4
+    }
+  ],
+  "structures": [
+    {
+      "structures": [
+        "generated/fallen/overflowing-hand",
+        "generated/fallen/finger-towers"
+      ],
+      "placementId": "generated-fallen-hands",
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 22,
+      "separation": 11,
+      "salt": 7421,
+      "allowWater": true
+    }
+  ],
+  "terrain3D": {
+    "enabled": true,
+    "seed": 41212,
+    "amplitude": 20,
+    "horizontalScale": 120,
+    "verticalScale": 40,
+    "densityStyle": {
+      "style": "SIMPLEX"
+    },
+    "crackDepth": 3,
+    "crackWidth": 2.5,
+    "crackScale": 380,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.9,
+    "slopeFade": 0.6,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  }
+}

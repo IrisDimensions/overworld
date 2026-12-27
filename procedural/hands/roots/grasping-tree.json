@@ -1,0 +1,178 @@
+{
+  "variants": 8,
+  "seed": 9190,
+  "joined": true,
+  "leafDecay": false,
+  "params": [
+    {
+      "name": "size",
+      "value": [20, 28]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/hands/roots/skin",
+    "snippet/procedural-material/hands/roots/palm",
+    "snippet/procedural-material/hands/roots/finger",
+    "snippet/procedural-material/hands/roots/joint",
+    "snippet/procedural-material/hands/roots/nail",
+    "snippet/procedural-material/hands/roots/sinew",
+    "snippet/procedural-material/hands/roots/soil",
+    "snippet/procedural-material/hands/roots/growth"
+  ],
+  "parts": [
+    "snippet/procedural-part/hands/foot",
+    {
+      "role": "skin",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [0.45, 0.7]
+        },
+        "radius": {
+          "param": "size",
+          "times": [0.11, 0.14]
+        },
+        "taper": [
+          [0, 1.7],
+          [0.35, 1],
+          [1, 0.85]
+        ],
+        "lean": [0, 16],
+        "sway": {
+          "param": "size",
+          "times": 0.05
+        },
+        "roughness": 0.8
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [3, 4],
+            "along": {
+              "from": 0.55,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "pitch": [40, 75],
+            "part": {
+              "role": "skin",
+              "hand": {
+                "pose": "OPEN",
+                "size": {
+                  "param": "size",
+                  "times": [0.75, 1.05]
+                },
+                "into": "CLAW",
+                "blend": [0, 1],
+                "arm": {
+                  "length": [0.7, 1.2],
+                  "flesh": 0.75
+                },
+                "elbow": [-20, 55],
+                "wrist": [-25, 30],
+                "missing": 0.06,
+                "broken": 0.12,
+                "claws": [0.4, 1.2],
+                "gnarl": 0.55,
+                "roughness": 0.6,
+                "sinews": 0.9,
+                "thickness": 1.15,
+                "joints": 1.2,
+                "fingerRole": "finger",
+                "palmRole": "palm",
+                "jointRole": "joint",
+                "sinewRole": "sinew",
+                "nailRole": "nail"
+              }
+            }
+          }
+        },
+        {
+          "branches": {
+            "count": [5, 8],
+            "along": {
+              "from": 0,
+              "to": 0.12
+            },
+            "azimuth": "EVEN",
+            "pitch": [-18, 0],
+            "part": {
+              "role": "sinew",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [0.3, 0.5]
+                },
+                "radius": {
+                  "param": "size",
+                  "times": 0.03,
+                  "plus": 0.4
+                },
+                "taper": [
+                  [0, 1.4],
+                  [1, 0.5]
+                ],
+                "droop": 0.35,
+                "sway": 0.8
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "soil",
+        "face": "UP",
+        "count": [2, 5],
+        "spacing": 7,
+        "part": "snippet/procedural-part/hands/bush"
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "on": ["skin", "palm", "finger", "joint", "soil"],
+      "at": "ABOVE",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.3,
+        "palette": [
+          {
+            "block": "minecraft:short_grass",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:fern",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:moss_carpet",
+            "weight": 2
+          }
+        ]
+      },
+      "chance": 0.24,
+      "pattern": "PATCHES",
+      "scale": 5
+    },
+    {
+      "on": ["skin", "palm", "finger"],
+      "at": "BELOW",
+      "block": "minecraft:hanging_roots",
+      "chance": 0.08,
+      "pattern": "PATCHES",
+      "scale": 4
+    },
+    {
+      "on": ["skin", "palm", "finger"],
+      "at": "SIDE",
+      "block": "minecraft:vine",
+      "chance": 0.03,
+      "length": [3, 14]
+    }
+  ]
+}

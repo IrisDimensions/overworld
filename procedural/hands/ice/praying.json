@@ -1,0 +1,216 @@
+{
+  "variants": 8,
+  "seed": 9307,
+  "joined": true,
+  "leafDecay": false,
+  "params": [
+    {
+      "name": "size",
+      "value": [30, 42]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/hands/ice/skin",
+    "snippet/procedural-material/hands/ice/palm",
+    "snippet/procedural-material/hands/ice/finger",
+    "snippet/procedural-material/hands/ice/joint",
+    "snippet/procedural-material/hands/ice/nail",
+    "snippet/procedural-material/hands/ice/sinew",
+    "snippet/procedural-material/hands/ice/soil"
+  ],
+  "parts": [
+    {
+      "role": "soil",
+      "offset": {
+        "y": {
+          "param": "size",
+          "times": -0.24
+        },
+        "x": {
+          "param": "size",
+          "times": 0.55
+        }
+      },
+      "field": {
+        "radius": {
+          "param": "size",
+          "times": [0.2, 0.26]
+        },
+        "height": {
+          "param": "size",
+          "times": [0.34, 0.42]
+        },
+        "profile": [
+          [0, 0.7],
+          [0.45, 1],
+          [0.7, 0.9],
+          [0.85, 0.5],
+          [1, 0.15]
+        ],
+        "stretch": [1.1, 1.9],
+        "erosion": 0.7,
+        "scale": 6
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [5, 9],
+        "radius": {
+          "param": "size",
+          "times": 0.08
+        },
+        "part": {
+          "role": "sinew",
+          "offset": {
+            "y": {
+              "param": "size",
+              "times": 0.16
+            }
+          },
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [0.45, 0.9]
+            },
+            "radius": {
+              "param": "size",
+              "times": [0.016, 0.03],
+              "plus": 0.4
+            },
+            "taper": [
+              [0, 1.5],
+              [0.3, 1],
+              [1, 0.4]
+            ],
+            "pitch": [-42, -16],
+            "bend": [0, 22],
+            "sway": {
+              "param": "size",
+              "times": 0.06
+            },
+            "roughness": 0.3
+          }
+        }
+      },
+      "offset": {
+        "x": {
+          "param": "size",
+          "times": 0.55
+        }
+      }
+    },
+    {
+      "role": "soil",
+      "offset": {
+        "y": {
+          "param": "size",
+          "times": -0.24
+        },
+        "x": {
+          "param": "size",
+          "times": -0.55
+        }
+      },
+      "field": {
+        "radius": {
+          "param": "size",
+          "times": [0.2, 0.26]
+        },
+        "height": {
+          "param": "size",
+          "times": [0.34, 0.42]
+        },
+        "profile": [
+          [0, 0.7],
+          [0.45, 1],
+          [0.7, 0.9],
+          [0.85, 0.5],
+          [1, 0.15]
+        ],
+        "stretch": [1.1, 1.9],
+        "erosion": 0.7,
+        "scale": 6
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [5, 9],
+        "radius": {
+          "param": "size",
+          "times": 0.08
+        },
+        "part": {
+          "role": "sinew",
+          "offset": {
+            "y": {
+              "param": "size",
+              "times": 0.16
+            }
+          },
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [0.45, 0.9]
+            },
+            "radius": {
+              "param": "size",
+              "times": [0.016, 0.03],
+              "plus": 0.4
+            },
+            "taper": [
+              [0, 1.5],
+              [0.3, 1],
+              [1, 0.4]
+            ],
+            "pitch": [-42, -16],
+            "bend": [0, 22],
+            "sway": {
+              "param": "size",
+              "times": 0.06
+            },
+            "roughness": 0.3
+          }
+        }
+      },
+      "offset": {
+        "x": {
+          "param": "size",
+          "times": -0.55
+        }
+      }
+    },
+    {
+      "role": "skin",
+      "hand": {
+        "pose": "PRAYING",
+        "size": {
+          "param": "size"
+        },
+        "facing": 0,
+        "apart": 1.1,
+        "gnarl": 0.55,
+        "roughness": 0.6,
+        "sinews": 0.9,
+        "thickness": 1.15,
+        "joints": 1.2,
+        "fingerRole": "finger",
+        "palmRole": "palm",
+        "jointRole": "joint",
+        "sinewRole": "sinew",
+        "nailRole": "nail"
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "on": ["skin", "palm", "finger", "joint", "soil"],
+      "at": "ABOVE",
+      "block": "minecraft:snow",
+      "chance": 0.35,
+      "pattern": "PATCHES",
+      "scale": 5
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "variants": 12,
+  "seed": 8836,
+  "themes": [
+    "snippet/procedural-theme/temple/plains",
+    "snippet/procedural-theme/temple/mountain",
+    "snippet/procedural-theme/temple/bare",
+    "snippet/procedural-theme/temple/desert",
+    "snippet/procedural-theme/temple/jungle"
+  ],
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:mossy_cobblestone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cobblestone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:stone",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:mossy_cobblestone_stairs",
+        "slab": "minecraft:mossy_cobblestone_slab",
+        "wall": "minecraft:mossy_cobblestone_wall"
+      },
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:cracked_stone_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:mossy_stone_brick_stairs",
+        "slab": "minecraft:mossy_stone_brick_slab",
+        "wall": "minecraft:mossy_stone_brick_wall"
+      }
+    },
+    {
+      "role": "beam",
+      "block": "minecraft:oak_log"
+    },
+    {
+      "role": "plank",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:fern"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "beam"
+                },
+                {
+                  "symbol": "%",
+                  "role": "rock",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "&",
+                  "role": "rock"
+                },
+                {
+                  "symbol": "@",
+                  "fixture": {
+                    "block": "minecraft:lantern[hanging=true]"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "role": "beam",
+                  "turn": 90
+                }
+              ],
+              "layers": [
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "#"
+                  ]
+                },
+                {
+                  "rows": [
+                    " %",
+                    "&#",
+                    " %"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "#@"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "#="
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": 1,
+              "y": -1,
+              "z": 1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "rock"
+                },
+                {
+                  "symbol": "%",
+                  "role": "rock",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "&",
+                  "role": "sprig"
+                },
+                {
+                  "symbol": "@",
+                  "role": "plank",
+                  "form": "FENCE"
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:lantern"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "#"
+                  ]
+                },
+                {
+                  "rows": [
+                    "#%",
+                    "&"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "rows": [
+                    "@"
+                  ]
+                },
+                {
+                  "rows": [
+                    "="
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -1,
+              "z": 1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "stone"
+                },
+                {
+                  "symbol": "%",
+                  "role": "rock",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "&",
+                  "role": "rock"
+                },
+                {
+                  "symbol": "@",
+                  "fixture": {
+                    "block": "minecraft:lantern"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "right": 1,
+                  "rows": [
+                    "#"
+                  ]
+                },
+                {
+                  "rows": [
+                    "%#&",
+                    "  %"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "#"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "@"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [],
+    "rubble": 0.4
+  },
+  "decorations": [
+    {
+      "block": "minecraft:vine",
+      "on": [
+        "rock",
+        "stone"
+      ],
+      "at": "SIDE",
+      "chance": 0.16,
+      "pattern": "PATCHES",
+      "scale": 3,
+      "takes": "climber",
+      "length": [
+        1,
+        3
+      ]
+    }
+  ]
+}

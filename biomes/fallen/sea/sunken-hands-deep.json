@@ -21,8 +21,8 @@
   "generators": [
     {
       "generator": "underwater",
-      "min": -62,
-      "max": -34
+      "min": -60,
+      "max": -42
     }
   ],
   "layers": [
@@ -71,49 +71,12 @@
     "recipes": [
       {
         "place": [
-          "procedural/fallen/coast/raised-claw",
-          "procedural/fallen/coast/towering-arm",
-          "procedural/fallen/coast/overhanging-claw",
-          "procedural/fallen/coast/sweeping-arm",
-          "procedural/fallen/coast/closing-claws"
-        ],
-        "chance": 0.09,
-        "separation": 48,
-        "underwater": true,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/coast/limp-hand",
-          "procedural/fallen/coast/small-hands"
-        ],
-        "chance": 0.04,
-        "underwater": true,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/coast/rib-cage",
-          "procedural/fallen/coast/beast-skull"
+          "procedural/fallen/sea/rib-hall",
+          "procedural/fallen/sea/spine-ridge",
+          "procedural/fallen/sea/pelvis"
         ],
         "chance": 0.014,
-        "underwater": true,
+        "separation": 80,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -122,20 +85,42 @@
             "max": 360,
             "interval": 90
           }
-        }
+        },
+        "mirror": "RANDOM",
+        "underwater": true
+      },
+      {
+        "place": [
+          "procedural/fallen/sea/long-bone",
+          "procedural/fallen/sea/shoulder-blade",
+          "procedural/fallen/sea/finger-bones"
+        ],
+        "chance": 0.024,
+        "separation": 56,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM",
+        "underwater": true
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.2,
+      "chance": 0.197,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7
+      },
       "partOf": "SEA_FLOOR",
       "stackMin": 3,
       "stackMax": 16,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.5
-      },
       "palette": [
         {
           "block": "minecraft:kelp_plant"
@@ -143,7 +128,12 @@
       ]
     },
     {
-      "chance": 0.16,
+      "chance": 0.305,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.25,
       "partOf": "SEA_FLOOR",
       "palette": [
         {
@@ -152,7 +142,7 @@
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.0162,
       "partOf": "SEA_FLOOR",
       "palette": [
         {
@@ -170,6 +160,19 @@
       "minPitch": 0.25,
       "maxPitch": 0.4,
       "chance": 4
+    }
+  ],
+  "structures": [
+    {
+      "structures": [
+        "generated/fallen/drowning-hand"
+      ],
+      "placementId": "generated-fallen-sea-hands",
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 40,
+      "separation": 20,
+      "salt": 7422,
+      "underwater": true
     }
   ]
 }

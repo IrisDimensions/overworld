@@ -32,16 +32,16 @@
     "zoom": 0.8,
     "palette": [
       {
-        "block": "minecraft:stone",
-        "weight": 3
-      },
-      {
-        "block": "minecraft:andesite",
-        "weight": 3
-      },
-      {
         "block": "minecraft:tuff",
-        "weight": 2
+        "weight": 4
+      },
+      {
+        "block": "minecraft:deepslate",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:cobbled_deepslate",
+        "weight": 1
       }
     ]
   },
@@ -56,19 +56,18 @@
       "palette": [
         {
           "block": "minecraft:gravel",
-          "weight": 4
+          "weight": 3
         },
         {
-          "block": "minecraft:stone",
-          "weight": 2
+          "block": "minecraft:tuff",
+          "weight": 4
         },
         {
           "block": "minecraft:pale_moss_block",
           "weight": 3
         },
         {
-          "block": "minecraft:andesite",
-          "weight": 3
+          "block": "minecraft:deepslate"
         }
       ]
     }
@@ -83,23 +82,27 @@
       },
       "palette": [
         {
-          "block": "minecraft:stone",
-          "weight": 2
-        },
-        {
-          "block": "minecraft:andesite",
-          "weight": 3
-        },
-        {
           "block": "minecraft:tuff",
-          "weight": 2
+          "weight": 4
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:cobbled_deepslate"
         }
       ]
     }
   ],
   "decorators": [
     {
-      "chance": 0.12,
+      "chance": 0.29,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.9
+      },
+      "patchFill": 0.4,
       "whitelist": [
         {
           "block": "minecraft:pale_moss_block"
@@ -119,114 +122,71 @@
           "block": "minecraft:pale_hanging_moss"
         }
       ]
-    },
-    {
-      "chance": 0.008,
-      "palette": [
-        {
-          "block": "minecraft:candle",
-          "data": {
-            "lit": "false"
-          }
-        },
-        {
-          "block": "minecraft:candle",
-          "data": {
-            "candles": "3",
-            "lit": "false"
-          }
-        }
-      ]
     }
   ],
   "proceduralObjects": {
     "recipes": [
       {
         "place": [
-          "procedural/fallen/ossuary/round-skull"
+          "procedural/fallen/ossuary/rib-hall",
+          "procedural/fallen/ossuary/rib-gate"
+        ],
+        "chance": 0.16,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "headroom": {
+          "min": 14
+        },
+        "mode": "ORGANIC_STILT",
+        "stiltSettings": {
+          "organicMaxScan": 12,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/ossuary/spine-ridge"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "headroom": {
+          "min": 14
+        },
+        "mode": "ORGANIC_STILT",
+        "stiltSettings": {
+          "organicMaxScan": 12,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/ossuary/pelvis",
+          "procedural/fallen/ossuary/shoulder-blade"
         ],
         "chance": 0.14,
-        "density": 1,
-        "carvingSupport": "CARVING_ONLY",
-        "surfaceSupportBuffer": 0,
-        "headroom": {
-          "min": 16
-        },
-        "mode": "ORGANIC_STILT",
-        "stiltSettings": {
-          "organicMaxScan": 4,
-          "organicJitter": 0,
-          "organicScratch": 0
-        },
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 30
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/ossuary/fallen-skull"
-        ],
-        "chance": 0.1,
-        "density": 1,
-        "carvingSupport": "CARVING_ONLY",
-        "surfaceSupportBuffer": 0,
-        "headroom": {
-          "min": 13
-        },
-        "mode": "ORGANIC_STILT",
-        "stiltSettings": {
-          "organicMaxScan": 4,
-          "organicJitter": 0,
-          "organicScratch": 0
-        },
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 30
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/ossuary/skull-heap"
-        ],
-        "chance": 0.06,
-        "density": 1,
-        "carvingSupport": "CARVING_ONLY",
-        "surfaceSupportBuffer": 0,
-        "headroom": {
-          "min": 24
-        },
-        "mode": "ORGANIC_STILT",
-        "stiltSettings": {
-          "organicMaxScan": 4,
-          "organicJitter": 0,
-          "organicScratch": 0
-        },
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 30
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/ossuary/rib-cage"
-        ],
-        "chance": 0.12,
         "density": 1,
         "carvingSupport": "CARVING_ONLY",
         "surfaceSupportBuffer": 0,
@@ -235,7 +195,7 @@
         },
         "mode": "ORGANIC_STILT",
         "stiltSettings": {
-          "organicMaxScan": 4,
+          "organicMaxScan": 12,
           "organicJitter": 0,
           "organicScratch": 0
         },
@@ -251,18 +211,19 @@
       },
       {
         "place": [
-          "procedural/fallen/ossuary/spine-arch"
+          "procedural/fallen/ossuary/long-bone",
+          "procedural/fallen/ossuary/finger-bones"
         ],
-        "chance": 0.07,
+        "chance": 0.14,
         "density": 1,
         "carvingSupport": "CARVING_ONLY",
         "surfaceSupportBuffer": 0,
         "headroom": {
-          "min": 16
+          "min": 12
         },
         "mode": "ORGANIC_STILT",
         "stiltSettings": {
-          "organicMaxScan": 4,
+          "organicMaxScan": 12,
           "organicJitter": 0,
           "organicScratch": 0
         },
@@ -278,36 +239,9 @@
       },
       {
         "place": [
-          "procedural/fallen/ossuary/lone-jaw"
+          "procedural/fallen/ossuary/lone-rib"
         ],
-        "chance": 0.08,
-        "density": 1,
-        "carvingSupport": "CARVING_ONLY",
-        "surfaceSupportBuffer": 0,
-        "headroom": {
-          "min": 9
-        },
-        "mode": "ORGANIC_STILT",
-        "stiltSettings": {
-          "organicMaxScan": 4,
-          "organicJitter": 0,
-          "organicScratch": 0
-        },
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 30
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/ossuary/small-hands"
-        ],
-        "chance": 0.06,
+        "chance": 0.12,
         "density": 1,
         "carvingSupport": "CARVING_ONLY",
         "surfaceSupportBuffer": 0,
@@ -316,7 +250,34 @@
         },
         "mode": "ORGANIC_STILT",
         "stiltSettings": {
-          "organicMaxScan": 4,
+          "organicMaxScan": 12,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/dark/hand-roots"
+        ],
+        "chance": 0.07,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "headroom": {
+          "min": 16
+        },
+        "mode": "CEILING_HANG",
+        "stiltSettings": {
+          "organicMaxScan": 5,
           "organicJitter": 0,
           "organicScratch": 0
         },

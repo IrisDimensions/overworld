@@ -14,7 +14,7 @@
       "fogColor": "#F2D7BE",
       "waterColor": "#D4864E",
       "waterFogColor": "#623819",
-      "grassColor": "#DD9B59",
+      "grassColor": "#FF9628",
       "foliageColor": "#F59A48"
     }
   ],
@@ -26,19 +26,35 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
       {
-        "block": "minecraft:red_sandstone"
+        "block": "minecraft:terracotta",
+        "weight": 2
       },
       {
-        "block": "minecraft:orange_terracotta"
+        "block": "minecraft:orange_terracotta",
+        "weight": 5
       },
       {
-        "block": "minecraft:orange_stained_glass"
+        "block": "minecraft:red_sandstone",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:orange_terracotta",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:yellow_terracotta"
       }
     ]
   },
@@ -46,31 +62,47 @@
     {
       "minHeight": 2,
       "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:orange_concrete_powder"
+          "block": "minecraft:orange_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:red_sandstone",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:terracotta"
         }
       ]
     },
     {
       "minHeight": 1,
-      "maxHeight": 1,
-      "palette": [
-        {
-          "block": "minecraft:orange_stained_glass"
-        }
-      ]
-    },
-    {
-      "minHeight": 2,
-      "maxHeight": 4,
+      "maxHeight": 2,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
       "palette": [
         {
-          "block": "minecraft:red_sandstone"
+          "block": "minecraft:terracotta",
+          "weight": 2
         },
         {
           "block": "minecraft:orange_terracotta"
@@ -78,29 +110,72 @@
       ]
     },
     {
-      "minHeight": 1,
-      "maxHeight": 2,
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:resin_block"
+          "block": "minecraft:red_sandstone",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:orange_terracotta",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:orange_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 3,
-      "palette": [
-        {
-          "block": "minecraft:orange_terracotta"
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
         }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 2,
+      },
       "palette": [
         {
-          "block": "minecraft:orange_stained_glass"
+          "block": "minecraft:orange_terracotta",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:terracotta"
         }
       ]
     }
@@ -184,6 +259,43 @@
   "decorators": [
     {
       "chance": 0.05,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
+        }
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:orange_terracotta"
+        },
+        {
+          "block": "minecraft:terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:dead_bush",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
       "style": {
         "style": "CELLULAR",
         "zoom": 0.4
@@ -193,32 +305,6 @@
           "block": "minecraft:resin_clump",
           "data": {
             "down": true
-          }
-        }
-      ]
-    },
-    {
-      "chance": 0.004,
-      "palette": [
-        {
-          "block": "minecraft:orange_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:orange_candle",
-          "data": {
-            "candles": 2,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:orange_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
           }
         }
       ]

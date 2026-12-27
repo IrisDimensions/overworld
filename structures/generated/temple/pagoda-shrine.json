@@ -6,42 +6,67 @@
       "snippet/procedural-theme/pagoda/slate-pagoda",
       "snippet/procedural-theme/pagoda/cherry-pagoda"
     ],
+    "decay": [
+      0.1,
+      0.7
+    ],
     "site": {
-      "pattern": "AXIS",
+      "maxSlope": 0.35,
+      "clearance": 1,
+      "pattern": "SCATTER",
       "count": [
-        8,
-        12
+        6,
+        11
+      ],
+      "radius": [
+        40,
+        47
       ],
       "spacing": 3,
-      "ground": "LEVEL",
-      "terraces": 4,
-      "maxCut": 8,
-      "facing": "CENTER",
+      "stray": 2,
+      "facing": "RANDOM",
+      "path": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:gravel",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:dirt_path"
+          },
+          {
+            "block": "minecraft:moss_block"
+          }
+        ]
+      },
+      "pathWidth": 1,
+      "center": [
+        {
+          "place": [
+            "procedural/buildings/pagoda/shrine-hall-court"
+          ]
+        }
+      ],
       "objects": [
         {
           "place": [
             "procedural/buildings/pagoda/street/stone-lantern"
           ],
-          "weight": 4
-        },
-        {
-          "place": [
-            "procedural/buildings/pagoda/street/guardian-lion"
-          ],
-          "weight": 1,
-          "min": 2,
-          "max": 2,
-          "zone": [
-            0,
-            0.3
-          ]
+          "weight": 4,
+          "max": 5
         },
         {
           "place": [
             "procedural/buildings/pagoda/street/bell-stand"
           ],
-          "weight": 1,
-          "max": 2,
+          "max": 1,
           "zone": [
             0.3,
             1
@@ -51,81 +76,23 @@
           "place": [
             "procedural/buildings/pagoda/street/bonsai"
           ],
-          "weight": 2
-        }
-      ],
-      "center": [
+          "weight": 2,
+          "max": 3
+        },
         {
           "place": [
-            "procedural/buildings/pagoda/shrine-hall"
-          ]
+            "procedural/sites/temple/loose-boulders"
+          ],
+          "weight": 2,
+          "max": 2
+        },
+        {
+          "place": [
+            "procedural/sites/temple/offering-stone"
+          ],
+          "max": 1
         }
-      ],
-      "fence": "snippet/layout-fence/pagoda/garden-wall",
-      "floor": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
-          {
-            "block": "minecraft:gravel",
-            "weight": 3
-          },
-          {
-            "block": "minecraft:andesite",
-            "weight": 1
-          },
-          {
-            "block": "minecraft:moss_block",
-            "weight": 1
-          }
-        ]
-      },
-      "path": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
-          {
-            "block": "minecraft:stone_bricks",
-            "weight": 3
-          },
-          {
-            "block": "minecraft:polished_andesite",
-            "weight": 1
-          }
-        ]
-      },
-      "steps": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
-          {
-            "block": "minecraft:stone_brick_stairs"
-          }
-        ]
-      },
-      "pathWidth": 7,
-      "retaining": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
-          {
-            "block": "minecraft:stone_bricks",
-            "weight": 3
-          },
-          {
-            "block": "minecraft:mossy_stone_bricks",
-            "weight": 1
-          },
-          {
-            "block": "minecraft:andesite",
-            "weight": 1
-          }
-        ]
-      }
+      ]
     }
   }
 }

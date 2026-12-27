@@ -1,0 +1,282 @@
+{
+  "variants": 12,
+  "seed": 5207,
+  "params": [
+    {
+      "name": "size",
+      "value": [20, 38]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/karst/finger",
+    "snippet/procedural-material/fallen/karst/joint",
+    "snippet/procedural-material/fallen/karst/growth",
+    "snippet/procedural-material/fallen/karst/soil"
+  ],
+  "parts": [
+    {
+      "role": "soil",
+      "offset": {
+        "y": {
+          "param": "size",
+          "times": -0.12
+        }
+      },
+      "field": {
+        "radius": {
+          "param": "size",
+          "times": 0.2,
+          "plus": 1
+        },
+        "height": {
+          "param": "size",
+          "times": 0.2
+        },
+        "stretch": [1.1, 2],
+        "erosion": 0.7,
+        "scale": 4
+      }
+    },
+    {
+      "role": "finger",
+      "offset": {
+        "y": {
+          "param": "size",
+          "times": -0.12
+        }
+      },
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": 0.483
+        },
+        "radius": {
+          "param": "size",
+          "times": 0.113,
+          "plus": 0.2
+        },
+        "taper": [
+          [0, 1.2],
+          [0.5, 0.86],
+          [1, 0.95]
+        ],
+        "pitch": [62, 90],
+        "azimuth": [0, 360],
+        "roughness": 0.4,
+        "jitter": 0.1
+      },
+      "children": [
+        {
+          "role": "joint",
+          "blob": {
+            "radius": {
+              "param": "size",
+              "times": 0.136,
+              "plus": 0.3
+            },
+            "roughness": 0.35
+          }
+        },
+        {
+          "role": "finger",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": 0.347
+            },
+            "radius": {
+              "param": "size",
+              "times": 0.099,
+              "plus": 0.2
+            },
+            "taper": [
+              [0, 1.08],
+              [0.5, 0.86],
+              [1, 0.9]
+            ],
+            "roughness": 0.35,
+            "lean": [4, 34]
+          },
+          "children": [
+            {
+              "role": "joint",
+              "blob": {
+                "radius": {
+                  "param": "size",
+                  "times": 0.104,
+                  "plus": 0.3
+                },
+                "roughness": 0.35
+              }
+            },
+            {
+              "role": "finger",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": 0.252
+                },
+                "radius": {
+                  "param": "size",
+                  "times": 0.085,
+                  "plus": 0.2
+                },
+                "taper": [
+                  [0, 1.08],
+                  [0.5, 0.86],
+                  [1, 0.6]
+                ],
+                "roughness": 0.35,
+                "lean": [4, 34]
+              },
+              "children": [
+                {
+                  "role": "joint",
+                  "blob": {
+                    "radius": {
+                      "param": "size",
+                      "times": 0.059,
+                      "plus": 0.3
+                    },
+                    "roughness": 0.35
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "finger",
+        "face": "UP",
+        "count": [1, 2],
+        "spacing": 5,
+        "part": {
+          "object": {
+            "place": [
+              "procedural/fallen/trees/ledge-bush"
+            ],
+            "mirror": "RANDOM"
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "soil",
+        "face": "UP",
+        "count": [1, 3],
+        "spacing": 4,
+        "part": {
+          "object": {
+            "place": [
+              "procedural/fallen/trees/ledge-fig",
+              "procedural/fallen/trees/ledge-bush"
+            ],
+            "mirror": "RANDOM"
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "finger",
+        "count": [4, 8],
+        "spacing": 4,
+        "part": {
+          "role": "growth",
+          "mode": "FILL",
+          "blob": {
+            "radius": [1, 2],
+            "height": [0.6, 1.4],
+            "depth": [0.4, 1],
+            "roughness": 0.5
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "soil",
+        "count": [3, 6],
+        "spacing": 4,
+        "part": {
+          "role": "growth",
+          "mode": "FILL",
+          "blob": {
+            "radius": [1, 2],
+            "height": [0.6, 1.4],
+            "depth": [0.4, 1],
+            "roughness": 0.5
+          }
+        }
+      }
+    }
+  ],
+  "joined": true,
+  "leafDecay": false,
+  "decorations": [
+    {
+      "on": [
+        "soil"
+      ],
+      "at": "ABOVE",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.3,
+        "palette": [
+          {
+            "block": "minecraft:short_grass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:fern",
+            "weight": 2
+          }
+        ]
+      },
+      "chance": 0.54,
+      "pattern": "PATCHES",
+      "scale": 5
+    },
+    {
+      "on": [
+        "finger",
+        "joint"
+      ],
+      "at": "ABOVE",
+      "block": "minecraft:moss_carpet",
+      "chance": 0.18,
+      "pattern": "PATCHES",
+      "scale": 5
+    },
+    {
+      "on": [
+        "finger",
+        "joint"
+      ],
+      "at": "BELOW",
+      "block": "minecraft:hanging_roots",
+      "chance": 0.06,
+      "pattern": "PATCHES",
+      "scale": 4
+    },
+    {
+      "on": [
+        "finger"
+      ],
+      "at": "SIDE",
+      "block": "minecraft:vine",
+      "chance": 0.022,
+      "length": [3, 18]
+    }
+  ]
+}

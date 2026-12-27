@@ -1,0 +1,812 @@
+{
+  "variants": 3,
+  "seed": 9225,
+  "themes": [
+    "snippet/procedural-theme/temple/plains"
+  ],
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:mossy_cobblestone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cobblestone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:stone",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:mossy_cobblestone_stairs",
+        "slab": "minecraft:mossy_cobblestone_slab",
+        "wall": "minecraft:mossy_cobblestone_wall"
+      },
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:mossy_stone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:cracked_stone_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:mossy_stone_brick_stairs",
+        "slab": "minecraft:mossy_stone_brick_slab",
+        "wall": "minecraft:mossy_stone_brick_wall"
+      }
+    },
+    {
+      "role": "pave",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:mossy_cobblestone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cobblestone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:stone_bricks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:cobblestone_stairs",
+        "slab": "minecraft:cobblestone_slab",
+        "wall": "minecraft:cobblestone_wall"
+      }
+    },
+    {
+      "role": "beam",
+      "block": "minecraft:oak_log"
+    },
+    {
+      "role": "plank",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:spruce_planks",
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.12,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "earth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:rooted_dirt",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "trail",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:dirt_path",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:coarse_dirt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gravel",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "turf",
+      "block": "minecraft:grass_block"
+    },
+    {
+      "role": "bark",
+      "block": "minecraft:oak_wood"
+    },
+    {
+      "role": "leaf",
+      "block": "minecraft:oak_leaves"
+    }
+  ],
+  "parts": [
+    {
+      "offset": {
+        "x": -2,
+        "z": -4
+      },
+      "mode": "CARVE",
+      "box": {
+        "width": 4,
+        "height": 2,
+        "depth": 3,
+        "walls": 1,
+        "floor": false
+      }
+    },
+    {
+      "offset": {
+        "x": 1,
+        "y": -1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "rock"
+          },
+          {
+            "symbol": "%",
+            "role": "stone"
+          },
+          {
+            "symbol": "&",
+            "role": "pave"
+          },
+          {
+            "symbol": "@",
+            "role": "trail"
+          },
+          {
+            "symbol": "=",
+            "role": "earth"
+          },
+          {
+            "symbol": "+",
+            "role": "bark"
+          },
+          {
+            "symbol": "*",
+            "role": "turf"
+          },
+          {
+            "symbol": "o",
+            "fixture": {
+              "block": "minecraft:chest[facing=south]",
+              "loot": [
+                "sites/temple",
+                "global-treasure"
+              ]
+            }
+          },
+          {
+            "symbol": "x",
+            "fixture": {
+              "block": "minecraft:bookshelf"
+            }
+          },
+          {
+            "symbol": "$",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]",
+              "loot": [
+                "sites/temple"
+              ]
+            }
+          },
+          {
+            "symbol": "A",
+            "role": "plank",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "B",
+            "fixture": {
+              "block": "minecraft:barrel[facing=east]"
+            }
+          },
+          {
+            "symbol": "D",
+            "fixture": {
+              "block": "minecraft:decorated_pot[facing=west]"
+            }
+          },
+          {
+            "symbol": "E",
+            "role": "rock",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "G",
+            "fixture": {
+              "block": "minecraft:short_grass"
+            }
+          },
+          {
+            "symbol": "H",
+            "fixture": {
+              "block": "minecraft:poppy"
+            }
+          },
+          {
+            "symbol": "I",
+            "fixture": {
+              "block": "minecraft:oxeye_daisy"
+            }
+          },
+          {
+            "symbol": "J",
+            "fixture": {
+              "block": "minecraft:fern"
+            }
+          },
+          {
+            "symbol": "K",
+            "fixture": {
+              "block": "minecraft:decorated_pot[facing=south]"
+            }
+          },
+          {
+            "symbol": "L",
+            "fixture": {
+              "block": "minecraft:candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "M",
+            "fixture": {
+              "block": "minecraft:potted_oxeye_daisy"
+            }
+          },
+          {
+            "symbol": "N",
+            "fixture": {
+              "block": "minecraft:candle[candles=2,lit=true]"
+            }
+          },
+          {
+            "symbol": "P",
+            "role": "plank",
+            "form": "FENCE"
+          },
+          {
+            "symbol": "Q",
+            "fixture": {
+              "block": "minecraft:candle[candles=1,lit=true]"
+            }
+          },
+          {
+            "symbol": "R",
+            "fixture": {
+              "block": "minecraft:potted_poppy"
+            }
+          },
+          {
+            "symbol": "S",
+            "role": "rock",
+            "form": "WALL"
+          },
+          {
+            "symbol": "T",
+            "role": "beam",
+            "turn": 90
+          },
+          {
+            "symbol": "U",
+            "role": "roof",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "V",
+            "role": "plank",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "W",
+            "role": "plank"
+          },
+          {
+            "symbol": "X",
+            "role": "beam",
+            "turn": 0
+          },
+          {
+            "symbol": "Y",
+            "role": "roof",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "Z",
+            "fixture": {
+              "block": "minecraft:lantern"
+            }
+          },
+          {
+            "symbol": "a",
+            "role": "plank",
+            "form": "SLAB"
+          }
+        ],
+        "layers": [
+          {
+            "out": 1,
+            "rows": [
+              "    ####%#%#",
+              "    #&&&@@=#",
+              "    %&&@===#",
+              "   #%&&@===####%",
+              " %%##&@@@@@#   ##%#",
+              " ## %%#%%#%#++**  #%",
+              "%# ***@******+***= %#",
+              "## ==@@=*****+**==  #",
+              "#  @@@@=****=***=@@ ##",
+              "## ==@@=++*===***+@ %",
+              " # **===+*==@==**+  #",
+              " #% **====@===++** %%",
+              "  #% ==@@@@==*=** ##",
+              "  ## @@@@@+***=  %#",
+              "   %#  @@@+*+  #%#",
+              "    ###     +###",
+              "      %%  @ +#",
+              "         &@@",
+              "         &&",
+              "          &"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "    %##%%#%#",
+              "    #o %#%x#",
+              "    #$    A#",
+              "   ##B    D%##%#",
+              " %##%      %   #%#%",
+              " %E ###  #%%      ##",
+              "EE          + #    ##",
+              "EEEE    GH  +  I    #",
+              "%#         I+ J     E%",
+              "EEEE      ++ ++++   #",
+              "EE         ++++#    %",
+              " %%  #     +++     ##",
+              "  %%       + +    ##",
+              "  %#       + +   ##",
+              "   ##      H + %##",
+              "    ###      ###",
+              "      #E     %",
+              "       %"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "   #######%",
+              "   #  KLM %",
+              "   #N     #",
+              "   %      %%###",
+              " EE%      %   %#%#",
+              "   #P#  %#%      #E",
+              "             #    #E",
+              "                   E",
+              "E                   E",
+              "",
+              "              Q",
+              "%#  R             E#",
+              " E               #E",
+              " %%             #E",
+              "  E%          EE%",
+              "   ###      EE#",
+              "     #      %",
+              "      %"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 1,
+            "rows": [
+              "###%####",
+              "%      %",
+              "#      #",
+              "%      #%EE#",
+              "S      E   #EE",
+              "EETTTTSE      E",
+              "          E",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "   %"
+            ]
+          },
+          {
+            "right": 3,
+            "rows": [
+              "  UVUUV",
+              " WUVUU#W#",
+              " # X    W",
+              " #      #",
+              " # X    #",
+              "  VU UX",
+              "VVVUUUU #",
+              "YYYYYYU",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "    Z"
+            ]
+          },
+          {
+            "right": 3,
+            "rows": [
+              "Y     aaVU",
+              "UUUaYUVVVU",
+              "VUUUUUU #",
+              " # UV X #",
+              "UUUVVVV #",
+              "UUUY UUU",
+              "aa    Y UU"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 1,
+            "rows": [
+              "       aaY",
+              "YYY  YYVUU",
+              "UUUaYVUUUU",
+              "YYY  aaUVV",
+              "       Y"
+            ]
+          },
+          {
+            "right": 10,
+            "out": 3,
+            "rows": [
+              "YYY"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "role": "bark",
+      "offset": {
+        "x": 2,
+        "y": -1
+      },
+      "joined": true,
+      "stem": {
+        "length": [
+          4,
+          6
+        ],
+        "radius": 1.6,
+        "taper": [
+          [
+            0,
+            1.35
+          ],
+          [
+            0.4,
+            1
+          ],
+          [
+            1,
+            0.8
+          ]
+        ],
+        "roughness": 0.12,
+        "lean": [
+          4,
+          12
+        ],
+        "sway": 0.5
+      },
+      "children": [
+        {
+          "role": "bark",
+          "stem": {
+            "length": [
+              3,
+              5
+            ],
+            "radius": 0.96,
+            "sway": 0.8
+          },
+          "children": [
+            {
+              "role": "leaf",
+              "mode": "FILL",
+              "blob": {
+                "radius": [
+                  2.64,
+                  3.4100000000000006
+                ],
+                "height": [
+                  1.72,
+                  2.39
+                ],
+                "depth": 0.8,
+                "roughness": 0.24
+              }
+            },
+            {
+              "branches": {
+                "count": [
+                  3,
+                  4
+                ],
+                "along": {
+                  "from": 0.3,
+                  "to": 0.9
+                },
+                "pitch": [
+                  20,
+                  50
+                ],
+                "azimuth": "GOLDEN",
+                "azimuthOffset": [
+                  0,
+                  360
+                ],
+                "part": {
+                  "role": "bark",
+                  "stem": {
+                    "length": [
+                      2.5,
+                      4
+                    ],
+                    "radius": 0.5
+                  },
+                  "children": [
+                    {
+                      "role": "leaf",
+                      "mode": "FILL",
+                      "blob": {
+                        "radius": [
+                          2.04,
+                          2.79
+                        ],
+                        "height": [
+                          1.33,
+                          1.95
+                        ],
+                        "depth": 0.6,
+                        "roughness": 0.24
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "branches": {
+            "count": [
+              5,
+              7
+            ],
+            "along": {
+              "from": 0.6,
+              "to": 1
+            },
+            "pitch": [
+              14,
+              38
+            ],
+            "azimuth": "EVEN",
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "bark",
+              "stem": {
+                "length": [
+                  6,
+                  8
+                ],
+                "radius": 0.8,
+                "sway": 1.1,
+                "bend": [
+                  -24,
+                  12
+                ],
+                "taper": [
+                  [
+                    0,
+                    1.2
+                  ],
+                  [
+                    1,
+                    0.6
+                  ]
+                ]
+              },
+              "children": [
+                {
+                  "role": "leaf",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": [
+                      2.4,
+                      3.1
+                    ],
+                    "height": [
+                      1.56,
+                      2.17
+                    ],
+                    "depth": 0.8,
+                    "roughness": 0.24
+                  }
+                },
+                {
+                  "branches": {
+                    "count": [
+                      2,
+                      3
+                    ],
+                    "along": {
+                      "from": 0.45,
+                      "to": 0.9
+                    },
+                    "pitch": [
+                      8,
+                      45
+                    ],
+                    "azimuth": "GOLDEN",
+                    "azimuthOffset": [
+                      0,
+                      360
+                    ],
+                    "part": {
+                      "role": "bark",
+                      "stem": {
+                        "length": [
+                          2,
+                          4
+                        ],
+                        "radius": 0.5
+                      },
+                      "children": [
+                        {
+                          "role": "leaf",
+                          "mode": "FILL",
+                          "blob": {
+                            "radius": [
+                              1.92,
+                              2.63
+                            ],
+                            "height": [
+                              1.25,
+                              1.84
+                            ],
+                            "depth": 0.6,
+                            "roughness": 0.24
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "bark",
+      "leaf",
+      "earth",
+      "trail",
+      "pave"
+    ],
+    "rubble": 0.4
+  },
+  "decorations": [
+    {
+      "block": "minecraft:vine",
+      "on": [
+        "rock",
+        "stone",
+        "bark"
+      ],
+      "at": "SIDE",
+      "chance": 0.16,
+      "pattern": "PATCHES",
+      "scale": 3,
+      "takes": "climber",
+      "length": [
+        1,
+        3
+      ]
+    },
+    {
+      "block": "minecraft:moss_carpet",
+      "on": [
+        "bark",
+        "earth"
+      ],
+      "at": "ABOVE",
+      "chance": 0.25,
+      "pattern": "PATCHES",
+      "scale": 3,
+      "takes": "moss"
+    }
+  ]
+}

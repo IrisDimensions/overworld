@@ -1,0 +1,148 @@
+{
+  "variants": 14,
+  "seed": 5807,
+  "params": [
+    {
+      "name": "size",
+      "value": [11, 26]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/roots/trunk",
+    "snippet/procedural-material/fallen/roots/rock"
+  ],
+  "parts": [
+    {
+      "role": "rock",
+      "blob": {
+        "radius": {
+          "param": "size",
+          "times": 0.02,
+          "plus": 0.8
+        },
+        "height": {
+          "param": "size",
+          "times": 0.05,
+          "plus": 2
+        },
+        "roughness": 0.5
+      }
+    },
+    {
+      "role": "trunk",
+      "stem": {
+        "length": {
+          "param": "size",
+          "times": [0.85, 1],
+          "plus": 1
+        },
+        "radius": {
+          "param": "size",
+          "times": 0.02,
+          "plus": 0.7
+        },
+        "taper": [
+          [0, 1.6],
+          [0.15, 1],
+          [0.6, 0.62],
+          [1, 0.34]
+        ],
+        "pitch": [72, 88],
+        "azimuth": [0, 360],
+        "bend": [0, 34],
+        "sway": 1.8
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [2, 4],
+            "along": {
+              "from": 0.3,
+              "to": 0.9
+            },
+            "part": {
+              "role": "trunk",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [0.14, 0.36],
+                  "plus": 1
+                },
+                "radius": 0.5,
+                "pitch": [44, 74],
+                "bend": [-46, -8],
+                "sway": 0.9
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "y": 2
+      },
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [3, 5],
+        "radius": {
+          "param": "size",
+          "times": 0.03,
+          "plus": 0.5
+        },
+        "part": {
+          "role": "trunk",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [0.3, 0.9],
+              "plus": 1
+            },
+            "radius": {
+              "param": "size",
+              "times": 0.004,
+              "plus": 0.45
+            },
+            "taper": [
+              [0, 1.6],
+              [0.15, 1],
+              [0.6, 0.62],
+              [1, 0.34]
+            ],
+            "pitch": [42, 72],
+            "azimuth": [0, 360],
+            "bend": [0, 34],
+            "sway": 1.8
+          },
+          "children": [
+            {
+              "branches": {
+                "count": [1, 3],
+                "along": {
+                  "from": 0.3,
+                  "to": 0.9
+                },
+                "part": {
+                  "role": "trunk",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [0.14, 0.36],
+                      "plus": 1
+                    },
+                    "radius": 0.5,
+                    "pitch": [44, 74],
+                    "bend": [-46, -8],
+                    "sway": 0.9
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "joined": true,
+  "leafDecay": false
+}
