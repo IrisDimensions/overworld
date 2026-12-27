@@ -1,0 +1,252 @@
+{
+  "variants": 12,
+  "seed": 91101,
+  "materials": [
+    {
+      "role": "trunk",
+      "block": "minecraft:stripped_pale_oak_wood",
+      "rules": [
+        {
+          "block": "minecraft:pale_oak_wood",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 3,
+          "height": {
+            "from": 0,
+            "to": 0.12
+          }
+        },
+        {
+          "block": "minecraft:pale_oak_wood",
+          "chance": 0.06,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "limb",
+      "block": "minecraft:stripped_pale_oak_wood"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:oak_leaves",
+      "rules": [
+        {
+          "block": "minecraft:dark_oak_leaves",
+          "chance": 0.25,
+          "pattern": "PATCHES",
+          "scale": 3,
+          "face": "DOWN"
+        }
+      ]
+    },
+    {
+      "role": "rope",
+      "block": "minecraft:pale_oak_fence",
+      "rules": [
+        {
+          "block": "minecraft:birch_fence",
+          "along": {
+            "from": 0.78,
+            "to": 1
+          }
+        },
+        {
+          "block": "minecraft:pale_oak_fence",
+          "along": {
+            "from": 0.4,
+            "to": 0.78
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:pale_hanging_moss",
+      "on": [
+        "leaves"
+      ],
+      "at": "BELOW",
+      "chance": 0.08,
+      "length": [
+        2,
+        9
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "trunk",
+      "stem": {
+        "length": [
+          13,
+          22
+        ],
+        "radius": 0.55,
+        "taper": [
+          [
+            0,
+            1.6
+          ],
+          [
+            0.15,
+            1
+          ],
+          [
+            1,
+            0.8
+          ]
+        ],
+        "lean": [
+          0,
+          8
+        ],
+        "wave": [
+          0.5,
+          1.8
+        ],
+        "wavePeriods": [
+          0.8,
+          1.5
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [
+              3,
+              5
+            ],
+            "along": {
+              "from": 0.4,
+              "to": 0.95
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "pitch": [
+              0,
+              14
+            ],
+            "part": {
+              "role": "limb",
+              "stem": {
+                "length": [
+                  0.5,
+                  2
+                ],
+                "radius": 0.5
+              },
+              "children": [
+                {
+                  "role": "leaves",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": [
+                      1.6,
+                      3.2
+                    ],
+                    "height": [
+                      0.4,
+                      0.6
+                    ],
+                    "depth": [
+                      0.3,
+                      0.5
+                    ],
+                    "roughness": 0.3
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "leaves",
+          "mode": "FILL",
+          "blob": {
+            "radius": [
+              1.2,
+              1.6
+            ],
+            "height": [
+              1,
+              2
+            ],
+            "depth": 0.4,
+            "roughness": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "y": 1
+      },
+      "branches": {
+        "count": [
+          4,
+          5
+        ],
+        "along": {
+          "from": 0,
+          "to": 0
+        },
+        "azimuth": "EVEN",
+        "azimuthOffset": [
+          0,
+          360
+        ],
+        "pitch": [
+          -30,
+          -15
+        ],
+        "part": {
+          "role": "trunk",
+          "stem": {
+            "length": [
+              1.6,
+              2.6
+            ],
+            "radius": 0.5,
+            "droop": 0.1
+          }
+        }
+      }
+    },
+    {
+      "role": "rope",
+      "mode": "FILL",
+      "joined": false,
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "leaves",
+        "face": "DOWN",
+        "count": [
+          6,
+          10
+        ],
+        "spacing": 2,
+        "part": {
+          "mode": "FILL",
+          "stem": {
+            "length": [
+              1,
+              6
+            ],
+            "pitch": -90,
+            "lean": 0
+          }
+        }
+      }
+    }
+  ],
+  "rootRole": "trunk",
+  "canopyRole": "leaves",
+  "rootExtension": 6,
+  "joined": true
+}

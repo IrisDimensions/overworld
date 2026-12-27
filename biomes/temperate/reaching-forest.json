@@ -14,12 +14,12 @@
       "temperature": 0.6,
       "humidity": 0.7,
       "downfallType": "rain",
-      "skyColor": "#8E8FC5",
-      "fogColor": "#A8A1CB",
-      "waterColor": "#5E5EAC",
-      "waterFogColor": "#2A2A59",
-      "grassColor": "#5587BA",
-      "foliageColor": "#488CC4"
+      "skyColor": "#5F64CA",
+      "fogColor": "#6C68B4",
+      "waterColor": "#4230D6",
+      "waterFogColor": "#16124E",
+      "grassColor": "#4C7AD2",
+      "foliageColor": "#4672F4"
     }
   ],
   "generators": [
@@ -125,7 +125,37 @@
         }
       ]
     },
-    "snippet/decorator/shrubs/sweet-berry-c0-001"
+    "snippet/decorator/shrubs/sweet-berry-c0-001",
+    {
+      "chance": 0.03,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:poppy",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:red_tulip"
+        }
+      ]
+    }
   ],
   "childShrinkFactor": 8,
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
@@ -149,10 +179,9 @@
     "recipes": [
       {
         "place": [
-          "procedural/trees/temperate/reaching-hand-tree"
+          "procedural/trees/magic/reaching-tree"
         ],
-        "chance": 0.62,
-        "density": 2,
+        "chance": 0.8,
         "carvingSupport": "SURFACE_ONLY",
         "rotation": {
           "enabled": true,
@@ -162,7 +191,62 @@
             "max": 270,
             "interval": 90
           }
-        }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/magic/young-rope-tree"
+        ],
+        "chance": 0.2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/magic/fallen-rope-tree"
+        ],
+        "chance": 0.07,
+        "slopeCondition": {
+          "maximumSlope": 2
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/magic-obelisk"
+        ],
+        "chance": 0.012,
+        "separation": 40,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
       },
       {
         "place": [
@@ -173,21 +257,19 @@
       },
       {
         "place": [
-          "procedural/rocks/woodland/split-boulder"
+          "procedural/rocks/magic/leaning-shards"
         ],
-        "chance": 0.05
-      },
-      {
-        "place": [
-          "procedural/rocks/highland/needles"
-        ],
-        "chance": 0.012
-      },
-      {
-        "place": [
-          "procedural/rocks/megalith/menhir"
-        ],
-        "chance": 0.006
+        "chance": 0.06,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
       }
     ]
   }

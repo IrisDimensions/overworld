@@ -1,0 +1,443 @@
+{
+  "variants": 12,
+  "seed": 91025,
+  "params": [
+    {
+      "name": "cup",
+      "value": [
+        2.8,
+        3.9
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "trunk",
+      "block": "minecraft:cherry_wood",
+      "rules": [
+        {
+          "block": "minecraft:dark_oak_wood",
+          "chance": 0.2,
+          "pattern": "PATCHES",
+          "scale": 4
+        }
+      ]
+    },
+    {
+      "role": "limb",
+      "block": "minecraft:cherry_wood"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:dark_oak_leaves",
+      "rules": [
+        {
+          "block": "minecraft:oak_leaves",
+          "chance": 0.4,
+          "pattern": "PATCHES",
+          "scale": 3,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "rope",
+      "block": "minecraft:dark_oak_fence",
+      "rules": [
+        {
+          "block": "minecraft:cherry_fence",
+          "along": {
+            "from": 0.78,
+            "to": 1
+          }
+        },
+        {
+          "block": "minecraft:mangrove_fence",
+          "along": {
+            "from": 0.4,
+            "to": 0.78
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [],
+  "parts": [
+    {
+      "role": "trunk",
+      "stem": {
+        "length": [
+          18,
+          26
+        ],
+        "radius": 0.6,
+        "taper": [
+          [
+            0,
+            1.6
+          ],
+          [
+            0.15,
+            1.05
+          ],
+          [
+            1,
+            0.8
+          ]
+        ],
+        "lean": [
+          -14,
+          -4
+        ],
+        "bend": [
+          125,
+          165
+        ],
+        "bendCurve": [
+          [
+            0,
+            0
+          ],
+          [
+            0.45,
+            0.05
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "sway": 0.6
+      },
+      "children": [
+        {
+          "offset": {
+            "y": -4
+          },
+          "role": "limb",
+          "stem": {
+            "length": 1,
+            "radius": 0.5,
+            "pitch": 90,
+            "lean": 0
+          },
+          "children": [
+            {
+              "role": "leaves",
+              "mode": "FILL",
+              "blob": {
+                "radius": {
+                  "param": "cup"
+                },
+                "height": [
+                  4.6,
+                  5.8
+                ],
+                "depth": 0,
+                "shell": 1.5,
+                "open": true,
+                "roughness": 0.1,
+                "profile": [
+                  [
+                    0,
+                    1.1
+                  ],
+                  [
+                    0.12,
+                    0.98
+                  ],
+                  [
+                    0.3,
+                    0.76
+                  ],
+                  [
+                    0.55,
+                    0.58
+                  ],
+                  [
+                    0.8,
+                    0.42
+                  ],
+                  [
+                    1,
+                    0.14
+                  ]
+                ]
+              }
+            },
+            {
+              "offset": {
+                "y": 1
+              },
+              "branches": {
+                "count": 5,
+                "along": {
+                  "from": 0,
+                  "to": 1
+                },
+                "azimuth": "EVEN",
+                "azimuthOffset": [
+                  0,
+                  360
+                ],
+                "pitch": [
+                  0,
+                  5
+                ],
+                "part": {
+                  "role": "limb",
+                  "stem": {
+                    "length": {
+                      "param": "cup",
+                      "plus": -0.3
+                    },
+                    "radius": 0.6
+                  },
+                  "children": [
+                    {
+                      "at": [
+                        0.5,
+                        0.92
+                      ],
+                      "chance": 0.5,
+                      "role": "leaves",
+                      "mode": "FILL",
+                      "stem": {
+                        "length": [
+                          2,
+                          5
+                        ],
+                        "pitch": -90,
+                        "lean": 0,
+                        "radius": 0.7,
+                        "taper": [
+                          [
+                            0,
+                            1.5
+                          ],
+                          [
+                            0.5,
+                            1.1
+                          ],
+                          [
+                            1,
+                            0.8
+                          ]
+                        ],
+                        "sway": 0.7
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "role": "limb",
+              "stem": {
+                "length": [
+                  3,
+                  4
+                ],
+                "radius": 0.5,
+                "pitch": 90,
+                "lean": 0
+              }
+            }
+          ]
+        },
+        {
+          "at": [
+            0.45,
+            0.6
+          ],
+          "chance": 0.5,
+          "role": "limb",
+          "stem": {
+            "length": [
+              4,
+              7
+            ],
+            "radius": 0.5,
+            "pitch": [
+              30,
+              50
+            ],
+            "bend": [
+              90,
+              120
+            ]
+          },
+          "children": [
+            {
+              "offset": {
+                "y": -2
+              },
+              "role": "limb",
+              "stem": {
+                "length": 1,
+                "radius": 0.5,
+                "pitch": 90,
+                "lean": 0
+              },
+              "children": [
+                {
+                  "role": "leaves",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": {
+                      "param": "cup",
+                      "times": 0.8
+                    },
+                    "height": [
+                      3.2,
+                      4
+                    ],
+                    "depth": 0,
+                    "shell": 1.4,
+                    "open": true,
+                    "roughness": 0.1,
+                    "profile": [
+                      [
+                        0,
+                        1.1
+                      ],
+                      [
+                        0.12,
+                        0.98
+                      ],
+                      [
+                        0.3,
+                        0.76
+                      ],
+                      [
+                        0.55,
+                        0.58
+                      ],
+                      [
+                        0.8,
+                        0.42
+                      ],
+                      [
+                        1,
+                        0.14
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "offset": {
+                    "y": 1
+                  },
+                  "branches": {
+                    "count": 4,
+                    "along": {
+                      "from": 0,
+                      "to": 1
+                    },
+                    "azimuth": "EVEN",
+                    "azimuthOffset": [
+                      0,
+                      360
+                    ],
+                    "pitch": [
+                      0,
+                      5
+                    ],
+                    "part": {
+                      "role": "limb",
+                      "stem": {
+                        "length": {
+                          "param": "cup",
+                          "times": 0.8,
+                          "plus": -0.3
+                        },
+                        "radius": 0.6
+                      }
+                    }
+                  }
+                },
+                {
+                  "role": "limb",
+                  "stem": {
+                    "length": [
+                      1,
+                      2
+                    ],
+                    "radius": 0.5,
+                    "pitch": 90,
+                    "lean": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "offset": {
+        "y": 1
+      },
+      "branches": {
+        "count": [
+          4,
+          5
+        ],
+        "along": {
+          "from": 0,
+          "to": 0
+        },
+        "azimuth": "EVEN",
+        "azimuthOffset": [
+          0,
+          360
+        ],
+        "pitch": [
+          -30,
+          -15
+        ],
+        "part": {
+          "role": "trunk",
+          "stem": {
+            "length": [
+              2,
+              3
+            ],
+            "radius": 0.5,
+            "droop": 0.1
+          }
+        }
+      }
+    },
+    {
+      "role": "rope",
+      "mode": "FILL",
+      "joined": false,
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "leaves",
+        "face": "DOWN",
+        "count": [
+          16,
+          26
+        ],
+        "spacing": 2,
+        "part": {
+          "mode": "FILL",
+          "stem": {
+            "length": [
+              2,
+              8
+            ],
+            "pitch": -90,
+            "lean": 0
+          }
+        }
+      }
+    }
+  ],
+  "rootRole": "trunk",
+  "canopyRole": "leaves",
+  "rootExtension": 6,
+  "joined": true
+}

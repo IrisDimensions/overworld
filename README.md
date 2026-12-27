@@ -19,6 +19,10 @@ Great thanks to these people for contributing to the pack.
 If you want to contribute as well, feel free to make a fork and pull requests.
 Please contact us on Discord if you have some changes up for review!
 
+## Minecraft's own structures and features
+
+The pack generates two things of Minecraft itself: the abandoned camps (Minecraft 26.3 and newer) and the amethyst geodes. All other Minecraft structures are listed in `importedStructures.disabled`, all other features are kept out by `importedFeatures`, and the pack has its own structures instead. A new Minecraft version can add names that belong in these lists. Structures and features of mods and datapacks still generate.
+
 ## Pack publication
 
 An unmarked commit at the head of `master` updates the mutable `beta` prerelease. If the full head commit message contains the literal, case-sensitive marker `V+`, beta publication is skipped and that exact commit is published as a stable release instead. The release tag is the positive integer `version` in `dimensions/overworld.json`, and the flat-root release asset is `overworld.zip`.

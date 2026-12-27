@@ -14,12 +14,12 @@
       "temperature": 0.3,
       "humidity": 0.6,
       "downfallType": "rain",
-      "skyColor": "#8D9CD1",
-      "fogColor": "#AEB0D9",
-      "waterColor": "#616AB4",
-      "waterFogColor": "#2B2F61",
-      "grassColor": "#5693BD",
-      "foliageColor": "#47A0CB"
+      "skyColor": "#6E82DE",
+      "fogColor": "#7C7DBC",
+      "waterColor": "#5038E4",
+      "waterFogColor": "#1C1A62",
+      "grassColor": "#4C86CF",
+      "foliageColor": "#2F9FE6"
     }
   ],
   "children": [
@@ -58,7 +58,7 @@
       ]
     },
     {
-      "chance": 0.014,
+      "chance": 0.012,
       "palette": [
         {
           "block": "minecraft:firefly_bush"
@@ -73,14 +73,30 @@
       },
       "palette": [
         {
-          "block": "minecraft:blue_orchid"
+          "block": "minecraft:blue_orchid",
+          "weight": 2
         },
         {
           "block": "minecraft:cornflower"
         },
         {
           "block": "minecraft:air",
-          "weight": 4
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:poppy",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:pink_tulip"
+        },
+        {
+          "block": "minecraft:red_tulip"
         }
       ]
     },
@@ -93,10 +109,10 @@
       ]
     },
     {
-      "chance": 0.004,
+      "chance": 0.002,
       "palette": [
         {
-          "block": "minecraft:allium"
+          "block": "minecraft:sweet_berry_bush[age=3]"
         }
       ]
     }
@@ -126,9 +142,13 @@
     "recipes": [
       {
         "place": [
-          "procedural/trees/tundra/spiral-tree"
+          "procedural/trees/magic/elder-tree"
         ],
-        "chance": 0.6,
+        "chance": 0.012,
+        "separation": 160,
+        "slopeCondition": {
+          "maximumSlope": 4
+        },
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -142,9 +162,9 @@
       },
       {
         "place": [
-          "procedural/trees/tundra/young-spiral-tree"
+          "procedural/trees/magic/rope-tree"
         ],
-        "chance": 0.4,
+        "chance": 0.42,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -158,10 +178,94 @@
       },
       {
         "place": [
-          "procedural/trees/tundra/moongate-tree"
+          "procedural/trees/magic/serpent-tree"
         ],
-        "chance": 0.2,
-        "separation": 34,
+        "chance": 0.16,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/magic/rose-tree"
+        ],
+        "chance": 0.03,
+        "separation": 48,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/magic/young-rope-tree"
+        ],
+        "chance": 0.45,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/magic/bowed-bush"
+        ],
+        "chance": 0.3,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/magic/fallen-rope-tree"
+        ],
+        "chance": 0.03,
+        "slopeCondition": {
+          "maximumSlope": 2
+        },
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/magic-obelisk"
+        ],
+        "chance": 0.02,
+        "separation": 40,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -177,7 +281,7 @@
         "place": [
           "procedural/crystals/surface/amethyst-cluster"
         ],
-        "chance": 0.08,
+        "chance": 0.05,
         "translate": {
           "y": -1
         }
@@ -197,12 +301,6 @@
         ],
         "chance": 0.2,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/rocks/megalith/menhir"
-        ],
-        "chance": 0.006
       }
     ]
   }
