@@ -1,8 +1,38 @@
-# Overworld V4023
-The standard overworld for [Iris the Dimension Engine](https://www.spigotmc.org/resources/iris-world-gen-the-dimension-engine.84586/). New and Improved!
+![Overworld: a wooded valley in the haze below a mossy cliff](.github/pictures/header.webp)
 
+# Overworld
 
-Contributors & creators:
+The standard pack for [Iris](https://github.com/VolmitSoftware/Iris). It has 386 biomes in thirteen regions, with oceans, rivers and caves, and it builds its own towns, castles, ruins and dungeons.
+
+## Biomes
+
+![Sixteen biomes of the pack, among them Ice Spikes, Mesa, Osaka Violet Forest, Mushroom Forest, Magnetics Glass and Tropical Volcanic Plains](.github/pictures/biomes.webp)
+
+The [biome catalog](https://docs.volmitsoftware.com/iris/44-biome-catalog) shows every one of them, with its settings.
+
+## Caves
+
+![Twelve cave biomes, among them Amethyst Cavern, Mushroom Tunnels, Lantern Grotto and Rime Garden](.github/pictures/caves.webp)
+
+## Coasts and seas
+
+![Nine seas and beaches, among them Mushroom Ocean, Prismatics Shore, Tropical Beach Charred, Dark depths and Swamp Ocean](.github/pictures/seas.webp)
+
+## The same land in the Nether
+
+![Drowning Mire with its stone arches, on the left in Overworld and on the right in Underworld](.github/pictures/both-worlds.webp)
+
+[Underworld](https://github.com/IrisDimensions/underworld) builds the same land out of Nether blocks. With the same seed, hills, rivers, caves and towns stand in the same places in both packs.
+
+## Install
+
+1. Run `/iris download pack=overworld`.
+2. Restart the server.
+
+[Getting started](https://docs.volmitsoftware.com/iris/02-getting-started) shows how to create a world with it or replace the one you have.
+
+## Contributors
+
 - [Astrash](https://github.com/Astrashh) (A lot of biomes, objects, generator configurations, caves, and v2 systems. His pack here: [Continents](https://github.com/Astrashh/Continents))
 - [ArMiN231](https://github.com/Armin231) (Lots of updates for Loot, and Structure systems galore)
 - [Brian](https://github.com/NextdoorPsycho) (Created the original (overworld) content in the pack. Most of the objects and biomes are of his making, and free to use for anyone who owns [Iris](https://www.spigotmc.org/resources/iris-world-gen-the-dimension-engine.84586/))
@@ -12,7 +42,7 @@ Contributors & creators:
 - [K530](https://github.com/K530-hub) (Biome reworks, and mountain generation)
 - [RaydenKonig](https://github.com/RaydenKonig) (Innovative ideas and configurations)
 - [Repixelated](https://github.com/RePixelatedMC) (Major Overhaul to the Overworld and Significant Maintainer for Community packs and content)
-- [Strangeone101](https://github.com/StrangeOne101) (Significant im[rovements to engine and Generator functions)
+- [Strangeone101](https://github.com/StrangeOne101) (Significant improvements to engine and Generator functions)
 
 
 Great thanks to these people for contributing to the pack.
